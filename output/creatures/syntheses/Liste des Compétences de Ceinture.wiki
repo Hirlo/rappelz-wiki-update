@@ -1,0 +1,80 @@
+Cette page recense l'ensemble des '''compétences de ceinture (Cartes de familiers)''' débloquées aux niveaux 40 et 90 par les créatures.
+
+Voir aussi : [[Ceintures]] | [[Liste des Unités de Familiers]] | [[Index des Compétences de Familiers]]
+
+{| class="wikitable sortable" style="width:100%"
+! Icône !! Compétence !! Niv. Max !! Description
+|-
+| [[Fichier:Carte Agilité.png|32px|link=Carte Agilité]] || [[Carte Agilité]] || 6 || Augmente l'Agilité de votre personnage lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Agilité, Dextérité.png|32px|link=Carte Agilité, Dextérité]] || [[Carte Agilité, Dextérité]] || 6 || Augmente la dextérité et l'agilité quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte Attaque.png|32px|link=Carte Attaque]] || [[Carte Attaque]] || 6 || Permet à la carte de familier d'être équipée sur l'emplacement de ceinture du joueur. Augmentel'attaque du joueur.
+|-
+| [[Fichier:Carte Attaque Magique, Esquive Magique.png|32px|link=Carte Attaque Magique, Esquive Magique]] || [[Carte Attaque Magique, Esquive Magique]] || 6 || Augmente Atq. M. et M. Res quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte Attaque Magique, Précision Magique.png|32px|link=Carte Attaque Magique, Précision Magique]] || [[Carte Attaque Magique, Précision Magique]] || 6 || Augmente l’ attaque M. et la précision M. quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte Attaque et Rapidité d'Attaque.png|32px|link=Carte Attaque et Rapidité d'Attaque]] || [[Carte Attaque et Rapidité d'Attaque]] || 6 || Insérez cette carte dans votre ceinture pour augmenter votre Attaque et Rapidité d'Attaque.
+|-
+| [[Fichier:Carte Attaque, Attaque Magique.png|32px|link=Carte Attaque, Attaque Magique]] || [[Carte Attaque, Attaque Magique]] || 6 || Augmente l’Attaque et l’Atq. M. quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte Attaque, Défense.png|32px|link=Carte Attaque, Défense]] || [[Carte Attaque, Défense]] || 6 || Augmente l'Attaque et la Défense quand une créature est équipée en ceinture.
+|-
+| [[Fichier:Carte Attaque, Esquive.png|32px|link=Carte Attaque, Esquive]] || [[Carte Attaque, Esquive]] || 6 || Augmente l'Attaque et l'Esquive lorsque la créature est équipée à la ceinture.Cette compétence est affectée par les objet et autres compétences.
+|-
+| [[Fichier:Carte Blocage.png|32px|link=Carte Blocage]] || [[Carte Blocage]] || 6 || Augmente le blocage quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte Blocage%.png|32px|link=Carte Blocage%]] || [[Carte Blocage%]] || 6 || Insérez cette carte dans votre ceinture pour augmenter le taux de blocage.
+|-
+| [[Fichier:Carte Chance.png|32px|link=Carte Chance]] || [[Carte Chance]] || 6 || Augmente la chance lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Défense.png|32px|link=Carte Défense]] || [[Carte Défense]] || 6 || Augmente la Défense quand une créature est équipée en ceinture
+|-
+| [[Fichier:Carte Défense Physique.png|32px|link=Carte Défense Physique]] || [[Carte Défense Physique]] || 6 || Augmente la défense quand équipée à la ceinture.
+|-
+| [[Fichier:Carte Défense, Défense Magique.png|32px|link=Carte Défense, Défense Magique]] || [[Carte Défense, Défense Magique]] || 6 || Augmente la Défense et la Défense Magique quand une créature est équipée en ceinture.
+|-
+| [[Fichier:Carte Esquive.png|32px|link=Carte Esquive]] || [[Carte Esquive]] || 6 || Augmente l'Esquive de votre personnage lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Force.png|32px|link=Carte Force]] || [[Carte Force]] || 6 || Permet à la carte de familier d'être équipée sur l'emplacement de ceinture du joueur. Augmente la force du joueur.
+|-
+| [[Fichier:Carte Force, Agilité.png|32px|link=Carte Force, Agilité]] || [[Carte Force, Agilité]] || 6 || Augmente la Force et l'Agilité lorsque la créature est équipée à la ceinture.Cette compétence est affectée par les objet et autres compétences.
+|-
+| [[Fichier:Carte Force, Intelligence.png|32px|link=Carte Force, Intelligence]] || [[Carte Force, Intelligence]] || 6 || Augmente la force et l'intelligence quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte Force, Vitalité.png|32px|link=Carte Force, Vitalité]] || [[Carte Force, Vitalité]] || 6 || Augmente la Force et la Vitalité quand une créature est équipée en ceinture
+|-
+| [[Fichier:Carte Intelligence.png|32px|link=Carte Intelligence]] || [[Carte Intelligence]] || 6 || Augmente l'Intelligence lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Intelligence, Sagesse.png|32px|link=Carte Intelligence, Sagesse]] || [[Carte Intelligence, Sagesse]] || 6 || Augmente l'intelligence et la sagesse quand une créature est équipée en ceinture.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Carte MP Restauration.png|32px|link=Carte MP Restauration]] || [[Carte MP Restauration]] || 6 || Insérez cette carte dans votre ceinture pour augmenter votre Régénération de MP.
+|-
+| [[Fichier:Carte Restauration de HP.png|32px|link=Carte Restauration de HP]] || [[Carte Restauration de HP]] || 6 || Insérez cette carte dans votre ceinture pour augmenter votre restauration de HP.
+|-
+| [[Fichier:Carte Taux de Critique.png|32px|link=Carte Taux de Critique]] || [[Carte Taux de Critique]] || 6 || Augmente le taux de critique lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Vitalité.png|32px|link=Carte Vitalité]] || [[Carte Vitalité]] || 6 || Augmente la Vitalité lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Vitalité, Intelligence.png|32px|link=Carte Vitalité, Intelligence]] || [[Carte Vitalité, Intelligence]] || 6 || Augmente la Vitalité et l'Intelligence lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Vitalité, Sagesse.png|32px|link=Carte Vitalité, Sagesse]] || [[Carte Vitalité, Sagesse]] || 6 || Augmente la Vitalité et la Sagesse quand une créature est équipée en ceinture
+|-
+| [[Fichier:Carte Vitesse d'Incantation.png|32px|link=Carte Vitesse d'Incantation]] || [[Carte Vitesse d'Incantation]] || 6 || Augmente la Vitesse d'Incantation quand une créature est équipée en ceinture.
+|-
+| [[Fichier:Carte Dextérité.png|32px|link=Carte Dextérité]] || [[Carte Dextérité]] || 6 || Augmente la Dextérité lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Dextérité, Sagesse.png|32px|link=Carte Dextérité, Sagesse]] || [[Carte Dextérité, Sagesse]] || 6 || Augmente la Dextérité et la Sagesse lorsque la créature est équipée à la ceinture.
+|-
+| [[Fichier:Carte Force.png|32px|link=Carte Force]] || [[Carte Force]] || 6 || Force augmentée quand une créature est équipée en ceinture.
+|-
+| [[Fichier:Carte Force, Dextérité.png|32px|link=Carte Force, Dextérité]] || [[Carte Force, Dextérité]] || 6 || Quand une créature est équipée en ceinture, la Force et la Dextérité sont augmentées.
+|-
+| [[Fichier:Carte Force, Intelligence.png|32px|link=Carte Force, Intelligence]] || [[Carte Force, Intelligence]] || 6 || Augmente la force et l'intelligence quand une créature est équipée en ceinture.
+|-
+| [[Fichier:Carte Force, Vitalité.png|32px|link=Carte Force, Vitalité]] || [[Carte Force, Vitalité]] || 6 || Augmente la Force et la Vitalité lorsque la créature est équipée à la ceinture.
+|}
+
+[[Catégorie:Créatures]]
+[[Catégorie:Compétence]]

@@ -37,7 +37,8 @@ Les données sont croisées à partir de trois sources :
 │   ├── 07_generate_creature_skills.py     # Génère les 672 fiches de compétences créatures
 │   ├── 08_extract_missing_icons.py        # Extrait et convertit en PNG les icônes manquantes
 │   ├── 09_publish_wiki.py                 # Publication incrémentale via API Fandom (--dry-run par défaut)
-│   └── 10_cleanup_wiki.py                 # Suppression sécurisée des doublons/anciens modèles
+│   ├── 10_cleanup_wiki.py                 # Suppression sécurisée des doublons/anciens modèles
+│   └── 11_generate_creature_syntheses.py  # Génère les 3 pages de synthèse créatures (Unités, Cartes, Index)
 ├── output/
 │   ├── personnages/
 │   │   ├── arbres/                        # 42 blocs {{Arbre de compétence}}

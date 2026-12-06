@@ -49,6 +49,7 @@ ARBRES_DIR = BASE_DIR / "output/personnages/arbres"
 MODELES_DIR = BASE_DIR / "output/personnages/modeles"
 PAGES_PERSO_DIR = BASE_DIR / "output/personnages/pages"
 CREATURES_DIR = BASE_DIR / "output/creatures/competences"
+SYNTHESES_DIR = BASE_DIR / "output/creatures/syntheses"
 ICONS_DIR = BASE_DIR / "extracted/icons"
 LOG_PATH = BASE_DIR / "data/publish_log.jsonl"
 
@@ -176,7 +177,7 @@ def log_event(entry: dict):
 
 def main():
     parser = argparse.ArgumentParser(description="Publish generated skills/trees/icons to Wiki Rappelz France")
-    parser.add_argument("--type", required=True, choices=["arbres", "modeles", "pages_perso", "creatures", "icons"])
+    parser.add_argument("--type", required=True, choices=["arbres", "modeles", "pages_perso", "creatures", "syntheses", "icons"])
     parser.add_argument("--only", default="", help="Comma-separated list of stems/names to process")
     parser.add_argument("--limit", type=int, default=0, help="Max number of items to process (0 = all)")
     parser.add_argument("--delay", type=float, default=2.0, help="Seconds between write API calls (default 2.0)")
@@ -202,6 +203,7 @@ def main():
         "modeles": (MODELES_DIR, "*.wiki"),
         "pages_perso": (PAGES_PERSO_DIR, "*.wiki"),
         "creatures": (CREATURES_DIR, "*.wiki"),
+        "syntheses": (SYNTHESES_DIR, "*.wiki"),
         "icons": (ICONS_DIR, "*.png"),
     }
     src_dir, glob_pat = src_map[args.type]
@@ -260,6 +262,9 @@ def main():
         elif args.type == "pages_perso":
             wiki_title = stem
             summary = "Création de la fiche de compétence personnage"
+        elif args.type == "syntheses":
+            wiki_title = stem
+            summary = "Création/mise à jour de la page de synthèse des compétences de familiers"
         else:
             wiki_title = stem
             summary = "Mise à jour de la compétence de familier (Client FR 2021)"

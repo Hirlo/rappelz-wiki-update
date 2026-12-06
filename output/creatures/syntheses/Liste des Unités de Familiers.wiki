@@ -1,0 +1,116 @@
+Cette page recense l'ensemble des '''Unités de familiers''' (familiers classiques, uniques, épiques, reliques et esprits) issues des données du client officiel FR (2021).
+
+Voir aussi : [[Unités : Reliques et Esprits]] | [[Skill de famille]] | [[Liste des Compétences de Ceinture]]
+
+{| class="wikitable sortable" style="width:100%"
+! Icône !! Compétence !! Niv. Max !! Incantation !! Recharge !! Description
+|-
+| [[Fichier:Unité : Ange.png|32px|link=Unité : Ange]] || [[Unité : Ange]] || 25 || 1 s || 1 s || Augmente votre attaque magique et votre défense ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Baphomet.png|32px|link=Unité : Baphomet]] || [[Unité : Baphomet]] || 25 || 1 s || 1 s || Augmente votre Vitesse de Déplacement et votre Régénération de MP, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Boucher.png|32px|link=Unité : Boucher]] || [[Unité : Boucher]] || 25 || 1 s || 1 s || Augmente votre Vitesse de Déplacement, votre Attaque et votre Attaque Magique, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Carbuncle.png|32px|link=Unité : Carbuncle]] || [[Unité : Carbuncle]] || 25 || 1 s || 1 s || Augmente votre taux de critique ainsi que celui de la créature. Consomme les MP de la créature pendant que le sort est actif.
+|-
+| [[Fichier:Unité : Centaure.png|32px|link=Unité : Centaure]] || [[Unité : Centaure]] || 25 || 1 s || 1 s || Augmente votre attaque ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Cerbère.png|32px|link=Unité : Cerbère]] || [[Unité : Cerbère]] || 25 || 1 s || 1 s || Augmente votre attaque et votre précision, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Chevalier d'Acier.png|32px|link=Unité : Chevalier d'Acier]] || [[Unité : Chevalier d'Acier]] || 18 || 1 s || 1 s || Augmente votre Attaque et votre Attaque Magique, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Craken.png|32px|link=Unité : Craken]] || [[Unité : Craken]] || 25 || 1 s || 1 s || Augmente votre attaque et la régénération de MP ainsi que pour votre créature.
+|-
+| [[Fichier:Unité : Cube.png|32px|link=Unité : Cube]] || [[Unité : Cube]] || 25 || 1 s || 1 s || Auto-BienfaitAugmente votre Défense, ainsi que celle de la créature.
+|-
+| [[Fichier:Unité : Dragon Blanc.png|32px|link=Unité : Dragon Blanc]] || [[Unité : Dragon Blanc]] || 25 || 1 s || 1 s || Augmente votre défense et votre attaque magique, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Eimus.png|32px|link=Unité : Eimus]] || [[Unité : Eimus]] || 25 || 1 s || 1 s || Augmente votre blocage%, le blocage et l'attaque ainsi que ceux de votre créature.
+|-
+| [[Fichier:Unité : Fée Bleue.png|32px|link=Unité : Fée Bleue]] || [[Unité : Fée Bleue]] || 25 || 1 s || 1 s || Augmente votre Restauration de MP ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Fée Rouge.png|32px|link=Unité : Fée Rouge]] || [[Unité : Fée Rouge]] || 25 || 1 s || 1 s || Augmente votre attaque magique ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Fée des Forêts.png|32px|link=Unité : Fée des Forêts]] || [[Unité : Fée des Forêts]] || 20 || 1 s || 1 s || Augmente l'agilité, l'esquive et la vitesse d'attaque du familier et du maître. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité : Fée des Vents.png|32px|link=Unité : Fée des Vents]] || [[Unité : Fée des Vents]] || 20 || 1 s || 1 s || Augmente l'intelligence, l'agilité, l'attaque physique et magique pour votre créature et vous. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité : Fée Éthérée.png|32px|link=Unité : Fée Éthérée]] || [[Unité : Fée Éthérée]] || 20 || 1 s || 1 s || Augmente l'intelligence, la sagesse, l’attaque M. et la récupération de MP pour votre créature et vous. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité : Gladiateur de la Mort.png|32px|link=Unité : Gladiateur de la Mort]] || [[Unité : Gladiateur de la Mort]] || 20 || 1 s || 1 s || Augmente l'Attaque de la créature et de son maître. Cette compétence est affectée par les objet et autres compétences.
+|-
+| [[Fichier:Unité : Golem de Cristal.png|32px|link=Unité : Golem de Cristal]] || [[Unité : Golem de Cristal]] || 20 || 1 s || 1 s || Augmente la dextérité, la vitalité et la défense physique du familier et du maître. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité : Grand Maître Hector.png|32px|link=Unité : Grand Maître Hector]] || [[Unité : Grand Maître Hector]] || 20 || 1 s || 1 s || Augmente la force, l'intelligence, l'attaque physique et l'attaque magique du familier et du maître. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité : Génie.png|32px|link=Unité : Génie]] || [[Unité : Génie]] || 25 || 1 s || 1 s || Augmente votre attaque et défense ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Génie Mystique.png|32px|link=Unité : Génie Mystique]] || [[Unité : Génie Mystique]] || 25 || 1 s || 1 s || Augmente votre attaque magique et votre défense magique, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Harpie.png|32px|link=Unité : Harpie]] || [[Unité : Harpie]] || 25 || 1 s || 1 s || Augmente votre rapidité d'attaque, ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Homme-Faucon.png|32px|link=Unité : Homme-Faucon]] || [[Unité : Homme-Faucon]] || 25 || 1 s || 1 s || Augmente votre attaque et votre défense ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Licorne Infernale.png|32px|link=Unité : Licorne Infernale]] || [[Unité : Licorne Infernale]] || 25 || 1 s || 1 s || Augmente votre maximum de HP ainsi que celui de votre créature.
+|-
+| [[Fichier:Unité : Licorne Sacrée.png|32px|link=Unité : Licorne Sacrée]] || [[Unité : Licorne Sacrée]] || 25 || 1 s || 1 s || Augmente votre Max MP ainsi que celui de votre créature.
+|-
+| [[Fichier:Unité : Loup.png|32px|link=Unité : Loup]] || [[Unité : Loup]] || 25 || 1 s || 1 s || Augmente votre esquive, ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Lydian.png|32px|link=Unité : Lydian]] || [[Unité : Lydian]] || 25 || 1 s || 1 s || Augmente votre Ignorance de Défense et Défense Magique ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Meurtrier Sanguinaire.png|32px|link=Unité : Meurtrier Sanguinaire]] || [[Unité : Meurtrier Sanguinaire]] || 20 || 1 s || 1 s || Augmente la force, la vitalité et l'attaque physique de l'animal et du maître. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité : Minotaure.png|32px|link=Unité : Minotaure]] || [[Unité : Minotaure]] || 25 || 1 s || 1 s || Augmente votre Attaque, Défense et Vitesse de Déplacement, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Mécanymphe.png|32px|link=Unité : Mécanymphe]] || [[Unité : Mécanymphe]] || 25 || 1 s || 1 s || Augmente votre Vitesse de Déplacement et votre Défense, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Orc.png|32px|link=Unité : Orc]] || [[Unité : Orc]] || 25 || 1 s || 1 s || Augmente votre attaque et votre défense, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Panthère.png|32px|link=Unité : Panthère]] || [[Unité : Panthère]] || 25 || 1 s || 1 s || Augmente votre attaque, ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Pick.png|32px|link=Unité : Pick]] || [[Unité : Pick]] || 25 || 1 s || 1 s || Augmente votre Défense, votre Défense Magique et votre Vitesse, ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Salamandre.png|32px|link=Unité : Salamandre]] || [[Unité : Salamandre]] || 25 || 1 s || 1 s || Augmente votre attaque et votre attaque Magique ainsi que celles votre créature.
+|-
+| [[Fichier:Unité : Sirène.png|32px|link=Unité : Sirène]] || [[Unité : Sirène]] || 25 || 1 s || 1 s || Augmente votre attaque magique et votre précision magique ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Squelette.png|32px|link=Unité : Squelette]] || [[Unité : Squelette]] || 25 || 1 s || 1 s || Augmente votre rapidité d'attaque, ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Tafari.png|32px|link=Unité : Tafari]] || [[Unité : Tafari]] || 25 || 1 s || 1 s || Augmente votre attaque magique ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Tortue.png|32px|link=Unité : Tortue]] || [[Unité : Tortue]] || 25 || 1 s || 1 s || Augmente votre défense, ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Tyran de la Mort.png|32px|link=Unité : Tyran de la Mort]] || [[Unité : Tyran de la Mort]] || 25 || 1 s || 1 s || Augmente votre attaque et rapidité d'attaque ainsi que celles de votre créature.
+|-
+| [[Fichier:Unité : Volatile.png|32px|link=Unité : Volatile]] || [[Unité : Volatile]] || 25 || 1 s || 1 s || Augmente votre précision ainsi que celle de votre créature.
+|-
+| [[Fichier:Unité : Yéti.png|32px|link=Unité : Yéti]] || [[Unité : Yéti]] || 25 || 1 s || 1 s || Augmente votre défense, ainsi que celle votre créature.
+|-
+| [[Fichier:Unité Géniale : Bouclier de Magie.png|32px|link=Unité Géniale : Bouclier de Magie]] || [[Unité Géniale : Bouclier de Magie]] || 1 || Instantané || Instantané || Augmente le total de MP de la créature lorsqu'un Bouclier de Magie est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité Vitale : Armure d'invocateur.png|32px|link=Unité Vitale : Armure d'invocateur]] || [[Unité Vitale : Armure d'invocateur]] || 1 || Instantané || Instantané || Augmente le total de HP de votre familier lorsqu'une d'armure d'invocateur est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité Vitale : Armure de chasseur.png|32px|link=Unité Vitale : Armure de chasseur]] || [[Unité Vitale : Armure de chasseur]] || 1 || Instantané || Instantané || Augmente le total de HP et l'esquive de votre créature lorsqu'une armure de chasseur est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité Vitale : Armure de guerrier.png|32px|link=Unité Vitale : Armure de guerrier]] || [[Unité Vitale : Armure de guerrier]] || 1 || Instantané || Instantané || Augmente le total de HP et la Defense de votre familier lorsqu'une armure de guerrier est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité Vitale : Armure de magicien.png|32px|link=Unité Vitale : Armure de magicien]] || [[Unité Vitale : Armure de magicien]] || 1 || Instantané || Instantané || Augmente le total de HP de la créature lorsqu'une armure de magicien est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité de Combat : Arme de mêlée.png|32px|link=Unité de Combat : Arme de mêlée]] || [[Unité de Combat : Arme de mêlée]] || 1 || Instantané || Instantané || Augmente le Attaque et la vitesse d'attaque de votre familier lorsqu'une arme de mêlée est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité de Combat : Arme à distance.png|32px|link=Unité de Combat : Arme à distance]] || [[Unité de Combat : Arme à distance]] || 1 || Instantané || Instantané || Augmente la Dextérité, l'Attaque et la Vitesse d'Attaque de votre familier lorsqu'une arme à distance est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité de Combat : Hache.png|32px|link=Unité de Combat : Hache]] || [[Unité de Combat : Hache]] || 1 || Instantané || Instantané || Augmente l’Attaque, l’Atq. M. et la vitesse d'attaque de votre familier lorsqu'une hache est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité de Combat : Masse.png|32px|link=Unité de Combat : Masse]] || [[Unité de Combat : Masse]] || 1 || Instantané || Instantané || Augmentel'attaque, Atq. M. et la vitesse d'attaque de la créature quand une masse est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité du Sorcier : Masse et bâton.png|32px|link=Unité du Sorcier : Masse et bâton]] || [[Unité du Sorcier : Masse et bâton]] || 1 || Instantané || Instantané || Augmente l'Intelligence, la Sagesse et l'Attaque M. de votre familier lorsqu'une Masse ou Bâton est équipée.Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité: Araignée Cauchemardesque.png|32px|link=Unité: Araignée Cauchemardesque]] || [[Unité: Araignée Cauchemardesque]] || 20 || 1 s || 1 s || Frappe soudainement des cibles à portée avec une chance de les étourdir. Cette compétence est affectée par les objets et les compétences.
+|-
+| [[Fichier:Unité: Kainen.png|32px|link=Unité: Kainen]] || [[Unité: Kainen]] || 25 || 1 s || 1 s || Augmente l'attaque magique et la vitesse d'incantation ainsi que celles de votre créature.
+|}
+
+[[Catégorie:Créatures]]
+[[Catégorie:Compétence]]

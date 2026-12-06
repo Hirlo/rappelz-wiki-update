@@ -4590,3 +4590,6 @@
 {"ts": "2026-12-06T10:11:13Z", "type": "modeles", "title": "Modèle:Compétence/Voie de l'Erudit", "action": "UPDATE", "result": "Success"}
 {"ts": "2026-12-06T10:11:16Z", "type": "modeles", "title": "Modèle:Compétence/Volonté d'Acier", "action": "UPDATE", "result": "Success"}
 {"ts": "2026-12-06T10:11:19Z", "type": "modeles", "title": "Modèle:Compétence/Œil de Lynx", "action": "UPDATE", "result": "Success"}
+{"ts": "2026-12-06T10:21:24Z", "type": "syntheses", "title": "Index des Compétences de Familiers", "action": "CREATE", "result": "Success"}
+{"ts": "2026-12-06T10:21:27Z", "type": "syntheses", "title": "Liste des Compétences de Ceinture", "action": "CREATE", "result": "Success"}
+{"ts": "2026-12-06T10:21:31Z", "type": "syntheses", "title": "Liste des Unités de Familiers", "action": "CREATE", "result": "Success"}
