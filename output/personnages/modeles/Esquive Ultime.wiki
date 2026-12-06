@@ -1,0 +1,149 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Esquive Ultime
+|icon = [[Image:Esquive Ultime.png]]
+
+|cast = 0s
+|cool = 90s
+|durn = 20s
+
+|tick = 
+|rnge = 
+|desc = Augmente grandement l'[[esquive]] pour une courte durée.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +100
+|MPcard  = MP -60
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esquive Ultime Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement l'esquive pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Stats & Ability#Eva|Evasion]] de
+|fx1magn = 18
+|fx1pLvl = +3
+|fx1card = +1
+
+|fx2desc = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] &amp; [[Stats & Ability#Int|Int]] de
+|fx2magn = 15
+|fx2pLvl = +5
+|fx2card = +?
+
+|fx3desc = Augmente [[Stats & Ability#P.Acc|P.Acc]] &amp; [[Stats & Ability#M.Acc|M.Acc]] de
+|fx3magn = 5
+|fx3pLvl = +5
+|fx3card = +?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 3340
+| 4jp = 13800
+| 5jp = 34100
+| 6jp = 43400
+| 7jp = 87700
+| 8jp = 162000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+| 2mp = 200
+| 3mp = 300
+| 4mp = 400
+| 5mp = 500
+| 6mp = 600
+| 7mp = 700
+| 8mp = 800
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Stats & Ability#Eva|Evasion]] de
+|1fx1 = 18
+|2fx1 = 21
+|3fx1 = 24
+|4fx1 = 27
+|5fx1 = 30
+|6fx1 = 33
+|7fx1 = 36
+|8fx1 = 39
+|0fx2 = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] &amp; [[Stats & Ability#Int|Int]] de
+|1fx2 = 15
+|2fx2 = 20
+|3fx2 = 25
+|4fx2 = 30
+|5fx2 = 35?
+|6fx2 = 40?
+|7fx2 = 45?
+|8fx2 = 50?
+|0fx3 = Augmente [[Stats & Ability#P.Acc|P.Acc]] &amp; [[Stats & Ability#M.Acc|M.Acc]] de
+|1fx3 = 5
+|2fx3 = 10
+|3fx3 = 15
+|4fx3 = 20
+|5fx3 = 25?
+|6fx3 = 30?
+|7fx3 = 35?
+|8fx3 = 40?
+
+<!-- prérequis par classe -->
+|preSkill.Adepte = [[Frappe Centrée]] Lv1
+| 1JLv.Adepte = 4
+
+|preSkill.Rôdeur = [[Rythme Accéléré]] Lv1
+| 2JLv.Rôdeur = 25
+| 3JLv.Rôdeur = 25
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Mage = 
+| 2JLv.Mage = 35
+| 3JLv.Mage = 35
+| 4JLv.Mage = 35
+| 5JLv.Mage = 40
+
+|preSkill.Invocateur = 
+| 2JLv.Invocateur = 35
+| 3JLv.Invocateur = 35
+| 4JLv.Invocateur = 35
+| 5JLv.Invocateur = 40
+
+|preSkill.Assassin = 
+| 6JLv.Assassin = 20
+| 7JLv.Assassin = 20
+| 8JLv.Assassin = 30
+
+|preSkill.Traqueur = 
+| 6JLv.Traqueur = 20
+| 7JLv.Traqueur = 20
+| 8JLv.Traqueur = 30
+
+|preSkill.Elémentaliste = 
+| 6JLv.Elémentaliste = 40
+| 7JLv.Elémentaliste = 40
+| 8JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = 
+| 6JLv.Sorcier = 40
+| 7JLv.Sorcier = 40
+| 8JLv.Sorcier = 40
+
+|preSkill.Cabaliste = [[Concentration]] Lv6
+| 6JLv.Cabaliste = 30
+| 7JLv.Cabaliste = 30
+| 8JLv.Cabaliste = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,277 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pourfendeur
+|icon = [[Image:Pourfendeur.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = requires axe
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 18
+|MPpLvl  = MP +8
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pourfendeur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Impact vertical qui cause des dégâts et réduit la défense de la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Hache à deux mains ou Double Haches<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la [[Déf.Phys]] de la cible de
+|fx1magn = 9
+|fx1pLvl = +9
+|fx1card = +0
+
+|fx2desc = Dégâts de base
+|fx2magn = 20
+|fx2pLvl = +20
+|fx2card = +35
+
+|fx3desc = Dégâts = [[Att.Phys]] ×
+|fx3magn = 95%
+|fx3pLvl = +5%
+|fx3card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 18
+| 2mp = 26
+| 3mp = 34
+| 4mp = 42
+| 5mp = 50
+| 6mp = 58
+| 7mp = 66
+| 8mp = 74
+| 9mp = 82
+|10mp = 90
+|11mp = 98
+|12mp = 106
+|13mp = 114
+|14mp = 122
+|15mp = 130
+|16mp = 138
+|17mp = 146
+|18mp = 154
+|19mp = 162
+|20mp = 170
+|21mp = 178
+|22mp = 186
+|23mp = 194
+|24mp = 202
+|25mp = 210
+|26mp = 218
+|27mp = 226
+|28mp = 234
+|29mp = 242
+|30mp = 250
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la [[Déf.Phys]] de la cible de
+|1fx1 = 9
+|2fx1 = 18
+|3fx1 = 27
+|4fx1 = 36
+|5fx1 = 45
+|6fx1 = 54
+|7fx1 = 63
+|8fx1 = 72
+|9fx1 = 81
+|10fx1 = 90
+|11fx1 = 99
+|12fx1 = 108
+|13fx1 = 117
+|14fx1 = 126
+|15fx1 = 135
+|16fx1 = 144
+|17fx1 = 153
+|18fx1 = 162
+|19fx1 = 171
+|20fx1 = 180
+|0fx2 = Dégâts de base
+|1fx2 = 20
+|2fx2 = 40
+|3fx2 = 60
+|4fx2 = 80
+|5fx2 = 100
+|6fx2 = 120
+|7fx2 = 140
+|8fx2 = 160
+|9fx2 = 180
+|10fx2 = 200
+|11fx2 = 220
+|12fx2 = 240
+|13fx2 = 260
+|14fx2 = 280
+|15fx2 = 300
+|16fx2 = 320
+|17fx2 = 340
+|18fx2 = 360
+|19fx2 = 380
+|20fx2 = 400
+|0fx3 = Dégâts = [[Att.Phys]] ×
+|1fx3 = .95
+|2fx3 = 1.0
+|3fx3 = 1.05
+|4fx3 = 1.1
+|5fx3 = 1.15
+|6fx3 = 1.2
+|7fx3 = 1.25
+|8fx3 = 1.3
+|9fx3 = 1.35
+|10fx3 = 1.4
+|11fx3 = 1.45
+|12fx3 = 1.5
+|13fx3 = 1.55
+|14fx3 = 1.6
+|15fx3 = 1.65
+|16fx3 = 1.7
+|17fx3 = 1.75
+|18fx3 = 1.8
+|19fx3 = 1.85
+|20fx3 = 1.9
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Frappe Centrifuge]] Lv1
+| 1JLv.Mercenaire = 10
+| 2JLv.Mercenaire = 10
+| 3JLv.Mercenaire = 10
+| 4JLv.Mercenaire = 10
+| 5JLv.Mercenaire = 20
+| 6JLv.Mercenaire = 20
+| 7JLv.Mercenaire = 30
+| 8JLv.Mercenaire = 30
+| 9JLv.Mercenaire = 40
+|10JLv.Mercenaire = 40
+
+|preSkill.Dresseur = [[Frappe Centrifuge]] Lv1
+| 1JLv.Dresseur = 10
+| 2JLv.Dresseur = 10
+| 3JLv.Dresseur = 10
+| 4JLv.Dresseur = 10
+| 5JLv.Dresseur = 20
+| 6JLv.Dresseur = 20
+| 7JLv.Dresseur = 30
+| 8JLv.Dresseur = 30
+| 9JLv.Dresseur = 40
+|10JLv.Dresseur = 40
+
+|preSkill.Gladiateur = [[Frappe Centrifuge]] Lv6
+|11JLv.Gladiateur = 10
+|12JLv.Gladiateur = 10
+|13JLv.Gladiateur = 10
+|14JLv.Gladiateur = 10
+|15JLv.Gladiateur = 20
+|16JLv.Gladiateur = 20
+|17JLv.Gladiateur = 30
+|18JLv.Gladiateur = 30
+|19JLv.Gladiateur = 40
+|20JLv.Gladiateur = 40
+
+|preSkill.Animiste = [[Frappe Centrifuge]] Lv6
+|11JLv.Animiste = 15
+|12JLv.Animiste = 15
+|13JLv.Animiste = 15
+|14JLv.Animiste = 15
+|15JLv.Animiste = 20
+|16JLv.Animiste = 20
+|17JLv.Animiste = 30
+|18JLv.Animiste = 30
+|19JLv.Animiste = 40
+|20JLv.Animiste = 40
+
+|preSkill.Berserker = [[Energie Berserker]] Lv1
+|21JLv.Berserker = 0
+|22JLv.Berserker = 0
+|23JLv.Berserker = 0
+|24JLv.Berserker = 0
+|25JLv.Berserker = 0
+|26JLv.Berserker = 0
+|27JLv.Berserker = 0
+|28JLv.Berserker = 0
+|29JLv.Berserker = 0
+|30JLv.Berserker = 0
+
+|preSkill.Métamorphe = [[Instinct de Créature Maligne]] Lv1
+|21JLv.Métamorphe = 0
+|22JLv.Métamorphe = 0
+|23JLv.Métamorphe = 0
+|24JLv.Métamorphe = 0
+|25JLv.Métamorphe = 0
+|26JLv.Métamorphe = 0
+|27JLv.Métamorphe = 0
+|28JLv.Métamorphe = 0
+|29JLv.Métamorphe = 0
+|30JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Magie Perforante
+|icon = [[Image:Magie Perforante.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 30s
+
+|tick = 
+|rnge = 
+|desc = Augmente la pénétration des dégâts et des dégâts magiques lorsque vous utilisez des attaques magiques.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1310
+|MPpLvl  = MP +10
+|MPcard  = MP -45
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Perforante<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-bienfait d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la pénétration des dégâts et des dégâts magiques lorsque vous utilisez des attaques magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30s
+|fx1pLvl = +0
+|fx1card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1310
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = [[Créature Magique]] Lv2
+| 1JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

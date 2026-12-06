@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Brûlure de Mana
+|icon = [[Image:Brûlure de Mana.png]]
+
+|cast = 1s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 10
+|desc = Diminue les MP de la cible en causant des dégâts.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 130
+|MPpLvl  = MP +30
+|MPcard  = MP -13
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Brûlure de Mana Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue les MP de la cible en causant des dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 340
+|fx1pLvl = +90
+|fx1card = +20
+
+|fx2desc = Réduit [[MP]] de la cible de
+|fx2magn = 400
+|fx2pLvl = +150
+|fx2card = +36
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 130
+| 2mp = 160
+| 3mp = 190
+| 4mp = 220
+| 5mp = 250
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 340
+|2fx1 = 430
+|3fx1 = 520
+|4fx1 = 610
+|5fx1 = 700
+|0fx2 = Réduit [[MP]] de la cible de
+|1fx2 = 400
+|2fx2 = 550
+|3fx2 = 700
+|4fx2 = 850
+|5fx2 = 1000
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Flamme Brûlante]] Lv11
+| 1JLv.Sorcier = 20
+| 2JLv.Sorcier = 20
+| 3JLv.Sorcier = 20
+| 4JLv.Sorcier = 30
+| 5JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

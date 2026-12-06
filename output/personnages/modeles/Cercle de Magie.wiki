@@ -1,0 +1,99 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Cercle de Magie
+|icon = [[Image:Cercle de Magie.png]]
+
+|cast = 0.5s
+|cool = 750s
+|durn = 30s
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Rapidité d'Attaque et d'Incantation des membres et créatures du groupe.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1235
+|MPpLvl  = MP +35
+|MPcard  = MP -55
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cercle de Magie<High Druid, Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque et d'Incantation des membres et créatures du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = 
+|fx1magn = <noinclude  </noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx1pLvl = <noinclude  </noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx1card = <noinclude  </noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+|fx2desc = 
+|fx2magn = <noinclude  </noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx2pLvl = <noinclude  </noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx2card = <noinclude  </noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1235
+| 2mp = 1270
+| 3mp = 1305
+| 4mp = 1340
+| 5mp = 1375
+| 6mp = 1410
+| 7mp = 1445
+| 8mp = 1480
+| 9mp = 1515
+|10mp = 1550
+
+<!-- prérequis par classe -->
+|preSkill.Archidruide = [[Enchantement Céleste]] Lv1
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+| 3JLv.Archidruide = 0
+| 4JLv.Archidruide = 0
+| 5JLv.Archidruide = 0
+| 6JLv.Archidruide = 0
+| 7JLv.Archidruide = 0
+| 8JLv.Archidruide = 0
+| 9JLv.Archidruide = 0
+|10JLv.Archidruide = 0
+
+|preSkill.Kahuna = [[Enchantement Céleste]] Lv1
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 0
+| 5JLv.Kahuna = 0
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+| 8JLv.Kahuna = 0
+| 9JLv.Kahuna = 0
+|10JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

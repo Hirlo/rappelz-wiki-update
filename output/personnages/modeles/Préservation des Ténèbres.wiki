@@ -1,0 +1,75 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Préservation des Ténèbres
+|icon = [[Image:Préservation des Ténèbres.png]]
+
+|cast = 2s
+|cool = 1.5s
+|durn = 30min
+
+|tick = 
+|rnge = 1
+|desc = Diminue le niveau de menace relatif aux incantations?
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Préservation des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le niveau de menace relatif aux incantations.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la menace de
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+| 4mp = 60
+| 5mp = 70
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la menace de
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|4fx1 = 20%
+|5fx1 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Transfert de Vie]] Lv1
+| 1JLv.Mage = 20
+| 2JLv.Mage = 20
+| 3JLv.Mage = 20
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

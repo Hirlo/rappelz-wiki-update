@@ -1,0 +1,118 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Harmonie de la Vie
+|icon = [[Image:Harmonie de la Vie.png]]
+
+|cast = 2s
+|cool = 30min
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = player merges with pet
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Harmonie de la Vie Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous met en osmose avec la créature invoquée afin d'augmenter vos HP, MP et statistiques de base. L'effet de la compétence s'amplifie en montant de niveau.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Str]] and [[Int]] de
+|fx1magn = 11%
+|fx1pLvl = +1%
+|fx1card = 0
+
+|fx2desc = Augmente [[HP Max]] and [[MP Max]] de
+|fx2magn = 23%
+|fx2pLvl = +3%
+|fx2card = +?
+
+|fx3desc = Durée
+|fx3magn = 1800s
+|fx3pLvl = +0s
+|fx3card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+| 4mp = 60
+| 5mp = 70
+| 6mp = 80
+| 7mp = 90
+| 8mp = 100
+| 9mp = 110
+|10mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Str]] and [[Int]] de
+|1fx1 = 11%
+|2fx1 = 12%
+|3fx1 = 13%
+|4fx1 = 14%
+|5fx1 = 15%
+|6fx1 = 16%
+|7fx1 = 17%
+|8fx1 = 18%
+|9fx1 = 19%
+|10fx1 = 20%
+|0fx2 = Augmente [[HP Max]] and [[MP Max]] de
+|1fx2 = 23%
+|2fx2 = 26%
+|3fx2 = 29%
+|4fx2 = 32%
+|5fx2 = 35%
+|6fx2 = 38%
+|7fx2 = 41%
+|8fx2 = 44%
+|9fx2 = 47%
+|10fx2 = 50%
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Fureur Sauvage]] Lv1
+| 1JLv.Dresseur = 40
+| 2JLv.Dresseur = 40
+| 3JLv.Dresseur = 40
+| 4JLv.Dresseur = 40
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Fureur Sauvage]] Lv6
+| 6JLv.Animiste = 35
+| 7JLv.Animiste = 35
+| 8JLv.Animiste = 35
+| 9JLv.Animiste = 35
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

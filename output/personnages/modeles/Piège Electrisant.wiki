@@ -1,0 +1,105 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège Electrisant
+|icon = [[Image:Piège Electrisant.png]]
+
+|cast = 1.5s
+|cool = 90s
+|durn = 5s
+
+|tick = 
+|rnge = 
+|desc = Invoque un piège immatériel qui s'active à l'approche d'un ennemi et paralyse l'intrus et les ennemis qui l'entourent.
+
+|typeMagic = 
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 82
+|MPpLvl  = MP +12
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège Electrisant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un piège immatériel qui s'active à l'approche d'un ennemi et paralyse l'intrus et les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 380
+|fx1pLvl = +380
+|fx1card = +0
+
+|fx2desc = Durée du piège
+|fx2magn = 60s
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = Portée de déclenchement
+|fx3magn = 1m
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 82
+| 2mp = 94
+| 3mp = 106
+| 4mp = 118
+| 5mp = 130
+| 6mp = 142
+| 7mp = 154
+| 8mp = 166
+| 9mp = 178
+|10mp = 190
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 380
+|2fx1 = 760
+|3fx1 = 1140
+|4fx1 = 1520
+|5fx1 = 1900
+|6fx1 = 2280
+|7fx1 = 2660
+|8fx1 = 3040
+|9fx1 = 3420
+|10fx1 = 3800
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Neutralisation Magique]] Lv1
+| 1JLv.Sorcier = 35
+| 2JLv.Sorcier = 35
+| 3JLv.Sorcier = 35
+| 4JLv.Sorcier = 35
+| 5JLv.Sorcier = 35
+| 6JLv.Sorcier = 35
+| 7JLv.Sorcier = 35
+| 8JLv.Sorcier = 35
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

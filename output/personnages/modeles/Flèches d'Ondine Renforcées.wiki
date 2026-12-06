@@ -1,0 +1,61 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèches d'Ondine Renforcées
+|icon = [[Image:Flèches d'Ondine Renforcées.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Diminue le temps de Recharge de la compétence Flèches d'Ondine.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches d'Ondine Renforcées<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Flèches d'Ondine.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet
+|fx1magn = 
+|fx1pLvl = 
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Temps de recharge
+
+<!-- prérequis par classe -->
+|preSkill.Erudit = [[Flèches d'Ondine]] Lv1
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+| 3JLv.Erudit = 0
+| 4JLv.Erudit = 101
+| 5JLv.Erudit = 104
+| 6JLv.Erudit = 108
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

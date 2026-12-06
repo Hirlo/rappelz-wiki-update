@@ -1,0 +1,70 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Spiracles Brûlants
+|icon = [[Image:Spiracles Brûlants.png]]
+
+|cast = 0s
+|cool = 10min
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = affects basic attacks; consumes 5 [[spiracle]]s
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles Brûlants Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise des spiracles pour enflammer votre arme, ajoutant ainsi des dégâts de feu à vos attaques de base.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les dégâts de
+|fx1magn = 180
+|fx1pLvl = +35
+|fx1card = +11
+
+|fx2desc = Durée
+|fx2magn = 5min
+|fx2pLvl = +0
+|fx2card = +10s
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = +0
+|fx3card = -30s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 87700
+| 3jp = 162000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les dégâts de
+|1fx1 = 180
+|2fx1 = 215
+|3fx1 = 250
+
+<!-- prérequis par classe -->
+|preSkill.Gladiateur = [[Flamme Déchaînée]] Lv1
+| 1JLv.Gladiateur = 20
+| 2JLv.Gladiateur = 20
+| 3JLv.Gladiateur = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,197 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flash
+|icon = [[Image:Flash.png]]
+
+|cast = 1.5s
+|cool = 40s
+|durn = 15s
+
+|tick = 
+|rnge = 16
+|desc = Projette une attaque, qui émet un éclat de lumière aveuglant votre cible tout en diminuant sa précision.
+
+|typeMagic = lumière
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 43
+|MPpLvl  = MP +23
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flash Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une attaque, qui émet un éclat de lumière aveuglant votre cible tout en diminuant sa précision.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 80
+|fx1pLvl = +80
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 110%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Réduit Précision de la cible de
+|fx3magn = 2
+|fx3pLvl = +2
+|fx3card = +0
+
+|fx4desc = Augmente la menace de
+|fx4magn = 25%
+|fx4pLvl = +0%
+|fx4card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 43
+| 2mp = 66
+| 3mp = 89
+| 4mp = 112
+| 5mp = 135
+| 6mp = 158
+| 7mp = 181
+| 8mp = 204
+| 9mp = 227
+|10mp = 250
+|11mp = 273
+|12mp = 296
+|13mp = 319
+|14mp = 342
+|15mp = 365
+|16mp = 388
+|17mp = 411
+|18mp = 434
+|19mp = 457
+|20mp = 480
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 80
+|2fx1 = 160
+|3fx1 = 240
+|4fx1 = 320
+|5fx1 = 400
+|6fx1 = 480
+|7fx1 = 560
+|8fx1 = 640
+|9fx1 = 720
+|10fx1 = 800
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.1
+|2fx2 = 1.15
+|3fx2 = 1.2
+|4fx2 = 1.25
+|5fx2 = 1.3
+|6fx2 = 1.35
+|7fx2 = 1.4
+|8fx2 = 1.45
+|9fx2 = 1.5
+|10fx2 = 1.55
+|0fx3 = Réduit Précision de la cible de
+|1fx3 = 2
+|2fx3 = 4
+|3fx3 = 6
+|4fx3 = 8
+|5fx3 = 10
+|6fx3 = 12
+|7fx3 = 14
+|8fx3 = 16
+|9fx3 = 18
+|10fx3 = 20
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Eclat de Lumière]] Lv1
+| 1JLv.Clerc = 10
+| 2JLv.Clerc = 10
+| 3JLv.Clerc = 20
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Charmeur = [[Eclat de Lumière]] Lv1
+| 1JLv.Charmeur = 10
+| 2JLv.Charmeur = 10
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Sage = [[Eclat de Lumière]] Lv11
+| 6JLv.Sage = 10
+| 7JLv.Sage = 10
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = [[Eclat de Lumière]] Lv11
+| 6JLv.Prêtre = 10
+| 7JLv.Prêtre = 10
+| 8JLv.Prêtre = 20
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+|preSkill.Belluaire = [[Eclat de Lumière]] Lv11
+| 6JLv.Belluaire = 10
+| 7JLv.Belluaire = 10
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Bestiaire = [[Marais Magique]] Lv1
+|11JLv.Bestiaire = 0
+|12JLv.Bestiaire = 0
+|13JLv.Bestiaire = 0
+|14JLv.Bestiaire = 0
+|15JLv.Bestiaire = 0
+|16JLv.Bestiaire = 0
+|17JLv.Bestiaire = 0
+|18JLv.Bestiaire = 0
+|19JLv.Bestiaire = 0
+|20JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,169 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Torrent Sauvage
+|icon = [[Image:Torrent Sauvage.png]]
+
+|cast = 0s
+|cool = 2s
+|durn = 11s
+
+|tick = 
+|rnge = 
+|desc = affects enemies within [[AOE]] range of caster
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 128
+|MPpLvl  = MP +25
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Torrent Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette l'arme contre les ennemis pour causer des dégâts d'eau sur le temps.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme à deux Mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 90
+|fx1pLvl = +90
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 190%
+|fx2pLvl = +10
+|fx2card = +0
+
+|fx3desc = Dégâts par tick
+|fx3magn = 110
+|fx3pLvl = +10
+|fx3card = +9
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 128
+| 2mp = 153
+| 3mp = 178
+| 4mp = 203
+| 5mp = 228
+| 6mp = 253
+| 7mp = 278
+| 8mp = 303
+| 9mp = 328
+|10mp = 353
+|11mp = 378
+|12mp = 403
+|13mp = 428
+|14mp = 453
+|15mp = 478
+|16mp = 503
+|17mp = 528
+|18mp = 553
+|19mp = 578
+|20mp = 603
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 90
+|2fx1 = 180
+|3fx1 = 270
+|4fx1 = 360
+|5fx1 = 450
+|6fx1 = 540
+|7fx1 = 630
+|8fx1 = 720
+|9fx1 = 810
+|10fx1 = 900
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.9
+|2fx2 = 2.0
+|3fx2 = 2.1
+|4fx2 = 2.2
+|5fx2 = 2.3
+|6fx2 = 2.4
+|7fx2 = 2.5
+|8fx2 = 2.6
+|9fx2 = 2.7
+|10fx2 = 2.8
+|0fx3 = Dégâts par tick
+|1fx3 = 110
+|2fx3 = 120
+|3fx3 = 130
+|4fx3 = 140
+|5fx3 = 150
+|6fx3 = 160
+|7fx3 = 170
+|8fx3 = 180
+|9fx3 = 190
+|10fx3 = 200
+
+<!-- prérequis par classe -->
+|preSkill.Champion = [[Briseur de Défense]] Lv6
+| 1JLv.Champion = 30
+| 2JLv.Champion = 30
+| 3JLv.Champion = 30
+| 4JLv.Champion = 30
+| 5JLv.Champion = 30
+| 6JLv.Champion = 30
+| 7JLv.Champion = 30
+| 8JLv.Champion = 30
+| 9JLv.Champion = 40
+|10JLv.Champion = 40
+
+|preSkill.Héros = [[Unité Séculaire]] Lv1
+|11JLv.Héros = 0
+|12JLv.Héros = 0
+|13JLv.Héros = 0
+|14JLv.Héros = 0
+|15JLv.Héros = 0
+|16JLv.Héros = 0
+|17JLv.Héros = 0
+|18JLv.Héros = 0
+|19JLv.Héros = 0
+|20JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

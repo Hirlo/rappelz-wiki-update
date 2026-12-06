@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pénétration Mentale Renforcée
+|icon = [[Image:Pénétration Mentale Renforcée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'efficacité du bienfait d'Intelligence apportée par la compétence Pénétration Mentale.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pénétration Mentale Renforcée<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'efficacité du bienfait d'Intelligence apportée par la compétence Pénétration Mentale.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Nécromancien = [[Pénétration Mentale]] Lv1
+| 1JLv.Nécromancien = 0
+| 2JLv.Nécromancien = 0
+| 3JLv.Nécromancien = 0
+| 4JLv.Nécromancien = 102
+| 5JLv.Nécromancien = 105
+| 6JLv.Nécromancien = 110
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

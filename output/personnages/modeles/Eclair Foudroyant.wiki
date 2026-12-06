@@ -1,0 +1,185 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Eclair Foudroyant
+|icon = [[Image:Eclair Foudroyant.png]]
+
+|cast = 0.5s
+|cool = 0.8s
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Projette des flèches d'éclair sur la cible.
+
+|typeMagic = air
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 12
+|MPpLvl  = MP +4
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclair Foudroyant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'éclair sur la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 15
+|fx1pLvl = +15
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 95%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 12
+| 2mp = 16
+| 3mp = 20
+| 4mp = 24
+| 5mp = 28
+| 6mp = 32
+| 7mp = 36
+| 8mp = 40
+| 9mp = 44
+|10mp = 48
+|11mp = 52
+|12mp = 56
+|13mp = 60
+|14mp = 64
+|15mp = 68
+|16mp = 72
+|17mp = 76
+|18mp = 80
+|19mp = 84
+|20mp = 88
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 15
+|2fx1 = 30
+|3fx1 = 45
+|4fx1 = 60
+|5fx1 = 75
+|6fx1 = 90
+|7fx1 = 105
+|8fx1 = 120
+|9fx1 = 135
+|10fx1 = 150
+|11fx1 = 165
+|12fx1 = 180
+|13fx1 = 195
+|14fx1 = 210
+|15fx1 = 225
+|16fx1 = 240
+|17fx1 = 255
+|18fx1 = 270
+|19fx1 = 285
+|20fx1 = 300
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = .95
+|2fx2 = 1.0
+|3fx2 = 1.05
+|4fx2 = 1.1
+|5fx2 = 1.15
+|6fx2 = 1.2
+|7fx2 = 1.25
+|8fx2 = 1.3
+|9fx2 = 1.35
+|10fx2 = 1.4
+|11fx2 = 1.45
+|12fx2 = 1.5
+|13fx2 = 1.55
+|14fx2 = 1.6
+|15fx2 = 1.65
+|16fx2 = 1.7
+|17fx2 = 1.75
+|18fx2 = 1.8
+|19fx2 = 1.85
+|20fx2 = 1.9
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Entraînement Mental]] Lv1
+| 1JLv.Mage = 5
+| 2JLv.Mage = 5
+| 3JLv.Mage = 10
+| 4JLv.Mage = 10
+| 5JLv.Mage = 20
+| 6JLv.Mage = 20
+| 7JLv.Mage = 30
+| 8JLv.Mage = 30
+| 9JLv.Mage = 40
+|10JLv.Mage = 40
+
+|preSkill.Elémentaliste = [[Entraînement Mental]] Lv11
+|11JLv.Elémentaliste = 5
+|12JLv.Elémentaliste = 5
+|13JLv.Elémentaliste = 10
+|14JLv.Elémentaliste = 10
+|15JLv.Elémentaliste = 20
+|16JLv.Elémentaliste = 20
+|17JLv.Elémentaliste = 30
+|18JLv.Elémentaliste = 30
+|19JLv.Elémentaliste = 40
+|20JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = [[Entraînement Mental]] Lv11
+|11JLv.Sorcier = 5
+|12JLv.Sorcier = 5
+|13JLv.Sorcier = 10
+|14JLv.Sorcier = 10
+|15JLv.Sorcier = 20
+|16JLv.Sorcier = 20
+|17JLv.Sorcier = 30
+|18JLv.Sorcier = 30
+|19JLv.Sorcier = 40
+|20JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

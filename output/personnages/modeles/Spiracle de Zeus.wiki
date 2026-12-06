@@ -1,0 +1,165 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Spiracle de Zeus
+|icon = [[Image:Spiracle de Zeus.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 1s
+
+|tick = 
+|rnge = 
+|desc = dual axes, damage and stun
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 63
+|MPpLvl  = MP +33
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracle de Zeus Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque composée de trois coups latéraux qui utilise un spiracle pour générer du vent et des éclairs. Inflige des dégâts massifs et étourdi la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 28
+|fx1pLvl = +28
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 43.3%
+|fx2pLvl = +5%
+|fx2card = +3.2%
+
+|fx3desc = Durée
+|fx3magn = 5s
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = Augmente la menace de
+|fx4magn = 100%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 63
+| 2mp = 96
+| 3mp = 129
+| 4mp = 162
+| 5mp = 195
+| 6mp = 228
+| 7mp = 261
+| 8mp = 294
+| 9mp = 327
+|10mp = 360
+|11mp = 393
+|12mp = 426
+|13mp = 459
+|14mp = 492
+|15mp = 525
+|16mp = 558
+|17mp = 591
+|18mp = 624
+|19mp = 657
+|20mp = 690
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 28
+|2fx1 = 56
+|3fx1 = 84
+|4fx1 = 112
+|5fx1 = 140
+|6fx1 = 168
+|7fx1 = 196
+|8fx1 = 224
+|9fx1 = 252
+|10fx1 = 280
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = .433
+|2fx2 = .483
+|3fx2 = .533
+|4fx2 = .583
+|5fx2 = .633
+|6fx2 = .683
+|7fx2 = .733
+|8fx2 = .783
+|9fx2 = .833
+|10fx2 = .883
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Maîtrise des Doubles Haches]] Lv1
+| 1JLv.Mercenaire = 35
+| 2JLv.Mercenaire = 35
+| 3JLv.Mercenaire = 35
+| 4JLv.Mercenaire = 35
+| 5JLv.Mercenaire = 40
+
+|preSkill.Gladiateur = [[Maîtrise des Doubles Haches]] Lv6
+| 6JLv.Gladiateur = 10
+| 7JLv.Gladiateur = 10
+| 8JLv.Gladiateur = 20
+| 9JLv.Gladiateur = 30
+|10JLv.Gladiateur = 40
+
+|preSkill.Berserker = [[Energie Berserker]] Lv1
+|11JLv.Berserker = 0
+|12JLv.Berserker = 0
+|13JLv.Berserker = 0
+|14JLv.Berserker = 0
+|15JLv.Berserker = 0
+|16JLv.Berserker = 0
+|17JLv.Berserker = 0
+|18JLv.Berserker = 0
+|19JLv.Berserker = 0
+|20JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

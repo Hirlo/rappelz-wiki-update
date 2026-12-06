@@ -1,0 +1,118 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Marais d'Acide
+|icon = [[Image:Marais d'Acide.png]]
+
+|cast = 2s
+|cool = 45s
+|durn = 5s
+
+|tick = 
+|rnge = 16
+|desc = [[Debuff]] attack spell that deals [[Earth]] [[DOT]] [[damage]] to the target and decreases their [[MovSpd]].
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 35
+|MPpLvl  = MP +20
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Marais d'Acide Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Transforme le sol sous les pieds de vos ennemis en une marre d'acide qui les ralentit et leur inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick = 5% × [[Att.Mag]] +
+|fx1magn = 27
+|fx1pLvl = +27
+|fx1card = +35
+
+|fx2desc = Réduit la vitesse de déplacement de la cible de
+|fx2magn = 30%
+|fx2pLvl = +0%
+|fx2card = +0%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 500
+|fx3pLvl = +100
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 35
+| 2mp = 55
+| 3mp = 75
+| 4mp = 95
+| 5mp = 115
+| 6mp = 135
+| 7mp = 155
+| 8mp = 175
+| 9mp = 195
+|10mp = 215
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Réduit la vitesse de déplacement de la cible de
+|1fx2 = 27
+|2fx2 = 54
+|3fx2 = 81
+|4fx2 = 108
+|5fx2 = 135
+|6fx2 = 162
+|7fx2 = 189
+|8fx2 = 216
+|9fx2 = 243
+|10fx2 = 270
+|0fx4 = Augmente la menace de
+|1fx4 = 500
+|2fx4 = 600
+|3fx4 = 700
+|4fx4 = 800
+|5fx4 = 900
+|6fx4 = 1000
+|7fx4 = 1100
+|8fx4 = 1200
+|9fx4 = 1300
+|10fx4 = 1400
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Lance Terrestre]] Lv1
+| 1JLv.Clerc = 30
+| 2JLv.Clerc = 30
+| 3JLv.Clerc = 30
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Sage = [[Eboulement]] Lv1
+| 6JLv.Sage = 25
+| 7JLv.Sage = 25
+| 8JLv.Sage = 25
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

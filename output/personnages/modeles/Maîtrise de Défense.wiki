@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de Défense
+|icon = [[Image:Maîtrise de Défense.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente le Blocage et le pourcentage de Blocage Parfait.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Défense<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Blocage et le pourcentage de Blocage Parfait.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+
+<!-- coût en JP par niveau -->
+| 1jp = 1173000
+| 2jp = 4279000
+| 3jp = 15609000
+| 4jp = 56940000
+
+<!-- prérequis par classe -->
+|preSkill.Templier = [[Charge de Bouclier Avancée]] Lv1
+| 1JLv.Templier = 0
+| 2JLv.Templier = 0
+| 3JLv.Templier = 0
+| 4JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

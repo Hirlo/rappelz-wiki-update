@@ -1,0 +1,174 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Illumination Divine
+|icon = [[Image:Illumination Divine.png]]
+
+|cast = 2s
+|cool = 25s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Cause d'importants dégâts à la cible avec une série de puissantes attaques magiques
+
+|typeMagic = lumière
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 170
+|MPpLvl  = MP +90
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Illumination Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause d'importants dégâts à la cible avec une série de puissantes attaques magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 176
+|fx1pLvl = +56
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 29.2%
+|fx2pLvl = +5%
+|fx2card = +1.4%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 170
+| 2mp = 260
+| 3mp = 350
+| 4mp = 440
+| 5mp = 530
+| 6mp = 620
+| 7mp = 710
+| 8mp = 800
+| 9mp = 890
+|10mp = 980
+|11mp = 1070
+|12mp = 1160
+|13mp = 1250
+|14mp = 1340
+|15mp = 1430
+|16mp = 1520
+|17mp = 1610
+|18mp = 1700
+|19mp = 1790
+|20mp = 1880
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 176
+|2fx1 = 232
+|3fx1 = 288
+|4fx1 = 344
+|5fx1 = 400
+|6fx1 = 456
+|7fx1 = 512
+|8fx1 = 568
+|9fx1 = 624
+|10fx1 = 680
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = .292
+|2fx2 = .342
+|3fx2 = .392
+|4fx2 = .442
+|5fx2 = .492
+|6fx2 = .542
+|7fx2 = .592
+|8fx2 = .642
+|9fx2 = .692
+|10fx2 = .742
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Croisé Lumineux]] Lv1
+| 1JLv.Clerc = 40
+| 2JLv.Clerc = 40
+| 3JLv.Clerc = 40
+| 4JLv.Clerc = 40
+| 5JLv.Clerc = 40
+
+|preSkill.Sage = [[Croisé Lumineux]] Lv11
+| 6JLv.Sage = 30
+| 7JLv.Sage = 30
+| 8JLv.Sage = 30
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = [[Croisé Lumineux]] Lv11
+| 6JLv.Prêtre = 30
+| 7JLv.Prêtre = 30
+| 8JLv.Prêtre = 30
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+|preSkill.Erudit = [[Masque Magique]] Lv1
+|11JLv.Erudit = 0
+|12JLv.Erudit = 0
+|13JLv.Erudit = 0
+|14JLv.Erudit = 0
+|15JLv.Erudit = 0
+|16JLv.Erudit = 0
+|17JLv.Erudit = 0
+|18JLv.Erudit = 0
+|19JLv.Erudit = 0
+|20JLv.Erudit = 0
+
+|preSkill.Oracle = [[Malice d'Ange]] Lv1
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+|17JLv.Oracle = 0
+|18JLv.Oracle = 0
+|19JLv.Oracle = 0
+|20JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

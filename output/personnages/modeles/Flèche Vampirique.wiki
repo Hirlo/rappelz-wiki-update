@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Vampirique
+|icon = [[Image:Flèche Vampirique.png]]
+
+|cast = 2s
+|cool = 150s
+|durn = 8s
+
+|tick = 
+|rnge = 
+|desc = Permet à vos flèches de transformer en MP une partie du sang versé par l'ennemi.Nécessite : Arbalète
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 15
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-29 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Vampirique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet à vos flèches de transformer en MP une partie du sang versé par l'ennemi.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = [[MP]] increase = Dégâts *
+|fx1magn = 2%
+|fx1pLvl = +0.5%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 2s
+|fx2pLvl = +2s
+|fx2card = +0.6s
+
+|fx3desc = Temps de recharge
+|fx3magn = 2.5min
+|fx3pLvl = -0s
+|fx3card = -9s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 15
+| 2mp = 25
+| 3mp = 35
+| 4mp = 45
+| 5mp = 55
+| 6mp = 65
+| 7mp = 75
+| 8mp = 85
+| 9mp = 95
+|10mp = 105
+
+<!-- effets cumulés par niveau -->
+|0fx1 = [[MP]] increase = Dégâts *
+|1fx1 = 2%
+|2fx1 = 2.5%
+|3fx1 = 3%
+|4fx1 = 3.5%
+|5fx1 = 4%
+|6fx1 = 4.5%
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Flèches Critiques]] Lv1
+| 1JLv.Rôdeur = 40
+| 2JLv.Rôdeur = 40
+| 3JLv.Rôdeur = 40
+
+|preSkill.Traqueur = [[Flèches Critiques]] Lv6
+| 4JLv.Traqueur = 30
+| 5JLv.Traqueur = 30
+| 6JLv.Traqueur = 30
+
+|preSkill.Prédateur = [[Harmonie de Combat]] Lv1
+| 1JLv.Prédateur = 0
+| 2JLv.Prédateur = 0
+| 3JLv.Prédateur = 0
+| 4JLv.Prédateur = 0
+| 5JLv.Prédateur = 0
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+| 8JLv.Prédateur = 0
+| 9JLv.Prédateur = 0
+|10JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

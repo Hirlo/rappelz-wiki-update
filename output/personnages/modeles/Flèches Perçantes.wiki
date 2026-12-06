@@ -1,0 +1,246 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèches Perçantes
+|icon = [[Image:Flèches Perçantes.png]]
+
+|cast = 0.5s
+|cool = 10s
+|durn = 13s
+
+|tick = 
+|rnge = 
+|desc = Pour les arcs et les arbalètes. Projette des flèches affilées sur la cibleCumulable 3 fois Cette compétence peut être affectée par des objets et d'autres compétences.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 77
+|MPpLvl  = MP +9
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches Perçantes  Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les arcs et les arbalètes. Projette des flèches affilées sur la cible<br>Cumulable 3 fois<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 20
+|fx1pLvl = +20
+|fx1card = +40
+
+|fx2desc = Dégâts = [[Att.Phys]]*
+|fx2magn = 2.3
+|fx2pLvl = 0.5
+|fx2card = 0.06
+
+|fx3desc = Temps de recharge (seconds)
+|fx3magn = 9.9
+|fx3pLvl = -0.1
+|fx3card = +0
+
+|fx4desc = Augmente la menace de
+|fx4magn = 20%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 77
+| 2mp = 86
+| 3mp = 95
+| 4mp = 104
+| 5mp = 113
+| 6mp = 122
+| 7mp = 131
+| 8mp = 140
+| 9mp = 149
+|10mp = 158
+|11mp = 167
+|12mp = 176
+|13mp = 185
+|14mp = 194
+|15mp = 203
+|16mp = 212
+|17mp = 221
+|18mp = 230
+|19mp = 239
+|20mp = 248
+|21mp = 257
+|22mp = 266
+|23mp = 275
+|24mp = 284
+|25mp = 293
+|26mp = 302
+|27mp = 311
+|28mp = 320
+|29mp = 329
+|30mp = 338
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 20
+|2fx1 = 40
+|3fx1 = 60
+|4fx1 = 80
+|5fx1 = 100
+|6fx1 = 120
+|7fx1 = 140
+|8fx1 = 160
+|9fx1 = 180
+|10fx1 = 200
+|11fx1 = 220
+|12fx1 = 240
+|13fx1 = 260
+|14fx1 = 280
+|15fx1 = 300
+|16fx1 = 320
+|17fx1 = 340
+|18fx1 = 360
+|19fx1 = 380
+|20fx1 = 400
+|0fx2 = Dégâts = [[Att.Phys]]*
+|1fx2 = 2.3
+|2fx2 = 2.8
+|3fx2 = 3.3
+|4fx2 = 3.8
+|5fx2 = 4.3
+|6fx2 = 4.8
+|7fx2 = 5.3
+|8fx2 = 5.8
+|9fx2 = 6.3
+|10fx2 = 6.8
+|11fx2 = 7.3
+|12fx2 = 7.8
+|13fx2 = 8.3
+|14fx2 = 8.8
+|15fx2 = 9.3
+|16fx2 = 9.8
+|17fx2 = 10.3
+|18fx2 = 10.8
+|19fx2 = 11.3
+|20fx2 = 11.8
+|0fx3 = Temps de recharge (seconds)
+|1fx3 = 9.9
+|2fx3 = 9.8
+|3fx3 = 9.7
+|4fx3 = 9.6
+|5fx3 = 9.5
+|6fx3 = 9.4
+|7fx3 = 9.3
+|8fx3 = 9.2
+|9fx3 = 9.1
+|10fx3 = 9.0
+|11fx3 = 8.9
+|12fx3 = 8.8
+|13fx3 = 8.7
+|14fx3 = 8.6
+|15fx3 = 8.5
+|16fx3 = 8.4
+|17fx3 = 8.3
+|18fx3 = 8.2
+|19fx3 = 8.1
+|20fx3 = 8.0
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Flèches Perforantes]] Lv1
+| 1JLv.Rôdeur = 15
+| 2JLv.Rôdeur = 15
+| 3JLv.Rôdeur = 15
+| 4JLv.Rôdeur = 15
+| 5JLv.Rôdeur = 20
+| 6JLv.Rôdeur = 20
+| 7JLv.Rôdeur = 30
+| 8JLv.Rôdeur = 30
+| 9JLv.Rôdeur = 40
+|10JLv.Rôdeur = 40
+
+|preSkill.Traqueur = [[Flèches Perforantes]] Lv11
+|11JLv.Traqueur = 15
+|12JLv.Traqueur = 15
+|13JLv.Traqueur = 15
+|14JLv.Traqueur = 15
+|15JLv.Traqueur = 20
+|16JLv.Traqueur = 20
+|17JLv.Traqueur = 30
+|18JLv.Traqueur = 30
+|19JLv.Traqueur = 40
+|20JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Harmonie de Combat]] Lv1
+|21JLv.Prédateur = 0
+|22JLv.Prédateur = 0
+|23JLv.Prédateur = 0
+|24JLv.Prédateur = 0
+|25JLv.Prédateur = 0
+|26JLv.Prédateur = 0
+|27JLv.Prédateur = 0
+|28JLv.Prédateur = 0
+|29JLv.Prédateur = 0
+|30JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,113 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Poussière Soporifique
+|icon = [[Image:Poussière Soporifique.png]]
+
+|cast = 1.2s
+|cool = 1min
+|durn = 7.5s
+
+|tick = 
+|rnge = 
+|desc = Endort momentanément la cible.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Poussière Soporifique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Endort momentanément la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 8s
+|fx1pLvl = +0.5s
+|fx1card = +0.3s
+
+|fx2desc = menace
+|fx2magn = 1000
+|fx2pLvl = +500
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+| 4mp = 60
+| 5mp = 70
+| 6mp = 80
+| 7mp = 90
+| 8mp = 100
+| 9mp = 110
+|10mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 8s
+|2fx1 = 8.5s
+|3fx1 = 9s
+|4fx1 = 9.5s
+|5fx1 = 10s
+|6fx1 = 10.5s
+|7fx1 = 11s
+|8fx1 = 11.5s
+|9fx1 = 12s
+|10fx1 = 12.5s
+|0fx2 = menace
+|1fx2 = 1k
+|2fx2 = 1.5k
+|3fx2 = 2k
+|4fx2 = 2.5k
+|5fx2 = 3k
+|6fx2 = 3.5k
+|7fx2 = 4k
+|8fx2 = 4.5k
+|9fx2 = 5k
+|10fx2 = 5.5k
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Lame Sanglante]] Lv1
+| 1JLv.Rôdeur = 20
+| 2JLv.Rôdeur = 20
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Assassin = [[Lame Sanglante]] Lv11
+| 6JLv.Assassin = 20
+| 7JLv.Assassin = 20
+| 8JLv.Assassin = 20
+| 9JLv.Assassin = 30
+|10JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

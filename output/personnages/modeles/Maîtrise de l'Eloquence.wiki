@@ -1,0 +1,137 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de l'Eloquence
+|icon = [[Image:Maîtrise de l'Eloquence.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la Vitesse d'Incantation.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eloquence Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse d'Incantation.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la vitesse d'incantation de
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 4010
+| 3jp = 16600
+| 4jp = 52000
+| 5jp = 105000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+|10jp = 56940000
+|11jp = 56940000
+|12jp = 56940000
+|13jp = 56940000
+|14jp = 56940000
+|15jp = 56940000
+|16jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la vitesse d'incantation de
+|1fx1 = 2
+|2fx1 = 4
+|3fx1 = 6
+|4fx1 = 8
+|5fx1 = 10
+
+<!-- prérequis par classe -->
+|preSkill.Mage = 
+| 1JLv.Mage = 20
+| 2JLv.Mage = 20
+| 3JLv.Mage = 30
+
+|preSkill.Elémentaliste = 
+| 4JLv.Elémentaliste = 1
+| 5JLv.Elémentaliste = 15
+
+|preSkill.Sorcier = 
+| 4JLv.Sorcier = 1
+| 5JLv.Sorcier = 15
+
+|preSkill.Cabaliste = [[Cauchemar]] Lv6
+| 1JLv.Cabaliste = 35
+| 2JLv.Cabaliste = 35
+| 3JLv.Cabaliste = 35
+| 4JLv.Cabaliste = 35
+| 5JLv.Cabaliste = 35
+
+|preSkill.MagicienduChaos = 
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 60
+|11JLv.MagicienduChaos = 70
+|12JLv.MagicienduChaos = 80
+|13JLv.MagicienduChaos = 90
+|14JLv.MagicienduChaos = 100
+|15JLv.MagicienduChaos = 110
+|16JLv.MagicienduChaos = 120
+
+|preSkill.Nécromancien = 
+| 6JLv.Nécromancien = 0
+| 7JLv.Nécromancien = 0
+| 8JLv.Nécromancien = 0
+| 9JLv.Nécromancien = 0
+|10JLv.Nécromancien = 60
+|11JLv.Nécromancien = 70
+|12JLv.Nécromancien = 80
+|13JLv.Nécromancien = 90
+|14JLv.Nécromancien = 100
+|15JLv.Nécromancien = 110
+|16JLv.Nécromancien = 120
+
+|preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+| 8JLv.Démoniste = 0
+| 9JLv.Démoniste = 0
+|10JLv.Démoniste = 60
+|11JLv.Démoniste = 70
+|12JLv.Démoniste = 80
+|13JLv.Démoniste = 90
+|14JLv.Démoniste = 100
+|15JLv.Démoniste = 110
+|16JLv.Démoniste = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

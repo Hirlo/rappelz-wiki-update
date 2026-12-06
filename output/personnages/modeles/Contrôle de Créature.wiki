@@ -1,0 +1,157 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Contrôle de Créature
+|icon = [[Image:Contrôle de Créature.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Détermine le nombre de créatures que vous pouvez contrôler simultanément.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Contrôle de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Détermine le nombre de créatures que vous pouvez contrôler simultanément.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = number of creature slots
+|fx1magn = 1
+|fx1pLvl = +1
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 4
+| 2jp = 240
+| 3jp = 10400
+| 4jp = 52000
+| 5jp = 162000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = number of creature slots
+|1fx1 = 1
+|2fx1 = 2
+|3fx1 = 3
+|4fx1 = 4
+|5fx1 = 5
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = 
+| 1JLv.Disciple = 3
+
+|preSkill.Chevalier = 
+| 2JLv.Chevalier = 30
+
+|preSkill.Clerc = 
+| 2JLv.Clerc = 30
+
+|preSkill.Charmeur = [[Régénération de Créature]] Lv0
+| 2JLv.Charmeur = 30
+| 3JLv.Charmeur = 30
+
+|preSkill.Paladin = 
+| 2JLv.Paladin = 30
+| 3JLv.Paladin = 30
+
+|preSkill.Champion = 
+| 2JLv.Champion = 30
+| 3JLv.Champion = 30
+
+|preSkill.Sage = 
+| 2JLv.Sage = 30
+| 3JLv.Sage = 30
+
+|preSkill.Prêtre = 
+| 2JLv.Prêtre = 30
+| 3JLv.Prêtre = 30
+
+|preSkill.Belluaire = [[Régénération de Créature]] Lv6
+| 4JLv.Belluaire = 25
+| 5JLv.Belluaire = 25
+
+|preSkill.Vagabond = 
+| 1JLv.Vagabond = 3
+
+|preSkill.Mercenaire = 
+| 2JLv.Mercenaire = 30
+
+|preSkill.Mystique = 
+| 2JLv.Mystique = 30
+
+|preSkill.Dresseur = 
+| 2JLv.Dresseur = 30
+| 3JLv.Dresseur = 30
+
+|preSkill.Gladiateur = 
+| 2JLv.Gladiateur = 30
+| 3JLv.Gladiateur = 30
+
+|preSkill.Sagittaire = 
+| 2JLv.Sagittaire = 30
+| 3JLv.Sagittaire = 30
+
+|preSkill.Druide = 
+| 2JLv.Druide = 30
+| 3JLv.Druide = 30
+
+|preSkill.Chaman = 
+| 2JLv.Chaman = 30
+| 3JLv.Chaman = 30
+
+|preSkill.Animiste = 
+| 2JLv.Animiste = 30
+| 3JLv.Animiste = 30
+| 4JLv.Animiste = 25
+| 5JLv.Animiste = 25
+
+|preSkill.Adepte = 
+| 1JLv.Adepte = 3
+
+|preSkill.Rôdeur = 
+| 2JLv.Rôdeur = 30
+
+|preSkill.Mage = 
+| 2JLv.Mage = 30
+
+|preSkill.Invocateur = [[Régénération de Créature]] Lv1
+| 2JLv.Invocateur = 30
+| 3JLv.Invocateur = 30
+
+|preSkill.Assassin = 
+| 2JLv.Assassin = 30
+| 3JLv.Assassin = 30
+
+|preSkill.Traqueur = 
+| 2JLv.Traqueur = 30
+| 3JLv.Traqueur = 30
+
+|preSkill.Elémentaliste = 
+| 2JLv.Elémentaliste = 30
+| 3JLv.Elémentaliste = 30
+
+|preSkill.Sorcier = 
+| 2JLv.Sorcier = 30
+| 3JLv.Sorcier = 30
+
+|preSkill.Cabaliste = [[Régénération de Créature]] Lv6
+| 4JLv.Cabaliste = 25
+| 5JLv.Cabaliste = 25
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

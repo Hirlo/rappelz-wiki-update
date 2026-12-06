@@ -1,0 +1,49 @@
+<!-- Client FR 2021-04-05 | skill_id=7847 | EN=Creation: Bloodthirsty Slaughterer Potion | icon=icon_skill_passive_0078 -->
+{{Compétence Familier 4col
+|Compétence = Création : Potion de Meurtrier Sanguinaire
+|libellé = Crée une potion qui augmente votre force, votre vitalité et votre attaque physique lorsqu'elle est utilisée. Nécessite un Flacon Vide. Cette compétence est affectée par les objets et les compétences.
+|incantation = 5 s
+|réutilisation = 60 min
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Coût en MP
+|Entete4 = Requis
+|Niv = 2
+|SgnAv = 
+|Val1 = 2000
+|Inc1 = 0
+|SgnAp =  MP
+|CP = 1
+|Req1 = 
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = 
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

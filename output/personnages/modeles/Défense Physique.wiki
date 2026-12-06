@@ -1,0 +1,163 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Défense Physique
+|icon = [[Image:Défense Physique.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la défense de 4 à chaque niveau.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Défense Physique Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense de 4 à chaque niveau.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la [[Déf.Phys]] de
+|fx1magn = 4
+|fx1pLvl = +4
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la [[Déf.Phys]] de
+|1fx1 = 4
+|2fx1 = 8
+|3fx1 = 12
+|4fx1 = 16
+|5fx1 = 20
+|6fx1 = 24
+|7fx1 = 28
+|8fx1 = 32
+|9fx1 = 36
+|10fx1 = 40
+|11fx1 = 44
+|12fx1 = 48
+|13fx1 = 52
+|14fx1 = 56
+|15fx1 = 60
+|16fx1 = 64
+|17fx1 = 68
+|18fx1 = 72
+|19fx1 = 76
+|20fx1 = 80
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = 
+| 1JLv.Mercenaire = 1
+| 2JLv.Mercenaire = 1
+| 3JLv.Mercenaire = 10
+| 4JLv.Mercenaire = 10
+| 5JLv.Mercenaire = 20
+| 6JLv.Mercenaire = 20
+| 7JLv.Mercenaire = 30
+| 8JLv.Mercenaire = 30
+| 9JLv.Mercenaire = 40
+|10JLv.Mercenaire = 40
+
+|preSkill.Mystique = 
+| 1JLv.Mystique = 1
+| 2JLv.Mystique = 1
+| 3JLv.Mystique = 10
+| 4JLv.Mystique = 10
+| 5JLv.Mystique = 20
+| 6JLv.Mystique = 20
+| 7JLv.Mystique = 30
+| 8JLv.Mystique = 30
+| 9JLv.Mystique = 40
+|10JLv.Mystique = 40
+
+|preSkill.Gladiateur = 
+|11JLv.Gladiateur = 5
+|12JLv.Gladiateur = 5
+|13JLv.Gladiateur = 10
+|14JLv.Gladiateur = 10
+|15JLv.Gladiateur = 20
+|16JLv.Gladiateur = 20
+|17JLv.Gladiateur = 30
+|18JLv.Gladiateur = 30
+|19JLv.Gladiateur = 40
+|20JLv.Gladiateur = 40
+
+|preSkill.Sagittaire = 
+|11JLv.Sagittaire = 5
+|12JLv.Sagittaire = 10
+|13JLv.Sagittaire = 20
+|14JLv.Sagittaire = 30
+|15JLv.Sagittaire = 40
+
+|preSkill.Druide = 
+|11JLv.Druide = 1
+|12JLv.Druide = 1
+|13JLv.Druide = 10
+|14JLv.Druide = 10
+|15JLv.Druide = 20
+|16JLv.Druide = 20
+|17JLv.Druide = 30
+|18JLv.Druide = 30
+|19JLv.Druide = 40
+|20JLv.Druide = 40
+
+|preSkill.Chaman = 
+|11JLv.Chaman = 1
+|12JLv.Chaman = 10
+|13JLv.Chaman = 20
+|14JLv.Chaman = 30
+|15JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

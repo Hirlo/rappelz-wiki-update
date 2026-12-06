@@ -1,0 +1,127 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Restauration Angélique
+|icon = [[Image:Restauration Angélique.png]]
+
+|cast = 1.5s
+|cool = 10min
+|durn = 17s
+
+|tick = 
+|rnge = 30
+|desc = Régénère périodiquement des HP.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +75
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration Angélique<Deva_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère périodiquement des HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge reduced by
+|fx1magn = 9.5min
+|fx1pLvl = -30s
+|fx1card = 0
+
+|fx2desc = Durée increase by
+|fx2magn = 17s
+|fx2pLvl = 0
+|fx2card = +1.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 3340
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 1402600
+| 7jp = 6396000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 190
+| 3mp = 265
+| 4mp = 340
+| 5mp = 415
+| 6mp = 490
+| 7mp = 565
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge reduced by
+|1fx1 = 9.5
+|2fx1 = 9.0
+|3fx1 = 8.5
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = 
+| 1JLv.Disciple = 1
+
+|preSkill.Chevalier = 
+| 2JLv.Chevalier = 1
+| 3JLv.Chevalier = 1
+
+|preSkill.Clerc = 
+| 2JLv.Clerc = 20
+| 3JLv.Clerc = 20
+
+|preSkill.Charmeur = 
+| 2JLv.Charmeur = 25
+| 3JLv.Charmeur = 25
+
+|preSkill.Paladin = 
+| 4JLv.Paladin = 20
+| 5JLv.Paladin = 20
+
+|preSkill.Champion = 
+| 4JLv.Champion = 30
+| 5JLv.Champion = 30
+
+|preSkill.Sage = 
+| 4JLv.Sage = 25
+| 5JLv.Sage = 25
+
+|preSkill.Prêtre = 
+| 4JLv.Prêtre = 40
+| 5JLv.Prêtre = 40
+
+|preSkill.Belluaire = 
+| 4JLv.Belluaire = 20
+| 5JLv.Belluaire = 20
+
+|preSkill.Templier = 
+| 6JLv.Templier = 0
+| 7JLv.Templier = 0
+
+|preSkill.Héros = 
+| 6JLv.Héros = 0
+| 7JLv.Héros = 0
+
+|preSkill.Erudit = 
+| 6JLv.Erudit = 0
+| 7JLv.Erudit = 0
+
+|preSkill.Oracle = 
+| 6JLv.Oracle = 0
+| 7JLv.Oracle = 0
+
+|preSkill.Bestiaire = 
+| 6JLv.Bestiaire = 0
+| 7JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

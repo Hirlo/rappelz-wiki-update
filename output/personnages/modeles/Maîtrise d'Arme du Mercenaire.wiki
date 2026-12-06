@@ -1,0 +1,142 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise d'Arme du Mercenaire
+|icon = [[Image:Maîtrise d'Arme du Mercenaire.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Attaque des Epées, armes contondantes et des Lances lorsqu'elles sont équipées. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-09-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Mercenaire Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Epées, armes contondantes et des Lances lorsqu'elles sont équipées. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5  <#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = +4%
+|fx1pLvl = +4%
+|fx1card = nc
+
+|fx2desc = Augmente la vitesse d'attaque de
+|fx2magn = +5
+|fx2pLvl = +0
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 4%
+|2fx1 = 8%
+|3fx1 = 12%
+|4fx1 = 16%
+|5fx1 = 20%
+|6fx1 = 24%
+|7fx1 = 28%
+|8fx1 = 32%
+|9fx1 = 36%
+|10fx1 = 40%
+|11fx1 = 44%
+|12fx1 = 48%
+|13fx1 = 52%
+|14fx1 = 56%
+|15fx1 = 60%
+|16fx1 = 64%
+|17fx1 = 68%
+|18fx1 = 72%
+|19fx1 = 76%
+|20fx1 = 80%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = 
+| 1JLv.Chevalier = 1
+| 2JLv.Chevalier = 1
+| 3JLv.Chevalier = 10
+| 4JLv.Chevalier = 10
+| 5JLv.Chevalier = 20
+| 6JLv.Chevalier = 20
+| 7JLv.Chevalier = 30
+| 8JLv.Chevalier = 30
+| 9JLv.Chevalier = 40
+|10JLv.Chevalier = 40
+
+|preSkill.Paladin = 
+|11JLv.Paladin = 1
+|12JLv.Paladin = 1
+|13JLv.Paladin = 10
+|14JLv.Paladin = 10
+|15JLv.Paladin = 20
+|16JLv.Paladin = 20
+|17JLv.Paladin = 30
+|18JLv.Paladin = 30
+|19JLv.Paladin = 40
+|20JLv.Paladin = 40
+
+|preSkill.Champion = 
+|11JLv.Champion = 1
+|12JLv.Champion = 1
+|13JLv.Champion = 10
+|14JLv.Champion = 10
+|15JLv.Champion = 20
+|16JLv.Champion = 20
+|17JLv.Champion = 30
+|18JLv.Champion = 30
+|19JLv.Champion = 40
+|20JLv.Champion = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

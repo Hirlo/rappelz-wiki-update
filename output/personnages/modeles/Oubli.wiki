@@ -1,0 +1,75 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Oubli
+|icon = [[Image:Oubli.png]]
+
+|cast = 0.5s
+|cool = 30s
+|durn = 10min
+
+|tick = 
+|rnge = 1
+|desc = Réduit l'agressivité de la cible vers vous.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 23
+|MPpLvl  = MP +8
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Oubli Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit l'agressivité de la cible vers vous.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la menace de
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = +3
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0
+|fx2card = +3min
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 23
+| 2mp = 31
+| 3mp = 39
+| 4mp = 47
+| 5mp = 55
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la menace de
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|4fx1 = 20%
+|5fx1 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = 
+| 1JLv.Rôdeur = 1
+| 2JLv.Rôdeur = 10
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

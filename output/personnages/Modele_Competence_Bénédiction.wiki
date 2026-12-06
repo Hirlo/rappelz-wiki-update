@@ -1,0 +1,38 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction
+|icon = [[Image:Bénédiction.png]]
+
+|cast = 2s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = 
+
+|typeMagic = holy
+|typeAttck = 
+|typeBenef = self
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 75
+|MPpLvl  = MP +30
+|MPcard  = MP -7
+
+<!-- Tooltip officiel FR : <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre capacité maximale de HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+
+<!-- coût en MP par utilisation -->
+| 1mp = 75
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

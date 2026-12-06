@@ -1,0 +1,149 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Garde Active
+|icon = [[Image:Garde Active.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = requires shield
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +5
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-10-21 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Garde Active Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de blocage.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente le taux de blocage de
+|fx1magn = 1.8%
+|fx1pLvl = +1.8%
+|fx1card = +?
+
+|fx2desc = Temps de recharge
+|fx2magn = 180s
+|fx2pLvl = -0s
+|fx2card = -5.4s
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0s
+|fx3card = +10s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 35
+| 3mp = 40
+| 4mp = 45
+| 5mp = 50
+| 6mp = 55
+| 7mp = 60
+| 8mp = 65
+| 9mp = 70
+|10mp = 75
+|11mp = 80
+|12mp = 85
+|13mp = 90
+|14mp = 95
+|15mp = 100
+|16mp = 105
+|17mp = 110
+|18mp = 115
+|19mp = 120
+|20mp = 125
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente le taux de blocage de
+|1fx1 = 1.8%
+|2fx1 = 3.6%
+|3fx1 = 5.4%
+|4fx1 = 7.2%
+|5fx1 = 9.0%
+|6fx1 = 10.8%
+|7fx1 = 12.6%
+|8fx1 = 14.4%
+|9fx1 = 16.2%
+|10fx1 = 18.0%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Frappe de Bouclier]] Lv1
+| 1JLv.Chevalier = 20
+| 2JLv.Chevalier = 20
+| 3JLv.Chevalier = 20
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Paladin = [[Frappe de Bouclier]] Lv11
+| 6JLv.Paladin = 20
+| 7JLv.Paladin = 20
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Templier = [[Charge de Bouclier Avancée]] Lv1
+|11JLv.Templier = 0
+|12JLv.Templier = 0
+|13JLv.Templier = 0
+|14JLv.Templier = 0
+|15JLv.Templier = 0
+|16JLv.Templier = 0
+|17JLv.Templier = 0
+|18JLv.Templier = 0
+|19JLv.Templier = 0
+|20JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

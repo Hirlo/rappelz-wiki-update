@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Menace Spirituelle
+|icon = [[Image:Menace Spirituelle.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 9s
+
+|tick = 
+|rnge = 10
+|desc = [[fear]]s angels, demons and spirits
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Menace Spirituelle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige la peur au cœur des anges, des démons et des esprits.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 9.2s
+|fx1pLvl = +0.2s
+|fx1card = +0.4s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 30
+| 3mp = 35
+| 4mp = 40
+| 5mp = 45
+| 6mp = 50
+| 7mp = 55
+| 8mp = 60
+| 9mp = 65
+|10mp = 70
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 9.2s
+|2fx1 = 9.4s
+|3fx1 = 9.6s
+|4fx1 = 9.8s
+|5fx1 = 10.0s
+|6fx1 = 10.2s
+|7fx1 = 10.4s
+|8fx1 = 10.6s
+|9fx1 = 10.8s
+|10fx1 = 11.0s
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Purification de Créature]] Lv1
+| 1JLv.Dresseur = 20
+| 2JLv.Dresseur = 20
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Purification de Créature]] Lv6
+| 6JLv.Animiste = 20
+| 7JLv.Animiste = 20
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

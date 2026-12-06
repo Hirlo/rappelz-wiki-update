@@ -1,0 +1,86 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Suralimentation de Vitalité
+|icon = [[Image:Suralimentation de Vitalité.png]]
+
+|cast = 1.5s
+|cool = 5s
+|durn = 30min
+
+|tick = 
+|rnge = 26
+|desc = Augmente la vitalité de la créature ciblée tant qu'elle reste à proximité de son propriétaire. Un seul sort de suralimentation peut être actif à la fois.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Suralimentation de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la vitalité de la créature ciblée tant qu'elle reste à proximité de son propriétaire. Un seul sort de suralimentation peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Vit]] de la cible de
+|fx1magn = 22
+|fx1pLvl = +2
+|fx1card = +1
+
+|fx2desc = creature's [[Déf.Phys]] increases by
+|fx2magn = 110
+|fx2pLvl = +10
+|fx2card = +5
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0
+|fx3card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Vit]] de la cible de
+|1fx1 = 22
+|2fx1 = 24
+|3fx1 = 26
+|4fx1 = 28
+|5fx1 = 30
+|0fx2 = creature's [[Déf.Phys]] increases by
+|1fx2 = 110
+|2fx2 = 120
+|3fx2 = 130
+|4fx2 = 140
+|5fx2 = 150
+
+<!-- prérequis par classe -->
+|preSkill.Belluaire = [[Résistance Élémentaire]] Lv6
+| 1JLv.Belluaire = 35
+| 2JLv.Belluaire = 35
+| 3JLv.Belluaire = 35
+| 4JLv.Belluaire = 35
+| 5JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bienfait du Kahuna
+|icon = [[Image:Bienfait du Kahuna.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente toutes les statistiques des Créatures et membres du groupe pour une courte durée.Peut être cumulé avec Force des Eléments.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1000
+|MPpLvl  = MP +400
+|MPcard  = MP -44
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bienfait du Kahuna<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente toutes les statistiques des Créatures et membres du groupe pour une courte durée.<br>Peut être cumulé avec Force des Eléments.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = 
+|fx1magn = <noinclude  </noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx1pLvl = <noinclude  </noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx1card = <noinclude  </noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+|fx2desc = 
+|fx2magn = <noinclude  </noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx2pLvl = <noinclude  </noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx2card = <noinclude  </noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1000
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = [[Enchantement Céleste]] Lv2
+| 1JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

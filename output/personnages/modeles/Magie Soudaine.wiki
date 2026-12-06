@@ -1,0 +1,79 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Magie Soudaine
+|icon = [[Image:Magie Soudaine.png]]
+
+|cast = 0s
+|cool = 96s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Vous permet de lancer votre prochain sort instantanément dans le temps imparti.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 140
+|MPpLvl  = MP +40
+|MPcard  = MP -14
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Soudaine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous permet de lancer votre prochain sort instantanément dans le temps imparti.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 3s
+|fx1pLvl = +1s
+|fx1card = +0
+
+|fx2desc = Temps de recharge
+|fx2magn = 10min
+|fx2pLvl = -0s
+|fx2card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+| 4jp = 14026000
+| 5jp = 63960000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 140
+| 2mp = 180
+| 3mp = 220
+| 4mp = 260
+| 5mp = 300
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 0s
+|2fx1 = 0s
+|3fx1 = 0s
+|0fx2 = Temps de recharge
+|1fx2 = 3s
+|2fx2 = 4s
+|3fx2 = 5s
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Neutralisation Magique]] Lv1
+| 1JLv.Elémentaliste = 30
+| 2JLv.Elémentaliste = 30
+| 3JLv.Elémentaliste = 30
+
+|preSkill.MagicienduChaos = [[Inversion du Temps]] Lv1
+| 4JLv.MagicienduChaos = 0
+| 5JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

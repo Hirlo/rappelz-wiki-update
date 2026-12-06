@@ -1,0 +1,133 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fissure Spatiale
+|icon = [[Image:Fissure Spatiale.png]]
+
+|cast = 0.5s
+|cool = 2min
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires dual axes, AOE damage, 3 hits
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 340
+|MPpLvl  = MP +40
+|MPcard  = MP -34
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fissure Spatiale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Tourbillonne avec la hache pour frapper tous les ennemis à proximité à de multiples reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 200
+|fx1pLvl = +?
+|fx1card = +214
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 75%
+|fx2pLvl = +?
+|fx2card = +8.2%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 340
+| 2mp = 380
+| 3mp = 420
+| 4mp = 460
+| 5mp = 500
+| 6mp = 540
+| 7mp = 580
+| 8mp = 620
+| 9mp = 660
+|10mp = 700
+|11mp = 740
+|12mp = 780
+|13mp = 820
+|14mp = 860
+|15mp = 900
+|16mp = 940
+|17mp = 980
+|18mp = 1020
+|19mp = 1060
+|20mp = 1100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Gladiateur = [[Vent Electrisant]] Lv1
+| 1JLv.Gladiateur = 40
+| 2JLv.Gladiateur = 40
+| 3JLv.Gladiateur = 40
+| 4JLv.Gladiateur = 40
+| 5JLv.Gladiateur = 40
+| 6JLv.Gladiateur = 40
+| 7JLv.Gladiateur = 40
+| 8JLv.Gladiateur = 40
+| 9JLv.Gladiateur = 40
+|10JLv.Gladiateur = 40
+
+|preSkill.Berserker = [[Energie Berserker]] Lv1
+|11JLv.Berserker = 0
+|12JLv.Berserker = 0
+|13JLv.Berserker = 0
+|14JLv.Berserker = 0
+|15JLv.Berserker = 0
+|16JLv.Berserker = 0
+|17JLv.Berserker = 0
+|18JLv.Berserker = 0
+|19JLv.Berserker = 0
+|20JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

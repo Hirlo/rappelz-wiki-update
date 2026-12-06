@@ -1,0 +1,100 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Arme de Vent
+|icon = [[Image:Arme de Vent.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Rapidité d'Attaque de la cible.
+
+|typeMagic = air
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 90
+|MPpLvl  = MP +30
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme de Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Vitesse d'attaque de la cible de
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 90
+| 2mp = 120
+| 3mp = 150
+| 4mp = 180
+| 5mp = 210
+| 6mp = 240
+| 7mp = 270
+| 8mp = 300
+| 9mp = 330
+|10mp = 360
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Vitesse d'attaque de la cible de
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Champ Electrique]] Lv1
+| 1JLv.Mage = 30
+| 2JLv.Mage = 30
+| 3JLv.Mage = 30
+
+|preSkill.Elémentaliste = [[Champ Electrique]] Lv6
+| 4JLv.Elémentaliste = 20
+| 5JLv.Elémentaliste = 20
+| 6JLv.Elémentaliste = 30
+
+|preSkill.MagicienduChaos = [[Inversion du Temps]] Lv1
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

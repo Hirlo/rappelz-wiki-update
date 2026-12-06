@@ -1,0 +1,87 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pénitence
+|icon = [[Image:Pénitence.png]]
+
+|cast = 0.5s
+|cool = 110s
+|durn = 800s
+
+|tick = 
+|rnge = 1
+|desc = Augmente l'Esquive et le max HP pour une courte durée. Activable uniquement lorsque l'effet Prière de Surate est cumulé 7 fois.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 480
+|MPpLvl  = MP +30
+|MPcard  = MP -10
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pénitence<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Esquive et le max HP pour une courte durée. Activable uniquement lorsque l'effet Prière de Surate est cumulé 7 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 15min
+|fx1pLvl = +100s
+|fx1card = +1min
+
+|fx2desc = Temps de recharge
+|fx2magn = 110s
+|fx2pLvl = +nans
+|fx2card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 480
+| 2mp = 510
+| 3mp = 540
+| 4mp = 570
+| 5mp = 600
+| 6mp = 630
+| 7mp = 660
+| 8mp = 690
+| 9mp = 720
+|10mp = 750
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Prière de Surate]] Lv1
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+| 3JLv.Exécuteur = 0
+| 4JLv.Exécuteur = 0
+| 5JLv.Exécuteur = 0
+| 6JLv.Exécuteur = 0
+| 7JLv.Exécuteur = 0
+| 8JLv.Exécuteur = 0
+| 9JLv.Exécuteur = 0
+|10JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

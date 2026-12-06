@@ -1,0 +1,166 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Arme Etincelante
+|icon = [[Image:Arme Etincelante.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Enchante l'arme de la cible avec une lumière sacrée qui ajoute des dégâts supplémentaires aux attaques de base. Imprègne l'arme de la Puissance de Lumière.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 240
+|MPpLvl  = MP +20
+|MPcard  = MP -24
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme Etincelante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante l'arme de la cible avec une lumière sacrée qui ajoute des dégâts supplémentaires aux attaques de base. Imprègne l'arme de la Puissance de Lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les dégâts de
+|fx1magn = 44
+|fx1pLvl = +4
+|fx1card = +4
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 240
+| 2mp = 260
+| 3mp = 280
+| 4mp = 300
+| 5mp = 320
+| 6mp = 340
+| 7mp = 360
+| 8mp = 380
+| 9mp = 400
+|10mp = 420
+|11mp = 440
+|12mp = 460
+|13mp = 480
+|14mp = 500
+|15mp = 520
+|16mp = 540
+|17mp = 560
+|18mp = 580
+|19mp = 600
+|20mp = 620
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les dégâts de
+|1fx1 = 44
+|2fx1 = 48
+|3fx1 = 52
+|4fx1 = 56
+|5fx1 = 60
+|6fx1 = 64
+|7fx1 = 68
+|8fx1 = 72
+|9fx1 = 76
+|10fx1 = 80
+
+<!-- prérequis par classe -->
+|preSkill.Sage = [[Armure Lumineuse]] Lv11
+| 1JLv.Sage = 20
+| 2JLv.Sage = 20
+| 3JLv.Sage = 20
+| 4JLv.Sage = 20
+| 5JLv.Sage = 20
+| 6JLv.Sage = 20
+| 7JLv.Sage = 30
+| 8JLv.Sage = 30
+| 9JLv.Sage = 40
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = [[Armure Lumineuse]] Lv11
+| 1JLv.Prêtre = 20
+| 2JLv.Prêtre = 20
+| 3JLv.Prêtre = 20
+| 4JLv.Prêtre = 20
+| 5JLv.Prêtre = 20
+| 6JLv.Prêtre = 20
+| 7JLv.Prêtre = 30
+| 8JLv.Prêtre = 30
+| 9JLv.Prêtre = 40
+|10JLv.Prêtre = 40
+
+|preSkill.Erudit = [[Trou Noir]] Lv1
+|11JLv.Erudit = 0
+|12JLv.Erudit = 0
+|13JLv.Erudit = 0
+|14JLv.Erudit = 0
+|15JLv.Erudit = 0
+|16JLv.Erudit = 0
+|17JLv.Erudit = 0
+|18JLv.Erudit = 0
+|19JLv.Erudit = 0
+|20JLv.Erudit = 0
+
+|preSkill.Oracle = [[Ange de la Résurrection]] Lv1
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+|17JLv.Oracle = 0
+|18JLv.Oracle = 0
+|19JLv.Oracle = 0
+|20JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,153 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction Massive d'Armure
+|icon = [[Image:Bénédiction Massive d'Armure.png]]
+
+|cast = 1.5s
+|cool = 5s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente la défense des membres du groupe. Draine continuellement vos MP pour la durée du bienfait.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 152
+|MPpLvl  = MP +15
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Massive d'Armure Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense des membres du groupe. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 12
+|fx1pLvl = +2
+|fx1card = -0
+
+|fx2desc = party's [[Vit]] increases by
+|fx2magn = 5
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = party's [[Déf.Phys]] increases by
+|fx3magn = 102
+|fx3pLvl = +12
+|fx3card = +6
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 152
+| 2mp = 167
+| 3mp = 182
+| 4mp = 197
+| 5mp = 212
+| 6mp = 227
+| 7mp = 242
+| 8mp = 257
+| 9mp = 272
+|10mp = 287
+|11mp = 302
+|12mp = 317
+|13mp = 332
+|14mp = 347
+|15mp = 362
+|16mp = 377
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 12
+|2fx1 = 14
+|3fx1 = 16
+|4fx1 = 18
+|5fx1 = 20
+|6fx1 = 22
+|7fx1 = 24
+|8fx1 = 26
+|9fx1 = 28
+|10fx1 = 30
+|0fx2 = party's [[Vit]] increases by
+|1fx2 = 5
+|2fx2 = 5
+|3fx2 = 5
+|4fx2 = 5
+|5fx2 = 5
+|6fx2 = 5
+|7fx2 = 5
+|8fx2 = 5
+|9fx2 = 5
+|10fx2 = 5
+|0fx3 = party's [[Déf.Phys]] increases by
+|1fx3 = 102
+|2fx3 = 114
+|3fx3 = 126
+|4fx3 = 138
+|5fx3 = 150
+|6fx3 = 162
+|7fx3 = 174
+|8fx3 = 186
+|9fx3 = 198
+|10fx3 = 210
+
+<!-- prérequis par classe -->
+|preSkill.Prêtre = [[Régénération Massive de MP]] Lv1
+| 1JLv.Prêtre = 20
+| 2JLv.Prêtre = 20
+| 3JLv.Prêtre = 20
+| 4JLv.Prêtre = 20
+| 5JLv.Prêtre = 20
+| 6JLv.Prêtre = 20
+| 7JLv.Prêtre = 30
+| 8JLv.Prêtre = 30
+| 9JLv.Prêtre = 40
+|10JLv.Prêtre = 40
+
+|preSkill.Oracle = [[Bénédiction du Ciel]] Lv1
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

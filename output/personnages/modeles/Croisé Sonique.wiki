@@ -1,0 +1,76 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Croisé Sonique
+|icon = [[Image:Croisé Sonique.png]]
+
+|cast = 0s
+|cool = 62s
+|durn = 2s
+
+|tick = 
+|rnge = 10
+|desc = Projette de l'énergie en forme de X avec vos lames avec des chances d'étourdir la cible.Nécessite : Double Dagues ~ Double Epées
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 105
+|MPpLvl  = MP +70
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croisé Sonique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette de l'énergie en forme de X avec vos lames avec des chances d'étourdir la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 52
+|fx1pLvl = +52
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 102.5%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = Chances d'étourdissement
+|fx3magn = ?%
+|fx3pLvl = +?%
+|fx3card = +?%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 105
+| 2mp = 175
+| 3mp = 245
+| 4mp = 315
+| 5mp = 385
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Danse Funeste]] Lv1
+| 1JLv.Assassin = 35
+| 2JLv.Assassin = 35
+| 3JLv.Assassin = 35
+| 4JLv.Assassin = 35
+| 5JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

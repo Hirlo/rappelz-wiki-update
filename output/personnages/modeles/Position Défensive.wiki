@@ -1,0 +1,95 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Position Défensive
+|icon = [[Image:Position Défensive.png]]
+
+|cast = 0s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente les HP max. et réduit l'Attaque et la Force Critique.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 220
+|MPpLvl  = 
+|MPcard  = MP -8
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Position Défensive<Hero(version 9.6)>#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@#<#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP max. et réduit l'Attaque et la Force Critique.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 30 MP
+|fx1pLvl = -1 MP
+|fx1card = -0.5 MP
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 220
+| 2mp = 210
+| 3mp = 200
+| 4mp = 190
+| 5mp = 180
+| 6mp = 170
+| 7mp = 160
+| 8mp = 150
+| 9mp = 140
+|10mp = 130
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 30 MP
+|2fx1 = 29 MP
+|3fx1 = 28 MP
+|4fx1 = 27 MP
+|5fx1 = 26 MP
+|6fx1 = 25 MP
+|7fx1 = 24 MP
+|8fx1 = 23 MP
+|9fx1 = 22 MP
+|10fx1 = 21 MP
+
+<!-- prérequis par classe -->
+|preSkill.Héros = [[Unité Séculaire]] Lv1
+| 1JLv.Héros = 0
+| 2JLv.Héros = 0
+| 3JLv.Héros = 0
+| 4JLv.Héros = 0
+| 5JLv.Héros = 0
+| 6JLv.Héros = 0
+| 7JLv.Héros = 0
+| 8JLv.Héros = 0
+| 9JLv.Héros = 0
+|10JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

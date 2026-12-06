@@ -1,0 +1,94 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Vent Electrisant
+|icon = [[Image:Vent Electrisant.png]]
+
+|cast = 0s
+|cool = 45s
+|durn = 16s
+
+|tick = 
+|rnge = 
+|desc = requires dual axes
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 401
+|MPpLvl  = MP +67
+|MPcard  = MP -40
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vent Electrisant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige plusieurs coupures à l'ennemi à l'aide de lames de vent électrique.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 160
+|fx1pLvl = +?
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 190%
+|fx2pLvl = +?
+|fx2card = +0
+
+|fx3desc = [[DOT]] par tick
+|fx3magn = 90
+|fx3pLvl = +?
+|fx3card = +?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 401
+| 2mp = 468
+| 3mp = 535
+| 4mp = 602
+| 5mp = 669
+| 6mp = 736
+| 7mp = 803
+| 8mp = 870
+| 9mp = 937
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Gladiateur = [[Foudre de Spiracles]] Lv1
+| 1JLv.Gladiateur = 30
+| 2JLv.Gladiateur = 30
+| 3JLv.Gladiateur = 30
+| 4JLv.Gladiateur = 30
+| 5JLv.Gladiateur = 40
+
+|preSkill.Berserker = [[Energie Berserker]] Lv1
+| 6JLv.Berserker = 0
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

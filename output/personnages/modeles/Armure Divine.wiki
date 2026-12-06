@@ -1,0 +1,83 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Armure Divine
+|icon = [[Image:Armure Divine.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente les HP max.Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Armure Divine Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP max.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP Max]] de
+|fx1magn = 22.5%
+|fx1pLvl = +2.5%
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP Max]] de
+|1fx1 = 22.5%
+|2fx1 = 25%
+|3fx1 = 27.5%
+|4fx1 = 30%
+|5fx1 = 32.5%
+|6fx1 = 35%
+|7fx1 = 37.5%
+|8fx1 = 40%
+|9fx1 = 42.5%
+|10fx1 = 45%
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = 
+| 1JLv.Clerc = 40
+| 2JLv.Clerc = 40
+| 3JLv.Clerc = 40
+| 4JLv.Clerc = 40
+| 5JLv.Clerc = 40
+| 6JLv.Clerc = 40
+| 7JLv.Clerc = 40
+| 8JLv.Clerc = 40
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

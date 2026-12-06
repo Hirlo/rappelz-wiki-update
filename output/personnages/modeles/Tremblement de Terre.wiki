@@ -1,0 +1,88 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tremblement de Terre
+|icon = [[Image:Tremblement de Terre.png]]
+
+|cast = 3s
+|cool = 1min
+|durn = 2s
+
+|tick = 
+|rnge = 20
+|desc = Provoque un tremblement de terre qui réduit la rapidité et inflige des dégâts sur le temps à la cible et aux ennemis qui l'entourent.
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 600
+|MPpLvl  = MP +100
+|MPcard  = MP -60
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Séisme Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque un tremblement de terre qui réduit la rapidité et inflige des dégâts sur le temps à la cible et aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = fixed Dégâts par tick
+|fx1magn = 107
+|fx1pLvl = +27
+|fx1card = +70
+
+|fx2desc = Dégâts par tick = [[Att.Mag]] ×
+|fx2magn = 12%
+|fx2pLvl = +2%
+|fx2card = +0
+
+|fx3desc = Réduit la vitesse de déplacement de l'ennemi de
+|fx3magn = 30%
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 600
+| 2mp = 700
+| 3mp = 800
+| 4mp = 900
+| 5mp = 1000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = fixed Dégâts par tick
+|1fx1 = 30%
+|0fx2 = Dégâts par tick = [[Att.Mag]] ×
+|1fx2 = 107
+|2fx2 = 134
+|3fx2 = 161
+|4fx2 = 188
+|5fx2 = 215
+|0fx3 = Réduit la vitesse de déplacement de l'ennemi de
+|1fx3 = 0.12
+|2fx3 = 0.14
+|3fx3 = 0.16
+|4fx3 = 0.18
+|5fx3 = 0.2
+
+<!-- prérequis par classe -->
+|preSkill.Sage = [[Pluie Acide]] Lv11
+| 1JLv.Sage = 40
+| 2JLv.Sage = 40
+| 3JLv.Sage = 40
+| 4JLv.Sage = 40
+| 5JLv.Sage = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

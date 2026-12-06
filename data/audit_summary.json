@@ -1,0 +1,4581 @@
+{
+  "class_audit": [
+    {
+      "job_id": 100,
+      "name_fr": "Vagabond",
+      "name_en": "Rogue",
+      "wiki_page": "Vagabond",
+      "client_skill_count": 17,
+      "wiki_filled_slots": 17
+    },
+    {
+      "job_id": 101,
+      "name_fr": "Mercenaire",
+      "name_en": "Fighter",
+      "wiki_page": "Mercenaire",
+      "client_skill_count": 29,
+      "wiki_filled_slots": 29
+    },
+    {
+      "job_id": 102,
+      "name_fr": "Mystique",
+      "name_en": "Kahuna",
+      "wiki_page": "Mystique",
+      "client_skill_count": 33,
+      "wiki_filled_slots": 33
+    },
+    {
+      "job_id": 103,
+      "name_fr": "Dresseur",
+      "name_en": "Spell Singer",
+      "wiki_page": "Dresseur",
+      "client_skill_count": 35,
+      "wiki_filled_slots": 35
+    },
+    {
+      "job_id": 110,
+      "name_fr": "Gladiateur",
+      "name_en": "Champion",
+      "wiki_page": "Gladiateur",
+      "client_skill_count": 32,
+      "wiki_filled_slots": 32
+    },
+    {
+      "job_id": 111,
+      "name_fr": "Sagittaire",
+      "name_en": "Archer",
+      "wiki_page": "Sagittaire",
+      "client_skill_count": 32,
+      "wiki_filled_slots": 32
+    },
+    {
+      "job_id": 112,
+      "name_fr": "Druide",
+      "name_en": "Druid",
+      "wiki_page": "Druide",
+      "client_skill_count": 41,
+      "wiki_filled_slots": 41
+    },
+    {
+      "job_id": 113,
+      "name_fr": "Chaman",
+      "name_en": "Battle Kahuna",
+      "wiki_page": "Chaman",
+      "client_skill_count": 38,
+      "wiki_filled_slots": 38
+    },
+    {
+      "job_id": 114,
+      "name_fr": "Animiste",
+      "name_en": "Evoker",
+      "wiki_page": "Animiste",
+      "client_skill_count": 37,
+      "wiki_filled_slots": 37
+    },
+    {
+      "job_id": 120,
+      "name_fr": "Berserker",
+      "name_en": "Berserker",
+      "wiki_page": "Berserker",
+      "client_skill_count": 35,
+      "wiki_filled_slots": 35
+    },
+    {
+      "job_id": 121,
+      "name_fr": "Sentinelle",
+      "name_en": "Marksman",
+      "wiki_page": "Sentinelle",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 122,
+      "name_fr": "Archidruide",
+      "name_en": "Magus",
+      "wiki_page": "Archidruide",
+      "client_skill_count": 38,
+      "wiki_filled_slots": 38
+    },
+    {
+      "job_id": 123,
+      "name_fr": "Kahuna",
+      "name_en": "War Kahuna",
+      "wiki_page": "Kahuna",
+      "client_skill_count": 39,
+      "wiki_filled_slots": 39
+    },
+    {
+      "job_id": 124,
+      "name_fr": "Métamorphe",
+      "name_en": "Beast Master",
+      "wiki_page": "Métamorphe",
+      "client_skill_count": 32,
+      "wiki_filled_slots": 32
+    },
+    {
+      "job_id": 200,
+      "name_fr": "Disciple",
+      "name_en": "Guide",
+      "wiki_page": "Disciple",
+      "client_skill_count": 15,
+      "wiki_filled_slots": 15
+    },
+    {
+      "job_id": 201,
+      "name_fr": "Chevalier",
+      "name_en": "Holy Warrior",
+      "wiki_page": "Chevalier",
+      "client_skill_count": 29,
+      "wiki_filled_slots": 29
+    },
+    {
+      "job_id": 202,
+      "name_fr": "Clerc",
+      "name_en": "Cleric",
+      "wiki_page": "Clerc",
+      "client_skill_count": 33,
+      "wiki_filled_slots": 33
+    },
+    {
+      "job_id": 203,
+      "name_fr": "Charmeur",
+      "name_en": "Breeder",
+      "wiki_page": "Charmeur",
+      "client_skill_count": 38,
+      "wiki_filled_slots": 38
+    },
+    {
+      "job_id": 210,
+      "name_fr": "Paladin",
+      "name_en": "Knight",
+      "wiki_page": "Paladin",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 211,
+      "name_fr": "Champion",
+      "name_en": "Soldier",
+      "wiki_page": "Champion",
+      "client_skill_count": 30,
+      "wiki_filled_slots": 30
+    },
+    {
+      "job_id": 212,
+      "name_fr": "Sage",
+      "name_en": "Bishop",
+      "wiki_page": "Sage",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 213,
+      "name_fr": "Prêtre",
+      "name_en": "Priest",
+      "wiki_page": "Prêtre",
+      "client_skill_count": 37,
+      "wiki_filled_slots": 37
+    },
+    {
+      "job_id": 214,
+      "name_fr": "Belluaire",
+      "name_en": "Soul Breeder",
+      "wiki_page": "Belluaire",
+      "client_skill_count": 42,
+      "wiki_filled_slots": 42
+    },
+    {
+      "job_id": 220,
+      "name_fr": "Templier",
+      "name_en": "Templar",
+      "wiki_page": "Templier",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 221,
+      "name_fr": "Héros",
+      "name_en": "Mercenary",
+      "wiki_page": "Héros",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 222,
+      "name_fr": "Erudit",
+      "name_en": "Cardinal",
+      "wiki_page": "Erudit",
+      "client_skill_count": 35,
+      "wiki_filled_slots": 35
+    },
+    {
+      "job_id": 223,
+      "name_fr": "Oracle",
+      "name_en": "Oracle",
+      "wiki_page": "Oracle",
+      "client_skill_count": 37,
+      "wiki_filled_slots": 37
+    },
+    {
+      "job_id": 224,
+      "name_fr": "Bestiaire",
+      "name_en": "Master Breeder",
+      "wiki_page": "Bestiaire",
+      "client_skill_count": 32,
+      "wiki_filled_slots": 32
+    },
+    {
+      "job_id": 300,
+      "name_fr": "Adepte",
+      "name_en": "Stepper",
+      "wiki_page": "Adepte",
+      "client_skill_count": 15,
+      "wiki_filled_slots": 15
+    },
+    {
+      "job_id": 301,
+      "name_fr": "Rôdeur",
+      "name_en": "Strider",
+      "wiki_page": "Rôdeur",
+      "client_skill_count": 28,
+      "wiki_filled_slots": 28
+    },
+    {
+      "job_id": 302,
+      "name_fr": "Mage",
+      "name_en": "Dark Magician",
+      "wiki_page": "Mage",
+      "client_skill_count": 33,
+      "wiki_filled_slots": 33
+    },
+    {
+      "job_id": 303,
+      "name_fr": "Invocateur",
+      "name_en": "Sorcerer",
+      "wiki_page": "Invocateur",
+      "client_skill_count": 39,
+      "wiki_filled_slots": 39
+    },
+    {
+      "job_id": 310,
+      "name_fr": "Assassin",
+      "name_en": "Assassin",
+      "wiki_page": "Assassin",
+      "client_skill_count": 31,
+      "wiki_filled_slots": 31
+    },
+    {
+      "job_id": 311,
+      "name_fr": "Traqueur",
+      "name_en": "Shadow Hunter",
+      "wiki_page": "Traqueur",
+      "client_skill_count": 35,
+      "wiki_filled_slots": 35
+    },
+    {
+      "job_id": 312,
+      "name_fr": "Elémentaliste",
+      "name_en": "Chaos Magician",
+      "wiki_page": "Elémentaliste",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 313,
+      "name_fr": "Sorcier",
+      "name_en": "Warlock",
+      "wiki_page": "Sorcier",
+      "client_skill_count": 38,
+      "wiki_filled_slots": 38
+    },
+    {
+      "job_id": 314,
+      "name_fr": "Cabaliste",
+      "name_en": "Battle Summoner",
+      "wiki_page": "Cabaliste",
+      "client_skill_count": 42,
+      "wiki_filled_slots": 42
+    },
+    {
+      "job_id": 320,
+      "name_fr": "Exécuteur",
+      "name_en": "Slayer",
+      "wiki_page": "Exécuteur",
+      "client_skill_count": 32,
+      "wiki_filled_slots": 32
+    },
+    {
+      "job_id": 321,
+      "name_fr": "Prédateur",
+      "name_en": "Deadeye",
+      "wiki_page": "Prédateur",
+      "client_skill_count": 34,
+      "wiki_filled_slots": 34
+    },
+    {
+      "job_id": 322,
+      "name_fr": "Magicien du Chaos",
+      "name_en": "Void Mage",
+      "wiki_page": "Magicien du Chaos",
+      "client_skill_count": 35,
+      "wiki_filled_slots": 35
+    },
+    {
+      "job_id": 323,
+      "name_fr": "Nécromancien",
+      "name_en": "Corruptor",
+      "wiki_page": "Nécromancien",
+      "client_skill_count": 35,
+      "wiki_filled_slots": 35
+    },
+    {
+      "job_id": 324,
+      "name_fr": "Démoniste",
+      "name_en": "Overlord",
+      "wiki_page": "Démoniste",
+      "client_skill_count": 33,
+      "wiki_filled_slots": 33
+    }
+  ],
+  "missing_player_fr": [],
+  "outdated_player_fr": [
+    {
+      "id": 3014,
+      "name_fr": "Absorption de Vie",
+      "name_en": "Life Leech",
+      "wiki_fr": "Modèle:Compétence/Absorption de Vie",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63203,
+      "name_fr": "Absorption des HP d'un Cadavre",
+      "name_en": "Corpse HP Drain",
+      "wiki_fr": "Modèle:Compétence/Absorption des HP d'un Cadavre",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3212,
+      "name_fr": "Absorption des MP d'un Cadavre",
+      "name_en": "Corpse MP Drain",
+      "wiki_fr": "Modèle:Compétence/Absorption des MP d'un Cadavre",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3752,
+      "name_fr": "Amplification de Gravité",
+      "name_en": "Gravity Amplification",
+      "wiki_fr": "Modèle:Compétence/Amplification de Gravité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3204,
+      "name_fr": "Antidote",
+      "name_en": "Clear Poison",
+      "wiki_fr": "Modèle:Compétence/Antidote",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2071,
+      "name_fr": "Apocalypse",
+      "name_en": "Apocalypse",
+      "wiki_fr": "Modèle:Compétence/Apocalypse",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 4003,
+      "name_fr": "Apprivoisement",
+      "name_en": "Creature Taming",
+      "wiki_fr": "Modèle:Compétence/Apprivoisement",
+      "diffs": [
+        "US wiki édité le 2026-05-29"
+      ]
+    },
+    {
+      "id": 3454,
+      "name_fr": "Arme Etincelante",
+      "name_en": "Shining Weapon",
+      "wiki_fr": "Modèle:Compétence/Arme Etincelante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3402,
+      "name_fr": "Arme Lumineuse",
+      "name_en": "Minor Shining Weapon",
+      "wiki_fr": "Modèle:Compétence/Arme Lumineuse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63429,
+      "name_fr": "Arme de Vent",
+      "name_en": "Wind Weapon",
+      "wiki_fr": "Modèle:Compétence/Arme de Vent",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63408,
+      "name_fr": "Armure Lumineuse",
+      "name_en": "Minor Shining Armor",
+      "wiki_fr": "Modèle:Compétence/Armure Lumineuse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63433,
+      "name_fr": "Armure Scintillante",
+      "name_en": "Shining Armor",
+      "wiki_fr": "Modèle:Compétence/Armure Scintillante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1832,
+      "name_fr": "Assagissement de Créature",
+      "name_en": "Creature MP Expansion",
+      "wiki_fr": "Modèle:Compétence/Assagissement de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3750,
+      "name_fr": "Atrophie de l'Ombre",
+      "name_en": "Shadow Atrophia",
+      "wiki_fr": "Modèle:Compétence/Atrophie de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2638,
+      "name_fr": "Attaque de l'Ombre",
+      "name_en": "Shadow Rush",
+      "wiki_fr": "Modèle:Compétence/Attaque de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21321,
+      "name_fr": "Aura de Protection Renforcée",
+      "name_en": "Celestial Protection Enhancement",
+      "wiki_fr": "Modèle:Compétence/Aura de Protection Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-10.0s"
+      ]
+    },
+    {
+      "id": 2046,
+      "name_fr": "Avalanche de Pierres",
+      "name_en": "Blasting Rock Cut",
+      "wiki_fr": "Modèle:Compétence/Avalanche de Pierres",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 1010,
+      "name_fr": "Avantage Stratégique",
+      "name_en": "Tactical Advantage",
+      "wiki_fr": "Modèle:Compétence/Avantage Stratégique",
+      "diffs": [
+        "US wiki édité le 2026-05-16"
+      ]
+    },
+    {
+      "id": 3754,
+      "name_fr": "Avènement de Yak",
+      "name_en": "Yak Advent",
+      "wiki_fr": "Modèle:Compétence/Avènement de Yak",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3492,
+      "name_fr": "Bain de Lumière",
+      "name_en": "Holy Aura",
+      "wiki_fr": "Modèle:Compétence/Bain de Lumière",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2076,
+      "name_fr": "Blessure de l'Ombre",
+      "name_en": "Shadow Wound",
+      "wiki_fr": "Modèle:Compétence/Blessure de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2056,
+      "name_fr": "Bombe de Spiracles",
+      "name_en": "Energy Bomb",
+      "wiki_fr": "Modèle:Compétence/Bombe de Spiracles",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63409,
+      "name_fr": "Bouclier Divin",
+      "name_en": "Divine Shield",
+      "wiki_fr": "Modèle:Compétence/Bouclier Divin",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63402,
+      "name_fr": "Bouclier Déflecteur",
+      "name_en": "Deflecting Shield",
+      "wiki_fr": "Modèle:Compétence/Bouclier Déflecteur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62001,
+      "name_fr": "Bouclier Offensif",
+      "name_en": "Shield Blow",
+      "wiki_fr": "Modèle:Compétence/Bouclier Offensif",
+      "diffs": [
+        "US wiki édité le 2026-10-13"
+      ]
+    },
+    {
+      "id": 3430,
+      "name_fr": "Bouclier de Feu",
+      "name_en": "Fireshield",
+      "wiki_fr": "Modèle:Compétence/Bouclier de Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2681,
+      "name_fr": "Bouclier de Spiracles",
+      "name_en": "Essence of Steel",
+      "wiki_fr": "Modèle:Compétence/Bouclier de Spiracles",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63403,
+      "name_fr": "Bouclier de Vengeance",
+      "name_en": "Shield of Revenge",
+      "wiki_fr": "Modèle:Compétence/Bouclier de Vengeance",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63445,
+      "name_fr": "Bouclier du Cauchemar",
+      "name_en": "Shield of Nightmare",
+      "wiki_fr": "Modèle:Compétence/Bouclier du Cauchemar",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3012,
+      "name_fr": "Boule de Feu",
+      "name_en": "Fireball",
+      "wiki_fr": "Modèle:Compétence/Boule de Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2678,
+      "name_fr": "Bourrasque de Flèches",
+      "name_en": "Cry of Arrows",
+      "wiki_fr": "Modèle:Compétence/Bourrasque de Flèches",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2034,
+      "name_fr": "Brise Crâne",
+      "name_en": "Head Breaker",
+      "wiki_fr": "Modèle:Compétence/Brise Crâne",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 2064,
+      "name_fr": "Briseur d'Ame",
+      "name_en": "Soul Breaker",
+      "wiki_fr": "Modèle:Compétence/Briseur d'Ame",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2020,
+      "name_fr": "Briseur d'Attaque",
+      "name_en": "Offense Breaker",
+      "wiki_fr": "Modèle:Compétence/Briseur d'Attaque",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2021,
+      "name_fr": "Briseur de Défense",
+      "name_en": "Defense Breaker",
+      "wiki_fr": "Modèle:Compétence/Briseur de Défense",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2022,
+      "name_fr": "Briseur de Mental",
+      "name_en": "Mental Breaker",
+      "wiki_fr": "Modèle:Compétence/Briseur de Mental",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2063,
+      "name_fr": "Briseur de Physique",
+      "name_en": "Physical Breaker",
+      "wiki_fr": "Modèle:Compétence/Briseur de Physique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3616,
+      "name_fr": "Brume du Cauchemar",
+      "name_en": "Fog of Horror",
+      "wiki_fr": "Modèle:Compétence/Brume du Cauchemar",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3030,
+      "name_fr": "Brûlure de Mana",
+      "name_en": "Mana Burn",
+      "wiki_fr": "Modèle:Compétence/Brûlure de Mana",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63401,
+      "name_fr": "Bénédiction",
+      "name_en": "Blessing",
+      "wiki_fr": "Modèle:Compétence/Bénédiction",
+      "diffs": [
+        "US wiki édité le 2026-10-21"
+      ]
+    },
+    {
+      "id": 63437,
+      "name_fr": "Bénédiction Massive d'Arme",
+      "name_en": "Mass Bless Weapon",
+      "wiki_fr": "Modèle:Compétence/Bénédiction Massive d'Arme",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63436,
+      "name_fr": "Bénédiction Massive d'Armure",
+      "name_en": "Mass Bless Armor",
+      "wiki_fr": "Modèle:Compétence/Bénédiction Massive d'Armure",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63438,
+      "name_fr": "Bénédiction Massive d'Armure Magique",
+      "name_en": "Mass Bless Magic Armor",
+      "wiki_fr": "Modèle:Compétence/Bénédiction Massive d'Armure Magique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21427,
+      "name_fr": "Bénédiction Massive de Coordination",
+      "name_en": "Hymn of Focus",
+      "wiki_fr": "Modèle:Compétence/Bénédiction Massive de Coordination",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63439,
+      "name_fr": "Bénédiction Massive de Pouvoir",
+      "name_en": "Mass Bless Magic Power",
+      "wiki_fr": "Modèle:Compétence/Bénédiction Massive de Pouvoir",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63405,
+      "name_fr": "Bénédiction d'Intelligence",
+      "name_en": "Blessing of Intelligence",
+      "wiki_fr": "Modèle:Compétence/Bénédiction d'Intelligence",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63407,
+      "name_fr": "Bénédiction de Force",
+      "name_en": "Blessing of Strength",
+      "wiki_fr": "Modèle:Compétence/Bénédiction de Force",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63406,
+      "name_fr": "Bénédiction de Sagesse",
+      "name_en": "Blessing of Wisdom",
+      "wiki_fr": "Modèle:Compétence/Bénédiction de Sagesse",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63404,
+      "name_fr": "Bénédiction de Vitalité",
+      "name_en": "Blessing of Vitality",
+      "wiki_fr": "Modèle:Compétence/Bénédiction de Vitalité",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2676,
+      "name_fr": "Camouflage d'Hostilité",
+      "name_en": "Subtle Enmity",
+      "wiki_fr": "Modèle:Compétence/Camouflage d'Hostilité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2639,
+      "name_fr": "Cape de l'Ombre",
+      "name_en": "Cloak of Shadow",
+      "wiki_fr": "Modèle:Compétence/Cape de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63205,
+      "name_fr": "Caresse de la Déesse",
+      "name_en": "Touch of the Goddess",
+      "wiki_fr": "Modèle:Compétence/Caresse de la Déesse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2340,
+      "name_fr": "Cascade des Ténèbres",
+      "name_en": "Cascade of Darkness",
+      "wiki_fr": "Modèle:Compétence/Cascade des Ténèbres",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3601,
+      "name_fr": "Cauchemar",
+      "name_en": "Nightmare",
+      "wiki_fr": "Modèle:Compétence/Cauchemar",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63005,
+      "name_fr": "Champ Electrique",
+      "name_en": "Lightning Field",
+      "wiki_fr": "Modèle:Compétence/Champ Electrique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3815,
+      "name_fr": "Champ d'Attraction",
+      "name_en": "Hate Aura",
+      "wiki_fr": "Modèle:Compétence/Champ d'Attraction",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2645,
+      "name_fr": "Charge Contraignante",
+      "name_en": "Loading Restrain",
+      "wiki_fr": "Modèle:Compétence/Charge Contraignante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62007,
+      "name_fr": "Charge Sacrée",
+      "name_en": "Divine Crash",
+      "wiki_fr": "Modèle:Compétence/Charge Sacrée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2019,
+      "name_fr": "Charge de Bouclier",
+      "name_en": "Shield Charge",
+      "wiki_fr": "Modèle:Compétence/Charge de Bouclier",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2631,
+      "name_fr": "Charge de Spiracle",
+      "name_en": "Spiracle Charge",
+      "wiki_fr": "Modèle:Compétence/Charge de Spiracle",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 41121,
+      "name_fr": "Charge de Spiracle Ultime Renforcée",
+      "name_en": "Blood Rush",
+      "wiki_fr": "Modèle:Compétence/Charge de Spiracle Ultime Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-5.0s"
+      ]
+    },
+    {
+      "id": 2075,
+      "name_fr": "Charge de l'Ombre",
+      "name_en": "Shadow Crash",
+      "wiki_fr": "Modèle:Compétence/Charge de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3188,
+      "name_fr": "Choc Aspirant",
+      "name_en": "Vacuum Shockwave",
+      "wiki_fr": "Modèle:Compétence/Choc Aspirant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3025,
+      "name_fr": "Chute de Rocher",
+      "name_en": "Huge Rock Fall",
+      "wiki_fr": "Modèle:Compétence/Chute de Rocher",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3621,
+      "name_fr": "Colère Divine",
+      "name_en": "Wrath of Heaven",
+      "wiki_fr": "Modèle:Compétence/Colère Divine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2621,
+      "name_fr": "Concentration",
+      "name_en": "Concentration",
+      "wiki_fr": "Modèle:Compétence/Concentration",
+      "diffs": [
+        "US wiki édité le 2026-07-22"
+      ]
+    },
+    {
+      "id": 2602,
+      "name_fr": "Concentration Mentale",
+      "name_en": "Mental Concentration",
+      "wiki_fr": "Modèle:Compétence/Concentration Mentale",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1801,
+      "name_fr": "Contrôle de Créature",
+      "name_en": "Creature Control",
+      "wiki_fr": "Modèle:Compétence/Contrôle de Créature",
+      "diffs": [
+        "US wiki édité le 2026-10-13"
+      ]
+    },
+    {
+      "id": 2052,
+      "name_fr": "Convulsion Terrestre",
+      "name_en": "Earth Shaker",
+      "wiki_fr": "Modèle:Compétence/Convulsion Terrestre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63605,
+      "name_fr": "Corruption",
+      "name_en": "Corruption",
+      "wiki_fr": "Modèle:Compétence/Corruption",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 62301,
+      "name_fr": "Coup Double",
+      "name_en": "Dual Shot",
+      "wiki_fr": "Modèle:Compétence/Coup Double",
+      "diffs": [
+        "US wiki édité le 2026-05-20"
+      ]
+    },
+    {
+      "id": 2331,
+      "name_fr": "Coup Empoisonné",
+      "name_en": "Poison Shot",
+      "wiki_fr": "Modèle:Compétence/Coup Empoisonné",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2326,
+      "name_fr": "Coups Successifs",
+      "name_en": "Double Shot",
+      "wiki_fr": "Modèle:Compétence/Coups Successifs",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2045,
+      "name_fr": "Coupure du Vent",
+      "name_en": "Wind Cut",
+      "wiki_fr": "Modèle:Compétence/Coupure du Vent",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64803,
+      "name_fr": "Cri d'Outre-tombe",
+      "name_en": "Scream of the Underworld",
+      "wiki_fr": "Modèle:Compétence/Cri d'Outre-tombe",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63003,
+      "name_fr": "Croisé Lumineux",
+      "name_en": "Shining Cross",
+      "wiki_fr": "Modèle:Compétence/Croisé Lumineux",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62011,
+      "name_fr": "Croisé Sonique",
+      "name_en": "Sonic Cross",
+      "wiki_fr": "Modèle:Compétence/Croisé Sonique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2014,
+      "name_fr": "Croix Divine",
+      "name_en": "Divine Cross",
+      "wiki_fr": "Modèle:Compétence/Croix Divine",
+      "diffs": [
+        "US wiki édité le 2026-10-20"
+      ]
+    },
+    {
+      "id": 62004,
+      "name_fr": "Croix Sacrée",
+      "name_en": "Holy Cross",
+      "wiki_fr": "Modèle:Compétence/Croix Sacrée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64407,
+      "name_fr": "Créature Aura Maitresse",
+      "name_en": "Aura of Halisha",
+      "wiki_fr": "Modèle:Compétence/Créature Aura Maitresse",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 64405,
+      "name_fr": "Créature Aura de Force",
+      "name_en": "Blood Aura",
+      "wiki_fr": "Modèle:Compétence/Créature Aura de Force",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 64406,
+      "name_fr": "Créature Aura de l'Esprit",
+      "name_en": "Spirit Aura",
+      "wiki_fr": "Modèle:Compétence/Créature Aura de l'Esprit",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4202,
+      "name_fr": "Créature Résurrection",
+      "name_en": "Creature Resurrection",
+      "wiki_fr": "Modèle:Compétence/Créature Résurrection",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 4211,
+      "name_fr": "Créature Transfert d'Ame",
+      "name_en": "Creature Soul Transfer",
+      "wiki_fr": "Modèle:Compétence/Créature Transfert d'Ame",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2060,
+      "name_fr": "Danse Funeste",
+      "name_en": "Deadly Dancing",
+      "wiki_fr": "Modèle:Compétence/Danse Funeste",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3607,
+      "name_fr": "Dissipation Magique",
+      "name_en": "Dispel Magic",
+      "wiki_fr": "Modèle:Compétence/Dissipation Magique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2637,
+      "name_fr": "Distorsion de la Rage",
+      "name_en": "Distortion of Rage",
+      "wiki_fr": "Modèle:Compétence/Distorsion de la Rage",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62006,
+      "name_fr": "Double Coupe-Jarret",
+      "name_en": "Laser Blade",
+      "wiki_fr": "Modèle:Compétence/Double Coupe-Jarret",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2501,
+      "name_fr": "Double Fureur",
+      "name_en": "Double Impact",
+      "wiki_fr": "Modèle:Compétence/Double Fureur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2682,
+      "name_fr": "Double invocation",
+      "name_en": "Dual Summoning Control",
+      "wiki_fr": "Modèle:Compétence/Double invocation",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63420,
+      "name_fr": "Débordement d'Eclairs",
+      "name_en": "Recklessness of Thunder",
+      "wiki_fr": "Modèle:Compétence/Débordement d'Eclairs",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63422,
+      "name_fr": "Débordement des Forces de l'Eau",
+      "name_en": "Recklessness of Water",
+      "wiki_fr": "Modèle:Compétence/Débordement des Forces de l'Eau",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63421,
+      "name_fr": "Débordement des Puissances Terrestres",
+      "name_en": "Recklessness of Earth",
+      "wiki_fr": "Modèle:Compétence/Débordement des Puissances Terrestres",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63419,
+      "name_fr": "Débordement du Feu Infernal",
+      "name_en": "Recklessness of Fire",
+      "wiki_fr": "Modèle:Compétence/Débordement du Feu Infernal",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62306,
+      "name_fr": "Décharge de Flèches",
+      "name_en": "Lightning Fury",
+      "wiki_fr": "Modèle:Compétence/Décharge de Flèches",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1202,
+      "name_fr": "Défense Physique",
+      "name_en": "Defense Practice",
+      "wiki_fr": "Modèle:Compétence/Défense Physique",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 61011,
+      "name_fr": "Défense Psychologique",
+      "name_en": "Mind Defense",
+      "wiki_fr": "Modèle:Compétence/Défense Psychologique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64002,
+      "name_fr": "Déguisement de la Bête",
+      "name_en": "Beast Disguise",
+      "wiki_fr": "Modèle:Compétence/Déguisement de la Bête",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2061,
+      "name_fr": "Déluge de Lames",
+      "name_en": "Dual Strike",
+      "wiki_fr": "Modèle:Compétence/Déluge de Lames",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21421,
+      "name_fr": "Dés Machiavéliques Renforcés",
+      "name_en": "Kismet",
+      "wiki_fr": "Modèle:Compétence/Dés Machiavéliques Renforcés",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-80.0s"
+      ]
+    },
+    {
+      "id": 3222,
+      "name_fr": "Eau Régénératrice",
+      "name_en": "Restoring Purified Water",
+      "wiki_fr": "Modèle:Compétence/Eau Régénératrice",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63012,
+      "name_fr": "Eboulement",
+      "name_en": "Rock Pin",
+      "wiki_fr": "Modèle:Compétence/Eboulement",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2321,
+      "name_fr": "Echo d'Onde de Choc",
+      "name_en": "Resonance Shockwave",
+      "wiki_fr": "Modèle:Compétence/Echo d'Onde de Choc",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3017,
+      "name_fr": "Eclaboussure d'Eclairs",
+      "name_en": "Splash Thunder",
+      "wiki_fr": "Modèle:Compétence/Eclaboussure d'Eclairs",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63008,
+      "name_fr": "Eclair Foudroyant",
+      "name_en": "Lightning Bolt",
+      "wiki_fr": "Modèle:Compétence/Eclair Foudroyant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3016,
+      "name_fr": "Eclairs",
+      "name_en": "Lightning",
+      "wiki_fr": "Modèle:Compétence/Eclairs",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3401,
+      "name_fr": "Eclat Divin",
+      "name_en": "Divine Cluster",
+      "wiki_fr": "Modèle:Compétence/Eclat Divin",
+      "diffs": [
+        "US wiki édité le 2026-10-20"
+      ]
+    },
+    {
+      "id": 3011,
+      "name_fr": "Eclat de Lumière",
+      "name_en": "Energy Beat",
+      "wiki_fr": "Modèle:Compétence/Eclat de Lumière",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62008,
+      "name_fr": "Ecrasement Puissant",
+      "name_en": "Mighty Crash",
+      "wiki_fr": "Modèle:Compétence/Ecrasement Puissant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3427,
+      "name_fr": "Enchantement d'Arme : Eau",
+      "name_en": "Enchant Weapon: Water",
+      "wiki_fr": "Modèle:Compétence/Enchantement d'Arme : Eau",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3428,
+      "name_fr": "Enchantement d'Arme : Electricité",
+      "name_en": "Enchant Weapon: Lightning",
+      "wiki_fr": "Modèle:Compétence/Enchantement d'Arme : Electricité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3426,
+      "name_fr": "Enchantement d'Arme : Feu",
+      "name_en": "Enchant Weapon: Fire",
+      "wiki_fr": "Modèle:Compétence/Enchantement d'Arme : Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3429,
+      "name_fr": "Enchantement d'Arme : Terre",
+      "name_en": "Enchant Weapon: Earth",
+      "wiki_fr": "Modèle:Compétence/Enchantement d'Arme : Terre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 50202,
+      "name_fr": "Endurance de Surate",
+      "name_en": "Evasive Resilience",
+      "wiki_fr": "Modèle:Compétence/Endurance de Surate",
+      "diffs": [
+        "US wiki édité le 2026-05-16"
+      ]
+    },
+    {
+      "id": 2668,
+      "name_fr": "Energie Mystérieuse",
+      "name_en": "Mysterious Energy",
+      "wiki_fr": "Modèle:Compétence/Energie Mystérieuse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3224,
+      "name_fr": "Energie Restauratrice",
+      "name_en": "Essence of Life",
+      "wiki_fr": "Modèle:Compétence/Energie Restauratrice",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3424,
+      "name_fr": "Energie de la Pierre",
+      "name_en": "Rock Energy",
+      "wiki_fr": "Modèle:Compétence/Energie de la Pierre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3023,
+      "name_fr": "Enracinement",
+      "name_en": "Shackle of the Ground",
+      "wiki_fr": "Modèle:Compétence/Enracinement",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1003,
+      "name_fr": "Entraînement Défensif",
+      "name_en": "Defense Training",
+      "wiki_fr": "Modèle:Compétence/Entraînement Défensif",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 61009,
+      "name_fr": "Entraînement Mental",
+      "name_en": "Magical Training Mastery",
+      "wiki_fr": "Modèle:Compétence/Entraînement Mental",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61001,
+      "name_fr": "Entraînement Offensif",
+      "name_en": "Offense Training",
+      "wiki_fr": "Modèle:Compétence/Entraînement Offensif",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1004,
+      "name_fr": "Entraînement Physique",
+      "name_en": "Body Training",
+      "wiki_fr": "Modèle:Compétence/Entraînement Physique",
+      "diffs": [
+        "US wiki édité le 2026-10-13"
+      ]
+    },
+    {
+      "id": 3901,
+      "name_fr": "Esprit de Restauration",
+      "name_en": "Spirit of Restoration",
+      "wiki_fr": "Modèle:Compétence/Esprit de Restauration",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63428,
+      "name_fr": "Esprit du Feu",
+      "name_en": "Spirit of Fire",
+      "wiki_fr": "Modèle:Compétence/Esprit du Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3608,
+      "name_fr": "Esprit en Crise",
+      "name_en": "Mind Crisis",
+      "wiki_fr": "Modèle:Compétence/Esprit en Crise",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2601,
+      "name_fr": "Esquive Ultime",
+      "name_en": "Deep Evasion",
+      "wiki_fr": "Modèle:Compétence/Esquive Ultime",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 3037,
+      "name_fr": "Etincelle Glacée",
+      "name_en": "Cold Bolt",
+      "wiki_fr": "Modèle:Compétence/Etincelle Glacée",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 1151,
+      "name_fr": "Expert des Armes à Deux Mains",
+      "name_en": "Two-Handed Sword Expert",
+      "wiki_fr": "Modèle:Compétence/Expert des Armes à Deux Mains",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61010,
+      "name_fr": "Expert des Doubles Armes",
+      "name_en": "Dual Blade Expert",
+      "wiki_fr": "Modèle:Compétence/Expert des Doubles Armes",
+      "diffs": [
+        "US wiki édité le 2026-05-30"
+      ]
+    },
+    {
+      "id": 1181,
+      "name_fr": "Expert des Doubles Epées",
+      "name_en": "Dual Sword Expert",
+      "wiki_fr": "Modèle:Compétence/Expert des Doubles Epées",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3151,
+      "name_fr": "Explosion Pétrifiante",
+      "name_en": "Explosion of Petrifaction",
+      "wiki_fr": "Modèle:Compétence/Explosion Pétrifiante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63016,
+      "name_fr": "Explosion Volcanique",
+      "name_en": "Huge Volcanic Eruption",
+      "wiki_fr": "Modèle:Compétence/Explosion Volcanique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3156,
+      "name_fr": "Explosion de Feu",
+      "name_en": "Fire Blast",
+      "wiki_fr": "Modèle:Compétence/Explosion de Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63010,
+      "name_fr": "Explosion de Lumière",
+      "name_en": "Judgment Buster",
+      "wiki_fr": "Modèle:Compétence/Explosion de Lumière",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64802,
+      "name_fr": "Extraction de HP",
+      "name_en": "Creature HP Extract",
+      "wiki_fr": "Modèle:Compétence/Extraction de HP",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 4801,
+      "name_fr": "Extraction de MP",
+      "name_en": "Creature MP Extract",
+      "wiki_fr": "Modèle:Compétence/Extraction de MP",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3613,
+      "name_fr": "Faiblesse Enfumée",
+      "name_en": "Stench of Frailty",
+      "wiki_fr": "Modèle:Compétence/Faiblesse Enfumée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3183,
+      "name_fr": "Feu Eternel",
+      "name_en": "Eternal Pillar of Fire",
+      "wiki_fr": "Modèle:Compétence/Feu Eternel",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2058,
+      "name_fr": "Feu des Enfers",
+      "name_en": "Hellfire Flame",
+      "wiki_fr": "Modèle:Compétence/Feu des Enfers",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2053,
+      "name_fr": "Fissure Spatiale",
+      "name_en": "Whirlwind Assault",
+      "wiki_fr": "Modèle:Compétence/Fissure Spatiale",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3013,
+      "name_fr": "Flamme Brûlante",
+      "name_en": "Flame Burn",
+      "wiki_fr": "Modèle:Compétence/Flamme Brûlante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3001,
+      "name_fr": "Flamme Divine",
+      "name_en": "Divine Flare",
+      "wiki_fr": "Modèle:Compétence/Flamme Divine",
+      "diffs": [
+        "US wiki édité le 2026-09-24"
+      ]
+    },
+    {
+      "id": 2082,
+      "name_fr": "Flamme Déchaînée",
+      "name_en": "Shuddering Flame",
+      "wiki_fr": "Modèle:Compétence/Flamme Déchaînée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3021,
+      "name_fr": "Flamme Ecorchante",
+      "name_en": "Scorching Flame",
+      "wiki_fr": "Modèle:Compétence/Flamme Ecorchante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3811,
+      "name_fr": "Flammes de l'Ombre",
+      "name_en": "Steadfast Shadowflame",
+      "wiki_fr": "Modèle:Compétence/Flammes de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3002,
+      "name_fr": "Flash",
+      "name_en": "Flash",
+      "wiki_fr": "Modèle:Compétence/Flash",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63009,
+      "name_fr": "Flash Divin",
+      "name_en": "Divine Flash",
+      "wiki_fr": "Modèle:Compétence/Flash Divin",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2311,
+      "name_fr": "Flèche Anesthésiante",
+      "name_en": "Arrow of Delay",
+      "wiki_fr": "Modèle:Compétence/Flèche Anesthésiante",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2312,
+      "name_fr": "Flèche Ardente",
+      "name_en": "Heat Shot",
+      "wiki_fr": "Modèle:Compétence/Flèche Ardente",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63418,
+      "name_fr": "Flèche Empoisonnée",
+      "name_en": "Poison Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèche Empoisonnée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62304,
+      "name_fr": "Flèche Maudite",
+      "name_en": "Cursed Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèche Maudite",
+      "diffs": [
+        "US wiki édité le 2026-05-29"
+      ]
+    },
+    {
+      "id": 4802,
+      "name_fr": "Flèche Sanglante",
+      "name_en": "Bloody Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèche Sanglante",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2677,
+      "name_fr": "Flèche Spirale",
+      "name_en": "Spiral Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèche Spirale",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2626,
+      "name_fr": "Flèche Vampirique",
+      "name_en": "Drain Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèche Vampirique",
+      "diffs": [
+        "US wiki édité le 2026-05-29"
+      ]
+    },
+    {
+      "id": 2315,
+      "name_fr": "Flèche de Spiracle Givré",
+      "name_en": "Freezing Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèche de Spiracle Givré",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2304,
+      "name_fr": "Flèches Critiques",
+      "name_en": "Critical Shot",
+      "wiki_fr": "Modèle:Compétence/Flèches Critiques",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 63007,
+      "name_fr": "Flèches Enflammées",
+      "name_en": "Fire Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèches Enflammées",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62302,
+      "name_fr": "Flèches Perforantes",
+      "name_en": "Thrust Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèches Perforantes",
+      "diffs": [
+        "US wiki édité le 2026-05-23"
+      ]
+    },
+    {
+      "id": 62303,
+      "name_fr": "Flèches Perçantes",
+      "name_en": "Piercing Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèches Perçantes",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 2679,
+      "name_fr": "Flèches de Bourrasque",
+      "name_en": "Thunderbolt Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèches de Bourrasque",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2332,
+      "name_fr": "Flèches de Destruction",
+      "name_en": "Bolt of Destruction",
+      "wiki_fr": "Modèle:Compétence/Flèches de Destruction",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3015,
+      "name_fr": "Flèches des Ténèbres",
+      "name_en": "Darkness Arrow",
+      "wiki_fr": "Modèle:Compétence/Flèches des Ténèbres",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63443,
+      "name_fr": "Folie Furieuse",
+      "name_en": "Paragon of Anger",
+      "wiki_fr": "Modèle:Compétence/Folie Furieuse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3460,
+      "name_fr": "Force d'Illumination Mentale",
+      "name_en": "Heed of the Conjuror",
+      "wiki_fr": "Modèle:Compétence/Force d'Illumination Mentale",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21212,
+      "name_fr": "Force d'Immortalité Renforcée",
+      "name_en": "Unstoppable Force",
+      "wiki_fr": "Modèle:Compétence/Force d'Immortalité Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-10.0s"
+      ]
+    },
+    {
+      "id": 3412,
+      "name_fr": "Force des Ténèbres",
+      "name_en": "Dark Might",
+      "wiki_fr": "Modèle:Compétence/Force des Ténèbres",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3425,
+      "name_fr": "Force du Feu Sacré",
+      "name_en": "Force of Sacred Fire",
+      "wiki_fr": "Modèle:Compétence/Force du Feu Sacré",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2656,
+      "name_fr": "Foudre de Spiracles",
+      "name_en": "Essence of Thunder",
+      "wiki_fr": "Modèle:Compétence/Foudre de Spiracles",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2041,
+      "name_fr": "Frappe Centrifuge",
+      "name_en": "Spinning Blow",
+      "wiki_fr": "Modèle:Compétence/Frappe Centrifuge",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2001,
+      "name_fr": "Frappe Centrée",
+      "name_en": "Smite",
+      "wiki_fr": "Modèle:Compétence/Frappe Centrée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2031,
+      "name_fr": "Frappe Précise",
+      "name_en": "Charge Stab",
+      "wiki_fr": "Modèle:Compétence/Frappe Précise",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 62002,
+      "name_fr": "Frappe de Bouclier",
+      "name_en": "Shield Strike",
+      "wiki_fr": "Modèle:Compétence/Frappe de Bouclier",
+      "diffs": [
+        "US wiki édité le 2026-10-21"
+      ]
+    },
+    {
+      "id": 2074,
+      "name_fr": "Frappe de l'Ombre",
+      "name_en": "Shadow Stab",
+      "wiki_fr": "Modèle:Compétence/Frappe de l'Ombre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3753,
+      "name_fr": "Fumée Pétrifiante",
+      "name_en": "Petrified Stench",
+      "wiki_fr": "Modèle:Compétence/Fumée Pétrifiante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2067,
+      "name_fr": "Fureur Divine",
+      "name_en": "Heaven's Madness",
+      "wiki_fr": "Modèle:Compétence/Fureur Divine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63427,
+      "name_fr": "Fureur Sauvage",
+      "name_en": "Anger of the Wild",
+      "wiki_fr": "Modèle:Compétence/Fureur Sauvage",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2502,
+      "name_fr": "Fureur de l'Assassin",
+      "name_en": "Assassin Impact",
+      "wiki_fr": "Modèle:Compétence/Fureur de l'Assassin",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 64801,
+      "name_fr": "Fureur de l'Esprit",
+      "name_en": "Anger of Spirit",
+      "wiki_fr": "Modèle:Compétence/Fureur de l'Esprit",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2503,
+      "name_fr": "Fureur du Chasseur",
+      "name_en": "Hunter Impact",
+      "wiki_fr": "Modèle:Compétence/Fureur du Chasseur",
+      "diffs": [
+        "US wiki édité le 2026-05-29"
+      ]
+    },
+    {
+      "id": 2611,
+      "name_fr": "Garde Active",
+      "name_en": "Active Guard",
+      "wiki_fr": "Modèle:Compétence/Garde Active",
+      "diffs": [
+        "US wiki édité le 2026-10-21"
+      ]
+    },
+    {
+      "id": 3803,
+      "name_fr": "Gisement de Cadavres",
+      "name_en": "Corpse Mine",
+      "wiki_fr": "Modèle:Compétence/Gisement de Cadavres",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63014,
+      "name_fr": "Glissade Enneigée",
+      "name_en": "Snow Slide",
+      "wiki_fr": "Modèle:Compétence/Glissade Enneigée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63417,
+      "name_fr": "Griffe Divine",
+      "name_en": "Divine Claw",
+      "wiki_fr": "Modèle:Compétence/Griffe Divine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4614,
+      "name_fr": "Griffe du Lion",
+      "name_en": "Lion's Claw",
+      "wiki_fr": "Modèle:Compétence/Griffe du Lion",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 50401,
+      "name_fr": "Grâce de Gaïa",
+      "name_en": "Grace",
+      "wiki_fr": "Modèle:Compétence/Grâce de Gaïa",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63204,
+      "name_fr": "Guérison Massive",
+      "name_en": "Mass Healing",
+      "wiki_fr": "Modèle:Compétence/Guérison Massive",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21503,
+      "name_fr": "Guérison Néophyte Renforcée",
+      "name_en": "Feral Aspect",
+      "wiki_fr": "Modèle:Compétence/Guérison Néophyte Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-15.0s"
+      ]
+    },
+    {
+      "id": 64202,
+      "name_fr": "Guérison de Créature",
+      "name_en": "Soothe Creature",
+      "wiki_fr": "Modèle:Compétence/Guérison de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3209,
+      "name_fr": "Guérison du Poison",
+      "name_en": "Poison Healing",
+      "wiki_fr": "Modèle:Compétence/Guérison du Poison",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64001,
+      "name_fr": "Harmonie de la Vie",
+      "name_en": "Harmony of Life",
+      "wiki_fr": "Modèle:Compétence/Harmonie de la Vie",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2630,
+      "name_fr": "Hâte Soudaine",
+      "name_en": "Sudden Rush",
+      "wiki_fr": "Modèle:Compétence/Hâte Soudaine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3004,
+      "name_fr": "Illumination Divine",
+      "name_en": "Shining Buster",
+      "wiki_fr": "Modèle:Compétence/Illumination Divine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63002,
+      "name_fr": "Impact Glacial",
+      "name_en": "Frost Spear",
+      "wiki_fr": "Modèle:Compétence/Impact Glacial",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2011,
+      "name_fr": "Impact Lumineux",
+      "name_en": "Divine Smash",
+      "wiki_fr": "Modèle:Compétence/Impact Lumineux",
+      "diffs": [
+        "US wiki édité le 2026-09-24"
+      ]
+    },
+    {
+      "id": 2337,
+      "name_fr": "Impact Vengeur",
+      "name_en": "Vengeance Shot",
+      "wiki_fr": "Modèle:Compétence/Impact Vengeur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2313,
+      "name_fr": "Impact de Spiracle",
+      "name_en": "Spiracle Shock Shot",
+      "wiki_fr": "Modèle:Compétence/Impact de Spiracle",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 31203,
+      "name_fr": "Imprévisible Renforcé",
+      "name_en": "Unpredictable",
+      "wiki_fr": "Modèle:Compétence/Imprévisible Renforcé",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-5.0s"
+      ]
+    },
+    {
+      "id": 3814,
+      "name_fr": "Interception de Sorts",
+      "name_en": "Spell Intercept",
+      "wiki_fr": "Modèle:Compétence/Interception de Sorts",
+      "diffs": [
+        "US wiki édité le 2026-05-11"
+      ]
+    },
+    {
+      "id": 3806,
+      "name_fr": "Interruption de Sorts",
+      "name_en": "Spell Breaker",
+      "wiki_fr": "Modèle:Compétence/Interruption de Sorts",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4612,
+      "name_fr": "Intimidation de Créature",
+      "name_en": "Creature Intimidate",
+      "wiki_fr": "Modèle:Compétence/Intimidation de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 1881,
+      "name_fr": "Invocation Double",
+      "name_en": "Dual Summoning",
+      "wiki_fr": "Modèle:Compétence/Invocation Double",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4001,
+      "name_fr": "Invocation de Créature",
+      "name_en": "Summon Creature",
+      "wiki_fr": "Modèle:Compétence/Invocation de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2068,
+      "name_fr": "Jugement Divin",
+      "name_en": "Judgment of Heaven",
+      "wiki_fr": "Modèle:Compétence/Jugement Divin",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63011,
+      "name_fr": "Jugement de la Déesse",
+      "name_en": "Judgment of the Goddess",
+      "wiki_fr": "Modèle:Compétence/Jugement de la Déesse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2033,
+      "name_fr": "Lame Sanglante",
+      "name_en": "Bloody Blade",
+      "wiki_fr": "Modèle:Compétence/Lame Sanglante",
+      "diffs": [
+        "US wiki édité le 2026-05-23"
+      ]
+    },
+    {
+      "id": 63015,
+      "name_fr": "Lance Enflammée",
+      "name_en": "Spear of Flame",
+      "wiki_fr": "Modèle:Compétence/Lance Enflammée",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63001,
+      "name_fr": "Lance Terrestre",
+      "name_en": "Earth Spear",
+      "wiki_fr": "Modèle:Compétence/Lance Terrestre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63004,
+      "name_fr": "Lance des Cieux",
+      "name_en": "Heaven's Spear",
+      "wiki_fr": "Modèle:Compétence/Lance des Cieux",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21403,
+      "name_fr": "Libération Divine Renforcée",
+      "name_en": "Dignity",
+      "wiki_fr": "Modèle:Compétence/Libération Divine Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-10.0s"
+      ]
+    },
+    {
+      "id": 41412,
+      "name_fr": "Magie Perforante Renforcée",
+      "name_en": "Expert Combatant",
+      "wiki_fr": "Modèle:Compétence/Magie Perforante Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-2.5s"
+      ]
+    },
+    {
+      "id": 3461,
+      "name_fr": "Magie Soudaine",
+      "name_en": "Haste of Conjuror",
+      "wiki_fr": "Modèle:Compétence/Magie Soudaine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 41112,
+      "name_fr": "Magie de Lumière et d'Ombre Renforcée",
+      "name_en": "Blind Fury",
+      "wiki_fr": "Modèle:Compétence/Magie de Lumière et d'Ombre Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-1.25s"
+      ]
+    },
+    {
+      "id": 31522,
+      "name_fr": "Mana Extrême Améliorée",
+      "name_en": "Hopelessness",
+      "wiki_fr": "Modèle:Compétence/Mana Extrême Améliorée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-5.0s"
+      ]
+    },
+    {
+      "id": 63601,
+      "name_fr": "Marais d'Acide",
+      "name_en": "Acid Swamp",
+      "wiki_fr": "Modèle:Compétence/Marais d'Acide",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2013,
+      "name_fr": "Masse Assommante",
+      "name_en": "Stun Mace Perfection",
+      "wiki_fr": "Modèle:Compétence/Masse Assommante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2012,
+      "name_fr": "Masse Etourdissante",
+      "name_en": "Stun Mace",
+      "wiki_fr": "Modèle:Compétence/Masse Etourdissante",
+      "diffs": [
+        "US wiki édité le 2026-10-13"
+      ]
+    },
+    {
+      "id": 21113,
+      "name_fr": "Maître Perçant Renforcé",
+      "name_en": "Glorious Wrath",
+      "wiki_fr": "Modèle:Compétence/Maître Perçant Renforcé",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-1.25s"
+      ]
+    },
+    {
+      "id": 1221,
+      "name_fr": "Maître de l'Esquive",
+      "name_en": "Avoidance Expert",
+      "wiki_fr": "Modèle:Compétence/Maître de l'Esquive",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 21501,
+      "name_fr": "Maître de l'Infini",
+      "name_en": "Summon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maître de l'Infini",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61005,
+      "name_fr": "Maîtrise d'Arme de Charmeur",
+      "name_en": "Breeder Weapon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme de Charmeur",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 61004,
+      "name_fr": "Maîtrise d'Arme de l'Assassin",
+      "name_en": "Assassin Weapon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme de l'Assassin",
+      "diffs": [
+        "US wiki édité le 2026-05-16"
+      ]
+    },
+    {
+      "id": 61007,
+      "name_fr": "Maîtrise d'Arme de l'Invocateur",
+      "name_en": "Summoner Weapon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme de l'Invocateur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61003,
+      "name_fr": "Maîtrise d'Arme du Clerc",
+      "name_en": "Cleric Weapon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme du Clerc",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 61006,
+      "name_fr": "Maîtrise d'Arme du Mage",
+      "name_en": "Magician Weapon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme du Mage",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61002,
+      "name_fr": "Maîtrise d'Arme du Mercenaire",
+      "name_en": "Fighter Weapon Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme du Mercenaire",
+      "diffs": [
+        "US wiki édité le 2026-09-24"
+      ]
+    },
+    {
+      "id": 61013,
+      "name_fr": "Maîtrise d'Arme du Mystique",
+      "name_en": "Kahuna's Combat Skill",
+      "wiki_fr": "Modèle:Compétence/Maîtrise d'Arme du Mystique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61017,
+      "name_fr": "Maîtrise de Longue Portée Accélérée",
+      "name_en": "Archery Training",
+      "wiki_fr": "Modèle:Compétence/Maîtrise de Longue Portée Accélérée",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 1201,
+      "name_fr": "Maîtrise de l'Armure",
+      "name_en": "Armor Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise de l'Armure",
+      "diffs": [
+        "US wiki édité le 2026-05-16"
+      ]
+    },
+    {
+      "id": 1411,
+      "name_fr": "Maîtrise de l'Eloquence",
+      "name_en": "Speedy Spell",
+      "wiki_fr": "Modèle:Compétence/Maîtrise de l'Eloquence",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61016,
+      "name_fr": "Maîtrise de la Hache à deux mains",
+      "name_en": "Two-Handed Axe Training",
+      "wiki_fr": "Modèle:Compétence/Maîtrise de la Hache à deux mains",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61014,
+      "name_fr": "Maîtrise de la Longue Portée",
+      "name_en": "Archery practice",
+      "wiki_fr": "Modèle:Compétence/Maîtrise de la Longue Portée",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 61015,
+      "name_fr": "Maîtrise des Doubles Haches",
+      "name_en": "Dual axe training",
+      "wiki_fr": "Modèle:Compétence/Maîtrise des Doubles Haches",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1211,
+      "name_fr": "Maîtrise du Bouclier",
+      "name_en": "Shield Mastery",
+      "wiki_fr": "Modèle:Compétence/Maîtrise du Bouclier",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 61012,
+      "name_fr": "Maîtrise du Combat du Mercenaire",
+      "name_en": "Fighter's Combat Skill",
+      "wiki_fr": "Modèle:Compétence/Maîtrise du Combat du Mercenaire",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63604,
+      "name_fr": "Menace Spirituelle",
+      "name_en": "Threat of Spirit",
+      "wiki_fr": "Modèle:Compétence/Menace Spirituelle",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63206,
+      "name_fr": "Miracle",
+      "name_en": "Miracle",
+      "wiki_fr": "Modèle:Compétence/Miracle",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 41203,
+      "name_fr": "Mouvement de Spiracles Renforcé",
+      "name_en": "Tireless",
+      "wiki_fr": "Modèle:Compétence/Mouvement de Spiracles Renforcé",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-10.0s"
+      ]
+    },
+    {
+      "id": 3185,
+      "name_fr": "Mur de Feu",
+      "name_en": "Fire Field",
+      "wiki_fr": "Modèle:Compétence/Mur de Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3035,
+      "name_fr": "Mur de Paix",
+      "name_en": "Stench of Armistice",
+      "wiki_fr": "Modèle:Compétence/Mur de Paix",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3435,
+      "name_fr": "Neutralisation Magique",
+      "name_en": "Neutralize Magic",
+      "wiki_fr": "Modèle:Compétence/Neutralisation Magique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63202,
+      "name_fr": "Offrande Céleste",
+      "name_en": "Celestial Offering",
+      "wiki_fr": "Modèle:Compétence/Offrande Céleste",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 62012,
+      "name_fr": "Onde de Choc Animale",
+      "name_en": "Beast Shockwave",
+      "wiki_fr": "Modèle:Compétence/Onde de Choc Animale",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2624,
+      "name_fr": "Oubli",
+      "name_en": "Oblivion",
+      "wiki_fr": "Modèle:Compétence/Oubli",
+      "diffs": [
+        "US wiki édité le 2026-05-24"
+      ]
+    },
+    {
+      "id": 64805,
+      "name_fr": "Pacte d'Outre-tombe",
+      "name_en": "Might of the Underworld",
+      "wiki_fr": "Modèle:Compétence/Pacte d'Outre-tombe",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3186,
+      "name_fr": "Paradis Perturbé",
+      "name_en": "Heaven's Breaker",
+      "wiki_fr": "Modèle:Compétence/Paradis Perturbé",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3603,
+      "name_fr": "Peau Fragile",
+      "name_en": "Weakness Skin",
+      "wiki_fr": "Modèle:Compétence/Peau Fragile",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3458,
+      "name_fr": "Peau d'Armure",
+      "name_en": "Magic Skin",
+      "wiki_fr": "Modèle:Compétence/Peau d'Armure",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2328,
+      "name_fr": "Pilier de Feu",
+      "name_en": "Fire Pillar Shot",
+      "wiki_fr": "Modèle:Compétence/Pilier de Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2662,
+      "name_fr": "Piège Affaiblissant",
+      "name_en": "Snare of Corrosion",
+      "wiki_fr": "Modèle:Compétence/Piège Affaiblissant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63802,
+      "name_fr": "Piège Electrisant",
+      "name_en": "Lightning Trap",
+      "wiki_fr": "Modèle:Compétence/Piège Electrisant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63801,
+      "name_fr": "Piège Explosif",
+      "name_en": "Explosion Trap",
+      "wiki_fr": "Modèle:Compétence/Piège Explosif",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2616,
+      "name_fr": "Piège Réfrigérant",
+      "name_en": "Icicle Snare",
+      "wiki_fr": "Modèle:Compétence/Piège Réfrigérant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2617,
+      "name_fr": "Piège d'Eclairs",
+      "name_en": "Snare of Lightning",
+      "wiki_fr": "Modèle:Compétence/Piège d'Eclairs",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2663,
+      "name_fr": "Piège de Flammes",
+      "name_en": "Trap of Flame",
+      "wiki_fr": "Modèle:Compétence/Piège de Flammes",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3810,
+      "name_fr": "Piège de Terreur",
+      "name_en": "Fear Trap",
+      "wiki_fr": "Modèle:Compétence/Piège de Terreur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3005,
+      "name_fr": "Pluie Acide",
+      "name_en": "Acid Spray",
+      "wiki_fr": "Modèle:Compétence/Pluie Acide",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2339,
+      "name_fr": "Pluie Infernale",
+      "name_en": "Hail of the Underworld",
+      "wiki_fr": "Modèle:Compétence/Pluie Infernale",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63017,
+      "name_fr": "Pluie Météorique",
+      "name_en": "Meteor Shower",
+      "wiki_fr": "Modèle:Compétence/Pluie Météorique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62305,
+      "name_fr": "Pluie de Flèches",
+      "name_en": "Steel Cage",
+      "wiki_fr": "Modèle:Compétence/Pluie de Flèches",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3187,
+      "name_fr": "Pluie des Esprits",
+      "name_en": "Rain of the Spirits",
+      "wiki_fr": "Modèle:Compétence/Pluie des Esprits",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2044,
+      "name_fr": "Pourfendeur",
+      "name_en": "Log Split",
+      "wiki_fr": "Modèle:Compétence/Pourfendeur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3033,
+      "name_fr": "Pourfendeur d'Eclair",
+      "name_en": "Thunder Slayer",
+      "wiki_fr": "Modèle:Compétence/Pourfendeur d'Eclair",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2649,
+      "name_fr": "Poussière Aveuglante",
+      "name_en": "Blinding Dust",
+      "wiki_fr": "Modèle:Compétence/Poussière Aveuglante",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2623,
+      "name_fr": "Poussière Soporifique",
+      "name_en": "Sleeping Dust",
+      "wiki_fr": "Modèle:Compétence/Poussière Soporifique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3201,
+      "name_fr": "Premiers Soins",
+      "name_en": "Minor Healing",
+      "wiki_fr": "Modèle:Compétence/Premiers Soins",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3003,
+      "name_fr": "Prison de Givre",
+      "name_en": "Frozen Snare",
+      "wiki_fr": "Modèle:Compétence/Prison de Givre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21124,
+      "name_fr": "Protection Divine",
+      "name_en": "Godly Protection",
+      "wiki_fr": "Modèle:Compétence/Protection Divine",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63201,
+      "name_fr": "Protection Eternelle",
+      "name_en": "Eternal Lifeguard",
+      "wiki_fr": "Modèle:Compétence/Protection Eternelle",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2635,
+      "name_fr": "Provocation",
+      "name_en": "Provocation",
+      "wiki_fr": "Modèle:Compétence/Provocation",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3411,
+      "name_fr": "Préservation des Ténèbres",
+      "name_en": "Darkness Saver",
+      "wiki_fr": "Modèle:Compétence/Préservation des Ténèbres",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63444,
+      "name_fr": "Puissance des Ténèbres",
+      "name_en": "Strength of Darkness",
+      "wiki_fr": "Modèle:Compétence/Puissance des Ténèbres",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64203,
+      "name_fr": "Purification de Créature",
+      "name_en": "Creature Purification",
+      "wiki_fr": "Modèle:Compétence/Purification de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3751,
+      "name_fr": "Pétrification Désespérée",
+      "name_en": "Deadly Petrifaction",
+      "wiki_fr": "Modèle:Compétence/Pétrification Désespérée",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3181,
+      "name_fr": "Racines de Mère Nature",
+      "name_en": "Root of Mother Nature",
+      "wiki_fr": "Modèle:Compétence/Racines de Mère Nature",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21304,
+      "name_fr": "Rafale d'Energie",
+      "name_en": "Mighty Energy Beat",
+      "wiki_fr": "Modèle:Compétence/Rafale d'Energie",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2055,
+      "name_fr": "Rafale de Spiracles",
+      "name_en": "Spiracle Cannon",
+      "wiki_fr": "Modèle:Compétence/Rafale de Spiracles",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3022,
+      "name_fr": "Rafale de Vent",
+      "name_en": "Chainsickle Wind",
+      "wiki_fr": "Modèle:Compétence/Rafale de Vent",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 62501,
+      "name_fr": "Rage Barbare",
+      "name_en": "Barbarian Rage",
+      "wiki_fr": "Modèle:Compétence/Rage Barbare",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 4002,
+      "name_fr": "Rappel de Créature",
+      "name_en": "Recall Creature",
+      "wiki_fr": "Modèle:Compétence/Rappel de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2333,
+      "name_fr": "Rayon Etourdissant",
+      "name_en": "Stun Shaft",
+      "wiki_fr": "Modèle:Compétence/Rayon Etourdissant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2018,
+      "name_fr": "Reflet du Bouclier",
+      "name_en": "Shield Smash",
+      "wiki_fr": "Modèle:Compétence/Reflet du Bouclier",
+      "diffs": [
+        "US wiki édité le 2026-10-21"
+      ]
+    },
+    {
+      "id": 1831,
+      "name_fr": "Renforcement de Créature",
+      "name_en": "Creature HP Expansion",
+      "wiki_fr": "Modèle:Compétence/Renforcement de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3210,
+      "name_fr": "Restauration",
+      "name_en": "Restoration",
+      "wiki_fr": "Modèle:Compétence/Restauration",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 50101,
+      "name_fr": "Restauration Angélique",
+      "name_en": "Heavenly Restoration",
+      "wiki_fr": "Modèle:Compétence/Restauration Angélique",
+      "diffs": [
+        "US wiki édité le 2026-10-13"
+      ]
+    },
+    {
+      "id": 64204,
+      "name_fr": "Restauration de Créature",
+      "name_en": "Creature Restoration",
+      "wiki_fr": "Modèle:Compétence/Restauration de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 62003,
+      "name_fr": "Restriction",
+      "name_en": "Restrain",
+      "wiki_fr": "Modèle:Compétence/Restriction",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2622,
+      "name_fr": "Rythme Accéléré",
+      "name_en": "Quick Pace",
+      "wiki_fr": "Modèle:Compétence/Rythme Accéléré",
+      "diffs": [
+        "US wiki édité le 2026-05-23"
+      ]
+    },
+    {
+      "id": 63441,
+      "name_fr": "Réflexion de l'Ame",
+      "name_en": "Reflection of the Soul",
+      "wiki_fr": "Modèle:Compétence/Réflexion de l'Ame",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63442,
+      "name_fr": "Réflexion du Corps",
+      "name_en": "Gale of Reflection",
+      "wiki_fr": "Modèle:Compétence/Réflexion du Corps",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63434,
+      "name_fr": "Régénération Massive de HP",
+      "name_en": "Mass HP Regeneration",
+      "wiki_fr": "Modèle:Compétence/Régénération Massive de HP",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63435,
+      "name_fr": "Régénération Massive de MP",
+      "name_en": "Mass MP Regeneration",
+      "wiki_fr": "Modèle:Compétence/Régénération Massive de MP",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 31503,
+      "name_fr": "Régénération Miraculeuse Renforcée",
+      "name_en": "Rapid Miracles",
+      "wiki_fr": "Modèle:Compétence/Régénération Miraculeuse Renforcée",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-10.0s"
+      ]
+    },
+    {
+      "id": 1851,
+      "name_fr": "Régénération de Créature",
+      "name_en": "Creature Regeneration",
+      "wiki_fr": "Modèle:Compétence/Régénération de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63413,
+      "name_fr": "Résistance Bionique",
+      "name_en": "Organic Resistance",
+      "wiki_fr": "Modèle:Compétence/Résistance Bionique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63414,
+      "name_fr": "Résistance Inorganique",
+      "name_en": "Inorganic Resistance",
+      "wiki_fr": "Modèle:Compétence/Résistance Inorganique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63415,
+      "name_fr": "Résistance Spirituelle",
+      "name_en": "Spirit Resistance",
+      "wiki_fr": "Modèle:Compétence/Résistance Spirituelle",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63416,
+      "name_fr": "Résistance Élémentaire",
+      "name_en": "Elemental Resistance",
+      "wiki_fr": "Modèle:Compétence/Résistance Élémentaire",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3205,
+      "name_fr": "Résurrection",
+      "name_en": "Resurrection",
+      "wiki_fr": "Modèle:Compétence/Résurrection",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 1821,
+      "name_fr": "Sagesse de Créature",
+      "name_en": "Creature Breeding",
+      "wiki_fr": "Modèle:Compétence/Sagesse de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 4207,
+      "name_fr": "Sanctuaire Céleste",
+      "name_en": "Celestial Sanctuary",
+      "wiki_fr": "Modèle:Compétence/Sanctuaire Céleste",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 64804,
+      "name_fr": "Sang d'Outre-tombe",
+      "name_en": "Blood of the Underworld",
+      "wiki_fr": "Modèle:Compétence/Sang d'Outre-tombe",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63602,
+      "name_fr": "Sceau Abyssal",
+      "name_en": "Dark Water Seal",
+      "wiki_fr": "Modèle:Compétence/Sceau Abyssal",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3622,
+      "name_fr": "Sceau de Gaïa",
+      "name_en": "Seal of Gaia",
+      "wiki_fr": "Modèle:Compétence/Sceau de Gaïa",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4901,
+      "name_fr": "Sceau de Halisha",
+      "name_en": "Seal of Halisha",
+      "wiki_fr": "Modèle:Compétence/Sceau de Halisha",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 21104,
+      "name_fr": "Sceau de Vindicte Renforcé",
+      "name_en": "Salvation",
+      "wiki_fr": "Modèle:Compétence/Sceau de Vindicte Renforcé",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-10.0s"
+      ]
+    },
+    {
+      "id": 3202,
+      "name_fr": "Soins",
+      "name_en": "Healing",
+      "wiki_fr": "Modèle:Compétence/Soins",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 41303,
+      "name_fr": "Soins Boomerang Renforcés",
+      "name_en": "Elemental Devotion",
+      "wiki_fr": "Modèle:Compétence/Soins Boomerang Renforcés",
+      "diffs": [
+        "cool: wiki=0.0s vs client=-4.0s"
+      ]
+    },
+    {
+      "id": 3203,
+      "name_fr": "Soins Immédiats",
+      "name_en": "Rapid Healing",
+      "wiki_fr": "Modèle:Compétence/Soins Immédiats",
+      "diffs": [
+        "US wiki édité le 2026-05-11"
+      ]
+    },
+    {
+      "id": 21504,
+      "name_fr": "Soins Ricochet",
+      "name_en": "Healing Wave",
+      "wiki_fr": "Modèle:Compétence/Soins Ricochet",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4201,
+      "name_fr": "Soins de Créature",
+      "name_en": "Creature Healing",
+      "wiki_fr": "Modèle:Compétence/Soins de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 3027,
+      "name_fr": "Sombre Spirale",
+      "name_en": "Dark Spiral",
+      "wiki_fr": "Modèle:Compétence/Sombre Spirale",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 61018,
+      "name_fr": "Sorcellerie Naturelle",
+      "name_en": "Natural Sorcery",
+      "wiki_fr": "Modèle:Compétence/Sorcellerie Naturelle",
+      "diffs": [
+        "US wiki édité le 2026-06-09"
+      ]
+    },
+    {
+      "id": 3220,
+      "name_fr": "Sorcellerie de Résurrection",
+      "name_en": "Resurrection Sorcery",
+      "wiki_fr": "Modèle:Compétence/Sorcellerie de Résurrection",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3472,
+      "name_fr": "Sorcellerie de l'Ame",
+      "name_en": "Tears of Gaia",
+      "wiki_fr": "Modèle:Compétence/Sorcellerie de l'Ame",
+      "diffs": [
+        "US wiki édité le 2026-05-11"
+      ]
+    },
+    {
+      "id": 63431,
+      "name_fr": "Soutien Magique",
+      "name_en": "Magic Support",
+      "wiki_fr": "Modèle:Compétence/Soutien Magique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4402,
+      "name_fr": "Soutien Mental",
+      "name_en": "Mental Support",
+      "wiki_fr": "Modèle:Compétence/Soutien Mental",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63430,
+      "name_fr": "Soutien Spirituel",
+      "name_en": "Spirit Support",
+      "wiki_fr": "Modèle:Compétence/Soutien Spirituel",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63412,
+      "name_fr": "Soutien d'Intelligence",
+      "name_en": "Intelligence Support",
+      "wiki_fr": "Modèle:Compétence/Soutien d'Intelligence",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4413,
+      "name_fr": "Soutien de Combat",
+      "name_en": "Combat Support",
+      "wiki_fr": "Modèle:Compétence/Soutien de Combat",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 4412,
+      "name_fr": "Soutien de Force",
+      "name_en": "Power Support",
+      "wiki_fr": "Modèle:Compétence/Soutien de Force",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63410,
+      "name_fr": "Soutien de Puissance",
+      "name_en": "Strength Support",
+      "wiki_fr": "Modèle:Compétence/Soutien de Puissance",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63411,
+      "name_fr": "Soutien de Vitalité",
+      "name_en": "Vitality Support",
+      "wiki_fr": "Modèle:Compétence/Soutien de Vitalité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3431,
+      "name_fr": "Soutien des Vents",
+      "name_en": "Support of Gust",
+      "wiki_fr": "Modèle:Compétence/Soutien des Vents",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3024,
+      "name_fr": "Sphères d'Eau Cristallisée",
+      "name_en": "Crystalizing Water Spheres",
+      "wiki_fr": "Modèle:Compétence/Sphères d'Eau Cristallisée",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2641,
+      "name_fr": "Spiracle Energisant",
+      "name_en": "Energy Charge",
+      "wiki_fr": "Modèle:Compétence/Spiracle Energisant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2043,
+      "name_fr": "Spiracle de Zeus",
+      "name_en": "Storming Serial Cut",
+      "wiki_fr": "Modèle:Compétence/Spiracle de Zeus",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2655,
+      "name_fr": "Spiracles Brûlants",
+      "name_en": "Essence of Fire",
+      "wiki_fr": "Modèle:Compétence/Spiracles Brûlants",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2661,
+      "name_fr": "Spiracles d'Invincibilité",
+      "name_en": "Essence of Invulnerability",
+      "wiki_fr": "Modèle:Compétence/Spiracles d'Invincibilité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2642,
+      "name_fr": "Spiracles de Vitalité",
+      "name_en": "Spiracle of Vitality",
+      "wiki_fr": "Modèle:Compétence/Spiracles de Vitalité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4613,
+      "name_fr": "Stabilité de Créature",
+      "name_en": "Creature Stability",
+      "wiki_fr": "Modèle:Compétence/Stabilité de Créature",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 1811,
+      "name_fr": "Stimulation de Créature",
+      "name_en": "Creature Mastery",
+      "wiki_fr": "Modèle:Compétence/Stimulation de Créature",
+      "diffs": [
+        "US wiki édité le 2026-07-24"
+      ]
+    },
+    {
+      "id": 2672,
+      "name_fr": "Style Agile",
+      "name_en": "Agile Style",
+      "wiki_fr": "Modèle:Compétence/Style Agile",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2671,
+      "name_fr": "Style Brûlant",
+      "name_en": "Burning Style",
+      "wiki_fr": "Modèle:Compétence/Style Brûlant",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2673,
+      "name_fr": "Style du Crépuscule",
+      "name_en": "Dusk Style",
+      "wiki_fr": "Modèle:Compétence/Style du Crépuscule",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3040,
+      "name_fr": "Super Nova",
+      "name_en": "Divine Nova",
+      "wiki_fr": "Modèle:Compétence/Super Nova",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64403,
+      "name_fr": "Suralimentation d'Intelligence",
+      "name_en": "Intelligence Boost",
+      "wiki_fr": "Modèle:Compétence/Suralimentation d'Intelligence",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64401,
+      "name_fr": "Suralimentation de Force",
+      "name_en": "Strength Boost",
+      "wiki_fr": "Modèle:Compétence/Suralimentation de Force",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64404,
+      "name_fr": "Suralimentation de Sagesse",
+      "name_en": "Wisdom Boost",
+      "wiki_fr": "Modèle:Compétence/Suralimentation de Sagesse",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 64402,
+      "name_fr": "Suralimentation de Vitalité",
+      "name_en": "Vitality Boost",
+      "wiki_fr": "Modèle:Compétence/Suralimentation de Vitalité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3103,
+      "name_fr": "Tempête Electrique",
+      "name_en": "Thunderstorm Slayer",
+      "wiki_fr": "Modèle:Compétence/Tempête Electrique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63006,
+      "name_fr": "Tempête de Feu",
+      "name_en": "Fire Storm",
+      "wiki_fr": "Modèle:Compétence/Tempête de Feu",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2334,
+      "name_fr": "Tir Aveuglant",
+      "name_en": "Blinding Shot",
+      "wiki_fr": "Modèle:Compétence/Tir Aveuglant",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 2322,
+      "name_fr": "Tir Perçant",
+      "name_en": "Penetrating Shot",
+      "wiki_fr": "Modèle:Compétence/Tir Perçant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2303,
+      "name_fr": "Tir Provocateur",
+      "name_en": "Provoke Shot",
+      "wiki_fr": "Modèle:Compétence/Tir Provocateur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62307,
+      "name_fr": "Tir Rapide",
+      "name_en": "Rapid Fire",
+      "wiki_fr": "Modèle:Compétence/Tir Rapide",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2051,
+      "name_fr": "Tornade de Poignards",
+      "name_en": "Dirk Tornado",
+      "wiki_fr": "Modèle:Compétence/Tornade de Poignards",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62005,
+      "name_fr": "Torrent Sauvage",
+      "name_en": "Wild Stream",
+      "wiki_fr": "Modèle:Compétence/Torrent Sauvage",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2070,
+      "name_fr": "Tranchant Sonique",
+      "name_en": "Sonic Blade",
+      "wiki_fr": "Modèle:Compétence/Tranchant Sonique",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 4012,
+      "name_fr": "Transfert de Douleur",
+      "name_en": "Pass Damage",
+      "wiki_fr": "Modèle:Compétence/Transfert de Douleur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3211,
+      "name_fr": "Transfert de Vie",
+      "name_en": "Life Transfer",
+      "wiki_fr": "Modèle:Compétence/Transfert de Vie",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63013,
+      "name_fr": "Tremblement de Terre",
+      "name_en": "Earthquake",
+      "wiki_fr": "Modèle:Compétence/Tremblement de Terre",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3602,
+      "name_fr": "Tremblements du Vent",
+      "name_en": "Windy Shackle",
+      "wiki_fr": "Modèle:Compétence/Tremblements du Vent",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3614,
+      "name_fr": "Tremblements du Vent Puissant",
+      "name_en": "Wide Windy Shackles",
+      "wiki_fr": "Modèle:Compétence/Tremblements du Vent Puissant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2032,
+      "name_fr": "Triple Assaut",
+      "name_en": "Dark Strike",
+      "wiki_fr": "Modèle:Compétence/Triple Assaut",
+      "diffs": [
+        "US wiki édité le 2026-05-23"
+      ]
+    },
+    {
+      "id": 2078,
+      "name_fr": "Turbulence Pourpre",
+      "name_en": "Crimson Turbulence",
+      "wiki_fr": "Modèle:Compétence/Turbulence Pourpre",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63423,
+      "name_fr": "Union de Force",
+      "name_en": "Unity of Force",
+      "wiki_fr": "Modèle:Compétence/Union de Force",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 63424,
+      "name_fr": "Union de Vitalité",
+      "name_en": "Unity of Vitality",
+      "wiki_fr": "Modèle:Compétence/Union de Vitalité",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2077,
+      "name_fr": "Vague Funeste",
+      "name_en": "Fatal Wave",
+      "wiki_fr": "Modèle:Compétence/Vague Funeste",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62009,
+      "name_fr": "Vague Perçante",
+      "name_en": "Wave Cut",
+      "wiki_fr": "Modèle:Compétence/Vague Perçante",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 62010,
+      "name_fr": "Vent Electrisant",
+      "name_en": "Thunderbolt Wind Cut",
+      "wiki_fr": "Modèle:Compétence/Vent Electrisant",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 2620,
+      "name_fr": "Visée",
+      "name_en": "Defect Aiming",
+      "wiki_fr": "Modèle:Compétence/Visée",
+      "diffs": [
+        "US wiki édité le 2026-05-08"
+      ]
+    },
+    {
+      "id": 63432,
+      "name_fr": "Vitesse de la Lumière",
+      "name_en": "Light Speed",
+      "wiki_fr": "Modèle:Compétence/Vitesse de la Lumière",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 3423,
+      "name_fr": "Vitesse du Vent",
+      "name_en": "Speed of the Wind",
+      "wiki_fr": "Modèle:Compétence/Vitesse du Vent",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    },
+    {
+      "id": 50201,
+      "name_fr": "Vivacité Sinistre",
+      "name_en": "Asuran Haste",
+      "wiki_fr": "Modèle:Compétence/Vivacité Sinistre",
+      "diffs": [
+        "US wiki édité le 2026-05-16"
+      ]
+    },
+    {
+      "id": 2664,
+      "name_fr": "Œil du Prédateur",
+      "name_en": "Vision of Prey",
+      "wiki_fr": "Modèle:Compétence/Œil du Prédateur",
+      "diffs": [
+        "US wiki édité le 2026-05-09"
+      ]
+    }
+  ],
+  "missing_creature_fr": [
+    {
+      "id": 48141,
+      "name_fr": "?? ??: ??",
+      "name_en": "A¶RÇ °ËLú: °­L¸",
+      "is_active": 1
+    },
+    {
+      "id": 48146,
+      "name_fr": "??? ??: ??",
+      "name_en": "°­A¶RÇ sn±â: lC?Ä",
+      "is_active": 1
+    },
+    {
+      "id": 48144,
+      "name_fr": "???? ??",
+      "name_en": "±â»ç´ÜRÇ LoÁö",
+      "is_active": 1
+    },
+    {
+      "id": 48254,
+      "name_fr": "Absorption de Pierre Spirituelle",
+      "name_en": "Empowering Stones",
+      "is_active": 0
+    },
+    {
+      "id": 45948,
+      "name_fr": "Bienfait d'Agilité (Unique basique)",
+      "name_en": "Blessing of Agility (Unique Basic)",
+      "is_active": 0
+    },
+    {
+      "id": 45954,
+      "name_fr": "Bienfait d'Agilité (Unique intermédiaire)",
+      "name_en": "Blessing of Agility (Unique Advanced)",
+      "is_active": 0
+    },
+    {
+      "id": 45947,
+      "name_fr": "Bienfait d'Intelligence (Unique basique)",
+      "name_en": "Blessing of Intelligence (Unique Basic)",
+      "is_active": 0
+    },
+    {
+      "id": 45953,
+      "name_fr": "Bienfait d'Intelligence (Unique intermédiaire)",
+      "name_en": "Blessing of Intelligence (Unique Advanced)",
+      "is_active": 0
+    },
+    {
+      "id": 45950,
+      "name_fr": "Bienfait de Dextérité (Unique basique)",
+      "name_en": "Blessing of Dexterity (Unique Basic)",
+      "is_active": 0
+    },
+    {
+      "id": 45956,
+      "name_fr": "Bienfait de Dextérité (Unique intermédiaire)",
+      "name_en": "Blessing of Dexterity (Unique Advanced)",
+      "is_active": 0
+    },
+    {
+      "id": 45951,
+      "name_fr": "Bienfait de Sagesse (Unique basique)",
+      "name_en": "Blessing of Wisdom (Unique Basic)",
+      "is_active": 0
+    },
+    {
+      "id": 45957,
+      "name_fr": "Bienfait de Sagesse (Unique intermédiaire)",
+      "name_en": "Blessing of Wisdom (Unique Advanced)",
+      "is_active": 0
+    },
+    {
+      "id": 48224,
+      "name_fr": "Bouclier d'Ondine",
+      "name_en": "Aquatic Shield",
+      "is_active": 0
+    },
+    {
+      "id": 40602,
+      "name_fr": "Carte : Agilité",
+      "name_en": "Card Ability: Agility",
+      "is_active": 0
+    },
+    {
+      "id": 7703,
+      "name_fr": "Carte : Agilité, Dextérité",
+      "name_en": "Card Ability: Agi/Dex",
+      "is_active": 0
+    },
+    {
+      "id": 7798,
+      "name_fr": "Carte : Attaque",
+      "name_en": "Card Ability: P. Atk",
+      "is_active": 0
+    },
+    {
+      "id": 7717,
+      "name_fr": "Carte : Attaque Magique, Esquive Magique",
+      "name_en": "Card Ability: Atq. M./M. Res",
+      "is_active": 0
+    },
+    {
+      "id": 7781,
+      "name_fr": "Carte : Attaque Magique, Précision Magique",
+      "name_en": "Card Ability: Atq. M./M. Acc",
+      "is_active": 0
+    },
+    {
+      "id": 40897,
+      "name_fr": "Carte : Attaque et Rapidité d'Attaque",
+      "name_en": "Card Ability: P. Atk, Atk Spd",
+      "is_active": 0
+    },
+    {
+      "id": 7771,
+      "name_fr": "Carte : Attaque, Attaque Magique",
+      "name_en": "Card Ability: P. Atk/Atq. M.",
+      "is_active": 0
+    },
+    {
+      "id": 40786,
+      "name_fr": "Carte : Attaque, Défense",
+      "name_en": "Card Ability: P.Atk, P.Def",
+      "is_active": 0
+    },
+    {
+      "id": 7214,
+      "name_fr": "Carte : Attaque, Esquive",
+      "name_en": "Card Ability: P. Atk, Evasion",
+      "is_active": 0
+    },
+    {
+      "id": 7793,
+      "name_fr": "Carte : Blocage",
+      "name_en": "Card Ability: Block Defense",
+      "is_active": 0
+    },
+    {
+      "id": 40893,
+      "name_fr": "Carte : Blocage%",
+      "name_en": "Card Ability: Block Rate",
+      "is_active": 0
+    },
+    {
+      "id": 40693,
+      "name_fr": "Carte : Chance",
+      "name_en": "Card Ability: Fortune",
+      "is_active": 0
+    },
+    {
+      "id": 40706,
+      "name_fr": "Carte : Défense",
+      "name_en": "Card Ability: P.Def",
+      "is_active": 0
+    },
+    {
+      "id": 40705,
+      "name_fr": "Carte : Défense Physique",
+      "name_en": "Card Ability: Physical Defense",
+      "is_active": 0
+    },
+    {
+      "id": 40898,
+      "name_fr": "Carte : Défense, Défense Magique",
+      "name_en": "Card Ability: P.Def, M.Def",
+      "is_active": 0
+    },
+    {
+      "id": 40890,
+      "name_fr": "Carte : Esquive",
+      "name_en": "Card Ability: Evasion",
+      "is_active": 0
+    },
+    {
+      "id": 7797,
+      "name_fr": "Carte : Force",
+      "name_en": "Card Ability: Strength",
+      "is_active": 0
+    },
+    {
+      "id": 7213,
+      "name_fr": "Carte : Force, Agilité",
+      "name_en": "Card Ability: Strength, Agility",
+      "is_active": 0
+    },
+    {
+      "id": 7770,
+      "name_fr": "Carte : Force, Intelligence",
+      "name_en": "Card Ability: Str/Int",
+      "is_active": 0
+    },
+    {
+      "id": 40696,
+      "name_fr": "Carte : Force, Vitalité",
+      "name_en": "Card Ability: Strength, Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 40642,
+      "name_fr": "Carte : Intelligence",
+      "name_en": "Card Ability: Intelligence",
+      "is_active": 0
+    },
+    {
+      "id": 7725,
+      "name_fr": "Carte : Intelligence, Sagesse",
+      "name_en": "Card Ability: Int/Wis",
+      "is_active": 0
+    },
+    {
+      "id": 40895,
+      "name_fr": "Carte : MP Restauration",
+      "name_en": "Card Ability: MP Regen",
+      "is_active": 0
+    },
+    {
+      "id": 40894,
+      "name_fr": "Carte : Restauration de HP",
+      "name_en": "Card Ability: HP Recov",
+      "is_active": 0
+    },
+    {
+      "id": 40888,
+      "name_fr": "Carte : Taux de Critique",
+      "name_en": "Card Ability: Critical Rate",
+      "is_active": 0
+    },
+    {
+      "id": 40581,
+      "name_fr": "Carte : Vitalité",
+      "name_en": "Card Ability: Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 40684,
+      "name_fr": "Carte : Vitalité, Intelligence",
+      "name_en": "Card Ability: Vitality, Intelligence",
+      "is_active": 0
+    },
+    {
+      "id": 40697,
+      "name_fr": "Carte : Vitalité, Sagesse",
+      "name_en": "Card Ability: Vitality, Wisdom",
+      "is_active": 0
+    },
+    {
+      "id": 42006,
+      "name_fr": "Carte : Vitesse d'Incantation",
+      "name_en": "Card Ability: Casting Spd",
+      "is_active": 0
+    },
+    {
+      "id": 40621,
+      "name_fr": "Carte: Dextérité",
+      "name_en": "Card Ability: Dexterity",
+      "is_active": 0
+    },
+    {
+      "id": 40626,
+      "name_fr": "Carte: Dextérité, Sagesse",
+      "name_en": "Card Ability: Dexterity, Wisdom",
+      "is_active": 0
+    },
+    {
+      "id": 40561,
+      "name_fr": "Carte: Force",
+      "name_en": "Card Ability: Strength",
+      "is_active": 0
+    },
+    {
+      "id": 40687,
+      "name_fr": "Carte: Force, Dextérité",
+      "name_en": "Card Ability: Strength, Dexterity",
+      "is_active": 0
+    },
+    {
+      "id": 40663,
+      "name_fr": "Carte: Force, Intelligence",
+      "name_en": "Card Ability: Strength, Intelligence",
+      "is_active": 0
+    },
+    {
+      "id": 40688,
+      "name_fr": "Carte: Force, Vitalité",
+      "name_en": "Card Ability: Strength, Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 46016,
+      "name_fr": "Collecte d'Objets",
+      "name_en": "Collect Items",
+      "is_active": 1
+    },
+    {
+      "id": 48385,
+      "name_fr": "Compétence Active Apaisante : Attaque Basique",
+      "name_en": "Active Recovery Skill: Basic Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48386,
+      "name_fr": "Compétence Active Apaisante : Attaque Renforcée",
+      "name_en": "Active Recovery Skill: Enchantment Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48397,
+      "name_fr": "Compétence Active Apaisante : Compétence Enchantée",
+      "name_en": "Active Recovery Skill: Enchantment Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48395,
+      "name_fr": "Compétence Active Apaisante : Coup Secret",
+      "name_en": "Active Recovery Skill: Secret Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48393,
+      "name_fr": "Compétence Active Apaisante : Encouragement",
+      "name_en": "Active Recovery Skill: Encouragement",
+      "is_active": 1
+    },
+    {
+      "id": 48389,
+      "name_fr": "Compétence Active Apaisante : Niveau de Menace",
+      "name_en": "Active Recovery Skill: Threat Level",
+      "is_active": 1
+    },
+    {
+      "id": 48391,
+      "name_fr": "Compétence Active Apaisante : Régénération",
+      "name_en": "Active Recovery Skill: Form Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48394,
+      "name_fr": "Compétence Active Apaisante : Spécial",
+      "name_en": "Active Recovery Skill: Special Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48390,
+      "name_fr": "Compétence Active Apaisante : Unité",
+      "name_en": "Active Recovery Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48365,
+      "name_fr": "Compétence Active Magique : Attaque Basique",
+      "name_en": "Active Magical Skill: Basic Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48366,
+      "name_fr": "Compétence Active Magique : Attaque Renforcée",
+      "name_en": "Active Magical Skill: Enchantment Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48377,
+      "name_fr": "Compétence Active Magique : Compétence Enchantée",
+      "name_en": "Active Magical Skill: Enchantment Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48375,
+      "name_fr": "Compétence Active Magique : Coup Secret",
+      "name_en": "Active Magical Skill : Secret Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48373,
+      "name_fr": "Compétence Active Magique : Encouragement",
+      "name_en": "Active Magical Skill: Encouragement",
+      "is_active": 1
+    },
+    {
+      "id": 48369,
+      "name_fr": "Compétence Active Magique : Niveau de Menace",
+      "name_en": "Active Magical Skill: Threat Level",
+      "is_active": 1
+    },
+    {
+      "id": 48371,
+      "name_fr": "Compétence Active Magique : Régénération",
+      "name_en": "Active Magical Skill: Form Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48374,
+      "name_fr": "Compétence Active Magique : Spécial",
+      "name_en": "Active Magical Skill : Special Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48370,
+      "name_fr": "Compétence Active Magique : Unité",
+      "name_en": "Active Magical Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48325,
+      "name_fr": "Compétence Active de Courte Distance : Attaque Basique",
+      "name_en": "Active Melee Skill: Basic Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48326,
+      "name_fr": "Compétence Active de Courte Distance : Attaque Renforcée",
+      "name_en": "Active Melee Skill: Enchantment Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48337,
+      "name_fr": "Compétence Active de Courte Distance : Compétence Enchantée",
+      "name_en": "Passive Melee Skill: Enchantment Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48335,
+      "name_fr": "Compétence Active de Courte Distance : Coup Secret",
+      "name_en": "Active Melee Skill: Secret Skill:",
+      "is_active": 1
+    },
+    {
+      "id": 48333,
+      "name_fr": "Compétence Active de Courte Distance : Encouragement",
+      "name_en": "Active Melee Skill: Encouragement",
+      "is_active": 1
+    },
+    {
+      "id": 48329,
+      "name_fr": "Compétence Active de Courte Distance : Niveau de Menace",
+      "name_en": "Active Melee Skill: Threat Level",
+      "is_active": 1
+    },
+    {
+      "id": 48331,
+      "name_fr": "Compétence Active de Courte Distance : Régénération",
+      "name_en": "Active Melee Skill: Form Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48334,
+      "name_fr": "Compétence Active de Courte Distance : Spécial",
+      "name_en": "Active Melee Skill: Special",
+      "is_active": 1
+    },
+    {
+      "id": 48330,
+      "name_fr": "Compétence Active de Courte Distance : Unité",
+      "name_en": "Active Melee Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48345,
+      "name_fr": "Compétence Active de Longue Distance : Attaque Basique",
+      "name_en": "Active Ranged Skill: Basic Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48346,
+      "name_fr": "Compétence Active de Longue Distance : Attaque Renforcée",
+      "name_en": "Active Ranged Skill: Enchantment Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48357,
+      "name_fr": "Compétence Active de Longue Distance : Compétence Enchantée",
+      "name_en": "Active Ranged Skill: Enchantment Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48355,
+      "name_fr": "Compétence Active de Longue Distance : Coup Secret",
+      "name_en": "Active Ranged Skill: : Secret Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48353,
+      "name_fr": "Compétence Active de Longue Distance : Encouragement",
+      "name_en": "Active Ranged Skill: Encouragement",
+      "is_active": 1
+    },
+    {
+      "id": 48349,
+      "name_fr": "Compétence Active de Longue Distance : Niveau de Menace",
+      "name_en": "Active Ranged Skill: Threat Level",
+      "is_active": 1
+    },
+    {
+      "id": 48351,
+      "name_fr": "Compétence Active de Longue Distance : Régénération",
+      "name_en": "Active Ranged Skill: Form Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48354,
+      "name_fr": "Compétence Active de Longue Distance : Spécial",
+      "name_en": "Active Ranged Skill: : Special Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48350,
+      "name_fr": "Compétence Active de Longue Distance : Unité",
+      "name_en": "Active Ranged Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48305,
+      "name_fr": "Compétence Active pour Tank : Attaque Basique",
+      "name_en": "Active Tank Skill: Basic Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48306,
+      "name_fr": "Compétence Active pour Tank : Attaque Renforcée",
+      "name_en": "Active Tank Skill: Enchantment Attack",
+      "is_active": 1
+    },
+    {
+      "id": 48317,
+      "name_fr": "Compétence Active pour Tank : Compétence Enchantée",
+      "name_en": "Active Tank Skill: Enchantment Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48315,
+      "name_fr": "Compétence Active pour Tank : Coup Secret",
+      "name_en": "Active Tank Skill: Secret Skill:",
+      "is_active": 1
+    },
+    {
+      "id": 48313,
+      "name_fr": "Compétence Active pour Tank : Encouragement",
+      "name_en": "Active Tank Skill: Encouragement",
+      "is_active": 1
+    },
+    {
+      "id": 48309,
+      "name_fr": "Compétence Active pour Tank : Niveau de Menace",
+      "name_en": "Active Tank Skill: Threat Level",
+      "is_active": 1
+    },
+    {
+      "id": 48311,
+      "name_fr": "Compétence Active pour Tank : Régénération",
+      "name_en": "Active Tank Skill: Form Skill",
+      "is_active": 1
+    },
+    {
+      "id": 48314,
+      "name_fr": "Compétence Active pour Tank : Spécial",
+      "name_en": "Active Tank Skill: Special",
+      "is_active": 1
+    },
+    {
+      "id": 48310,
+      "name_fr": "Compétence Active pour Tank : Unité",
+      "name_en": "Active Tank Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48387,
+      "name_fr": "Compétence Passive Apaisante : Armure",
+      "name_en": "Passive Recovery Skill: Wearing Armor",
+      "is_active": 0
+    },
+    {
+      "id": 48388,
+      "name_fr": "Compétence Passive Apaisante : Carte Exponentielle",
+      "name_en": "Passive Recovery Skill: Card Stats",
+      "is_active": 0
+    },
+    {
+      "id": 48382,
+      "name_fr": "Compétence Passive Apaisante : Expert en Objet",
+      "name_en": "Passive Recovery Skill: Item XP",
+      "is_active": 0
+    },
+    {
+      "id": 48384,
+      "name_fr": "Compétence Passive Apaisante : Mana",
+      "name_en": "Passive Recovery Skill: Mana",
+      "is_active": 0
+    },
+    {
+      "id": 48392,
+      "name_fr": "Compétence Passive Apaisante : Port d'Armes",
+      "name_en": "Passive Recovery Skill: Wearing Weapon",
+      "is_active": 0
+    },
+    {
+      "id": 48381,
+      "name_fr": "Compétence Passive Apaisante : Puissance Défensive",
+      "name_en": "Passive Recovery Skill: Defence Power",
+      "is_active": 0
+    },
+    {
+      "id": 48380,
+      "name_fr": "Compétence Passive Apaisante : Puissance Offensive",
+      "name_en": "Passive Recovery Skill: Attack Power",
+      "is_active": 0
+    },
+    {
+      "id": 48396,
+      "name_fr": "Compétence Passive Apaisante : Régénération",
+      "name_en": "Passive Recovery Skill: Form Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48383,
+      "name_fr": "Compétence Passive Apaisante : Vitalité",
+      "name_en": "Passive Recovery Skill: Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 48367,
+      "name_fr": "Compétence Passive Magique : Armure",
+      "name_en": "Passive Magical Skill: Wearing Armor",
+      "is_active": 0
+    },
+    {
+      "id": 48368,
+      "name_fr": "Compétence Passive Magique : Carte Exponentielle",
+      "name_en": "Passive Magical Skill: Card Stats",
+      "is_active": 0
+    },
+    {
+      "id": 48362,
+      "name_fr": "Compétence Passive Magique : Expert en Objet",
+      "name_en": "Passive Magical Skill: Item XP",
+      "is_active": 0
+    },
+    {
+      "id": 48364,
+      "name_fr": "Compétence Passive Magique : Mana",
+      "name_en": "Passive Magical Skill: mana",
+      "is_active": 0
+    },
+    {
+      "id": 48372,
+      "name_fr": "Compétence Passive Magique : Port d'Armes",
+      "name_en": "Passive Magical Skill: Wearing Weapon",
+      "is_active": 0
+    },
+    {
+      "id": 48361,
+      "name_fr": "Compétence Passive Magique : Puissance Défensive",
+      "name_en": "Passive Magical Skill: Defence Power",
+      "is_active": 0
+    },
+    {
+      "id": 48360,
+      "name_fr": "Compétence Passive Magique : Puissance Offensive",
+      "name_en": "Passive Magical Skill: Attack Power",
+      "is_active": 0
+    },
+    {
+      "id": 48376,
+      "name_fr": "Compétence Passive Magique : Régénération",
+      "name_en": "Passive skill of Magical Skill : Form Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48363,
+      "name_fr": "Compétence Passive Magique : Vitalité",
+      "name_en": "Passive Magical Skill: Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 48327,
+      "name_fr": "Compétence Passive de Courte Distance : Armure",
+      "name_en": "Passive Melee Skill: Wearing Armor",
+      "is_active": 0
+    },
+    {
+      "id": 48328,
+      "name_fr": "Compétence Passive de Courte Distance : Carte Exponentielle",
+      "name_en": "Passive Melee Skill: Card Stats",
+      "is_active": 0
+    },
+    {
+      "id": 48322,
+      "name_fr": "Compétence Passive de Courte Distance : Expert en Objet",
+      "name_en": "Passive Melee Skill: Item XP",
+      "is_active": 0
+    },
+    {
+      "id": 48324,
+      "name_fr": "Compétence Passive de Courte Distance : Mana",
+      "name_en": "Passive Melee Skill: mana",
+      "is_active": 0
+    },
+    {
+      "id": 48332,
+      "name_fr": "Compétence Passive de Courte Distance : Port d'Armes",
+      "name_en": "Active Melee Skill: Wearing Weapon",
+      "is_active": 0
+    },
+    {
+      "id": 48321,
+      "name_fr": "Compétence Passive de Courte Distance : Puissance Défensive",
+      "name_en": "Passive Melee Skill: Defence Power",
+      "is_active": 0
+    },
+    {
+      "id": 48320,
+      "name_fr": "Compétence Passive de Courte Distance : Puissance Offensive",
+      "name_en": "Passive Melee Skill: Attack Power",
+      "is_active": 0
+    },
+    {
+      "id": 48336,
+      "name_fr": "Compétence Passive de Courte Distance : Régénération",
+      "name_en": "Passive Melee Skill: Form Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48323,
+      "name_fr": "Compétence Passive de Courte Distance : Vitalité",
+      "name_en": "Passive Melee Skill: Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 48422,
+      "name_fr": "Compétence Passive de Créature Unique : Statistiques",
+      "name_en": "Unique Creature Passive Skill: All Stats",
+      "is_active": 0
+    },
+    {
+      "id": 48347,
+      "name_fr": "Compétence Passive de Longue Distance : Armure",
+      "name_en": "Passive Ranged Skill: Wearing Armor",
+      "is_active": 0
+    },
+    {
+      "id": 48348,
+      "name_fr": "Compétence Passive de Longue Distance : Carte Exponentielle",
+      "name_en": "Passive Ranged Skill: Card Stats",
+      "is_active": 0
+    },
+    {
+      "id": 48342,
+      "name_fr": "Compétence Passive de Longue Distance : Expert en Objet",
+      "name_en": "Passive Ranged Skill: Item XP",
+      "is_active": 0
+    },
+    {
+      "id": 48344,
+      "name_fr": "Compétence Passive de Longue Distance : Mana",
+      "name_en": "Passive Ranged Skill: mana",
+      "is_active": 0
+    },
+    {
+      "id": 48352,
+      "name_fr": "Compétence Passive de Longue Distance : Port d'Armes",
+      "name_en": "Passive Ranged Skill: Wearing Weapon",
+      "is_active": 0
+    },
+    {
+      "id": 48341,
+      "name_fr": "Compétence Passive de Longue Distance : Puissance Défensive",
+      "name_en": "Passive Ranged Skill: Defence Power",
+      "is_active": 0
+    },
+    {
+      "id": 48340,
+      "name_fr": "Compétence Passive de Longue Distance : Puissance Offensive",
+      "name_en": "Passive Ranged Skill: Attack Power",
+      "is_active": 0
+    },
+    {
+      "id": 48356,
+      "name_fr": "Compétence Passive de Longue Distance : Régénération",
+      "name_en": "Passive Ranged Skill : Form Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48343,
+      "name_fr": "Compétence Passive de Longue Distance : Vitalité",
+      "name_en": "Passive Ranged Skill: Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 48307,
+      "name_fr": "Compétence Passive pour Tank : Armure",
+      "name_en": "Passive Tank Skill: Wearing Armor",
+      "is_active": 0
+    },
+    {
+      "id": 48308,
+      "name_fr": "Compétence Passive pour Tank : Carte Exponentielle",
+      "name_en": "Passive Tank Skill: Card Stats",
+      "is_active": 0
+    },
+    {
+      "id": 48302,
+      "name_fr": "Compétence Passive pour Tank : Expert en Objet",
+      "name_en": "Passive Tank Skill: Item XP",
+      "is_active": 0
+    },
+    {
+      "id": 48304,
+      "name_fr": "Compétence Passive pour Tank : Mana",
+      "name_en": "Passive Tank Skill: mana",
+      "is_active": 0
+    },
+    {
+      "id": 48312,
+      "name_fr": "Compétence Passive pour Tank : Port d'Armes",
+      "name_en": "Passive Tank Skill: Wearing Weapon",
+      "is_active": 0
+    },
+    {
+      "id": 48301,
+      "name_fr": "Compétence Passive pour Tank : Puissance Défensive",
+      "name_en": "Passive Tank Skill: Defence Power",
+      "is_active": 0
+    },
+    {
+      "id": 48300,
+      "name_fr": "Compétence Passive pour Tank : Puissance Offensive",
+      "name_en": "Passive Tank Skill: Attack Power",
+      "is_active": 0
+    },
+    {
+      "id": 48316,
+      "name_fr": "Compétence Passive pour Tank : Régénération",
+      "name_en": "Passive Tank Skill: Form Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48303,
+      "name_fr": "Compétence Passive pour Tank : Vitalité",
+      "name_en": "Passive Tank Skill: Vitality",
+      "is_active": 0
+    },
+    {
+      "id": 48492,
+      "name_fr": "Compétence Raciale : Augmentation des dégâts",
+      "name_en": "Special Class Skill: Increase Damage Output",
+      "is_active": 1
+    },
+    {
+      "id": 48491,
+      "name_fr": "Compétence Raciale : Résistance aux dégâts",
+      "name_en": "Special Class Skill: Decrease Damage Received",
+      "is_active": 0
+    },
+    {
+      "id": 48531,
+      "name_fr": "Compétence Unique Active d'Attaque Magique : Esprit",
+      "name_en": "Unique M.Atk type Active Skill: Duel Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48526,
+      "name_fr": "Compétence Unique Active d'Attaque Magique : Unité",
+      "name_en": "Unique M.Atk type Active Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48528,
+      "name_fr": "Compétence Unique Active de Courte Distance : Esprit",
+      "name_en": "Unique Short distance type Active Skill: Duel Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48523,
+      "name_fr": "Compétence Unique Active de Courte Distance : Unité",
+      "name_en": "Unique Short distance type Active Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48530,
+      "name_fr": "Compétence Unique Active de Longue Distance : Esprit",
+      "name_en": "Unique Long distance type Active Skill: Duel Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48525,
+      "name_fr": "Compétence Unique Active de Longue Distance : Unité",
+      "name_en": "Unique Long distance type Active Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48529,
+      "name_fr": "Compétence Unique Active de Soins : Esprit",
+      "name_en": "Unique Healer type Active Skill: Duel Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48524,
+      "name_fr": "Compétence Unique Active de Soins : Unité",
+      "name_en": "Unique Healer type Active Skill: Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48527,
+      "name_fr": "Compétence Unique Active de Tank : Esprit",
+      "name_en": "Unique Tanker type Active Skill: Duel Unity",
+      "is_active": 1
+    },
+    {
+      "id": 48243,
+      "name_fr": "Greffe d'Organes",
+      "name_en": "Bioimplant",
+      "is_active": 1
+    },
+    {
+      "id": 48232,
+      "name_fr": "Peau Indestructible",
+      "name_en": "Solid Skin",
+      "is_active": 0
+    },
+    {
+      "id": 48493,
+      "name_fr": "Spécial : Compétence Active",
+      "name_en": "Special: Special Active Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48494,
+      "name_fr": "Spécial : Compétence Passive",
+      "name_en": "Special: Special Passive Skill",
+      "is_active": 0
+    },
+    {
+      "id": 48242,
+      "name_fr": "Volonté de Survie",
+      "name_en": "Will to Survive",
+      "is_active": 0
+    }
+  ],
+  "anomalies": {
+    "double_prefix": [],
+    "apostrophe_dupes": [],
+    "english_named": [
+      [
+        "Modèle:Compétence/Mana Burn",
+        "Drain Magique"
+      ],
+      [
+        "Modèle:Compétence/Spell Breaker",
+        "Parchemin Briseur de Sorts"
+      ]
+    ]
+  },
+  "us_post_2021_count": 377
+}

@@ -1,0 +1,110 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Expert de l'Arbalète
+|icon = [[Image:Expert de l'Arbalète.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente votre Attaque, Rapidité d'Attaque et Précision. Nécessite : ArbalèteCette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Expert de l'Arbalète Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre Attaque, Rapidité d'Attaque et Précision.  Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>Cette compétence est affectée par les objets et autres compétences.<#ffffcc> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 1650
+| 3jp = 6000
+| 4jp = 14600
+| 5jp = 28800
+| 6jp = 52000
+| 7jp = 72000
+| 8jp = 116000
+| 9jp = 183000
+|10jp = 289000
+|11jp = 395000
+|12jp = 501000
+|13jp = 607000
+|14jp = 713000
+|15jp = 819000
+|16jp = 925000
+|17jp = 1031000
+|18jp = 1137000
+|19jp = 1243000
+|20jp = 1349000
+|21jp = 1455000
+|22jp = 1561000
+|23jp = 1667000
+|24jp = 1773000
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Flèches Perçantes]] Lv1
+| 1JLv.Rôdeur = 20
+| 2JLv.Rôdeur = 20
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Traqueur = [[Maîtrise de l'Arbalète]] Lv11
+| 6JLv.Traqueur = 5
+| 7JLv.Traqueur = 10
+| 8JLv.Traqueur = 20
+| 9JLv.Traqueur = 30
+|10JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Expert de l'Arbalète]] Lv10
+|11JLv.Prédateur = 55
+|12JLv.Prédateur = 60
+|13JLv.Prédateur = 65
+|14JLv.Prédateur = 70
+|15JLv.Prédateur = 75
+|16JLv.Prédateur = 80
+|17JLv.Prédateur = 85
+|18JLv.Prédateur = 90
+|19JLv.Prédateur = 95
+|20JLv.Prédateur = 100
+|21JLv.Prédateur = 105
+|22JLv.Prédateur = 110
+|23JLv.Prédateur = 115
+|24JLv.Prédateur = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

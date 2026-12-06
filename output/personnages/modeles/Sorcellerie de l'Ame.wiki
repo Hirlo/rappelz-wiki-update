@@ -1,0 +1,61 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sorcellerie de l'Ame
+|icon = [[Image:Sorcellerie de l'Ame.png]]
+
+|cast = 5s
+|cool = 1h
+|durn = 30min
+
+|tick = 
+|rnge = 1
+|desc = enables target to self-resurrect
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +100
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-11 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie de l'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet au personnage ciblé de ressusciter automatiquement en cas de mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps d'incantation
+|fx1magn = 5s
+|fx1pLvl = NA
+|fx1card = -0.5s
+
+|fx2desc = Temps de recharge
+|fx2magn = 3600s
+|fx2pLvl = NA
+|fx2card = -108s
+
+|fx3desc = target's [[HP]] recovered
+|fx3magn = 5%
+|fx3pLvl = NA
+|fx3card = +0
+
+|fx4desc = target's [[MP]] recovered
+|fx4magn = 3%
+|fx4pLvl = NA
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Guérison du Poison]] Lv1
+| 1JLv.Druide = 20
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,95 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Invocation Double
+|icon = [[Image:Invocation Double.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la durée d'invocation de votre deuxième créature.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Invocation Double Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la durée d'invocation de votre deuxième créature.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = auto-recall timer for 2nd pet
+|fx1magn = 17s
+|fx1pLvl = +7s
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 52000
+| 2jp = 61700
+| 3jp = 72000
+| 4jp = 101000
+| 5jp = 116000
+| 6jp = 162000
+| 7jp = 183000
+| 8jp = 206000
+| 9jp = 289000
+|10jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = auto-recall timer for 2nd pet
+|1fx1 = 17s
+|2fx1 = 24s
+|3fx1 = 31s
+|4fx1 = 38s
+|5fx1 = 45s
+|6fx1 = 52s
+|7fx1 = 59s
+|8fx1 = 66s
+|9fx1 = 73s
+|10fx1 = 80s
+
+<!-- prérequis par classe -->
+|preSkill.Belluaire = [[Sagesse de Créature]] Lv6
+| 1JLv.Belluaire = 10
+| 2JLv.Belluaire = 10
+| 3JLv.Belluaire = 10
+| 4JLv.Belluaire = 10
+| 5JLv.Belluaire = 20
+| 6JLv.Belluaire = 20
+| 7JLv.Belluaire = 30
+| 8JLv.Belluaire = 30
+| 9JLv.Belluaire = 40
+|10JLv.Belluaire = 40
+
+|preSkill.Cabaliste = [[Sagesse de Créature]] Lv6
+| 1JLv.Cabaliste = 10
+| 2JLv.Cabaliste = 10
+| 3JLv.Cabaliste = 10
+| 4JLv.Cabaliste = 10
+| 5JLv.Cabaliste = 20
+| 6JLv.Cabaliste = 20
+| 7JLv.Cabaliste = 30
+| 8JLv.Cabaliste = 30
+| 9JLv.Cabaliste = 40
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,107 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tir Aveuglant
+|icon = [[Image:Tir Aveuglant.png]]
+
+|cast = 0.5s
+|cool = 1min
+|durn = 2s
+
+|tick = 
+|rnge = 
+|desc = crossbow;damages and blinds target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Aveuglant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts et risque d'aveugler la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 52
+|fx1pLvl = +52
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 145%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+|10mp = 300
+|11mp = 320
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 52
+|2fx1 = 104
+|3fx1 = 156
+|4fx1 = 208
+|5fx1 = 260
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.45
+|2fx2 = 1.55
+|3fx2 = 1.65
+|4fx2 = 1.75
+|5fx2 = 1.85
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Tir Provocateur]] Lv1
+| 1JLv.Traqueur = 30
+| 2JLv.Traqueur = 30
+| 3JLv.Traqueur = 30
+| 4JLv.Traqueur = 30
+| 5JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Instinct Sauvage]] Lv1
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+| 8JLv.Prédateur = 0
+| 9JLv.Prédateur = 0
+|10JLv.Prédateur = 0
+|11JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,134 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Provocation
+|icon = [[Image:Provocation.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Provoque l'ennemi dans le but d'augmenter le niveau de menace. Cette compétence peut être affectée par des objets et d'autres compétences.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 10
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Provocation Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque l'ennemi dans le but d'augmenter le niveau de menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = permanent menace increase
+|fx1magn = +800
+|fx1pLvl = +800
+|fx1card = +216
+
+|fx2desc = temporary menace increase
+|fx2magn = +110K
+|fx2pLvl = +10K
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 10
+| 2mp = 20
+| 3mp = 30
+| 4mp = 40
+| 5mp = 50
+| 6mp = 60
+| 7mp = 70
+| 8mp = 80
+| 9mp = 90
+|10mp = 100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = permanent menace increase
+|1fx1 = 800
+|2fx1 = 1600
+|3fx1 = 2400
+|4fx1 = 3200
+|5fx1 = 4000
+|6fx1 = 4800
+|0fx2 = temporary menace increase
+|1fx2 = 110K
+|2fx2 = 120K
+|3fx2 = 130K
+|4fx2 = 140K
+|5fx2 = 150K
+|6fx2 = 160K
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = 
+| 1JLv.Chevalier = 1
+| 2JLv.Chevalier = 15
+| 3JLv.Chevalier = 30
+
+|preSkill.Paladin = 
+| 4JLv.Paladin = 1
+| 5JLv.Paladin = 15
+| 6JLv.Paladin = 30
+
+|preSkill.Champion = 
+| 4JLv.Champion = 1
+| 5JLv.Champion = 15
+| 6JLv.Champion = 30
+
+|preSkill.Mercenaire = 
+| 1JLv.Mercenaire = 1
+| 2JLv.Mercenaire = 15
+| 3JLv.Mercenaire = 30
+
+|preSkill.Gladiateur = 
+| 4JLv.Gladiateur = 1
+| 5JLv.Gladiateur = 15
+| 6JLv.Gladiateur = 30
+
+|preSkill.Templier = [[Cœur de Prière]] Lv1
+| 7JLv.Templier = 0
+| 8JLv.Templier = 0
+| 9JLv.Templier = 0
+|10JLv.Templier = 0
+
+|preSkill.Héros = [[Unité Séculaire]] Lv1
+| 7JLv.Héros = 0
+| 8JLv.Héros = 0
+| 9JLv.Héros = 0
+|10JLv.Héros = 0
+
+|preSkill.Berserker = [[Garde Défensive]] Lv1
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+|10JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

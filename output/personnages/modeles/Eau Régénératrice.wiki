@@ -1,0 +1,211 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Eau Régénératrice
+|icon = [[Image:Eau Régénératrice.png]]
+
+|cast = 0.5s
+|cool = 1.5s
+|durn = 16s
+
+|tick = 
+|rnge = 20
+|desc = [[HOT]] for target
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 64
+|MPpLvl  = MP +42
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eau Régénératrice Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la rapidité de régénération de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's [[HP]] increase par tick = 6% * [[Att.Mag]] +
+|fx1magn = 28
+|fx1pLvl = +28
+|fx1card = +13
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 64
+| 2mp = 106
+| 3mp = 148
+| 4mp = 190
+| 5mp = 232
+| 6mp = 274
+| 7mp = 316
+| 8mp = 358
+| 9mp = 400
+|10mp = 442
+|11mp = 484
+|12mp = 526
+|13mp = 568
+|14mp = 610
+|15mp = 652
+|16mp = 694
+|17mp = 736
+|18mp = 778
+|19mp = 820
+|20mp = 862
+|21mp = 904
+|22mp = 946
+|23mp = 988
+|24mp = 1030
+|25mp = 1072
+|26mp = 1114
+|27mp = 1156
+|28mp = 1198
+|29mp = 1240
+|30mp = 1282
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's [[HP]] increase par tick = 6% * [[Att.Mag]] +
+|1fx1 = 28
+|2fx1 = 56
+|3fx1 = 84
+|4fx1 = 112
+|5fx1 = 140
+|6fx1 = 168
+|7fx1 = 196
+|8fx1 = 224
+|9fx1 = 252
+|10fx1 = 280
+|11fx1 = 308
+|12fx1 = 336
+|13fx1 = 364
+|14fx1 = 392
+|15fx1 = 420
+|16fx1 = 448
+|17fx1 = 476
+|18fx1 = 504
+|19fx1 = 532
+|20fx1 = 560
+|21fx1 = 588
+|22fx1 = 616
+|23fx1 = 644
+|24fx1 = 672
+|25fx1 = 700
+|26fx1 = 728
+|27fx1 = 756
+|28fx1 = 784
+|29fx1 = 812
+|30fx1 = 840
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Enchantement d'Arme : Eau]] Lv1
+| 1JLv.Mystique = 10
+| 2JLv.Mystique = 10
+| 3JLv.Mystique = 10
+| 4JLv.Mystique = 10
+| 5JLv.Mystique = 20
+| 6JLv.Mystique = 20
+| 7JLv.Mystique = 30
+| 8JLv.Mystique = 30
+| 9JLv.Mystique = 40
+|10JLv.Mystique = 40
+
+|preSkill.Druide = [[Enchantement d'Arme : Eau]] Lv6
+|11JLv.Druide = 10
+|12JLv.Druide = 10
+|13JLv.Druide = 10
+|14JLv.Druide = 10
+|15JLv.Druide = 20
+|16JLv.Druide = 20
+|17JLv.Druide = 30
+|18JLv.Druide = 30
+|19JLv.Druide = 40
+|20JLv.Druide = 40
+
+|preSkill.Chaman = [[Enchantement d'Arme : Eau]] Lv6
+|11JLv.Chaman = 10
+|12JLv.Chaman = 10
+|13JLv.Chaman = 10
+|14JLv.Chaman = 10
+|15JLv.Chaman = 20
+|16JLv.Chaman = 20
+|17JLv.Chaman = 30
+|18JLv.Chaman = 30
+|19JLv.Chaman = 40
+|20JLv.Chaman = 40
+
+|preSkill.Archidruide = [[Cérémonie Magique]] Lv1
+|21JLv.Archidruide = 0
+|22JLv.Archidruide = 0
+|23JLv.Archidruide = 0
+|24JLv.Archidruide = 0
+|25JLv.Archidruide = 0
+|26JLv.Archidruide = 0
+|27JLv.Archidruide = 0
+|28JLv.Archidruide = 0
+|29JLv.Archidruide = 0
+|30JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

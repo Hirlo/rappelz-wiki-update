@@ -1,0 +1,55 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Garde Défensive
+|icon = [[Image:Garde Défensive.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Vitalité, le Max HP et la Menace.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 211
+|MPpLvl  = MP +11
+|MPcard  = MP -7
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Garde Défensive<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitalité, le Max HP et la Menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 1 MP
+|fx1pLvl = +1 MP
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 211
+| 2mp = 222
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 1 MP
+|2fx1 = 2 MP
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = 
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

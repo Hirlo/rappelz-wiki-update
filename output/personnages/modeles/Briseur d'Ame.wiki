@@ -1,0 +1,108 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Briseur d'Ame
+|icon = [[Image:Briseur d'Ame.png]]
+
+|cast = 0s
+|cool = 12s
+|durn = 12s
+
+|tick = 
+|rnge = 
+|desc = Diminue la résistance et la défense aux magies de la cible et augmente grandement le niveau de menace.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Briseur d'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue la résistance et la défense aux magies de la cible et augmente grandement le niveau de menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 52
+|fx1pLvl = +52
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 160%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = Réduit [[M.Res]] de la cible de
+|fx3magn = 10
+|fx3pLvl = +10
+|fx3card = +0
+
+|fx4desc = Réduit la [[Déf.Mag]] de la cible de
+|fx4magn = 35
+|fx4pLvl = +35
+|fx4card = +0
+
+|fx5desc = Augmente la menace de
+|fx5magn = 230%
+|fx5pLvl = +0
+|fx5card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 52
+|2fx1 = 104
+|3fx1 = 156
+|4fx1 = 208
+|5fx1 = 260
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.6
+|2fx2 = 1.7
+|3fx2 = 1.8
+|4fx2 = 1.9
+|5fx2 = 2
+|0fx3 = Réduit [[M.Res]] de la cible de
+|1fx3 = 10
+|2fx3 = 20
+|3fx3 = 30
+|4fx3 = 40
+|5fx3 = 50
+|0fx4 = Réduit la [[Déf.Mag]] de la cible de
+|1fx4 = 35
+|2fx4 = 70
+|3fx4 = 105
+|4fx4 = 140
+|5fx4 = 175
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Briseur de Mental]] Lv6
+| 1JLv.Paladin = 30
+| 2JLv.Paladin = 30
+| 3JLv.Paladin = 30
+| 4JLv.Paladin = 30
+| 5JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

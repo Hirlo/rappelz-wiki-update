@@ -1,0 +1,100 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Apocalypse des Ténèbres
+|icon = [[Image:Apocalypse des Ténèbres.png]]
+
+|cast = 0s
+|cool = 10s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Attaque au corps à corps. Entaille les ennemis à proximité à l'aide d'une série d'attaques d'Ombre.Le nombre d'attaques portées et leur puissance augmentent en fonction du niveau de la compétence.Nécessite : Double Epées ou Double Dagues
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 465
+|MPpLvl  = MP +120
+|MPcard  = MP -50
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apocalypse des Ténèbres<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque au corps à corps. Entaille les ennemis à proximité à l'aide d'une série d'attaques d'Ombre.<br>Le nombre d'attaques portées et leur puissance augmentent en fonction du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Epées ou Double Dagues<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 105%
+|fx1pLvl = +35%
+|fx1card = +1700%
+
+|fx2desc = Temps de recharge
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = -1.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 465
+| 2mp = 585
+| 3mp = 705
+| 4mp = 825
+| 5mp = 945
+| 6mp = 1065
+| 7mp = 1185
+| 8mp = 1305
+| 9mp = 1425
+|10mp = 1545
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 105%
+|2fx1 = 140%
+|3fx1 = 175%
+|4fx1 = 210%
+|5fx1 = 245%
+|6fx1 = 280%
+|7fx1 = 315%
+|8fx1 = 350%
+|9fx1 = 385%
+|10fx1 = 420%
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Prière de Surate]] Lv1
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+| 3JLv.Exécuteur = 0
+| 4JLv.Exécuteur = 0
+| 5JLv.Exécuteur = 0
+| 6JLv.Exécuteur = 0
+| 7JLv.Exécuteur = 0
+| 8JLv.Exécuteur = 0
+| 9JLv.Exécuteur = 0
+|10JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,199 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flamme Brûlante
+|icon = [[Image:Flamme Brûlante.png]]
+
+|cast = 0.5s
+|cool = 30s
+|durn = 13s
+
+|tick = 
+|rnge = 20
+|desc = Projette une flamme condensée sur la cible en lui infligeant des dégâts de feu et des dégâts sur le temps.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +15
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Brûlante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation :#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flamme condensée sur la cible en lui infligeant des dégâts de feu et des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 120%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Dégâts par tick
+|fx3magn = 5
+|fx3pLvl = +5
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 45
+| 3mp = 60
+| 4mp = 75
+| 5mp = 90
+| 6mp = 105
+| 7mp = 120
+| 8mp = 135
+| 9mp = 150
+|10mp = 165
+|11mp = 180
+|12mp = 195
+|13mp = 210
+|14mp = 225
+|15mp = 240
+|16mp = 255
+|17mp = 270
+|18mp = 285
+|19mp = 300
+|20mp = 315
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|11fx1 = 440
+|12fx1 = 480
+|13fx1 = 520
+|14fx1 = 560
+|15fx1 = 600
+|16fx1 = 640
+|17fx1 = 680
+|18fx1 = 720
+|19fx1 = 760
+|20fx1 = 800
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.2
+|2fx2 = 1.25
+|3fx2 = 1.3
+|4fx2 = 1.35
+|5fx2 = 1.4
+|6fx2 = 1.45
+|7fx2 = 1.5
+|8fx2 = 1.55
+|9fx2 = 1.6
+|10fx2 = 1.65
+|11fx2 = 1.7
+|12fx2 = 1.75
+|13fx2 = 1.8
+|14fx2 = 1.85
+|15fx2 = 1.9
+|16fx2 = 1.95
+|17fx2 = 2.0
+|18fx2 = 2.05
+|19fx2 = 2.1
+|20fx2 = 2.15
+|0fx3 = Dégâts par tick
+|1fx3 = 5
+|2fx3 = 10
+|3fx3 = 15
+|4fx3 = 20
+|5fx3 = 25
+|6fx3 = 30
+|7fx3 = 35
+|8fx3 = 40
+|9fx3 = 45
+|10fx3 = 50
+|11fx3 = 55
+|12fx3 = 60
+|13fx3 = 65
+|14fx3 = 70
+|15fx3 = 75
+|16fx3 = 80
+|17fx3 = 85
+|18fx3 = 90
+|19fx3 = 95
+|20fx3 = 100
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Boule de Feu]] Lv1
+| 1JLv.Mage = 15
+| 2JLv.Mage = 15
+| 3JLv.Mage = 15
+| 4JLv.Mage = 15
+| 5JLv.Mage = 20
+| 6JLv.Mage = 20
+| 7JLv.Mage = 30
+| 8JLv.Mage = 30
+| 9JLv.Mage = 40
+|10JLv.Mage = 40
+
+|preSkill.Sorcier = [[Flèches Enflammées]] Lv11
+|11JLv.Sorcier = 10
+|12JLv.Sorcier = 10
+|13JLv.Sorcier = 10
+|14JLv.Sorcier = 10
+|15JLv.Sorcier = 20
+|16JLv.Sorcier = 20
+|17JLv.Sorcier = 30
+|18JLv.Sorcier = 30
+|19JLv.Sorcier = 40
+|20JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

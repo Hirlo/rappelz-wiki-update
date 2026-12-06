@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèches de Destruction
+|icon = [[Image:Flèches de Destruction.png]]
+
+|cast = 0.6s
+|cool = 25s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = 3 hits at once with crossbow
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 213
+|MPpLvl  = MP +21
+|MPcard  = MP -21
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches de Destruction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'ombre à répétition sur la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 20
+|fx1pLvl = +20
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 68%
+|fx2pLvl = +10%
+|fx2card = +8.2%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 213
+| 2mp = 234
+| 3mp = 255
+| 4mp = 276
+| 5mp = 297
+| 6mp = 318
+| 7mp = 339
+| 8mp = 360
+| 9mp = 381
+|10mp = 402
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 20
+|2fx1 = 40
+|3fx1 = 60
+|4fx1 = 80
+|5fx1 = 100
+|6fx1 = 120
+|7fx1 = 140
+|8fx1 = 160
+|9fx1 = 180
+|10fx1 = 200
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = .68
+|2fx2 = .78
+|3fx2 = .88
+|4fx2 = .98
+|5fx2 = 1.08
+|6fx2 = 1.18
+|7fx2 = 1.28
+|8fx2 = 1.38
+|9fx2 = 1.48
+|10fx2 = 1.58
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Style Brûlant]] Lv1
+| 1JLv.Traqueur = 20
+| 2JLv.Traqueur = 20
+| 3JLv.Traqueur = 20
+| 4JLv.Traqueur = 20
+| 5JLv.Traqueur = 20
+| 6JLv.Traqueur = 20
+| 7JLv.Traqueur = 30
+| 8JLv.Traqueur = 30
+| 9JLv.Traqueur = 40
+|10JLv.Traqueur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

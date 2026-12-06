@@ -1,0 +1,160 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche de Spiracle Givré
+|icon = [[Image:Flèche de Spiracle Givré.png]]
+
+|cast = 0.5s
+|cool = 11s
+|durn = 4s
+
+|tick = 
+|rnge = 
+|desc = requires longbow & [[spiracle]] to immobilize target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 36
+|MPpLvl  = MP +16
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche de Spiracle Givrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flèche de spiracle givrée qui inflige des dégâts et immobilise la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 125%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 100%
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 36
+| 2mp = 52
+| 3mp = 68
+| 4mp = 84
+| 5mp = 100
+| 6mp = 116
+| 7mp = 132
+| 8mp = 148
+| 9mp = 164
+|10mp = 180
+|11mp = 196
+|12mp = 212
+|13mp = 228
+|14mp = 244
+|15mp = 260
+|16mp = 276
+|17mp = 292
+|18mp = 308
+|19mp = 324
+|20mp = 340
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.25
+|2fx2 = 1.3
+|3fx2 = 1.35
+|4fx2 = 1.4
+|5fx2 = 1.45
+|6fx2 = 1.5
+|7fx2 = 1.55
+|8fx2 = 1.6
+|9fx2 = 1.65
+|10fx2 = 1.7
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Impact de Spiracle]] Lv1
+| 1JLv.Mercenaire = 35
+| 2JLv.Mercenaire = 35
+| 3JLv.Mercenaire = 35
+| 4JLv.Mercenaire = 35
+| 5JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = [[Impact de Spiracle]] Lv6
+| 6JLv.Sagittaire = 15
+| 7JLv.Sagittaire = 15
+| 8JLv.Sagittaire = 20
+| 9JLv.Sagittaire = 30
+|10JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Energie de Mana]] Lv1
+|11JLv.Sentinelle = 0
+|12JLv.Sentinelle = 0
+|13JLv.Sentinelle = 0
+|14JLv.Sentinelle = 0
+|15JLv.Sentinelle = 0
+|16JLv.Sentinelle = 0
+|17JLv.Sentinelle = 0
+|18JLv.Sentinelle = 0
+|19JLv.Sentinelle = 0
+|20JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

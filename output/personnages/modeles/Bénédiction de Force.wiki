@@ -1,0 +1,151 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction de Force
+|icon = [[Image:Bénédiction de Force.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la force et la puissance d'attaque des personnages vous entourant.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +40
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction de Force Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la force et la puissance d'attaque des personnages vous entourant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Str]] de la cible de
+|fx1magn = 3
+|fx1pLvl = +3
+|fx1card = +1
+
+|fx2desc = Augmente [[Att.Phys]] de la cible de
+|fx2magn = 15
+|fx2pLvl = +15
+|fx2card = +5
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0s
+|fx3card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+| 2mp = 140
+| 3mp = 180
+| 4mp = 220
+| 5mp = 260
+| 6mp = 300
+| 7mp = 340
+| 8mp = 380
+| 9mp = 420
+|10mp = 460
+|11mp = 500
+|12mp = 540
+|13mp = 580
+|14mp = 620
+|15mp = 660
+|16mp = 700
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Str]] de la cible de
+|1fx1 = 3
+|2fx1 = 6
+|3fx1 = 9
+|4fx1 = 12
+|5fx1 = 15
+|6fx1 = 18
+|7fx1 = 21
+|8fx1 = 24
+|9fx1 = 27
+|10fx1 = 30
+|0fx2 = Augmente [[Att.Phys]] de la cible de
+|1fx2 = 15
+|2fx2 = 30
+|3fx2 = 45
+|4fx2 = 60
+|5fx2 = 75
+|6fx2 = 90
+|7fx2 = 105
+|8fx2 = 120
+|9fx2 = 135
+|10fx2 = 150
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Bénédiction de Vitalité]] Lv1
+| 1JLv.Clerc = 15
+| 2JLv.Clerc = 15
+| 3JLv.Clerc = 20
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Sage = [[Bénédiction de Vitalité]] Lv6
+| 6JLv.Sage = 10
+| 7JLv.Sage = 10
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = [[Bénédiction d'Intelligence]] Lv6
+| 6JLv.Prêtre = 35
+| 7JLv.Prêtre = 35
+| 8JLv.Prêtre = 35
+| 9JLv.Prêtre = 35
+|10JLv.Prêtre = 40
+
+|preSkill.Erudit = [[Masque Magique]] Lv1
+|11JLv.Erudit = 0
+|12JLv.Erudit = 0
+|13JLv.Erudit = 0
+|14JLv.Erudit = 0
+|15JLv.Erudit = 0
+|16JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

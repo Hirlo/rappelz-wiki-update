@@ -1,0 +1,40 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Créature Magique
+|icon = [[Image:Créature Magique.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 3min
+
+|tick = 
+|rnge = 
+|desc = Accorde un effet sur le temps lorsque vous attaquez. Le taux d'activation de l'effet augmente en même temps que le niveau de la compétence.Cumulable jusqu'à 3 fois.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Magique<Great Kahuna(version:7.3)>  Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accorde un effet sur le temps lorsque vous attaquez. Le taux d'activation de l'effet augmente en même temps que le niveau de la compétence.<br>Cumulable jusqu'à 3 fois. -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = 
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

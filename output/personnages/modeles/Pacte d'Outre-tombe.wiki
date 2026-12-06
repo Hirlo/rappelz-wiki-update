@@ -1,0 +1,110 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pacte d'Outre-tombe
+|icon = [[Image:Pacte d'Outre-tombe.png]]
+
+|cast = 1.5s
+|cool = 3s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Absorbe et vous transmet une partie de la force et de la vitalité de vos créatures.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pacte d'Outre-tombe Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe et vous transmet une partie de la force et de la vitalité de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 8
+|fx1pLvl = +3
+|fx1card = -0
+
+|fx2desc = caster's [[Str]] and [[Vit]] increase by
+|fx2magn = 21%
+|fx2pLvl = +1%
+|fx2card = +1%
+
+|fx3desc = pet's [[Str]] and [[Vit]] decrease by
+|fx3magn = 21%
+|fx3pLvl = +1%
+|fx3card = +1%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+| 6mp = 324
+| 7mp = 353
+| 8mp = 382
+| 9mp = 411
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 8
+|2fx1 = 11
+|3fx1 = 14
+|4fx1 = 17
+|5fx1 = 20
+|0fx2 = caster's [[Str]] and [[Vit]] increase by
+|1fx2 = 21%
+|2fx2 = 22%
+|3fx2 = 23%
+|4fx2 = 24%
+|5fx2 = 25%
+|0fx3 = pet's [[Str]] and [[Vit]] decrease by
+|1fx3 = 21%
+|2fx3 = 22%
+|3fx3 = 23%
+|4fx3 = 24%
+|5fx3 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Cabaliste = [[Double Fureur]] Lv1
+| 1JLv.Cabaliste = 40
+| 2JLv.Cabaliste = 40
+| 3JLv.Cabaliste = 40
+| 4JLv.Cabaliste = 40
+| 5JLv.Cabaliste = 40
+
+|preSkill.Démoniste = [[Double Impact Eclair]] Lv1
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+| 8JLv.Démoniste = 0
+| 9JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,79 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Frappe Centrée
+|icon = [[Image:Frappe Centrée.png]]
+
+|cast = 0s
+|cool = 5s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Attaque de base qui concentre la force en un point pour infliger un coup plus puissant.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 33
+|MPpLvl  = MP +3
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Centrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre la force en un point pour infliger un coup plus puissant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 69
+|fx1pLvl = +69
+|fx1card = +21
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 61%
+|fx2pLvl = +8%
+|fx2card = +3%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 8
+| 3jp = 52
+
+<!-- coût en MP par utilisation -->
+| 1mp = 33
+| 2mp = 36
+| 3mp = 39
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 69
+|2fx1 = 138
+|3fx1 = 207
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 61%
+|2fx2 = 69%
+|3fx2 = 77%
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = 
+| 1JLv.Disciple = 3
+| 2JLv.Disciple = 3
+| 3JLv.Disciple = 3
+
+|preSkill.Vagabond = 
+| 1JLv.Vagabond = 3
+| 2JLv.Vagabond = 3
+| 3JLv.Vagabond = 3
+
+|preSkill.Adepte = 
+| 1JLv.Adepte = 3
+| 2JLv.Adepte = 3
+| 3JLv.Adepte = 3
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

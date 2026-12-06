@@ -1,0 +1,98 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Energie Mystérieuse
+|icon = [[Image:Energie Mystérieuse.png]]
+
+|cast = 0s
+|cool = 10min
+|durn = 30s
+
+|tick = 
+|rnge = 
+|desc = Transforme 3 spiracles en HP si vous infligez un coup critique dans le délai imparti.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Mystérieuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Transforme 3 spiracles en HP si vous infligez un coup critique dans le délai imparti.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = [[HP]] increase per critical hit
+|fx1magn = 230
+|fx1pLvl = +30
+|fx1card = +0
+
+|fx2desc = Temps de recharge
+|fx2magn = 600s
+|fx2pLvl = -0s
+|fx2card = -18s
+
+|fx3desc = Spiracles consommés
+|fx3magn = 3
+|fx3pLvl = +0
+|fx3card = -0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+| 4mp = 60
+| 5mp = 70
+| 6mp = 80
+| 7mp = 90
+| 8mp = 100
+| 9mp = 110
+
+<!-- effets cumulés par niveau -->
+|0fx1 = [[HP]] increase per critical hit
+|1fx1 = 230
+|2fx1 = 260
+|3fx1 = 290
+|4fx1 = 320
+|5fx1 = 350
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Charge de Spiracle]] Lv2
+| 1JLv.Sagittaire = 10
+| 2JLv.Sagittaire = 10
+| 3JLv.Sagittaire = 20
+| 4JLv.Sagittaire = 30
+| 5JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv1
+| 6JLv.Sentinelle = 0
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

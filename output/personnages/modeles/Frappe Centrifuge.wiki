@@ -1,0 +1,202 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Frappe Centrifuge
+|icon = [[Image:Frappe Centrifuge.png]]
+
+|cast = 0s
+|cool = 50s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires sword, axe, mace, dirk or spear
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 110
+|MPpLvl  = MP +30
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Centrifuge Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre une force centrifuge et attaque la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 51
+|fx1pLvl = +51
+|fx1card = +40
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 118%
+|fx2pLvl = +9%
+|fx2card = +6%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 110
+| 2mp = 140
+| 3mp = 170
+| 4mp = 200
+| 5mp = 230
+| 6mp = 260
+| 7mp = 290
+| 8mp = 320
+| 9mp = 350
+|10mp = 380
+|11mp = 410
+|12mp = 440
+|13mp = 470
+|14mp = 500
+|15mp = 530
+|16mp = 560
+|17mp = 590
+|18mp = 620
+|19mp = 650
+|20mp = 680
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 51
+|2fx1 = 102
+|3fx1 = 153
+|4fx1 = 204
+|5fx1 = 255
+|6fx1 = 306
+|7fx1 = 357
+|8fx1 = 408
+|9fx1 = 459
+|10fx1 = 510
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.18
+|2fx2 = 1.27
+|3fx2 = 1.36
+|4fx2 = 1.45
+|5fx2 = 1.54
+|6fx2 = 1.63
+|7fx2 = 1.72
+|8fx2 = 1.81
+|9fx2 = 1.90
+|10fx2 = 1.99
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Maîtrise du Combat du Mercenaire]] Lv1
+| 1JLv.Mercenaire = 5
+| 2JLv.Mercenaire = 10
+| 3JLv.Mercenaire = 20
+| 4JLv.Mercenaire = 30
+| 5JLv.Mercenaire = 40
+
+|preSkill.Mystique = [[Maîtrise d'Arme du Mystique]] Lv1
+| 1JLv.Mystique = 10
+| 2JLv.Mystique = 10
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Dresseur = [[Maîtrise du Combat du Mercenaire]] Lv1
+| 1JLv.Dresseur = 5
+| 2JLv.Dresseur = 10
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Gladiateur = [[Maîtrise du Combat du Mercenaire]] Lv11
+| 6JLv.Gladiateur = 5
+| 7JLv.Gladiateur = 10
+| 8JLv.Gladiateur = 20
+| 9JLv.Gladiateur = 30
+|10JLv.Gladiateur = 40
+
+|preSkill.Druide = [[Maîtrise d'Arme du Mystique]] Lv11
+| 6JLv.Druide = 5
+| 7JLv.Druide = 10
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Maîtrise d'Arme du Mystique]] Lv11
+| 6JLv.Chaman = 5
+| 7JLv.Chaman = 10
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Animiste = [[Maîtrise des Doubles Haches]] Lv6
+| 6JLv.Animiste = 10
+| 7JLv.Animiste = 10
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1
+|11JLv.Kahuna = 0
+|12JLv.Kahuna = 0
+|13JLv.Kahuna = 0
+|14JLv.Kahuna = 0
+|15JLv.Kahuna = 0
+|16JLv.Kahuna = 0
+|17JLv.Kahuna = 0
+|18JLv.Kahuna = 0
+|19JLv.Kahuna = 0
+|20JLv.Kahuna = 0
+
+|preSkill.Métamorphe = [[Instinct de Créature Maligne]] Lv1
+|11JLv.Métamorphe = 0
+|12JLv.Métamorphe = 0
+|13JLv.Métamorphe = 0
+|14JLv.Métamorphe = 0
+|15JLv.Métamorphe = 0
+|16JLv.Métamorphe = 0
+|17JLv.Métamorphe = 0
+|18JLv.Métamorphe = 0
+|19JLv.Métamorphe = 0
+|20JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

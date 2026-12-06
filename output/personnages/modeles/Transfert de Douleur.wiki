@@ -1,0 +1,159 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Transfert de Douleur
+|icon = [[Image:Transfert de Douleur.png]]
+
+|cast = 0s
+|cool = 10s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Permet à la créature de l'utilisateur de recevoir les dégâts à sa place. Draine continuellement des [[MP]] pour la durée du bienfait.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Transfert de Douleur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet à la créature de l'utilisateur de recevoir les dégâts à sa place. Draine continuellement des MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 4
+|fx1pLvl = +2
+|fx1card = 0
+
+|fx2desc = incoming Dégâts transferred to pet
+|fx2magn = 17%
+|fx2pLvl = +2%
+|fx2card = +1%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+| 4mp = 60
+| 5mp = 70
+| 6mp = 80
+| 7mp = 90
+| 8mp = 100
+| 9mp = 110
+|10mp = 120
+|11mp = 130
+|12mp = 140
+|13mp = 150
+|14mp = 160
+|15mp = 170
+|16mp = 180
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 2
+|2fx1 = 3
+|3fx1 = 4
+|4fx1 = 5
+|5fx1 = 6
+|6fx1 = 7
+|7fx1 = 8
+|8fx1 = 9
+|9fx1 = 10
+|10fx1 = 11
+|11fx1 = 12
+|12fx1 = 13
+|13fx1 = 14
+|14fx1 = 15
+|15fx1 = 16
+|16fx1 = 17
+|0fx2 = incoming Dégâts transferred to pet
+|1fx2 = 17%
+|2fx2 = 19%
+|3fx2 = 21%
+|4fx2 = 23%
+|5fx2 = 25%
+|6fx2 = 27%
+|7fx2 = 29%
+|8fx2 = 31%
+|9fx2 = 33%
+|10fx2 = 35%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Contrôle de Créature]] Lv2
+| 1JLv.Charmeur = 40
+| 2JLv.Charmeur = 40
+| 3JLv.Charmeur = 40
+| 4JLv.Charmeur = 40
+| 5JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Contrôle de Créature]] Lv4
+| 6JLv.Belluaire = 30
+| 7JLv.Belluaire = 30
+| 8JLv.Belluaire = 30
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Dresseur = [[Contrôle de Créature]] Lv2
+| 1JLv.Dresseur = 40
+| 2JLv.Dresseur = 40
+| 3JLv.Dresseur = 40
+| 4JLv.Dresseur = 40
+| 5JLv.Dresseur = 40
+
+|preSkill.Invocateur = [[Contrôle de Créature]] Lv2
+| 1JLv.Invocateur = 40
+| 2JLv.Invocateur = 40
+| 3JLv.Invocateur = 40
+| 4JLv.Invocateur = 40
+| 5JLv.Invocateur = 40
+
+|preSkill.Bestiaire = [[Créature Eclair]] Lv1
+|11JLv.Bestiaire = 0
+|12JLv.Bestiaire = 0
+|13JLv.Bestiaire = 0
+|14JLv.Bestiaire = 0
+|15JLv.Bestiaire = 0
+|16JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

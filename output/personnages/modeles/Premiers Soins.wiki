@@ -1,0 +1,149 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Premiers Soins
+|icon = [[Image:Premiers Soins.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Restaure une petite quantité des [[HP]] de l'utilisateur.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 66
+|MPpLvl  = MP +43
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Premiers Soins Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une petite quantité des HP de l'utilisateur.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP]] de
+|fx1magn = 130
+|fx1pLvl = +85
+|fx1card = +40
+
+|fx2desc = Augmente [[HP]] de Max. HP *
+|fx2magn = 0
+|fx2pLvl = 0
+|fx2card = +0.5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 200%
+|fx3pLvl = +0%
+|fx3card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 180
+| 3jp = 1240
+| 4jp = 4500
+| 5jp = 10900
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 66
+| 2mp = 109
+| 3mp = 152
+| 4mp = 195
+| 5mp = 238
+| 6mp = 281
+| 7mp = 324
+| 8mp = 367
+| 9mp = 410
+|10mp = 453
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP]] de
+|1fx1 = 130
+|2fx1 = 215
+|3fx1 = 300
+|4fx1 = 385
+|5fx1 = 470
+|6fx1 = 555
+|7fx1 = 640
+|8fx1 = 725
+|9fx1 = 810
+|10fx1 = 895
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = [[Frappe Centrée]] Lv1
+| 1JLv.Disciple = 4
+
+|preSkill.Chevalier = 
+| 2JLv.Chevalier = 25
+| 3JLv.Chevalier = 25
+| 4JLv.Chevalier = 25
+| 5JLv.Chevalier = 30
+
+|preSkill.Clerc = 
+| 2JLv.Clerc = 1
+| 3JLv.Clerc = 10
+| 4JLv.Clerc = 20
+| 5JLv.Clerc = 30
+
+|preSkill.Charmeur = [[Flash]] Lv1
+| 2JLv.Charmeur = 15
+| 3JLv.Charmeur = 15
+| 4JLv.Charmeur = 20
+| 5JLv.Charmeur = 30
+
+|preSkill.Paladin = 
+| 6JLv.Paladin = 1
+| 7JLv.Paladin = 10
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Champion = 
+| 6JLv.Champion = 1
+| 7JLv.Champion = 10
+| 8JLv.Champion = 20
+| 9JLv.Champion = 30
+|10JLv.Champion = 40
+
+|preSkill.Sage = 
+| 6JLv.Sage = 1
+| 7JLv.Sage = 10
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = 
+| 6JLv.Prêtre = 1
+| 7JLv.Prêtre = 10
+| 8JLv.Prêtre = 20
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+|preSkill.Belluaire = [[Flash]] Lv6
+| 6JLv.Belluaire = 15
+| 7JLv.Belluaire = 15
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

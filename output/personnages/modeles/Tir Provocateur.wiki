@@ -1,0 +1,143 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tir Provocateur
+|icon = [[Image:Tir Provocateur.png]]
+
+|cast = 0.5s
+|cool = 1min
+|durn = 20s
+
+|tick = 
+|rnge = 
+|desc = Diminue la défense mais augmente l'attaque de la cible tout en la provoquant.Nécessite : Arbalète ~ Arc
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +10
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Provocateur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue la défense mais augmente l'attaque de la cible tout en la provoquant.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] de la cible de
+|fx1magn = 11%
+|fx1pLvl = +1%
+|fx1card = +0
+
+|fx2desc = Réduit la [[Déf.Phys]] de la cible de
+|fx2magn = 12%
+|fx2pLvl = +2%
+|fx2card = +0
+
+|fx3desc = Dégâts de base
+|fx3magn = 15
+|fx3pLvl = +15
+|fx3card = +70
+
+|fx4desc = Dégâts = [[Att.Phys]] ×
+|fx4magn = 190%
+|fx4pLvl = +10%
+|fx4card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+| 2mp = 110
+| 3mp = 120
+| 4mp = 130
+| 5mp = 140
+| 6mp = 150
+| 7mp = 160
+| 8mp = 170
+| 9mp = 180
+|10mp = 190
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] de la cible de
+|1fx1 = 11%
+|2fx1 = 12%
+|3fx1 = 13%
+|4fx1 = 14%
+|5fx1 = 15%
+|6fx1 = 16%
+|7fx1 = 17%
+|8fx1 = 18%
+|9fx1 = 19%
+|10fx1 = 20%
+|0fx2 = Réduit la [[Déf.Phys]] de la cible de
+|1fx2 = 12%
+|2fx2 = 14%
+|3fx2 = 16%
+|4fx2 = 18%
+|5fx2 = 20%
+|6fx2 = 22%
+|7fx2 = 24%
+|8fx2 = 26%
+|9fx2 = 28%
+|10fx2 = 30%
+|0fx3 = Dégâts de base
+|1fx3 = 15
+|2fx3 = 30
+|3fx3 = 45
+|4fx3 = 60
+|5fx3 = 75
+|6fx3 = 90
+|7fx3 = 105
+|8fx3 = 120
+|9fx3 = 135
+|10fx3 = 150
+|0fx4 = Dégâts = [[Att.Phys]] ×
+|1fx4 = 1.9
+|2fx4 = 2
+|3fx4 = 2.1
+|4fx4 = 2.2
+|5fx4 = 2.3
+|6fx4 = 2.4
+|7fx4 = 2.5
+|8fx4 = 2.6
+|9fx4 = 2.7
+|10fx4 = 2.8
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Rayon Etourdissant]] Lv1
+| 1JLv.Traqueur = 25
+| 2JLv.Traqueur = 25
+| 3JLv.Traqueur = 25
+| 4JLv.Traqueur = 25
+| 5JLv.Traqueur = 25
+| 6JLv.Traqueur = 25
+| 7JLv.Traqueur = 30
+| 8JLv.Traqueur = 30
+| 9JLv.Traqueur = 40
+|10JLv.Traqueur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

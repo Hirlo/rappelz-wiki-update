@@ -1,0 +1,120 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sceau Abyssal
+|icon = [[Image:Sceau Abyssal.png]]
+
+|cast = 2s
+|cool = 1min
+|durn = 7.5s
+
+|tick = 
+|rnge = 16
+|desc = put target to sleep - ''does'' affect dungeon bosses
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sceau Abyssal Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Emprisonne la cible avec les forces de l'eau.<BR>La cible est libérée si elle reçoit une attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 9s
+|fx1pLvl = +1.5s
+|fx1card = +1s
+
+|fx2desc = Augmente la menace de
+|fx2magn = 1500
+|fx2pLvl = +500
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 30
+| 3mp = 35
+| 4mp = 40
+| 5mp = 45
+| 6mp = 50
+| 7mp = 55
+| 8mp = 60
+| 9mp = 65
+|10mp = 70
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 9s
+|2fx1 = 10.5s
+|3fx1 = 12s
+|4fx1 = 13.5s
+|5fx1 = 15s
+|6fx1 = 16.5s
+|7fx1 = 18s
+|8fx1 = 19.5s
+|9fx1 = 21s
+|10fx1 = 22.5s
+|0fx2 = Augmente la menace de
+|1fx2 = 1500
+|2fx2 = 2000
+|3fx2 = 2500
+|4fx2 = 3000
+|5fx2 = 3500
+|6fx2 = 4000
+|7fx2 = 4500
+|8fx2 = 5000
+|9fx2 = 5500
+|10fx2 = 6000
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Eau Régénératrice]] Lv1
+| 1JLv.Mystique = 20
+| 2JLv.Mystique = 20
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Druide = [[Eau Régénératrice]] Lv11
+| 6JLv.Druide = 15
+| 7JLv.Druide = 15
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Eau Régénératrice]] Lv11
+| 6JLv.Chaman = 15
+| 7JLv.Chaman = 15
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

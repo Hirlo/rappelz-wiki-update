@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Cérémonie Magique
+|icon = [[Image:Cérémonie Magique.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = A passif skill that increases magic recovery while using mp pots, scrolls, ...
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cérémonie Magique<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la régénération des MP.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Increase MP regain by
+|fx1magn = 20%
+|fx1pLvl = +20%
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Increase MP regain by
+|1fx1 = 20%
+|2fx1 = 40%
+
+<!-- prérequis par classe -->
+|preSkill.Archidruide = 
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,71 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Dissipation Magique
+|icon = [[Image:Dissipation Magique.png]]
+
+|cast = 0s
+|cool = 3min
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Annule tous les bienfaits de la cible, n'affecte que les monstres. Cette compétence peut être affectée par des objets et d'autres compétences.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 170
+|MPpLvl  = MP +20
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Dissipation Magique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule tous les bienfaits de la cible, n'affecte que les monstres.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = ?s
+|fx1pLvl = +?s
+|fx1card = +?s
+
+|fx2desc = Temps de recharge
+|fx2magn = 10min
+|fx2pLvl = 0s
+|fx2card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 170
+| 2mp = 190
+| 3mp = 210
+| 4mp = 230
+| 5mp = 250
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Interruption de Sorts]] Lv1
+| 1JLv.Elémentaliste = 35
+| 2JLv.Elémentaliste = 35
+| 3JLv.Elémentaliste = 35
+| 4JLv.Elémentaliste = 35
+| 5JLv.Elémentaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

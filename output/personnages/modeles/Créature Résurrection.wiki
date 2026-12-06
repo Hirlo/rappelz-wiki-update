@@ -1,0 +1,132 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Créature Résurrection
+|icon = [[Image:Créature Résurrection.png]]
+
+|cast = 4s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Ressuscite la créature ciblée et restaure une partie des points d'expériences perdus.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 65
+|MPpLvl  = MP +15
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Résurrection de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite la créature ciblée et restaure une partie des points d'expériences perdus.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[EXP]] du familier de
+|fx1magn = 16%
+|fx1pLvl = +1%
+|fx1card = +1%
+
+|fx2desc = Augmente [[HP]] du familier de
+|fx2magn = 12%
+|fx2pLvl = +2%
+|fx2card = +0
+
+|fx3desc = Augmente [[MP]] du familier de
+|fx3magn = 12%
+|fx3pLvl = +2%
+|fx3card = +0
+
+|fx4desc = Temps d'incantation
+|fx4magn = 4
+|fx4pLvl = +0s
+|fx4card = -0.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 65
+| 2mp = 80
+| 3mp = 95
+| 4mp = 110
+| 5mp = 125
+| 6mp = 140
+| 7mp = 155
+| 8mp = 170
+| 9mp = 185
+|10mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[EXP]] du familier de
+|1fx1 = 15%
+|2fx1 = 17%
+|3fx1 = 18%
+|4fx1 = 19%
+|5fx1 = 20%
+|6fx1 = 21%
+|7fx1 = 22%
+|8fx1 = 23%
+|9fx1 = 24%
+|10fx1 = 25%
+|0fx2 = Augmente [[HP]] du familier de
+|1fx2 = 12%
+|2fx2 = 14%
+|3fx2 = 16%
+|4fx2 = 18%
+|5fx2 = 20%
+|6fx2 = 22%
+|7fx2 = 24%
+|8fx2 = 26%
+|9fx2 = 28%
+|10fx2 = 30%
+|0fx3 = Augmente [[MP]] du familier de
+|1fx3 = 12%
+|2fx3 = 14%
+|3fx3 = 16%
+|4fx3 = 18%
+|5fx3 = 20%
+|6fx3 = 22%
+|7fx3 = 24%
+|8fx3 = 26%
+|9fx3 = 28%
+|10fx3 = 30%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Griffe Divine]] Lv1
+| 1JLv.Charmeur = 30
+| 2JLv.Charmeur = 30
+| 3JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Griffe Divine]] Lv4
+| 6JLv.Belluaire = 30
+| 7JLv.Belluaire = 30
+| 8JLv.Belluaire = 30
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

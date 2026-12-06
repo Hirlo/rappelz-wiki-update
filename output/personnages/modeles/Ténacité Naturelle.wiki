@@ -1,0 +1,70 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Ténacité Naturelle
+|icon = [[Image:Ténacité Naturelle.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 20s
+
+|tick = 
+|rnge = 
+|desc = Augmente la réduction des dégâts finale d'un certain pourcentage lorsque vous êtes frappé. Votre santé doit être inférieure à 50%. Moins vous avez de santé et plus le niveau de la compétence est élevé, plus puissant sera l’effet.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ténacité Naturelle<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la réduction des dégâts finale d'un certain pourcentage lorsque vous êtes frappé. Votre santé doit être inférieure à 50%. Moins vous avez de santé et plus le niveau de la compétence est élevé, plus puissant sera l’effet.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 21s
+|fx1pLvl = +1s
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = [[Garde Défensive]] Lv1
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+| 3JLv.Berserker = 0
+| 4JLv.Berserker = 0
+| 5JLv.Berserker = 0
+| 6JLv.Berserker = 0
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+|10JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

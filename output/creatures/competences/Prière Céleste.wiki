@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=45208 | EN=Celestial Prayer | icon=icon_creature_active3_0008 -->
+{{Compétence Familier 5col
+|Compétence = Prière Céleste
+|libellé = Restaure instantanément une partie des HP de la cible, puis toutes les 2 secondes pendant 10s.
+|incantation = 0.5 s
+|réutilisation = 25 s
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Soins immédiats
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 23
+|SgnAv1 = 
+|Val1 = 16
+|Inc1 = 6
+|SgnAp1 = % Att.mag
+|SgnAv2 = 
+|Val2 = 261
+|Inc2 = 27
+|SgnAp2 = 
+|CP = 1
+|Req1 = 
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = évo 2
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = évo 3
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

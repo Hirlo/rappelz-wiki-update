@@ -1,0 +1,7 @@
+{{Compétence/contribuer}}
+
+{{Compétence/{{PAGENAME}}|skilltab}}
+
+{{Compétence/{{PAGENAME}}|skilldetails|{{PAGENAME}}}}
+
+[[Catégorie:Données des compétences]]

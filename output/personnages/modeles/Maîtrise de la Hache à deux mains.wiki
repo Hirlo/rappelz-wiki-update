@@ -1,0 +1,159 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de la Hache à deux mains
+|icon = [[Image:Maîtrise de la Hache à deux mains.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires [[2H]] axe
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise des Haches à Deux Mains Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque, la Rapidité d'Attaque et la Précision lorsque des haches à deux mains sont équipées.<#ffffff><BR><size:6><BR><size:10>Cette compétence est affectée par les objets et autres compétences.<#ffffcc> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la vitesse d'attaque de
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 1650
+| 3jp = 6000
+| 4jp = 14600
+| 5jp = 28800
+| 6jp = 52000
+| 7jp = 72000
+| 8jp = 116000
+| 9jp = 183000
+|10jp = 289000
+|11jp = 395000
+|12jp = 501000
+|13jp = 607000
+|14jp = 713000
+|15jp = 819000
+|16jp = 925000
+|17jp = 1031000
+|18jp = 1137000
+|19jp = 1243000
+|20jp = 1349000
+|21jp = 1455000
+|22jp = 1561000
+|23jp = 1667000
+|24jp = 1773000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la vitesse d'attaque de
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
+|7fx1 = 7%
+|8fx1 = 8%
+|9fx1 = 9%
+|10fx1 = 10%
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Coupure du Vent]] Lv1
+| 1JLv.Mercenaire = 20
+| 2JLv.Mercenaire = 20
+| 3JLv.Mercenaire = 20
+| 4JLv.Mercenaire = 30
+| 5JLv.Mercenaire = 40
+
+|preSkill.Mystique = [[Concentration Mentale]] Lv2
+| 1JLv.Mystique = 20
+| 2JLv.Mystique = 20
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Gladiateur = [[Maîtrise du Combat du Mercenaire]] Lv11
+| 6JLv.Gladiateur = 5
+| 7JLv.Gladiateur = 10
+| 8JLv.Gladiateur = 20
+| 9JLv.Gladiateur = 30
+|10JLv.Gladiateur = 40
+
+|preSkill.Chaman = [[Avalanche de Pierres]] Lv6
+| 6JLv.Chaman = 15
+| 7JLv.Chaman = 15
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Berserker = [[Maîtrise de la Hache à deux mains]] Lv10
+|11JLv.Berserker = 55
+|12JLv.Berserker = 60
+|13JLv.Berserker = 65
+|14JLv.Berserker = 70
+|15JLv.Berserker = 75
+|16JLv.Berserker = 80
+|17JLv.Berserker = 85
+|18JLv.Berserker = 90
+|19JLv.Berserker = 95
+|20JLv.Berserker = 100
+|21JLv.Berserker = 105
+|22JLv.Berserker = 110
+|23JLv.Berserker = 115
+|24JLv.Berserker = 120
+
+|preSkill.Kahuna = [[Maîtrise de la Hache à deux mains]] Lv10
+|11JLv.Kahuna = 55
+|12JLv.Kahuna = 60
+|13JLv.Kahuna = 65
+|14JLv.Kahuna = 70
+|15JLv.Kahuna = 75
+|16JLv.Kahuna = 80
+|17JLv.Kahuna = 85
+|18JLv.Kahuna = 90
+|19JLv.Kahuna = 95
+|20JLv.Kahuna = 100
+|21JLv.Kahuna = 105
+|22JLv.Kahuna = 110
+|23JLv.Kahuna = 115
+|24JLv.Kahuna = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

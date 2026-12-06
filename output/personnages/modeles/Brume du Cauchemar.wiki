@@ -1,0 +1,60 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Brume du Cauchemar
+|icon = [[Image:Brume du Cauchemar.png]]
+
+|cast = 3s
+|cool = 10min
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = Inflige des visions d'horreur à la cible et aux ennemis qui l'entourent.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 207
+|MPpLvl  = MP +44
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Brume du Cauchemar Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des visions d'horreur à la cible et aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 10s
+|fx1pLvl = +0
+|fx1card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 207
+| 2mp = 251
+| 3mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 10s
+|2fx1 = 10s
+|3fx1 = 10s
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Flammes de l'Ombre]] Lv1
+| 1JLv.Sorcier = 40
+| 2JLv.Sorcier = 40
+| 3JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

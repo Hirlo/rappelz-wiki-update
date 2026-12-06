@@ -1,0 +1,281 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Défense Psychologique
+|icon = [[Image:Défense Psychologique.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la [[Défense Magique]].
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Défense Psychologique Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense magique de 3 à chaque niveau.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la [[Déf.Mag]] de
+|fx1magn = 3
+|fx1pLvl = +3
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la [[Déf.Mag]] de
+|1fx1 = 3
+|2fx1 = 6
+|3fx1 = 9
+|4fx1 = 12
+|5fx1 = 15
+|6fx1 = 18
+|7fx1 = 21
+|8fx1 = 24
+|9fx1 = 27
+|10fx1 = 30
+|11fx1 = 33
+|12fx1 = 36
+|13fx1 = 39
+|14fx1 = 42
+|15fx1 = 45
+|16fx1 = 48
+|17fx1 = 51
+|18fx1 = 54
+|19fx1 = 57
+|20fx1 = 60
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = 
+| 1JLv.Clerc = 1
+| 2JLv.Clerc = 1
+| 3JLv.Clerc = 10
+| 4JLv.Clerc = 10
+| 5JLv.Clerc = 20
+| 6JLv.Clerc = 20
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Charmeur = 
+| 1JLv.Charmeur = 1
+| 2JLv.Charmeur = 1
+| 3JLv.Charmeur = 10
+| 4JLv.Charmeur = 10
+| 5JLv.Charmeur = 20
+| 6JLv.Charmeur = 20
+| 7JLv.Charmeur = 30
+| 8JLv.Charmeur = 30
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Sage = 
+|11JLv.Sage = 1
+|12JLv.Sage = 1
+|13JLv.Sage = 10
+|14JLv.Sage = 10
+|15JLv.Sage = 20
+|16JLv.Sage = 20
+|17JLv.Sage = 30
+|18JLv.Sage = 30
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Prêtre = 
+|11JLv.Prêtre = 1
+|12JLv.Prêtre = 1
+|13JLv.Prêtre = 10
+|14JLv.Prêtre = 10
+|15JLv.Prêtre = 20
+|16JLv.Prêtre = 20
+|17JLv.Prêtre = 30
+|18JLv.Prêtre = 30
+|19JLv.Prêtre = 40
+|20JLv.Prêtre = 40
+
+|preSkill.Belluaire = 
+|11JLv.Belluaire = 1
+|12JLv.Belluaire = 1
+|13JLv.Belluaire = 10
+|14JLv.Belluaire = 10
+|15JLv.Belluaire = 20
+|16JLv.Belluaire = 20
+|17JLv.Belluaire = 30
+|18JLv.Belluaire = 30
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+|preSkill.Mystique = 
+| 1JLv.Mystique = 1
+| 2JLv.Mystique = 1
+| 3JLv.Mystique = 10
+| 4JLv.Mystique = 10
+| 5JLv.Mystique = 20
+| 6JLv.Mystique = 20
+| 7JLv.Mystique = 30
+| 8JLv.Mystique = 30
+| 9JLv.Mystique = 40
+|10JLv.Mystique = 40
+
+|preSkill.Dresseur = 
+| 1JLv.Dresseur = 1
+| 2JLv.Dresseur = 1
+| 3JLv.Dresseur = 10
+| 4JLv.Dresseur = 10
+| 5JLv.Dresseur = 20
+| 6JLv.Dresseur = 20
+| 7JLv.Dresseur = 30
+| 8JLv.Dresseur = 30
+| 9JLv.Dresseur = 40
+|10JLv.Dresseur = 40
+
+|preSkill.Druide = 
+|11JLv.Druide = 1
+|12JLv.Druide = 1
+|13JLv.Druide = 10
+|14JLv.Druide = 10
+|15JLv.Druide = 20
+|16JLv.Druide = 20
+|17JLv.Druide = 30
+|18JLv.Druide = 30
+|19JLv.Druide = 40
+|20JLv.Druide = 40
+
+|preSkill.Chaman = 
+|11JLv.Chaman = 1
+|12JLv.Chaman = 1
+|13JLv.Chaman = 10
+|14JLv.Chaman = 10
+|15JLv.Chaman = 20
+|16JLv.Chaman = 20
+|17JLv.Chaman = 30
+|18JLv.Chaman = 30
+|19JLv.Chaman = 40
+|20JLv.Chaman = 40
+
+|preSkill.Animiste = 
+|11JLv.Animiste = 1
+|12JLv.Animiste = 1
+|13JLv.Animiste = 10
+|14JLv.Animiste = 10
+|15JLv.Animiste = 20
+|16JLv.Animiste = 20
+|17JLv.Animiste = 30
+|18JLv.Animiste = 30
+|19JLv.Animiste = 40
+|20JLv.Animiste = 40
+
+|preSkill.Mage = 
+| 1JLv.Mage = 1
+| 2JLv.Mage = 1
+| 3JLv.Mage = 10
+| 4JLv.Mage = 10
+| 5JLv.Mage = 20
+| 6JLv.Mage = 20
+| 7JLv.Mage = 30
+| 8JLv.Mage = 30
+| 9JLv.Mage = 40
+|10JLv.Mage = 40
+
+|preSkill.Invocateur = 
+| 1JLv.Invocateur = 1
+| 2JLv.Invocateur = 1
+| 3JLv.Invocateur = 10
+| 4JLv.Invocateur = 10
+| 5JLv.Invocateur = 20
+| 6JLv.Invocateur = 20
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Elémentaliste = 
+|11JLv.Elémentaliste = 1
+|12JLv.Elémentaliste = 1
+|13JLv.Elémentaliste = 10
+|14JLv.Elémentaliste = 10
+|15JLv.Elémentaliste = 20
+|16JLv.Elémentaliste = 20
+|17JLv.Elémentaliste = 30
+|18JLv.Elémentaliste = 30
+|19JLv.Elémentaliste = 40
+|20JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = 
+|11JLv.Sorcier = 1
+|12JLv.Sorcier = 1
+|13JLv.Sorcier = 10
+|14JLv.Sorcier = 10
+|15JLv.Sorcier = 20
+|16JLv.Sorcier = 20
+|17JLv.Sorcier = 30
+|18JLv.Sorcier = 30
+|19JLv.Sorcier = 40
+|20JLv.Sorcier = 40
+
+|preSkill.Cabaliste = 
+|11JLv.Cabaliste = 1
+|12JLv.Cabaliste = 1
+|13JLv.Cabaliste = 10
+|14JLv.Cabaliste = 10
+|15JLv.Cabaliste = 20
+|16JLv.Cabaliste = 20
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

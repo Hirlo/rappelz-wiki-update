@@ -1,0 +1,137 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bouclier du Cauchemar
+|icon = [[Image:Bouclier du Cauchemar.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 10min
+
+|tick = 
+|rnge = 1
+|desc = Bouclier d'ombre augmentant la défense physique et magique et pouvant endormir un ennemi qui vous attaque.
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 152
+|MPpLvl  = MP +15
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier du Cauchemar Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Bouclier d'ombre augmentant la défense physique et magique et pouvant endormir un ennemi qui vous attaque.<Getting asleep effect will be added later, when being attacked><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la [[Déf.Phys]] de
+|fx1magn = 91
+|fx1pLvl = +11
+|fx1card = +0
+
+|fx2desc = Augmente la [[Déf.Mag]] de
+|fx2magn = 91
+|fx2pLvl = +11
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 152
+| 2mp = 167
+| 3mp = 182
+| 4mp = 197
+| 5mp = 212
+| 6mp = 227
+| 7mp = 242
+| 8mp = 257
+| 9mp = 272
+|10mp = 287
+|11mp = 302
+|12mp = 317
+|13mp = 332
+|14mp = 347
+|15mp = 362
+|16mp = 377
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la [[Déf.Phys]] de
+|1fx1 = 91
+|2fx1 = 102
+|3fx1 = 113
+|4fx1 = 124
+|5fx1 = 135
+|6fx1 = 146
+|7fx1 = 157
+|8fx1 = 168
+|9fx1 = 179
+|10fx1 = 190
+|0fx2 = Augmente la [[Déf.Mag]] de
+|1fx2 = 91
+|2fx2 = 102
+|3fx2 = 113
+|4fx2 = 124
+|5fx2 = 135
+|6fx2 = 146
+|7fx2 = 157
+|8fx2 = 168
+|9fx2 = 179
+|10fx2 = 190
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Esprit en Crise]] Lv1
+| 1JLv.Sorcier = 20
+| 2JLv.Sorcier = 20
+| 3JLv.Sorcier = 20
+| 4JLv.Sorcier = 20
+| 5JLv.Sorcier = 20
+| 6JLv.Sorcier = 20
+| 7JLv.Sorcier = 30
+| 8JLv.Sorcier = 30
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Magie Noire]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

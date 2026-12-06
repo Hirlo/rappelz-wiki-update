@@ -1,0 +1,78 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tranchant Sonique
+|icon = [[Image:Tranchant Sonique.png]]
+
+|cast = 0s
+|cool = 31s
+|durn = 
+
+|tick = 
+|rnge = 15
+|desc = Projette de l'énergie sur la cible en frappant avec votre lame.Nécessite : Epée ~ Poignard
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 110
+|MPpLvl  = MP +45
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tranchant Sonique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette de l'énergie sur la cible en frappant avec votre lame.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée ~ Poignard<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 50
+|fx1pLvl = +?
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 103%
+|fx2pLvl = +?
+|fx2card = +10%
+
+|fx3desc = Augmente la menace de
+|fx3magn = ?
+|fx3pLvl = +?
+|fx3card = +?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 110
+| 2mp = 155
+| 3mp = 200
+| 4mp = 245
+| 5mp = 290
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = ?
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Brise Crâne]] Lv6
+| 1JLv.Assassin = 30
+| 2JLv.Assassin = 30
+| 3JLv.Assassin = 30
+| 4JLv.Assassin = 30
+| 5JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lien Sacré
+|icon = [[Image:Lien Sacré.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente le Force Critique de la créature en fonction de celle de son maître.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lien Sacré<Maestro 9.6> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Force Critique de la créature en fonction de celle de son maître.<BR><size:6><BR><size:10><#ffffcc> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+
+<!-- coût en JP par niveau -->
+| 1jp = 376000
+| 2jp = 1314000
+| 3jp = 4586000
+| 4jp = 15997000
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = [[Créature Eclair]] Lv1
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+| 3JLv.Bestiaire = 0
+| 4JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

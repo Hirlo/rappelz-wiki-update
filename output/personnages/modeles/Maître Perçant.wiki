@@ -1,0 +1,50 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maître Perçant
+|icon = [[Image:Maître Perçant.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente l'Attaque et l'Attaque Magique ainsi que la Pénétration des Dégâts Physiques et Magiques.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 480
+|MPpLvl  = MP +60
+|MPcard  = MP -14
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître Perçant<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et l'Attaque Magique ainsi que la Pénétration des Dégâts Physiques et Magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 250 MP
+|fx1pLvl = +0
+|fx1card = -7.5 MP
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 480
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 250 MP
+
+<!-- prérequis par classe -->
+|preSkill.Templier = [[Lame Mystérieuse]] Lv2
+| 1JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

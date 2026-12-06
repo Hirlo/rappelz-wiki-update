@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Explosion de Feu
+|icon = [[Image:Explosion de Feu.png]]
+
+|cast = 3s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Projette des boules de feu à répétition.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 530
+|MPpLvl  = MP +50
+|MPcard  = MP -53
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des boules de feu à répétition.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 201
+|fx1pLvl = +36
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 49%
+|fx2pLvl = 10%
+|fx2card = +7%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 530
+| 2mp = 580
+| 3mp = 630
+| 4mp = 680
+| 5mp = 730
+| 6mp = 780
+| 7mp = 830
+| 8mp = 880
+| 9mp = 930
+|10mp = 980
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 201
+|2fx1 = 237
+|3fx1 = 273
+|4fx1 = 309
+|5fx1 = 345
+|6fx1 = 381
+|7fx1 = 417
+|8fx1 = 453
+|9fx1 = 489
+|10fx1 = 525
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = .49
+|2fx2 = .59
+|3fx2 = .69
+|4fx2 = .79
+|5fx2 = .89
+|6fx2 = .99
+|7fx2 = 1.09
+|8fx2 = 1.19
+|9fx2 = 1.29
+|10fx2 = 1.39
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Boule de Feu]] Lv11
+| 1JLv.Elémentaliste = 15
+| 2JLv.Elémentaliste = 15
+| 3JLv.Elémentaliste = 15
+| 4JLv.Elémentaliste = 15
+| 5JLv.Elémentaliste = 20
+| 6JLv.Elémentaliste = 20
+| 7JLv.Elémentaliste = 30
+| 8JLv.Elémentaliste = 30
+| 9JLv.Elémentaliste = 40
+|10JLv.Elémentaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,121 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tentacules d'Ombre
+|icon = [[Image:Tentacules d'Ombre.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 1s
+
+|tick = 
+|rnge = 16
+|desc = Des tentacules démoniaques immobilisent temporairement la cible.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 365
+|MPpLvl  = MP +15
+|MPcard  = MP -15
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tentacules d'Ombre<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Des tentacules démoniaques immobilisent temporairement la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 95%
+|fx1pLvl = +5%
+|fx1card = +4.2%
+
+|fx2desc = Dégâts de base
+|fx2magn = 15
+|fx2pLvl = +15
+|fx2card = +4.5
+
+|fx3desc = Durée
+|fx3magn = 1.3s
+|fx3pLvl = +0.3s
+|fx3card = +0.1s
+
+|fx4desc = Temps de recharge
+|fx4magn = 1min
+|fx4pLvl = +nans
+|fx4card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 365
+| 2mp = 380
+| 3mp = 395
+| 4mp = 410
+| 5mp = 425
+| 6mp = 440
+| 7mp = 455
+| 8mp = 470
+| 9mp = 485
+|10mp = 500
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 95%
+|2fx1 = 100%
+|3fx1 = 105%
+|4fx1 = 110%
+|5fx1 = 115%
+|6fx1 = 120%
+|7fx1 = 125%
+|8fx1 = 130%
+|9fx1 = 135%
+|10fx1 = 140%
+|0fx2 = Dégâts de base
+|1fx2 = 15
+|2fx2 = 30
+|3fx2 = 45
+|4fx2 = 60
+|5fx2 = 75
+|6fx2 = 90
+|7fx2 = 105
+|8fx2 = 120
+|9fx2 = 135
+|10fx2 = 150
+
+<!-- prérequis par classe -->
+|preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv1
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+| 3JLv.MagicienduChaos = 0
+| 4JLv.MagicienduChaos = 0
+| 5JLv.MagicienduChaos = 0
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

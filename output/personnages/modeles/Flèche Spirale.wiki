@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Spirale
+|icon = [[Image:Flèche Spirale.png]]
+
+|cast = 0.5s
+|cool = 40s
+|durn = 
+
+|tick = 
+|rnge = 22
+|desc = Projette de puissantes flèches tournoyantes qui repoussent les ennemis alentours.Nécessite : Arbalète ~ Arc
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Spirale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette de puissantes flèches tournoyantes qui repoussent les ennemis alentours.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 55
+|fx1pLvl = +50
+|fx1card = +0
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 205%
+|fx2pLvl = +10%
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 55
+|2fx1 = 105
+|3fx1 = 155
+|4fx1 = 205
+|5fx1 = 255
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.05
+|2fx2 = 2.15
+|3fx2 = 2.25
+|4fx2 = 2.35
+|5fx2 = 2.45
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Bourrasque de Flèches]] Lv1
+| 1JLv.Traqueur = 40
+| 2JLv.Traqueur = 40
+| 3JLv.Traqueur = 40
+| 4JLv.Traqueur = 40
+| 5JLv.Traqueur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

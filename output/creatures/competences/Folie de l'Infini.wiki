@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=48033 | EN=Ogre's Fury | icon=icon_slaughter_act_spacegap -->
+{{Compétence Familier 5col
+|Compétence = Folie de l'Infini
+|libellé = Lorsqu'une compétence est utilisée, donne une chance d'obtenir un effet sur le temps cumulable jusqu'à 5 fois.
+|incantation = 1 s
+|réutilisation = 15 s
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Coût en MP
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 15
+|SgnAv1 = 
+|Val1 = 45
+|Inc1 = 30
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 45
+|Inc2 = 30
+|SgnAp2 = 
+|CP = 2
+|Req1 = 
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = évo 2
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = évo 3
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

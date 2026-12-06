@@ -1,0 +1,65 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Entraînement Défensif
+|icon = [[Image:Entraînement Défensif.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la Défense.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement Défensif Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Défense.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la [[Déf.Phys]] de
+|fx1magn = +3
+|fx1pLvl = +3
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 4
+| 2jp = 10
+| 3jp = 62
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la [[Déf.Phys]] de
+|1fx1 = 3
+|2fx1 = 6
+|3fx1 = 9
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = [[Entraînement Physique]] Lv1
+| 1JLv.Disciple = 3
+| 2JLv.Disciple = 3
+| 3JLv.Disciple = 3
+
+|preSkill.Vagabond = [[Entraînement Physique]] Lv1
+| 1JLv.Vagabond = 3
+| 2JLv.Vagabond = 3
+| 3JLv.Vagabond = 3
+
+|preSkill.Adepte = [[Entraînement Physique]] Lv1
+| 1JLv.Adepte = 3
+| 2JLv.Adepte = 3
+| 3JLv.Adepte = 3
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

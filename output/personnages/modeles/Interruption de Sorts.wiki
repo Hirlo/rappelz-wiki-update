@@ -1,0 +1,106 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Interruption de Sorts
+|icon = [[Image:Interruption de Sorts.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Interrompt l'Incantation de la cible en la rendant brièvement muette.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Interruption de Sorts Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de l'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Interrompt l'Incantation de la cible en la rendant brièvement muette.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Accuracy Correction
+|fx1magn = ?
+|fx1pLvl = ?
+|fx1card = +1
+
+|fx2desc = Chances de interrupt
+|fx2magn = 32%
+|fx2pLvl = +2%
+|fx2card = +0%
+
+|fx3desc = Durée
+|fx3magn = 1.5s
+|fx3pLvl = +?s
+|fx3card = +0.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+|10mp = 300
+|11mp = 320
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Accuracy Correction
+|1fx1 = 32%
+|2fx1 = 34%
+|3fx1 = 36%
+|4fx1 = 38%
+|5fx1 = 40%
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Sombre Spirale]] Lv6
+| 1JLv.Elémentaliste = 30
+| 2JLv.Elémentaliste = 30
+| 3JLv.Elémentaliste = 30
+| 4JLv.Elémentaliste = 30
+| 5JLv.Elémentaliste = 40
+
+|preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv1
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+|11JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

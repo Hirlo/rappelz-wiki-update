@@ -1,0 +1,75 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Menace Sauvage
+|icon = [[Image:Menace Sauvage.png]]
+
+|cast = 30s
+|cool = 30min
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = [[fear]]s beasts, ain and dragons
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 2
+|MPpLvl  = MP +1
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Menace Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la taille de la créature mais la rend enragée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = durée
+|fx1magn = 9.2s
+|fx1pLvl = +0.2s
+|fx1card = +0.4s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 10000
+| 2jp = 20000
+| 3jp = 30000
+| 4jp = 40000
+| 5jp = 50000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 2
+| 2mp = 3
+| 3mp = 4
+| 4mp = 5
+| 5mp = 6
+
+<!-- effets cumulés par niveau -->
+|0fx1 = durée
+|1fx1 = 9.2s
+|2fx1 = 9.4s
+|3fx1 = 9.6s
+|4fx1 = 9.8s
+|5fx1 = 10.0s
+|6fx1 = 10.2s
+|7fx1 = 10.4s
+|8fx1 = 10.6s
+|9fx1 = 10.8s
+|10fx1 = 11.0s
+
+<!-- prérequis par classe -->
+|preSkill.Animiste = 
+| 1JLv.Animiste = 1
+| 2JLv.Animiste = 1
+| 3JLv.Animiste = 1
+| 4JLv.Animiste = 1
+| 5JLv.Animiste = 1
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tir Perçant
+|icon = [[Image:Tir Perçant.png]]
+
+|cast = 0.3s
+|cool = 19s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = affects enemies in line of fire with target for [[AOE]] range
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 401
+|MPpLvl  = MP +67
+|MPcard  = MP -40
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Perçant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flèche puissante qui inflige des dégâts critiques aux ennemis qui vous font face.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base =
+|fx1magn = 160
+|fx1pLvl = +160
+|fx1card = +140
+
+|fx2desc = Dégâts = P.Atk. *
+|fx2magn = 210%
+|fx2pLvl = +10%
+|fx2card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 401
+| 2mp = 468
+| 3mp = 535
+| 4mp = 602
+| 5mp = 669
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base =
+|1fx1 = 160
+|2fx1 = 320
+|3fx1 = 480
+|4fx1 = 640
+|5fx1 = 800
+|0fx2 = Dégâts = P.Atk. *
+|1fx2 = 2.1
+|2fx2 = 2.2
+|3fx2 = 2.3
+|4fx2 = 2.4
+|5fx2 = 2.5
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Coups Successifs]] Lv1
+| 1JLv.Sagittaire = 40
+| 2JLv.Sagittaire = 40
+| 3JLv.Sagittaire = 40
+| 4JLv.Sagittaire = 40
+| 5JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

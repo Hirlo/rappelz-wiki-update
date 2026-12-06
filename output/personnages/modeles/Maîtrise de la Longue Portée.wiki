@@ -1,0 +1,162 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de la Longue Portée
+|icon = [[Image:Maîtrise de la Longue Portée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'attaque des arcs équipés. Lorsqu'un niveau est gagné, la rapidité d'attaque est augmentée de 15.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entrainement d'Archer Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'attaque des arcs équipés. Lorsqu'un niveau est gagné, la rapidité d'attaque est augmentée de 15.<Extend the Level of skill, can be changed later again><#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = +21
+|fx1pLvl = +7
+|fx1card = nc
+
+|fx2desc = Augmente la vitesse d'attaque de
+|fx2magn = +15
+|fx2pLvl = 0
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 21
+|2fx1 = 28
+|3fx1 = 35
+|4fx1 = 42
+|5fx1 = 49
+|6fx1 = 56
+|7fx1 = 63
+|8fx1 = 70
+|9fx1 = 77
+|10fx1 = 84
+|11fx1 = 91
+|12fx1 = 98
+|13fx1 = 105
+|14fx1 = 112
+|15fx1 = 119
+|16fx1 = 126
+|17fx1 = 133
+|18fx1 = 140
+|19fx1 = 147
+|20fx1 = 154
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = 
+| 1JLv.Mercenaire = 1
+| 2JLv.Mercenaire = 1
+| 3JLv.Mercenaire = 10
+| 4JLv.Mercenaire = 10
+| 5JLv.Mercenaire = 20
+| 6JLv.Mercenaire = 20
+| 7JLv.Mercenaire = 30
+| 8JLv.Mercenaire = 30
+| 9JLv.Mercenaire = 40
+|10JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = 
+|11JLv.Sagittaire = 1
+|12JLv.Sagittaire = 1
+|13JLv.Sagittaire = 10
+|14JLv.Sagittaire = 10
+|15JLv.Sagittaire = 20
+|16JLv.Sagittaire = 20
+|17JLv.Sagittaire = 30
+|18JLv.Sagittaire = 30
+|19JLv.Sagittaire = 40
+|20JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Second Souffle]] Lv1
+|21JLv.Sentinelle = 0
+|22JLv.Sentinelle = 0
+|23JLv.Sentinelle = 0
+|24JLv.Sentinelle = 0
+|25JLv.Sentinelle = 0
+|26JLv.Sentinelle = 0
+|27JLv.Sentinelle = 0
+|28JLv.Sentinelle = 0
+|29JLv.Sentinelle = 0
+|30JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,153 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Convulsion Terrestre
+|icon = [[Image:Convulsion Terrestre.png]]
+
+|cast = 0s
+|cool = 90s
+|durn = 2s
+
+|tick = 
+|rnge = 
+|desc = requires 2h axe
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 338
+|MPpLvl  = MP +34
+|MPcard  = MP -33
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Convulsion Terrestre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe violemment le sol pour étourdir les ennemis qui vous entourent. Nécessite : Hache à deux mains.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 90
+|fx1pLvl = +90
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 200%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 338
+| 2mp = 372
+| 3mp = 406
+| 4mp = 440
+| 5mp = 474
+| 6mp = 508
+| 7mp = 542
+| 8mp = 576
+| 9mp = 610
+|10mp = 644
+|11mp = 678
+|12mp = 712
+|13mp = 746
+|14mp = 780
+|15mp = 814
+|16mp = 848
+|17mp = 882
+|18mp = 916
+|19mp = 950
+|20mp = 984
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 90
+|2fx1 = 180
+|3fx1 = 270
+|4fx1 = 360
+|5fx1 = 450
+|6fx1 = 540
+|7fx1 = 630
+|8fx1 = 720
+|9fx1 = 810
+|10fx1 = 900
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2
+|2fx2 = 2.1
+|3fx2 = 2.2
+|4fx2 = 2.3
+|5fx2 = 2.4
+|6fx2 = 2.5
+|7fx2 = 2.6
+|8fx2 = 2.7
+|9fx2 = 2.8
+|10fx2 = 2.9
+
+<!-- prérequis par classe -->
+|preSkill.Gladiateur = [[Feu des Enfers]] Lv1
+| 1JLv.Gladiateur = 40
+| 2JLv.Gladiateur = 40
+| 3JLv.Gladiateur = 40
+| 4JLv.Gladiateur = 40
+| 5JLv.Gladiateur = 40
+| 6JLv.Gladiateur = 40
+| 7JLv.Gladiateur = 40
+| 8JLv.Gladiateur = 40
+| 9JLv.Gladiateur = 40
+|10JLv.Gladiateur = 40
+
+|preSkill.Berserker = [[Garde Défensive]] Lv1
+|11JLv.Berserker = 0
+|12JLv.Berserker = 0
+|13JLv.Berserker = 0
+|14JLv.Berserker = 0
+|15JLv.Berserker = 0
+|16JLv.Berserker = 0
+|17JLv.Berserker = 0
+|18JLv.Berserker = 0
+|19JLv.Berserker = 0
+|20JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

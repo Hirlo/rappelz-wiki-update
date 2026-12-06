@@ -1,0 +1,86 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sang d'Outre-tombe
+|icon = [[Image:Sang d'Outre-tombe.png]]
+
+|cast = 2.5s
+|cool = 20min
+|durn = 4s
+
+|tick = 
+|rnge = 20
+|desc = sacrifice a pet to restore caster's [[HP]] to 100% and apply a buff
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sang d'Outre-tombe Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sacrifie la créature ciblée pour restaurer tous vos HP. La créature ne perd pas d'expérience suite à sa mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit les dégâts subis de
+|fx1magn = 65%
+|fx1pLvl = +5%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 6s
+|fx2pLvl = +1s
+|fx2card = +0
+
+|fx3desc = Temps de recharge
+|fx3magn = 20min
+|fx3pLvl = 
+|fx3card = -2%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 60
+| 3mp = 70
+| 4mp = 80
+| 5mp = 90
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit les dégâts subis de
+|1fx1 = 65%
+|2fx1 = 70%
+|3fx1 = 75%
+|4fx1 = 80%
+|5fx1 = 85%
+|0fx2 = Durée
+|1fx2 = 6s
+|2fx2 = 7s
+|3fx2 = 8s
+|4fx2 = 9s
+|5fx2 = 10s
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Extraction de MP]] Lv1
+| 1JLv.Invocateur = 40
+| 2JLv.Invocateur = 40
+| 3JLv.Invocateur = 40
+| 4JLv.Invocateur = 40
+| 5JLv.Invocateur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

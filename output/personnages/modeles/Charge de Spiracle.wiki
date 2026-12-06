@@ -1,0 +1,65 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Charge de Spiracle
+|icon = [[Image:Charge de Spiracle.png]]
+
+|cast = 1s
+|cool = 2s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = charges a [[spiracle]]
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 20
+|MPpLvl  = MP +15
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Spiracle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Concentre l'énergie pour créer un spiracle.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = number of spiracles created
+|fx1magn = 1
+|fx1pLvl = +1
+|fx1card = 0
+
+|fx2desc = cool down time
+|fx2magn = 2s
+|fx2pLvl = 0
+|fx2card = -6%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 43400
+
+<!-- coût en MP par utilisation -->
+| 1mp = 20
+| 2mp = 35
+
+<!-- effets cumulés par niveau -->
+|0fx1 = number of spiracles created
+|1fx1 = 1
+|2fx1 = 2
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Maîtrise des Spiracles]] Lv1
+| 1JLv.Mercenaire = 5
+
+|preSkill.Gladiateur = [[Maîtrise des Spiracles]] Lv4
+| 2JLv.Gladiateur = 5
+
+|preSkill.Sagittaire = [[Maîtrise des Spiracles]] Lv4
+| 2JLv.Sagittaire = 5
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

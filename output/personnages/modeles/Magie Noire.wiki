@@ -1,0 +1,55 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Magie Noire
+|icon = [[Image:Magie Noire.png]]
+
+|cast = 1s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Donne un effet sur le temps à la cible lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.Peut être cumulé jusqu'à 5 fois.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Noire<Soul Reaver(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne un effet sur le temps à la cible lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 5 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 1 MP
+|fx1pLvl = +1 MP
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 50
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 1 MP
+|2fx1 = 2 MP
+
+<!-- prérequis par classe -->
+|preSkill.Nécromancien = 
+| 1JLv.Nécromancien = 0
+| 2JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

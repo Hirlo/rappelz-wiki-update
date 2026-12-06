@@ -1,0 +1,134 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Anesthésiante
+|icon = [[Image:Flèche Anesthésiante.png]]
+
+|cast = 0.5s
+|cool = 8s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Vise les jambes de la cible et cause des dégâts en réduisant sa rapidité de mouvement.Nécessite : Arc
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 36
+|MPpLvl  = MP +16
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Anesthésiante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vise les jambes de la cible et cause des dégâts en réduisant sa rapidité de mouvement.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la vitesse de déplacement de la cible de
+|fx1magn = 15%
+|fx1pLvl = +2%
+|fx1card = +0
+
+|fx2desc = Dégâts de base
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +35
+
+|fx3desc = Dégâts = [[Att.Phys]] ×
+|fx3magn = 95%
+|fx3pLvl = +5%
+|fx3card = +5%
+
+|fx4desc = Augmente la menace de
+|fx4magn = 30%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 36
+| 2mp = 52
+| 3mp = 68
+| 4mp = 84
+| 5mp = 100
+| 6mp = 116
+| 7mp = 132
+| 8mp = 148
+| 9mp = 164
+|10mp = 180
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la vitesse de déplacement de la cible de
+|1fx1 = 15%
+|2fx1 = 17%
+|3fx1 = 19%
+|4fx1 = 21%
+|5fx1 = 23%
+|6fx1 = 25%
+|7fx1 = 27%
+|8fx1 = 29%
+|9fx1 = 31%
+|10fx1 = 33%
+|0fx2 = Dégâts de base
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
+|0fx3 = Dégâts = [[Att.Phys]] ×
+|1fx3 = .95
+|2fx3 = 1.0
+|3fx3 = 1.05
+|4fx3 = 1.1
+|5fx3 = 1.15
+|6fx3 = 1.2
+|7fx3 = 1.25
+|8fx3 = 1.3
+|9fx3 = 1.35
+|10fx3 = 1.4
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Maîtrise de la Longue Portée]] Lv1
+| 1JLv.Mercenaire = 5
+| 2JLv.Mercenaire = 10
+| 3JLv.Mercenaire = 20
+| 4JLv.Mercenaire = 30
+| 5JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = [[Maîtrise de Longue Portée Accélérée]] Lv6
+| 6JLv.Sagittaire = 10
+| 7JLv.Sagittaire = 10
+| 8JLv.Sagittaire = 20
+| 9JLv.Sagittaire = 30
+|10JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,144 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Absorption des HP d'un Cadavre
+|icon = [[Image:Absorption des HP d'un Cadavre.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Extrait les [[HP]] d'un cadavre pour vous les restaurer.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 7
+|MPpLvl  = MP +7
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des HP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Extrait les HP d'un cadavre pour vous les restaurer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = recover [[HP]] by
+|fx1magn = 60
+|fx1pLvl = +60
+|fx1card = +35
+
+|fx2desc = Temps de recharge
+|fx2magn = 1min
+|fx2pLvl = -0s
+|fx2card = -1.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 7
+| 2mp = 14
+| 3mp = 21
+| 4mp = 28
+| 5mp = 35
+| 6mp = 42
+| 7mp = 49
+| 8mp = 56
+| 9mp = 63
+|10mp = 70
+|11mp = 77
+|12mp = 84
+|13mp = 91
+|14mp = 98
+|15mp = 105
+|16mp = 112
+|17mp = 119
+|18mp = 126
+|19mp = 133
+|20mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = recover [[HP]] by
+|1fx1 = 60
+|2fx1 = 120
+|3fx1 = 180
+|4fx1 = 240
+|5fx1 = 300
+|6fx1 = 360
+|7fx1 = 420
+|8fx1 = 480
+|9fx1 = 540
+|10fx1 = 600
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Peau Fragile]] Lv1
+| 1JLv.Mage = 25
+| 2JLv.Mage = 25
+| 3JLv.Mage = 25
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+|preSkill.Sorcier = [[Entraînement Mental]] Lv11
+| 6JLv.Sorcier = 5
+| 7JLv.Sorcier = 10
+| 8JLv.Sorcier = 20
+| 9JLv.Sorcier = 30
+|10JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Mana Vampirique]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

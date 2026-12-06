@@ -1,0 +1,113 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Antidote
+|icon = [[Image:Antidote.png]]
+
+|cast = 1.2s
+|cool = 5s
+|durn = 1s
+
+|tick = 
+|rnge = 30
+|desc = Soigne le poison dont la cible est atteinte a l'aide d'une eau purifiée.
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 45
+|MPpLvl  = MP +20
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Antidote Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Soigne le poison dont la cible est atteinte à l'aide d'une eau purifiée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de réussite
+|fx1magn = 52%
+|fx1pLvl = +2%
+|fx1card = +0%
+
+|fx2desc = Augmente les [[HP]] de la cible de
+|fx2magn = 100
+|fx2pLvl = +50
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 45
+| 2mp = 65
+| 3mp = 85
+| 4mp = 105
+| 5mp = 125
+| 6mp = 145
+| 7mp = 165
+| 8mp = 185
+| 9mp = 205
+|10mp = 225
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de réussite
+|1fx1 = 52%
+|2fx1 = 54%
+|3fx1 = 56%
+|4fx1 = 58%
+|5fx1 = 60%
+|6fx1 = 62%
+|7fx1 = 64%
+|8fx1 = 66%
+|9fx1 = 68%
+|10fx1 = 70%
+|0fx2 = Augmente les [[HP]] de la cible de
+|1fx2 = 100
+|2fx2 = 150
+|3fx2 = 200
+|4fx2 = 250
+|5fx2 = 300
+|6fx2 = 350
+|7fx2 = 400
+|8fx2 = 450
+|9fx2 = 500
+|10fx2 = 550
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Prison de Givre]] Lv1
+| 1JLv.Clerc = 35
+| 2JLv.Clerc = 35
+| 3JLv.Clerc = 35
+| 4JLv.Clerc = 35
+| 5JLv.Clerc = 40
+
+|preSkill.Sage = [[Prison de Givre]] Lv11
+| 6JLv.Sage = 35
+| 7JLv.Sage = 35
+| 8JLv.Sage = 35
+| 9JLv.Sage = 35
+|10JLv.Sage = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

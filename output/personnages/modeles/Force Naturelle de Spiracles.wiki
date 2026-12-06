@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Force Naturelle de Spiracles
+|icon = [[Image:Force Naturelle de Spiracles.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Toutes vos attaques ont une chance de charger un Spiracle supplémentaire. Le taux d'activation augmente en même temps que le niveau de la compétence.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force Naturelle de Spiracles<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Toutes vos attaques ont une chance de charger un Spiracle supplémentaire. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 243000
+| 2jp = 709000
+| 3jp = 2068000
+| 4jp = 6035000
+| 5jp = 17613000
+| 6jp = 51402000
+
+<!-- prérequis par classe -->
+|preSkill.Sentinelle = [[Second Souffle]] Lv1
+| 1JLv.Sentinelle = 0
+| 2JLv.Sentinelle = 0
+| 3JLv.Sentinelle = 0
+| 4JLv.Sentinelle = 0
+| 5JLv.Sentinelle = 0
+| 6JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

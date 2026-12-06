@@ -1,0 +1,104 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Spiracles de Vitalité
+|icon = [[Image:Spiracles de Vitalité.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = Utilise des spiracles pour augmenter la Vitalité. Le nombre de spiracles requis dépend du niveau de la compétence.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise des spiracles pour augmenter la Vitalité. Le nombre de spiracles requis dépend du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Vit]] de
+|fx1magn = 4
+|fx1pLvl = +4
+|fx1card = +1
+
+|fx2desc = Durée
+|fx2magn = 600s
+|fx2pLvl = +0s
+|fx2card = +18s
+
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = +0
+|fx3card = -0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Vit]] de
+|1fx1 = 4
+|2fx1 = 8
+|3fx1 = 12
+|4fx1 = 16
+|5fx1 = 20
+|6fx1 = 24
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Spiracle Energisant]] Lv1
+| 1JLv.Mercenaire = 20
+| 2JLv.Mercenaire = 20
+| 3JLv.Mercenaire = 30
+
+|preSkill.Gladiateur = [[Spiracle Energisant]] Lv4
+| 4JLv.Gladiateur = 25
+| 5JLv.Gladiateur = 25
+| 6JLv.Gladiateur = 30
+
+|preSkill.Sagittaire = [[Spiracle Energisant]] Lv4
+| 4JLv.Sagittaire = 25
+| 5JLv.Sagittaire = 25
+| 6JLv.Sagittaire = 30
+
+|preSkill.Berserker = [[Spiracle Fatal]] Lv1
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+|10JLv.Berserker = 0
+
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv1
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+|10JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

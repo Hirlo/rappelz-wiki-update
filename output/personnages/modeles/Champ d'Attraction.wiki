@@ -1,0 +1,119 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Champ d'Attraction
+|icon = [[Image:Champ d'Attraction.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 2s
+
+|tick = 
+|rnge = 1
+|desc = Augmente le niveau de menace en provoquant les monstres qui vous entourent. La menace générée est basée sur l'Attaque Physique et Magique du personnage
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 60
+|MPpLvl  = MP +10
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Champ d'Attraction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le niveau de menace en provoquant les monstres qui vous entourent. La menace générée est basée sur l'Attaque Physique et Magique du personnage<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la menace de
+|fx1magn = 1000
+|fx1pLvl = +100
+|fx1card = +0
+
+|fx2desc = Durée
+|fx2magn = 3.2s
+|fx2pLvl = +0.2s
+|fx2card = +0s
+
+|fx3desc = Augmente Précision de
+|fx3magn = 0
+|fx3pLvl = 0
+|fx3card = +1
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 60
+| 2mp = 70
+| 3mp = 80
+| 4mp = 90
+| 5mp = 100
+| 6mp = 110
+| 7mp = 120
+| 8mp = 130
+| 9mp = 140
+|10mp = 150
+|11mp = 160
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la menace de
+|1fx1 = 1000
+|2fx1 = 1100
+|3fx1 = 1200
+|4fx1 = 1300
+|5fx1 = 1400
+|0fx2 = Durée
+|1fx2 = 3.2s
+|2fx2 = 3.4s
+|3fx2 = 3.6s
+|4fx2 = 3.8s
+|5fx2 = 4.0s
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Bain de Lumière]] Lv1
+| 1JLv.Paladin = 20
+| 2JLv.Paladin = 20
+| 3JLv.Paladin = 20
+| 4JLv.Paladin = 30
+| 5JLv.Paladin = 40
+
+|preSkill.Champion = [[Bain de Lumière]] Lv1
+| 1JLv.Champion = 25
+| 2JLv.Champion = 25
+| 3JLv.Champion = 25
+| 4JLv.Champion = 30
+| 5JLv.Champion = 40
+
+|preSkill.Templier = [[Cœur de Prière]] Lv1
+| 6JLv.Templier = 0
+| 7JLv.Templier = 0
+| 8JLv.Templier = 0
+| 9JLv.Templier = 0
+|10JLv.Templier = 0
+|11JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

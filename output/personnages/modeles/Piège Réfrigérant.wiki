@@ -1,0 +1,110 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège Réfrigérant
+|icon = [[Image:Piège Réfrigérant.png]]
+
+|cast = 0.3s
+|cool = 15s
+|durn = 3s
+
+|tick = 
+|rnge = 
+|desc = affects enemies within [[AOE]] range of trap; 10s freeze
+
+|typeMagic = 
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège Réfrigérant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège qui s'active à l'approche d'un ennemi et gèle les alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit [[Déf.Mag]] de la cible de
+|fx1magn = ?
+|fx1pLvl = +?
+|fx1card = +0
+
+|fx2desc = Durée du piège
+|fx2magn = 60s
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = Portée de déclenchement
+|fx3magn = 1m
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = Temps d'incantation
+|fx4magn = 1s
+|fx4pLvl = +0s
+|fx4card = -0.1s
+
+|fx5desc = Temps de recharge
+|fx5magn = 15s
+|fx5pLvl = +0s
+|fx5card = -3%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 60
+| 3mp = 70
+| 4mp = 80
+| 5mp = 90
+| 6mp = 100
+| 7mp = 110
+| 8mp = 120
+| 9mp = 130
+|10mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit [[Déf.Mag]] de la cible de
+|1fx1 = ?
+|0fx2 = Durée du piège
+|1fx2 = 60s
+|0fx3 = Portée de déclenchement
+|1fx3 = 1m
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Piège Affaiblissant]] Lv1
+| 1JLv.Sagittaire = 20
+| 2JLv.Sagittaire = 20
+| 3JLv.Sagittaire = 20
+| 4JLv.Sagittaire = 20
+| 5JLv.Sagittaire = 20
+| 6JLv.Sagittaire = 20
+| 7JLv.Sagittaire = 30
+| 8JLv.Sagittaire = 30
+| 9JLv.Sagittaire = 40
+|10JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

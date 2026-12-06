@@ -1,0 +1,155 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèches des Ténèbres
+|icon = [[Image:Flèches des Ténèbres.png]]
+
+|cast = 0.5s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Projette des flèches d'ombre sur la cible de façon consécutive.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 145
+|MPpLvl  = MP +75
+|MPcard  = MP -14
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'ombre sur la cible de façon consécutive.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 146
+|fx1pLvl = +56
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 29%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 145
+| 2mp = 220
+| 3mp = 295
+| 4mp = 370
+| 5mp = 445
+| 6mp = 520
+| 7mp = 595
+| 8mp = 670
+| 9mp = 745
+|10mp = 820
+|11mp = 895
+|12mp = 970
+|13mp = 1045
+|14mp = 1120
+|15mp = 1195
+|16mp = 1270
+|17mp = 1345
+|18mp = 1420
+|19mp = 1495
+|20mp = 1570
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 146
+|2fx1 = 202
+|3fx1 = 258
+|4fx1 = 314
+|5fx1 = 370
+|6fx1 = 426
+|7fx1 = 482
+|8fx1 = 538
+|9fx1 = 594
+|10fx1 = 650
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = .29
+|2fx2 = .34
+|3fx2 = .39
+|4fx2 = .44
+|5fx2 = .49
+|6fx2 = .54
+|7fx2 = .59
+|8fx2 = .64
+|9fx2 = .69
+|10fx2 = .74
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Absorption de Vie]] Lv1
+| 1JLv.Mage = 10
+| 2JLv.Mage = 10
+| 3JLv.Mage = 20
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+|preSkill.Elémentaliste = [[Absorption de Vie]] Lv6
+| 6JLv.Elémentaliste = 10
+| 7JLv.Elémentaliste = 10
+| 8JLv.Elémentaliste = 20
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+|preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv1
+|11JLv.MagicienduChaos = 0
+|12JLv.MagicienduChaos = 0
+|13JLv.MagicienduChaos = 0
+|14JLv.MagicienduChaos = 0
+|15JLv.MagicienduChaos = 0
+|16JLv.MagicienduChaos = 0
+|17JLv.MagicienduChaos = 0
+|18JLv.MagicienduChaos = 0
+|19JLv.MagicienduChaos = 0
+|20JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

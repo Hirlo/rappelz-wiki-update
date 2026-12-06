@@ -1,0 +1,142 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Gisement de Cadavres
+|icon = [[Image:Gisement de Cadavres.png]]
+
+|cast = 1.5s
+|cool = 25s
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = explode the target corpse to cause [[AOE]] damage
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 110
+|MPpLvl  = MP +10
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Gisement de Cadavres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Explose le cadavre ciblé pour infliger des dégâts aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 450
+|fx1pLvl = +450
+|fx1card = +70
+
+|fx2desc = Temps de recharge
+|fx2magn = 90s
+|fx2pLvl = -0
+|fx2card = -6.3s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 110
+| 2mp = 120
+| 3mp = 130
+| 4mp = 140
+| 5mp = 150
+| 6mp = 160
+| 7mp = 170
+| 8mp = 180
+| 9mp = 190
+|10mp = 200
+|11mp = 210
+|12mp = 220
+|13mp = 230
+|14mp = 240
+|15mp = 250
+|16mp = 260
+|17mp = 270
+|18mp = 280
+|19mp = 290
+|20mp = 300
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 450
+|2fx1 = 900
+|3fx1 = 1350
+|4fx1 = 1800
+|5fx1 = 2250
+|6fx1 = 2700
+|7fx1 = 3150
+|8fx1 = 3600
+|9fx1 = 4050
+|10fx1 = 4500
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Fumée Pétrifiante]] Lv1
+| 1JLv.Sorcier = 25
+| 2JLv.Sorcier = 25
+| 3JLv.Sorcier = 25
+| 4JLv.Sorcier = 25
+| 5JLv.Sorcier = 25
+| 6JLv.Sorcier = 25
+| 7JLv.Sorcier = 30
+| 8JLv.Sorcier = 30
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Mana Vampirique]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

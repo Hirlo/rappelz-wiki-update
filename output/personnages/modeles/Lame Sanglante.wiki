@@ -1,0 +1,183 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lame Sanglante
+|icon = [[Image:Lame Sanglante.png]]
+
+|cast = 0s
+|cool = 61s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = damage;heals caster
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 14
+|MPpLvl  = MP +29
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lame Sanglante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque tranchante qui draine des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 35
+|fx1pLvl = +40
+|fx1card = +77
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 100%
+|fx2pLvl = +15%
+|fx2card = +0%
+
+|fx3desc = [[HP]] Soined = Dégâts *
+|fx3magn = 7%
+|fx3pLvl = +0%
+|fx3card = +0%
+
+|fx4desc = Temps de recharge reduction
+|fx4magn = 0%
+|fx4pLvl = +0%
+|fx4card = +2.95%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 14
+| 2mp = 43
+| 3mp = 72
+| 4mp = 101
+| 5mp = 130
+| 6mp = 159
+| 7mp = 188
+| 8mp = 217
+| 9mp = 246
+|10mp = 275
+|11mp = 304
+|12mp = 333
+|13mp = 362
+|14mp = 391
+|15mp = 420
+|16mp = 449
+|17mp = 478
+|18mp = 507
+|19mp = 536
+|20mp = 565
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 35
+|2fx1 = 85
+|3fx1 = 135
+|4fx1 = 185
+|5fx1 = 235
+|6fx1 = 285
+|7fx1 = 335
+|8fx1 = 385
+|9fx1 = 435
+|10fx1 = 485
+|11fx1 = 535
+|12fx1 = 585
+|13fx1 = 635
+|14fx1 = 685
+|15fx1 = 735
+|16fx1 = 785
+|17fx1 = 835
+|18fx1 = 885
+|19fx1 = 935
+|20fx1 = 985
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.0
+|2fx2 = 1.15
+|3fx2 = 1.3
+|4fx2 = 1.45
+|5fx2 = 1.6
+|6fx2 = 1.75
+|7fx2 = 1.9
+|8fx2 = 2.05
+|9fx2 = 2.2
+|10fx2 = 2.35
+|11fx2 = 2.5
+|12fx2 = 2.65
+|13fx2 = 2.8
+|14fx2 = 2.95
+|15fx2 = 3.1
+|16fx2 = 3.25
+|17fx2 = 3.4
+|18fx2 = 3.55
+|19fx2 = 3.7
+|20fx2 = 3.85
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Triple Assaut]] Lv1
+| 1JLv.Rôdeur = 15
+| 2JLv.Rôdeur = 15
+| 3JLv.Rôdeur = 15
+| 4JLv.Rôdeur = 15
+| 5JLv.Rôdeur = 20
+| 6JLv.Rôdeur = 20
+| 7JLv.Rôdeur = 30
+| 8JLv.Rôdeur = 30
+| 9JLv.Rôdeur = 40
+|10JLv.Rôdeur = 40
+
+|preSkill.Assassin = [[Triple Assaut]] Lv11
+|11JLv.Assassin = 15
+|12JLv.Assassin = 15
+|13JLv.Assassin = 15
+|14JLv.Assassin = 15
+|15JLv.Assassin = 20
+|16JLv.Assassin = 20
+|17JLv.Assassin = 30
+|18JLv.Assassin = 30
+|19JLv.Assassin = 40
+|20JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

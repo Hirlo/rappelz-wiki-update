@@ -1,0 +1,121 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Energie Restauratrice
+|icon = [[Image:Energie Restauratrice.png]]
+
+|cast = 1.5s
+|cool = 5min
+|durn = 16s
+
+|tick = 
+|rnge = 30
+|desc = instant heal & [[HOT]] for the target
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 470
+|MPpLvl  = MP +50
+|MPcard  = MP -47
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Restauratrice Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère les HP de la cible pour un certain temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's [[HP]] increase = 30% * [[Att.Mag]] +
+|fx1magn = 550
+|fx1pLvl = +50
+|fx1card = +50
+
+|fx3desc = target's [[HP]] increase par tick (base)
+|fx3magn = 231
+|fx3pLvl = +21
+|fx3card = +21
+
+|fx4desc = target's [[HP]] increase par tick (scaled) = [[Att.Mag]] *
+|fx4magn = 6%
+|fx4pLvl = +0
+|fx4card = +0
+
+|fx5desc = caster's menace increases by
+|fx5magn = 250%
+|fx5pLvl = +0
+|fx5card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 470
+| 2mp = 520
+| 3mp = 570
+| 4mp = 620
+| 5mp = 670
+| 6mp = 720
+| 7mp = 770
+| 8mp = 820
+| 9mp = 870
+|10mp = 920
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's [[HP]] increase = 30% * [[Att.Mag]] +
+|1fx1 = 550
+|2fx1 = 600
+|3fx1 = 650
+|4fx1 = 700
+|5fx1 = 750
+|6fx1 = 800
+|7fx1 = 850
+|8fx1 = 900
+|9fx1 = 950
+|10fx1 = 1000
+|0fx3 = target's [[HP]] increase par tick (base)
+|1fx3 = 231
+|2fx3 = 252
+|3fx3 = 273
+|4fx3 = 294
+|5fx3 = 315
+|6fx3 = 336
+|7fx3 = 357
+|8fx3 = 378
+|9fx3 = 399
+|10fx3 = 420
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Sorcellerie de Résurrection]] Lv1
+| 1JLv.Druide = 30
+| 2JLv.Druide = 30
+| 3JLv.Druide = 30
+| 4JLv.Druide = 30
+| 5JLv.Druide = 30
+| 6JLv.Druide = 30
+| 7JLv.Druide = 30
+| 8JLv.Druide = 30
+| 9JLv.Druide = 40
+|10JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

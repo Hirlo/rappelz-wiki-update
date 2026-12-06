@@ -1,0 +1,118 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lance Terrestre
+|icon = [[Image:Lance Terrestre.png]]
+
+|cast = 1.5s
+|cool = 45s
+|durn = 4s
+
+|tick = 
+|rnge = 16
+|desc = Fait jaillir une lance de pierre du sol qui attaque et étourdit la cible.
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +25
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance Terrestre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Fait jaillir une grande lance de pierre du sol qui attaque et étourdit la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 65
+|fx1pLvl = +65
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 125%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 100%
+|fx3pLvl = +0%
+|fx3card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 75
+| 3mp = 100
+| 4mp = 125
+| 5mp = 150
+| 6mp = 175
+| 7mp = 200
+| 8mp = 225
+| 9mp = 250
+|10mp = 275
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 65
+|2fx1 = 130
+|3fx1 = 195
+|4fx1 = 260
+|5fx1 = 325
+|6fx1 = 390
+|7fx1 = 455
+|8fx1 = 520
+|9fx1 = 585
+|10fx1 = 650
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.25
+|2fx2 = 1.3
+|3fx2 = 1.35
+|4fx2 = 1.4
+|5fx2 = 1.45
+|6fx2 = 1.5
+|7fx2 = 1.55
+|8fx2 = 1.6
+|9fx2 = 1.65
+|10fx2 = 1.7
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Bénédiction de Force]] Lv1
+| 1JLv.Clerc = 25
+| 2JLv.Clerc = 25
+| 3JLv.Clerc = 25
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Sage = [[Bénédiction de Force]] Lv6
+| 6JLv.Sage = 15
+| 7JLv.Sage = 15
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

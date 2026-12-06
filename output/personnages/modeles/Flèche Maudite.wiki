@@ -1,0 +1,150 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Maudite
+|icon = [[Image:Flèche Maudite.png]]
+
+|cast = 0.5s
+|cool = 30s
+|durn = 16s
+
+|tick = 
+|rnge = 
+|desc = Inflige à la cible des dégâts et des dégâts d'ombre sur le temps.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +20
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-29 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Maudite Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige à la cible des dégâts et des dégâts d'ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = initial Dégâts (base)
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = ?
+
+|fx2desc = init. Dégâts (scaled) = [[Att.Phys]] *
+|fx2magn = 220%
+|fx2pLvl = +45%
+|fx2card = +0
+
+|fx3desc = Dégâts par tick (base)
+|fx3magn = 20
+|fx3pLvl = +20
+|fx3card = +9?
+
+|fx4desc = Augmente la menace de
+|fx4magn = 20%
+|fx4pLvl = +0
+|fx4card = +0
+
+|fx5desc = Temps de recharge
+|fx5magn = 30s
+|fx5pLvl = +0
+|fx5card = -0.9s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 70
+| 3mp = 90
+| 4mp = 110
+| 5mp = 130
+| 6mp = 150
+| 7mp = 170
+| 8mp = 190
+| 9mp = 210
+|10mp = 230
+
+<!-- effets cumulés par niveau -->
+|0fx1 = initial Dégâts (base)
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|0fx2 = init. Dégâts (scaled) = [[Att.Phys]] *
+|1fx2 = 2.2
+|2fx2 = 2.65
+|3fx2 = 3.1
+|4fx2 = 3.55
+|5fx2 = 4.0
+|6fx2 = 4.45
+|7fx2 = 4.9
+|8fx2 = 5.35
+|9fx2 = 5.8
+|10fx2 = 6.25
+|0fx3 = Dégâts par tick (base)
+|1fx3 = 20
+|2fx3 = 40
+|3fx3 = 60
+|4fx3 = 80
+|5fx3 = 100
+|6fx3 = 120
+|7fx3 = 140
+|8fx3 = 160
+|9fx3 = 180
+|10fx3 = 200
+|0fx4 = Augmente la menace de
+|1fx4 = 1
+|2fx4 = 1
+|3fx4 = 1
+|4fx4 = 1
+|5fx4 = 1
+|6fx4 = 1
+|7fx4 = 1
+|8fx4 = 1
+|9fx4 = 1
+|10fx4 = 1
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Flèches Perçantes]] Lv1
+| 1JLv.Rôdeur = 30
+| 2JLv.Rôdeur = 30
+| 3JLv.Rôdeur = 30
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Traqueur = [[Flèches Perçantes]] Lv11
+| 6JLv.Traqueur = 20
+| 7JLv.Traqueur = 20
+| 8JLv.Traqueur = 20
+| 9JLv.Traqueur = 30
+|10JLv.Traqueur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

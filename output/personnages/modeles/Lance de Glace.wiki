@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lance de Glace
+|icon = [[Image:Lance de Glace.png]]
+
+|cast = 0s
+|cool = 6s
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = Attaque à l'aide d'une lance de glace infligeant des dégâts sur le temps et diminuant la Vitesse de déplacement de la cible.
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 2700
+|MPpLvl  = MP +300
+|MPcard  = MP -81
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance de Glace<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque à l'aide d'une lance de glace infligeant des dégâts sur le temps et diminuant la Vitesse de déplacement de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 10s
+|fx1pLvl = +0
+|fx1card = +0.6s
+
+|fx2desc = Temps de recharge
+|fx2magn = 6s
+|fx2pLvl = +0
+|fx2card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 2700
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = [[Marais Magique]] Lv2
+| 1JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

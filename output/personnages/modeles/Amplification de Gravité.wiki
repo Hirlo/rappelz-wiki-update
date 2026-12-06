@@ -1,0 +1,99 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Amplification de Gravité
+|icon = [[Image:Amplification de Gravité.png]]
+
+|cast = 0s
+|cool = 6min
+|durn = 2s
+
+|tick = 
+|rnge = 1
+|desc = affecte les enemies dans la zone d'[[AOE]] du lanceur
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Amplification de Gravité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la Vitesse de déplacement et la Rapidité d'Attaque des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la vitesse d'attaque de l'ennemi de
+|fx1magn = 22%
+|fx1pLvl = +2%
+|fx1card = +0%
+
+|fx2desc = Réduit la vitesse de déplacement de l'ennemi de
+|fx2magn = 22%
+|fx2pLvl = +2%
+|fx2card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+| 6mp = 324
+| 7mp = 353
+| 8mp = 382
+| 9mp = 411
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la vitesse d'attaque de l'ennemi de
+|1fx1 = 22%
+|2fx1 = 24%
+|3fx1 = 26%
+|4fx1 = 28%
+|5fx1 = 30%
+|0fx2 = Réduit la vitesse de déplacement de l'ennemi de
+|1fx2 = 22%
+|2fx2 = 24%
+|3fx2 = 26%
+|4fx2 = 28%
+|5fx2 = 30%
+
+<!-- prérequis par classe -->
+|preSkill.Chaman = [[Chute de Rocher]] Lv11
+| 1JLv.Chaman = 35
+| 2JLv.Chaman = 35
+| 3JLv.Chaman = 35
+| 4JLv.Chaman = 35
+| 5JLv.Chaman = 40
+
+|preSkill.Kahuna = [[Créature Magique]] Lv1
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+| 8JLv.Kahuna = 0
+| 9JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

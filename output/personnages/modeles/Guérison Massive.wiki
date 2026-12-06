@@ -1,0 +1,137 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Guérison Massive
+|icon = [[Image:Guérison Massive.png]]
+
+|cast = 3s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Restaure des [[HP]] à tous les membres du groupe.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 990
+|MPpLvl  = MP +90
+|MPcard  = MP -99
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison Massive Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure des HP à tous les membres du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = party's [[HP]] increases by
+|fx1magn = 990
+|fx1pLvl = +90
+|fx1card = +81
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 990
+| 2mp = 1080
+| 3mp = 1170
+| 4mp = 1260
+| 5mp = 1350
+| 6mp = 1440
+| 7mp = 1530
+| 8mp = 1620
+| 9mp = 1710
+|10mp = 1800
+|11mp = 1890
+|12mp = 1980
+|13mp = 2070
+|14mp = 2160
+|15mp = 2250
+|16mp = 2340
+|17mp = 2430
+|18mp = 2520
+|19mp = 2610
+|20mp = 2700
+
+<!-- effets cumulés par niveau -->
+|0fx1 = party's [[HP]] increases by
+|1fx1 = 990
+|2fx1 = 1080
+|3fx1 = 1170
+|4fx1 = 1260
+|5fx1 = 1350
+|6fx1 = 1440
+|7fx1 = 1530
+|8fx1 = 1620
+|9fx1 = 1710
+|10fx1 = 1800
+
+<!-- prérequis par classe -->
+|preSkill.Prêtre = [[Résurrection]] Lv6
+| 1JLv.Prêtre = 15
+| 2JLv.Prêtre = 15
+| 3JLv.Prêtre = 15
+| 4JLv.Prêtre = 15
+| 5JLv.Prêtre = 20
+| 6JLv.Prêtre = 20
+| 7JLv.Prêtre = 30
+| 8JLv.Prêtre = 30
+| 9JLv.Prêtre = 40
+|10JLv.Prêtre = 40
+
+|preSkill.Oracle = [[Ange de la Résurrection]] Lv1
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+|17JLv.Oracle = 0
+|18JLv.Oracle = 0
+|19JLv.Oracle = 0
+|20JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

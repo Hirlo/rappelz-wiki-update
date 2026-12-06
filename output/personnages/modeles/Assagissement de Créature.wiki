@@ -1,0 +1,77 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Assagissement de Créature
+|icon = [[Image:Assagissement de Créature.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente d'un certain % le Max [[MP]] des créatures.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Assagissement de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente d'un certain % le Max MP des créatures.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les [[MP Max]] du familier de
+|fx1magn = 6%
+|fx1pLvl = +6%
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 1650
+| 3jp = 6000
+| 4jp = 14600
+| 5jp = 28800
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les [[MP Max]] du familier de
+|1fx1 = 6%
+|2fx1 = 12%
+|3fx1 = 18%
+|4fx1 = 24%
+|5fx1 = 30%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Renforcement de Créature]] Lv1
+| 1JLv.Charmeur = 15
+| 2JLv.Charmeur = 15
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Dresseur = [[Renforcement de Créature]] Lv1
+| 1JLv.Dresseur = 15
+| 2JLv.Dresseur = 15
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Invocateur = [[Renforcement de Créature]] Lv1
+| 1JLv.Invocateur = 15
+| 2JLv.Invocateur = 15
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

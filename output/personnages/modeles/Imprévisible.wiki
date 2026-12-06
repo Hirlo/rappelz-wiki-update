@@ -1,0 +1,62 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Imprévisible
+|icon = [[Image:Imprévisible.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 8s
+
+|tick = 
+|rnge = 20
+|desc = Inflige aléatoirement un effet sur le temps parmi Etourdissement, Pétrification, Immobilisation et Ralentissement.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 880
+|MPpLvl  = MP +50
+|MPcard  = MP -26
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Imprévisible<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige aléatoirement un effet sur le temps parmi Etourdissement, Pétrification, Immobilisation et Ralentissement.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 300%
+|fx1pLvl = +0
+|fx1card = +9%
+
+|fx2desc = Dégâts de base
+|fx2magn = 3000
+|fx2pLvl = +0
+|fx2card = +90
+
+|fx3desc = Temps de recharge
+|fx3magn = 1min
+|fx3pLvl = +0
+|fx3card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 880
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 300%
+|0fx2 = Dégâts de base
+|1fx2 = 3000
+
+<!-- prérequis par classe -->
+|preSkill.Prédateur = [[Instinct Sauvage]] Lv2
+| 1JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

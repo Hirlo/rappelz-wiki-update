@@ -1,0 +1,108 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège de Terreur
+|icon = [[Image:Piège de Terreur.png]]
+
+|cast = 1.5s
+|cool = 45s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Invoque un nuage immatériel qui cause des dégâts et la panique.
+
+|typeMagic = ombre
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 114
+|MPpLvl  = MP +24
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège de Terreur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un nuage immatériel qui cause des dégâts et la panique.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 370
+|fx1pLvl = +370
+|fx1card = +0
+
+|fx2desc = Durée du piège
+|fx2magn = 60s
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = Portée de déclenchement
+|fx3magn = 1m
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = Casting Delay
+|fx4magn = 1.5s
+|fx4pLvl = +0
+|fx4card = -0.12s
+
+|fx5desc = Temps de recharge
+|fx5magn = 45s
+|fx5pLvl = +0
+|fx5card = -0.9s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 114
+| 2mp = 138
+| 3mp = 162
+| 4mp = 186
+| 5mp = 210
+| 6mp = 234
+| 7mp = 258
+| 8mp = 282
+| 9mp = 306
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 370
+|2fx1 = 740
+|3fx1 = 1110
+|4fx1 = 1480
+|5fx1 = 1850
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Puissance des Ténèbres]] Lv6
+| 1JLv.Sorcier = 30
+| 2JLv.Sorcier = 30
+| 3JLv.Sorcier = 30
+| 4JLv.Sorcier = 30
+| 5JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Frayeur Eternelle]] Lv1
+| 6JLv.Nécromancien = 0
+| 7JLv.Nécromancien = 0
+| 8JLv.Nécromancien = 0
+| 9JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,171 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèches Critiques
+|icon = [[Image:Flèches Critiques.png]]
+
+|cast = 0.5s
+|cool = 5s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Projette consécutivement des flèches sur le point faible de la cible causant des dégâts critiques.Nécessite : Arbalète ~ Arc
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 35
+|MPpLvl  = MP +15
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches Critiques Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette consécutivement des flèches sur le point faible de la cible causant des dégâts critiques.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = (pre-crit) Dégâts de base
+|fx1magn = 35
+|fx1pLvl = +35
+|fx1card = +0
+
+|fx2desc = (pre-crit) Dégâts = [[Att.Phys]] ×
+|fx2magn = 2.65
+|fx2pLvl = +0.15
+|fx2card = +0
+
+|fx3desc = cannot move for
+|fx3magn = 0.1s
+|fx3pLvl = +0.1s
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 35
+| 2mp = 50
+| 3mp = 65
+| 4mp = 80
+| 5mp = 95
+| 6mp = 110
+| 7mp = 125
+| 8mp = 140
+| 9mp = 155
+|10mp = 170
+|11mp = 185
+|12mp = 200
+|13mp = 215
+|14mp = 230
+|15mp = 245
+|16mp = 260
+|17mp = 275
+|18mp = 290
+|19mp = 305
+|20mp = 320
+
+<!-- effets cumulés par niveau -->
+|0fx1 = (pre-crit) Dégâts de base
+|1fx1 = 35
+|2fx1 = 70
+|3fx1 = 105
+|4fx1 = 140
+|5fx1 = 175
+|6fx1 = 210
+|7fx1 = 245
+|8fx1 = 280
+|9fx1 = 315
+|10fx1 = 350
+|0fx2 = (pre-crit) Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.65
+|2fx2 = 2.8
+|3fx2 = 2.95
+|4fx2 = 3.1
+|5fx2 = 3.25
+|6fx2 = 3.4
+|7fx2 = 3.55
+|8fx2 = 3.7
+|9fx2 = 3.85
+|10fx2 = 4.0
+|0fx3 = cannot move for
+|1fx3 = 0.1s
+|2fx3 = 0.2s
+|3fx3 = 0.3s
+|4fx3 = 0.4s
+|5fx3 = 0.5s
+|6fx3 = 0.6s
+|7fx3 = 0.7s
+|8fx3 = 0.8s
+|9fx3 = 0.9s
+|10fx3 = 1.0s
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Flèche Maudite]] Lv1
+| 1JLv.Rôdeur = 35
+| 2JLv.Rôdeur = 35
+| 3JLv.Rôdeur = 35
+| 4JLv.Rôdeur = 35
+| 5JLv.Rôdeur = 40
+
+|preSkill.Traqueur = [[Flèche Maudite]] Lv6
+| 6JLv.Traqueur = 25
+| 7JLv.Traqueur = 25
+| 8JLv.Traqueur = 25
+| 9JLv.Traqueur = 30
+|10JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Volonté d'Acier]] Lv1
+|11JLv.Prédateur = 0
+|12JLv.Prédateur = 0
+|13JLv.Prédateur = 0
+|14JLv.Prédateur = 0
+|15JLv.Prédateur = 0
+|16JLv.Prédateur = 0
+|17JLv.Prédateur = 0
+|18JLv.Prédateur = 0
+|19JLv.Prédateur = 0
+|20JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

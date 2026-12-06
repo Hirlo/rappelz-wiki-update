@@ -1,0 +1,270 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Boule de Feu
+|icon = [[Image:Boule de Feu.png]]
+
+|cast = 2s
+|cool = 25s
+|durn = 14s
+
+|tick = 
+|rnge = 20
+|desc = Cause des dégâts à la cible en projetant une boule de feu.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 21
+|MPpLvl  = MP +11
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Boule de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts à la cible en projetant une boule de feu.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 115%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Dégâts par tick
+|fx3magn = 6
+|fx3pLvl = +6
+|fx3card = +6
+
+|fx4desc = Augmente la menace de
+|fx4magn = 30%
+|fx4pLvl = +0%
+|fx4card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 21
+| 2mp = 32
+| 3mp = 43
+| 4mp = 54
+| 5mp = 65
+| 6mp = 76
+| 7mp = 87
+| 8mp = 98
+| 9mp = 109
+|10mp = 120
+|11mp = 131
+|12mp = 142
+|13mp = 153
+|14mp = 164
+|15mp = 175
+|16mp = 186
+|17mp = 197
+|18mp = 208
+|19mp = 219
+|20mp = 230
+|21mp = 241
+|22mp = 252
+|23mp = 263
+|24mp = 274
+|25mp = 285
+|26mp = 296
+|27mp = 307
+|28mp = 318
+|29mp = 329
+|30mp = 340
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|11fx1 = 440
+|12fx1 = 480
+|13fx1 = 520
+|14fx1 = 560
+|15fx1 = 600
+|16fx1 = 640
+|17fx1 = 680
+|18fx1 = 720
+|19fx1 = 760
+|20fx1 = 800
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.15
+|2fx2 = 1.2
+|3fx2 = 1.25
+|4fx2 = 1.3
+|5fx2 = 1.35
+|6fx2 = 1.4
+|7fx2 = 1.45
+|8fx2 = 1.5
+|9fx2 = 1.55
+|10fx2 = 1.6
+|11fx2 = 1.65
+|12fx2 = 1.7
+|13fx2 = 1.75
+|14fx2 = 1.8
+|15fx2 = 1.85
+|16fx2 = 1.9
+|17fx2 = 1.95
+|18fx2 = 2.0
+|19fx2 = 2.05
+|20fx2 = 2.1
+|0fx3 = Dégâts par tick
+|1fx3 = 6
+|2fx3 = 12
+|3fx3 = 18
+|4fx3 = 24
+|5fx3 = 30
+|6fx3 = 36
+|7fx3 = 42
+|8fx3 = 48
+|9fx3 = 54
+|10fx3 = 60
+|11fx3 = 66
+|12fx3 = 72
+|13fx3 = 78
+|14fx3 = 84
+|15fx3 = 90
+|16fx3 = 96
+|17fx3 = 102
+|18fx3 = 108
+|19fx3 = 114
+|20fx3 = 120
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Flèches Enflammées]] Lv1
+| 1JLv.Mage = 10
+| 2JLv.Mage = 10
+| 3JLv.Mage = 10
+| 4JLv.Mage = 10
+| 5JLv.Mage = 20
+| 6JLv.Mage = 20
+| 7JLv.Mage = 30
+| 8JLv.Mage = 30
+| 9JLv.Mage = 40
+|10JLv.Mage = 40
+
+|preSkill.Invocateur = [[Absorption de Vie]] Lv1
+| 1JLv.Invocateur = 20
+| 2JLv.Invocateur = 20
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 20
+| 5JLv.Invocateur = 20
+| 6JLv.Invocateur = 20
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Elémentaliste = [[Flèches Enflammées]] Lv11
+|11JLv.Elémentaliste = 10
+|12JLv.Elémentaliste = 10
+|13JLv.Elémentaliste = 10
+|14JLv.Elémentaliste = 10
+|15JLv.Elémentaliste = 20
+|16JLv.Elémentaliste = 20
+|17JLv.Elémentaliste = 30
+|18JLv.Elémentaliste = 30
+|19JLv.Elémentaliste = 40
+|20JLv.Elémentaliste = 40
+
+|preSkill.Cabaliste = [[Absorption de Vie]] Lv6
+|11JLv.Cabaliste = 15
+|12JLv.Cabaliste = 15
+|13JLv.Cabaliste = 15
+|14JLv.Cabaliste = 15
+|15JLv.Cabaliste = 20
+|16JLv.Cabaliste = 20
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+|preSkill.MagicienduChaos = [[Aura de Cristal]] Lv1
+|21JLv.MagicienduChaos = 0
+|22JLv.MagicienduChaos = 0
+|23JLv.MagicienduChaos = 0
+|24JLv.MagicienduChaos = 0
+|25JLv.MagicienduChaos = 0
+|26JLv.MagicienduChaos = 0
+|27JLv.MagicienduChaos = 0
+|28JLv.MagicienduChaos = 0
+|29JLv.MagicienduChaos = 0
+|30JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

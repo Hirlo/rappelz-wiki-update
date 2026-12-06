@@ -1,0 +1,124 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fragment de Lune
+|icon = [[Image:Fragment de Lune.png]]
+
+|cast = 0s
+|cool = 2s
+|durn = 10s
+
+|tick = 
+|rnge = 22
+|desc = Après avoir lancé un Fragment de Lune, le taux de dégâts physique et magique infligés à la cible augmente considérablement. L'effet sur le temps peut échouer lorsque vous utilisez un fragment de niveau inférieur à celui de la cible.
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fragment de Lune<Common Skill(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Après avoir lancé un Fragment de Lune, le taux de dégâts physiques et magiques infligés à la cible augmente considérablement.<br>L'effet sur le temps peut échouer lorsque vous utilisez un fragment de niveau inférieur à celui de la cible.<br>Consomme des Fragments de Lune pouvant être achetés à un Marchand de Laks.<br>1 Fragment de Lune pour le niv.1<br>2 Fragments de Lune pour le niv.2<br>4 Fragments de Lune pour le niv.3<br>7 Fragments de Lune pour le niv.4<br>11 Fragments de Lune pour le niv.5<br>16 Fragments de Lune pour le niv.6<br>22 Fragments de Lune pour le niv.7<br>55 Fragments de Lune pour le niv.8<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Consommation en Frag. de Lune
+|fx1magn = 1
+|fx1pLvl = variable
+|fx1card = -0
+
+|fx2desc = 100% de réussite avec rang cible <
+|fx2magn = 1
+|fx2pLvl = +1
+|fx2card = +0
+
+|fx3desc = durée de l'effet
+|fx3magn = 10s
+|fx3pLvl = +0
+|fx3card = +0.7s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+
+<!-- coût en JP par niveau -->
+| 1jp = 1
+| 2jp = 1
+| 3jp = 1
+| 4jp = 1
+| 5jp = 1
+| 6jp = 1
+| 7jp = 1
+| 8jp = 1
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1
+| 2mp = 1
+| 3mp = 1
+| 4mp = 1
+| 5mp = 1
+| 6mp = 1
+| 7mp = 1
+| 8mp = 1
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Consommation en Frag. de Lune
+|1fx1 = 1
+|2fx1 = 2
+|3fx1 = 4
+|4fx1 = 7
+|5fx1 = 11
+|6fx1 = 16
+|7fx1 = 22
+|8fx1 = 55
+|0fx2 = 100% de réussite avec rang cible <
+|1fx2 = 1
+|2fx2 = 2
+|3fx2 = 3
+|4fx2 = 4
+|5fx2 = 5
+|6fx2 = 6
+|7fx2 = 7
+|8fx2 = 8
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = 
+| 1JLv.Disciple = 1
+| 2JLv.Disciple = 1
+| 3JLv.Disciple = 1
+| 4JLv.Disciple = 1
+| 5JLv.Disciple = 1
+| 6JLv.Disciple = 1
+| 7JLv.Disciple = 1
+| 8JLv.Disciple = 1
+
+|preSkill.Vagabond = 
+| 1JLv.Vagabond = 1
+| 2JLv.Vagabond = 1
+| 3JLv.Vagabond = 1
+| 4JLv.Vagabond = 1
+| 5JLv.Vagabond = 1
+| 6JLv.Vagabond = 1
+| 7JLv.Vagabond = 1
+| 8JLv.Vagabond = 1
+
+|preSkill.Adepte = 
+| 1JLv.Adepte = 1
+| 2JLv.Adepte = 1
+| 3JLv.Adepte = 1
+| 4JLv.Adepte = 1
+| 5JLv.Adepte = 1
+| 6JLv.Adepte = 1
+| 7JLv.Adepte = 1
+| 8JLv.Adepte = 1
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

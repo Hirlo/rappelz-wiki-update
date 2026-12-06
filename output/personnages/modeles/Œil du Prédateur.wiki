@@ -1,0 +1,74 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Œil du Prédateur
+|icon = [[Image:Œil du Prédateur.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Dévoile brièvement les cibles camouflées.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 65
+|MPpLvl  = MP +15
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Œil du Prédateur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Dévoile brièvement les cibles camouflées.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = visible range
+|fx1magn = 11m
+|fx1pLvl = +2m
+|fx1card = +0m
+
+|fx2desc = Durée
+|fx2magn = 5s
+|fx2pLvl = +5s
+|fx2card = +1.5s
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = -0s
+|fx3card = -3%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 87700
+| 3jp = 162000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 65
+| 2mp = 80
+| 3mp = 95
+
+<!-- effets cumulés par niveau -->
+|0fx1 = visible range
+|1fx1 = 11m
+|2fx1 = 13m
+|3fx1 = 15m
+|0fx2 = Durée
+|1fx2 = 5s
+|2fx2 = 10s
+|3fx2 = 15s
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Maîtrise de la Longue Portée]] Lv11
+| 1JLv.Sagittaire = 5
+| 2JLv.Sagittaire = 15
+| 3JLv.Sagittaire = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,153 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Explosion Pétrifiante
+|icon = [[Image:Explosion Pétrifiante.png]]
+
+|cast = 2s
+|cool = 30s
+|durn = 3s
+
+|tick = 
+|rnge = 14
+|desc = earth [[DOT]] & petrification
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 152
+|MPpLvl  = MP +15
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion Pétrifiante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts de terre sur le temps avec une chance de pétrifier la cible. Une cible pétrifiée ne peut plus attaquer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base par tick
+|fx1magn = 135
+|fx1pLvl = +15
+|fx1card = +15
+
+|fx2desc = Dégâts par tick = [[Att.Mag]] ×
+|fx2magn = 10%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 152
+| 2mp = 167
+| 3mp = 182
+| 4mp = 197
+| 5mp = 212
+| 6mp = 227
+| 7mp = 242
+| 8mp = 257
+| 9mp = 272
+|10mp = 287
+|11mp = 302
+|12mp = 317
+|13mp = 332
+|14mp = 347
+|15mp = 362
+|16mp = 377
+|17mp = 392
+|18mp = 407
+|19mp = 422
+|20mp = 437
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base par tick
+|1fx1 = 135
+|2fx1 = 150
+|3fx1 = 165
+|4fx1 = 180
+|5fx1 = 195
+|6fx1 = 210
+|7fx1 = 225
+|8fx1 = 240
+|9fx1 = 255
+|10fx1 = 270
+|0fx2 = Dégâts par tick = [[Att.Mag]] ×
+|1fx2 = .1
+|2fx2 = .2
+|3fx2 = .3
+|4fx2 = .4
+|5fx2 = .5
+|6fx2 = .6
+|7fx2 = .7
+|8fx2 = .8
+|9fx2 = .9
+|10fx2 = 1.0
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Chute de Rocher]] Lv11
+| 1JLv.Druide = 25
+| 2JLv.Druide = 25
+| 3JLv.Druide = 25
+| 4JLv.Druide = 25
+| 5JLv.Druide = 25
+| 6JLv.Druide = 25
+| 7JLv.Druide = 30
+| 8JLv.Druide = 30
+| 9JLv.Druide = 40
+|10JLv.Druide = 40
+
+|preSkill.Archidruide = [[Jugement Dernier]] Lv1
+|11JLv.Archidruide = 0
+|12JLv.Archidruide = 0
+|13JLv.Archidruide = 0
+|14JLv.Archidruide = 0
+|15JLv.Archidruide = 0
+|16JLv.Archidruide = 0
+|17JLv.Archidruide = 0
+|18JLv.Archidruide = 0
+|19JLv.Archidruide = 0
+|20JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

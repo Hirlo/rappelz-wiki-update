@@ -1,0 +1,129 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Régénération de Créature
+|icon = [[Image:Régénération de Créature.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la restauration des HP-MP de vos créatures.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Régénération de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la restauration des HP-MP de vos créatures.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP.Recov]] du familier de
+|fx1magn = 10%
+|fx1pLvl = +10%
+|fx1card = nc
+
+|fx2desc = Augmente [[MP.Recov]] du familier de
+|fx2magn = 10%
+|fx2pLvl = +10%
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 1650
+| 3jp = 6000
+| 4jp = 14600
+| 5jp = 28800
+| 6jp = 52000
+| 7jp = 72000
+| 8jp = 116000
+| 9jp = 183000
+|10jp = 289000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP.Recov]] du familier de
+|1fx1 = 10%
+|2fx1 = 20%
+|3fx1 = 30%
+|4fx1 = 40%
+|5fx1 = 50%
+|6fx1 = 60%
+|7fx1 = 70%
+|8fx1 = 80%
+|9fx1 = 90%
+|10fx1 = 100%
+|0fx2 = Augmente [[MP.Recov]] du familier de
+|1fx2 = 10%
+|2fx2 = 20%
+|3fx2 = 30%
+|4fx2 = 40%
+|5fx2 = 50%
+|6fx2 = 60%
+|7fx2 = 70%
+|8fx2 = 80%
+|9fx2 = 90%
+|10fx2 = 100%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Assagissement de Créature]] Lv1
+| 1JLv.Charmeur = 25
+| 2JLv.Charmeur = 25
+| 3JLv.Charmeur = 25
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Apprivoisement]] Lv6
+| 6JLv.Belluaire = 20
+| 7JLv.Belluaire = 20
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Dresseur = [[Assagissement de Créature]] Lv1
+| 1JLv.Dresseur = 25
+| 2JLv.Dresseur = 25
+| 3JLv.Dresseur = 25
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Apprivoisement]] Lv6
+| 6JLv.Animiste = 20
+| 7JLv.Animiste = 20
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Invocateur = [[Assagissement de Créature]] Lv1
+| 1JLv.Invocateur = 25
+| 2JLv.Invocateur = 25
+| 3JLv.Invocateur = 25
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Apprivoisement]] Lv6
+| 6JLv.Cabaliste = 20
+| 7JLv.Cabaliste = 20
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Mur de Feu
+|icon = [[Image:Mur de Feu.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Enflamme la cible et la zone qui l'entoure. Inflige des dégâts de feu sur le temps aux ennemis présents dans la zone.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 180
+|MPpLvl  = MP +90
+|MPcard  = MP -18
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mur de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enflamme la cible et la zone qui l'entoure. Inflige des dégâts de feu sur le temps aux ennemis présents dans la zone.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick
+|fx1magn = 15
+|fx1pLvl = +15
+|fx1card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 180
+| 2mp = 270
+| 3mp = 360
+| 4mp = 450
+| 5mp = 540
+| 6mp = 630
+| 7mp = 720
+| 8mp = 810
+| 9mp = 900
+|10mp = 990
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts par tick
+|1fx1 = 15
+|2fx1 = 30
+|3fx1 = 45
+|4fx1 = 60
+|5fx1 = 75
+|6fx1 = 90
+|7fx1 = 105
+|8fx1 = 120
+|9fx1 = 135
+|10fx1 = 150
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Flamme Brûlante]] Lv1
+| 1JLv.Mage = 25
+| 2JLv.Mage = 25
+| 3JLv.Mage = 25
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+|preSkill.Elémentaliste = [[Boule de Feu]] Lv11
+| 6JLv.Elémentaliste = 15
+| 7JLv.Elémentaliste = 15
+| 8JLv.Elémentaliste = 20
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

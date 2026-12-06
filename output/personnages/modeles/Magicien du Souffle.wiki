@@ -1,0 +1,59 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Magicien du Souffle
+|icon = [[Image:Magicien du Souffle.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente le Taux de Critique en fonction de votre Chance. Augmente la Précision M. en fonction de votre Précision P.Cette compétence est affectée par les objets et autres compétences
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magicien du Souffle<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Taux de Critique en fonction de votre Chance. Augmente la Précision M. en fonction de votre Précision P.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Taux critique de
+|fx1magn = 12%
+|fx1pLvl = +2%
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+
+<!-- coût en JP par niveau -->
+| 1jp = 1173000
+| 2jp = 4279000
+| 3jp = 15609000
+| 4jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Taux critique de
+|1fx1 = 12%
+|2fx1 = 14%
+|3fx1 = 16%
+|4fx1 = 18%
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = [[Créature Magique]] Lv1
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

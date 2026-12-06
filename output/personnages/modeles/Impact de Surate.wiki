@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Impact de Surate
+|icon = [[Image:Impact de Surate.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 5s
+
+|tick = 
+|rnge = 
+|desc = Donne une chance d'obtenir le bienfait Impact de Surate lorsque vous attaquez.Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact de Surate<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'obtenir le bienfait Impact de Surate lorsque vous attaquez.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+
+<!-- coût en JP par niveau -->
+| 1jp = 1173000
+| 2jp = 4279000
+| 3jp = 15609000
+| 4jp = 56940000
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Attaque de l'Ombre Avancée]] Lv1
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+| 3JLv.Exécuteur = 0
+| 4JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

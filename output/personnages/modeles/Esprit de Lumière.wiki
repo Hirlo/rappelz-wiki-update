@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Esprit de Lumière
+|icon = [[Image:Esprit de Lumière.png]]
+
+|cast = 1s
+|cool = 5min
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente la puissance des attaques magiques de type foudre.
+
+|typeMagic = air
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit de Lumière<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance des attaques magiques de type foudre.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = 5min
+|fx1pLvl = +nans
+|fx1card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 50
+| 3mp = 60
+| 4mp = 70
+| 5mp = 80
+| 6mp = 90
+| 7mp = 100
+| 8mp = 110
+| 9mp = 120
+|10mp = 130
+
+<!-- prérequis par classe -->
+|preSkill.MagicienduChaos = [[Inversion du Temps]] Lv1
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+| 3JLv.MagicienduChaos = 0
+| 4JLv.MagicienduChaos = 0
+| 5JLv.MagicienduChaos = 0
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

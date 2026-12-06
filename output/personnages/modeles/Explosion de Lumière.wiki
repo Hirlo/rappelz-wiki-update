@@ -1,0 +1,153 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Explosion de Lumière
+|icon = [[Image:Explosion de Lumière.png]]
+
+|cast = 1s
+|cool = 30s
+|durn = 1s
+
+|tick = 
+|rnge = 16
+|desc = Cause une explosion lumineuse infligeant des dégâts tout en ayant une chance d'étourdir votre cible.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 38
+|MPpLvl  = MP +4
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion de Lumière Niv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une explosion lumineuse infligeant des dégâts tout en ayant une chance d'étourdir votre cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 52
+|fx1pLvl = +52
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 205%
+|fx2pLvl = +10
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 38
+| 2mp = 42
+| 3mp = 46
+| 4mp = 50
+| 5mp = 54
+| 6mp = 58
+| 7mp = 62
+| 8mp = 66
+| 9mp = 70
+|10mp = 74
+|11mp = 78
+|12mp = 82
+|13mp = 86
+|14mp = 90
+|15mp = 94
+|16mp = 98
+|17mp = 102
+|18mp = 106
+|19mp = 110
+|20mp = 114
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 52
+|2fx1 = 104
+|3fx1 = 156
+|4fx1 = 208
+|5fx1 = 260
+|6fx1 = 312
+|7fx1 = 364
+|8fx1 = 416
+|9fx1 = 468
+|10fx1 = 520
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.05
+|2fx2 = 2.15
+|3fx2 = 2.25
+|4fx2 = 2.35
+|5fx2 = 2.45
+|6fx2 = 2.55
+|7fx2 = 2.65
+|8fx2 = 2.75
+|9fx2 = 2.85
+|10fx2 = 2.95
+
+<!-- prérequis par classe -->
+|preSkill.Champion = [[Flash Divin]] Lv1
+| 1JLv.Champion = 35
+| 2JLv.Champion = 35
+| 3JLv.Champion = 35
+| 4JLv.Champion = 35
+| 5JLv.Champion = 35
+| 6JLv.Champion = 35
+| 7JLv.Champion = 35
+| 8JLv.Champion = 35
+| 9JLv.Champion = 40
+|10JLv.Champion = 40
+
+|preSkill.Héros = [[Duo Fatal]] Lv1
+|11JLv.Héros = 0
+|12JLv.Héros = 0
+|13JLv.Héros = 0
+|14JLv.Héros = 0
+|15JLv.Héros = 0
+|16JLv.Héros = 0
+|17JLv.Héros = 0
+|18JLv.Héros = 0
+|19JLv.Héros = 0
+|20JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

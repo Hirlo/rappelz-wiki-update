@@ -1,0 +1,116 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Jugement Divin
+|icon = [[Image:Jugement Divin.png]]
+
+|cast = 0s
+|cool = 3min
+|durn = 5s
+
+|tick = 
+|rnge = 3
+|desc = may stun enemies within [[AOE]] range
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 338
+|MPpLvl  = MP +34
+|MPcard  = MP -33
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Jugement Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque les ennemis à distance en y joignant les forces de la Lumière, avec une chance de les étourdir.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 90
+|fx1pLvl = +90
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 200%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = menace increased by
+|fx3magn = 100%
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 338
+| 2mp = 372
+| 3mp = 406
+| 4mp = 440
+| 5mp = 474
+| 6mp = 508
+| 7mp = 542
+| 8mp = 576
+| 9mp = 610
+|10mp = 644
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 90
+|2fx1 = 180
+|3fx1 = 270
+|4fx1 = 360
+|5fx1 = 450
+|6fx1 = 540
+|7fx1 = 630
+|8fx1 = 720
+|9fx1 = 810
+|10fx1 = 900
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2
+|2fx2 = 2.1
+|3fx2 = 2.2
+|4fx2 = 2.3
+|5fx2 = 2.4
+|6fx2 = 2.5
+|7fx2 = 2.6
+|8fx2 = 2.7
+|9fx2 = 2.8
+|10fx2 = 2.9
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Masse Assommante]] Lv6
+| 1JLv.Paladin = 40
+| 2JLv.Paladin = 40
+| 3JLv.Paladin = 40
+| 4JLv.Paladin = 40
+| 5JLv.Paladin = 40
+| 6JLv.Paladin = 40
+| 7JLv.Paladin = 40
+| 8JLv.Paladin = 40
+| 9JLv.Paladin = 40
+|10JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

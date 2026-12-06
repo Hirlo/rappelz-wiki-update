@@ -1,0 +1,134 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bouclier Offensif
+|icon = [[Image:Bouclier Offensif.png]]
+
+|cast = 0s
+|cool = 10s
+|durn = 5s
+
+|tick = 
+|rnge = 
+|desc = requires shield
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 45
+|MPpLvl  = MP +15
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Offensif Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette le bouclier, et inflige des dégâts à la cible en augmentant le niveau de menace.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit l'[[Att.Phys]] de la cible de
+|fx1magn = 15
+|fx1pLvl = +15
+|fx1card = +5
+
+|fx2desc = Dégâts de base
+|fx2magn = 150
+|fx2pLvl = +150
+|fx2card = +35
+
+|fx3desc = Dégâts = [[Att.Phys]] ×
+|fx3magn = 110%
+|fx3pLvl = +10%
+|fx3card = +5%
+
+|fx4desc = Augmente la menace de
+|fx4magn = 150%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 45
+| 2mp = 60
+| 3mp = 75
+| 4mp = 90
+| 5mp = 105
+| 6mp = 120
+| 7mp = 135
+| 8mp = 150
+| 9mp = 165
+|10mp = 180
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit l'[[Att.Phys]] de la cible de
+|1fx1 = 15
+|2fx1 = 30
+|3fx1 = 45
+|4fx1 = 60
+|5fx1 = 75
+|6fx1 = 90
+|7fx1 = 105
+|8fx1 = 120
+|9fx1 = 135
+|10fx1 = 150
+|0fx2 = Dégâts de base
+|1fx2 = 150
+|2fx2 = 300
+|3fx2 = 450
+|4fx2 = 600
+|5fx2 = 750
+|6fx2 = 900
+|7fx2 = 1050
+|8fx2 = 1200
+|9fx2 = 1350
+|10fx2 = 1500
+|0fx3 = Dégâts = [[Att.Phys]] ×
+|1fx3 = 1.1
+|2fx3 = 1.2
+|3fx3 = 1.3
+|4fx3 = 1.4
+|5fx3 = 1.5
+|6fx3 = 1.6
+|7fx3 = 1.7
+|8fx3 = 1.8
+|9fx3 = 1.9
+|10fx3 = 2.0
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Maîtrise du Bouclier]] Lv1
+| 1JLv.Chevalier = 5
+| 2JLv.Chevalier = 10
+| 3JLv.Chevalier = 20
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Paladin = [[Maîtrise du Bouclier]] Lv11
+| 6JLv.Paladin = 5
+| 7JLv.Paladin = 10
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

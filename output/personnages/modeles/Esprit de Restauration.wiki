@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Esprit de Restauration
+|icon = [[Image:Esprit de Restauration.png]]
+
+|cast = 1s
+|cool = 3min
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = affects allies within [[AOE]] range of caster
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 330
+|MPpLvl  = MP +30
+|MPcard  = MP -33
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit de Restauration Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un esprit qui régénère continuellement vos HP et ceux des alliés qui vous entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = ally's [[HP]] increase par tick
+|fx1magn = 205
+|fx1pLvl = +15
+|fx1card = +0
+
+|fx2desc = Temps de recharge
+|fx2magn = 170s
+|fx2pLvl = -10s
+|fx2card = -3,6s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 330
+| 2mp = 360
+| 3mp = 390
+| 4mp = 420
+| 5mp = 450
+| 6mp = 480
+| 7mp = 510
+| 8mp = 540
+| 9mp = 570
+
+<!-- effets cumulés par niveau -->
+|0fx1 = ally's [[HP]] increase par tick
+|1fx1 = 205
+|2fx1 = 220
+|3fx1 = 235
+|4fx1 = 250
+|5fx1 = 265
+|6fx1 = 280
+|7fx1 = 295
+|8fx1 = 310
+|9fx1 = 325
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Energie Restauratrice]] Lv1
+| 1JLv.Druide = 40
+| 2JLv.Druide = 40
+| 3JLv.Druide = 40
+| 4JLv.Druide = 40
+| 5JLv.Druide = 40
+
+|preSkill.Archidruide = [[Cérémonie Magique]] Lv1
+| 6JLv.Archidruide = 0
+| 7JLv.Archidruide = 0
+| 8JLv.Archidruide = 0
+| 9JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

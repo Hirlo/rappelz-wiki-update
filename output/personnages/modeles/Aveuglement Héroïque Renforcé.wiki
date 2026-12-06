@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Aveuglement Héroïque Renforcé
+|icon = [[Image:Aveuglement Héroïque Renforcé.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 1s
+
+|tick = 
+|rnge = 
+|desc = Diminue les MP.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aveuglement Héroïque Renforcé<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue les MP. -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Aveuglement Héroïque]] Lv1
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+| 3JLv.Exécuteur = 0
+| 4JLv.Exécuteur = 100
+| 5JLv.Exécuteur = 103
+| 6JLv.Exécuteur = 106
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

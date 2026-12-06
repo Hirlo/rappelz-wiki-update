@@ -1,0 +1,163 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pluie de Flèches
+|icon = [[Image:Pluie de Flèches.png]]
+
+|cast = 0.3s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires bow to hit enemies within [[AOE]] range of target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 338
+|MPpLvl  = MP +34
+|MPcard  = MP -33
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie de Flèches Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie de flèches qui inflige des dégâts à la cible et les ennemis qui l'entourent. Vous ne pourrez pas bouger pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = number of attacks
+|fx1magn = 10
+|fx1pLvl = +0
+|fx1card = +0
+
+|fx2desc = Dégâts de base =
+|fx2magn = 20
+|fx2pLvl = +20
+|fx2card = +70
+
+|fx3desc = Dégâts = [[Att.Phys]] ×
+|fx3magn = 30%
+|fx3pLvl = +10%
+|fx3card = +4%
+
+|fx4desc = Durée Archer is immobile
+|fx4magn = 10s
+|fx4pLvl = +0s
+|fx4card = +0s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 338
+| 2mp = 372
+| 3mp = 406
+| 4mp = 440
+| 5mp = 474
+| 6mp = 508
+| 7mp = 542
+| 8mp = 576
+| 9mp = 610
+|10mp = 644
+|11mp = 678
+|12mp = 712
+|13mp = 746
+|14mp = 780
+|15mp = 814
+|16mp = 848
+|17mp = 882
+|18mp = 916
+|19mp = 950
+|20mp = 984
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Dégâts de base =
+|1fx2 = 20
+|2fx2 = 40
+|3fx2 = 60
+|4fx2 = 80
+|5fx2 = 100
+|6fx2 = 120
+|7fx2 = 140
+|8fx2 = 160
+|9fx2 = 180
+|10fx2 = 200
+|0fx3 = Dégâts = [[Att.Phys]] ×
+|1fx3 = 0.3
+|2fx3 = 0.4
+|3fx3 = 0.5
+|4fx3 = 0.6
+|5fx3 = 0.7
+|6fx3 = 0.8
+|7fx3 = 0.9
+|8fx3 = 1.0
+|9fx3 = 1.1
+|10fx3 = 1.2
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Flèche de Spiracle Givré]] Lv6
+| 1JLv.Sagittaire = 20
+| 2JLv.Sagittaire = 20
+| 3JLv.Sagittaire = 20
+| 4JLv.Sagittaire = 20
+| 5JLv.Sagittaire = 20
+| 6JLv.Sagittaire = 20
+| 7JLv.Sagittaire = 30
+| 8JLv.Sagittaire = 30
+| 9JLv.Sagittaire = 40
+|10JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Energie de Mana]] Lv1
+|11JLv.Sentinelle = 0
+|12JLv.Sentinelle = 0
+|13JLv.Sentinelle = 0
+|14JLv.Sentinelle = 0
+|15JLv.Sentinelle = 0
+|16JLv.Sentinelle = 0
+|17JLv.Sentinelle = 0
+|18JLv.Sentinelle = 0
+|19JLv.Sentinelle = 0
+|20JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

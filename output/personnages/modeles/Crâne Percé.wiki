@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Crâne Percé
+|icon = [[Image:Crâne Percé.png]]
+
+|cast = 2s
+|cool = 4s
+|durn = 
+
+|tick = 
+|rnge = 18
+|desc = Lance un crâne qui bondit d'un ennemi à l'autre en lui infligeant des dégâts.La puissance augmente à chaque coup porté.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 2220
+|MPpLvl  = MP +20
+|MPcard  = MP -67
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Crâne Percé<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Lance un crâne qui bondit d'un ennemi à l'autre en lui infligeant des dégâts.<br>La puissance augmente à chaque coup porté.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = 4s
+|fx1pLvl = +0
+|fx1card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 2220
+
+<!-- prérequis par classe -->
+|preSkill.Nécromancien = [[Mana Vampirique]] Lv2
+| 1JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

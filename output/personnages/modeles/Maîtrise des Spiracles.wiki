@@ -1,0 +1,79 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise des Spiracles
+|icon = [[Image:Maîtrise des Spiracles.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Permet l'utilisation de spiracles. Le nombre maximal de Spiracles que vous pouvez utiliser dépend du niveau de cette compétence.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise des Spiracles Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet l'utilisation de spiracles. Le nombre maximal de Spiracles que vous pouvez utiliser dépend du niveau de cette compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 4010
+| 3jp = 16600
+| 4jp = 52000
+| 5jp = 105000
+| 6jp = 194000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = 
+| 1JLv.Mercenaire = 1
+| 2JLv.Mercenaire = 15
+| 3JLv.Mercenaire = 30
+
+|preSkill.Gladiateur = 
+| 4JLv.Gladiateur = 1
+| 5JLv.Gladiateur = 15
+| 6JLv.Gladiateur = 30
+
+|preSkill.Sagittaire = 
+| 4JLv.Sagittaire = 1
+| 5JLv.Sagittaire = 15
+| 6JLv.Sagittaire = 30
+
+|preSkill.Berserker = [[Spiracle Fatal]] Lv1
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+|10JLv.Berserker = 0
+
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv1
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+|10JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

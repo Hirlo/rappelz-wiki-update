@@ -1,0 +1,56 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Rappel de Créature
+|icon = [[Image:Rappel de Créature.png]]
+
+|cast = 0.5s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Rappelle la créature invoquée à l'intérieur de sa carte
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 5
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rappel de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Rappelle la créature invoquée à l'intérieur de sa carte.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit number of summoned [[pet]]s de
+|fx1magn = 1
+|fx1pLvl = NA
+|fx1card = NC
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+
+<!-- coût en MP par utilisation -->
+| 1mp = 5
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit number of summoned [[pet]]s de
+|1fx1 = 1
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = [[Contrôle de Créature]] Lv1
+| 1JLv.Disciple = 4
+
+|preSkill.Vagabond = [[Contrôle de Créature]] Lv1
+| 1JLv.Vagabond = 4
+
+|preSkill.Adepte = [[Contrôle de Créature]] Lv1
+| 1JLv.Adepte = 4
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

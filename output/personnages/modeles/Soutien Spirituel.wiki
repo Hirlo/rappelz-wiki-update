@@ -1,0 +1,199 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soutien Spirituel
+|icon = [[Image:Soutien Spirituel.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente la puissance des incantations et les MP de vos créatures invoquées. Un seul soutien peut être actif.
+
+|typeMagic = air
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien Spirituel Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance des incantations et les MP de vos créatures invoquées. Un seul soutien peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 2.5
+|fx1pLvl = +2.5
+|fx1card = -0
+
+|fx2desc = Augmente l'[[Att.Mag]] du familier de
+|fx2magn = 5
+|fx2pLvl = +5
+|fx2card = +5
+
+|fx3desc = Augmente les [[MP Max]] du familier de
+|fx3magn = 30
+|fx3pLvl = +30
+|fx3card = +30
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 30
+| 3mp = 35
+| 4mp = 40
+| 5mp = 45
+| 6mp = 50
+| 7mp = 55
+| 8mp = 60
+| 9mp = 65
+|10mp = 70
+|11mp = 75
+|12mp = 80
+|13mp = 85
+|14mp = 90
+|15mp = 95
+|16mp = 100
+|17mp = 105
+|18mp = 110
+|19mp = 115
+|20mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 2.5
+|2fx1 = 5
+|3fx1 = 7.5
+|4fx1 = 10
+|5fx1 = 12.5
+|6fx1 = 15
+|7fx1 = 17.5
+|8fx1 = 20
+|9fx1 = 22.5
+|10fx1 = 25
+|11fx1 = 27.5
+|12fx1 = 30
+|13fx1 = 32.5
+|14fx1 = 35
+|15fx1 = 37.5
+|16fx1 = 40
+|17fx1 = 42.5
+|18fx1 = 45
+|19fx1 = 47.5
+|20fx1 = 50
+|0fx2 = Augmente l'[[Att.Mag]] du familier de
+|1fx2 = 5
+|2fx2 = 10
+|3fx2 = 15
+|4fx2 = 20
+|5fx2 = 25
+|6fx2 = 30
+|7fx2 = 35
+|8fx2 = 40
+|9fx2 = 45
+|10fx2 = 50
+|11fx2 = 55
+|12fx2 = 60
+|13fx2 = 65
+|14fx2 = 70
+|15fx2 = 75
+|16fx2 = 80
+|17fx2 = 85
+|18fx2 = 90
+|19fx2 = 95
+|20fx2 = 100
+|0fx3 = Augmente les [[MP Max]] du familier de
+|1fx3 = 30
+|2fx3 = 60
+|3fx3 = 90
+|4fx3 = 120
+|5fx3 = 150
+|6fx3 = 180
+|7fx3 = 210
+|8fx3 = 240
+|9fx3 = 270
+|10fx3 = 300
+|11fx3 = 330
+|12fx3 = 360
+|13fx3 = 390
+|14fx3 = 420
+|15fx3 = 450
+|16fx3 = 480
+|17fx3 = 510
+|18fx3 = 540
+|19fx3 = 570
+|20fx3 = 600
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Stabilité de Créature]] Lv1
+| 1JLv.Invocateur = 10
+| 2JLv.Invocateur = 10
+| 3JLv.Invocateur = 10
+| 4JLv.Invocateur = 10
+| 5JLv.Invocateur = 20
+| 6JLv.Invocateur = 20
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Stabilité de Créature]] Lv4
+|11JLv.Cabaliste = 10
+|12JLv.Cabaliste = 10
+|13JLv.Cabaliste = 10
+|14JLv.Cabaliste = 10
+|15JLv.Cabaliste = 20
+|16JLv.Cabaliste = 20
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

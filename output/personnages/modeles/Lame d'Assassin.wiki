@@ -1,0 +1,50 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lame d'Assassin
+|icon = [[Image:Lame d'Assassin.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Ajoute des dégâts supplémentaires aux attaques en fonction de l'Attaque Magique. Nécessite : Double Epées .
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 650
+|MPpLvl  = MP +50
+|MPcard  = MP -20
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lame d'Assassin<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts supplémentaires aux attaques en fonction de l'Attaque Magique. Nécessite : Double Epées .<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 250 MP
+|fx1pLvl = +0
+|fx1card = -10 MP
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 650
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 250 MP
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Incision des Ténèbres]] Lv2
+| 1JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

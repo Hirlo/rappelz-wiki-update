@@ -1,0 +1,43 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Charge de Spiracle Ultime
+|icon = [[Image:Charge de Spiracle Ultime.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Charge les spiracles au maximum et vous restaure des MP et HP.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +15
+|MPcard  = MP -3
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Spiracle Ultime<God of fight, Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation :#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Charge les spiracles au maximum et vous restaure des MP et HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = [[Spiracle Fatal]] Lv2
+| 1JLv.Berserker = 0
+
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv2
+| 1JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

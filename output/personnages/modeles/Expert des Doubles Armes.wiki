@@ -1,0 +1,193 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Expert des Doubles Armes
+|icon = [[Image:Expert des Doubles Armes.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Permet l'utilisation de Double Dagues et Double Épées, et augmente la précision ainsi que la rapidité d'attaque.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-30 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Expert des Doubles Armes Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet l'utilisation de Double Dagues et Double Épées, et augmente la précision ainsi que la rapidité d'attaque.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = sword Vitesse d'attaque
+|fx1magn = 75.5
+|fx1pLvl = +0.5
+|fx1card = nc
+
+|fx2desc = dirk Vitesse d'attaque
+|fx2magn = 83.5
+|fx2pLvl = +0.5
+|fx2card = nc
+
+|fx3desc = main-hand [[Att.Phys]]
+|fx3magn = 64%
+|fx3pLvl = +4%
+|fx3card = nc
+
+|fx4desc = off-hand [[Att.Phys]]
+|fx4magn = 24%
+|fx4pLvl = +4%
+|fx4card = nc
+
+|fx5desc = dual-wield Précision = Précision *
+|fx5magn = 90%
+|fx5pLvl = +1%
+|fx5card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 1650
+| 3jp = 6000
+| 4jp = 14600
+| 5jp = 28800
+| 6jp = 52000
+| 7jp = 72000
+| 8jp = 116000
+| 9jp = 183000
+|10jp = 289000
+|11jp = 395000
+|12jp = 501000
+|13jp = 607000
+|14jp = 713000
+|15jp = 819000
+|16jp = 925000
+|17jp = 1031000
+|18jp = 1137000
+|19jp = 1243000
+|20jp = 1349000
+|21jp = 1455000
+|22jp = 1561000
+|23jp = 1667000
+|24jp = 1773000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = sword Vitesse d'attaque
+|1fx1 = 75.5
+|2fx1 = 76.0
+|3fx1 = 76.5
+|4fx1 = 77.0
+|5fx1 = 77.5
+|6fx1 = 78.0
+|7fx1 = 78.5
+|8fx1 = 79.0
+|9fx1 = 79.5
+|10fx1 = 80.0
+|0fx2 = dirk Vitesse d'attaque
+|1fx2 = 83.5
+|2fx2 = 84.0
+|3fx2 = 84.5
+|4fx2 = 85.0
+|5fx2 = 85.5
+|6fx2 = 86.0
+|7fx2 = 86.5
+|8fx2 = 87.0
+|9fx2 = 87.5
+|10fx2 = 88.0
+|0fx3 = main-hand [[Att.Phys]]
+|1fx3 = 64%
+|2fx3 = 68%
+|3fx3 = 72%
+|4fx3 = 76%
+|5fx3 = 80%
+|6fx3 = 84%
+|7fx3 = 88%
+|8fx3 = 92%
+|9fx3 = 96%
+|10fx3 = 100%
+|0fx4 = off-hand [[Att.Phys]]
+|1fx4 = 24%
+|2fx4 = 28%
+|3fx4 = 32%
+|4fx4 = 36%
+|5fx4 = 40%
+|6fx4 = 44%
+|7fx4 = 48%
+|8fx4 = 52%
+|9fx4 = 56%
+|10fx4 = 60%
+|0fx5 = dual-wield Précision = Précision *
+|1fx5 = 90%
+|2fx5 = 91%
+|3fx5 = 92%
+|4fx5 = 93%
+|5fx5 = 94%
+|6fx5 = 95%
+|7fx5 = 96%
+|8fx5 = 97%
+|9fx5 = 98%
+|10fx5 = 99%
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Lame Sanglante]] Lv1
+| 1JLv.Rôdeur = 20
+| 2JLv.Rôdeur = 20
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Assassin = [[Maîtrise d'Arme de l'Assassin]] Lv11
+| 6JLv.Assassin = 5
+| 7JLv.Assassin = 10
+| 8JLv.Assassin = 20
+| 9JLv.Assassin = 30
+|10JLv.Assassin = 40
+
+|preSkill.Exécuteur = [[Expert des Doubles Armes]] Lv10
+|11JLv.Exécuteur = 55
+|12JLv.Exécuteur = 60
+|13JLv.Exécuteur = 65
+|14JLv.Exécuteur = 70
+|15JLv.Exécuteur = 75
+|16JLv.Exécuteur = 80
+|17JLv.Exécuteur = 85
+|18JLv.Exécuteur = 90
+|19JLv.Exécuteur = 95
+|20JLv.Exécuteur = 100
+|21JLv.Exécuteur = 105
+|22JLv.Exécuteur = 110
+|23JLv.Exécuteur = 115
+|24JLv.Exécuteur = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

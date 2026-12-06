@@ -1,0 +1,165 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sagesse de Créature
+|icon = [[Image:Sagesse de Créature.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'expérience reçue par votre créature.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sagesse de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'expérience reçue par votre créature.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = summoned Augmente [[EXP]] rate du familier de
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = nc
+
+|fx2desc = recalled Augmente [[EXP]] rate du familier de
+|fx2magn = 1%
+|fx2pLvl = +1%
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 1650
+| 3jp = 6000
+| 4jp = 14600
+| 5jp = 28800
+| 6jp = 52000
+| 7jp = 72000
+| 8jp = 116000
+| 9jp = 183000
+|10jp = 289000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = summoned Augmente [[EXP]] rate du familier de
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|4fx1 = 20%
+|5fx1 = 25%
+|6fx1 = 30%
+|7fx1 = 35%
+|8fx1 = 40%
+|9fx1 = 45%
+|10fx1 = 50%
+|0fx2 = recalled Augmente [[EXP]] rate du familier de
+|1fx2 = 1%
+|2fx2 = 2%
+|3fx2 = 3%
+|4fx2 = 4%
+|5fx2 = 5%
+|6fx2 = 6%
+|7fx2 = 7%
+|8fx2 = 8%
+|9fx2 = 9%
+|10fx2 = 10%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Stimulation de Créature]] Lv2
+| 1JLv.Charmeur = 5
+| 2JLv.Charmeur = 10
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Stimulation de Créature]] Lv11
+| 6JLv.Belluaire = 5
+| 7JLv.Belluaire = 10
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Dresseur = [[Stimulation de Créature]] Lv2
+| 1JLv.Dresseur = 5
+| 2JLv.Dresseur = 10
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Stimulation de Créature]] Lv11
+| 6JLv.Animiste = 5
+| 7JLv.Animiste = 10
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Invocateur = [[Stimulation de Créature]] Lv2
+| 1JLv.Invocateur = 5
+| 2JLv.Invocateur = 10
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Stimulation de Créature]] Lv11
+| 6JLv.Cabaliste = 5
+| 7JLv.Cabaliste = 10
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+|preSkill.Bestiaire = [[Marais Magique]] Lv1
+|11JLv.Bestiaire = 0
+|12JLv.Bestiaire = 0
+|13JLv.Bestiaire = 0
+|14JLv.Bestiaire = 0
+|15JLv.Bestiaire = 0
+|16JLv.Bestiaire = 0
+
+|preSkill.Démoniste = [[Maître de l'Infini]] Lv1
+|11JLv.Démoniste = 0
+|12JLv.Démoniste = 0
+|13JLv.Démoniste = 0
+|14JLv.Démoniste = 0
+|15JLv.Démoniste = 0
+|16JLv.Démoniste = 0
+
+|preSkill.Métamorphe = [[Rapidité de la Bête]] Lv1
+|11JLv.Métamorphe = 0
+|12JLv.Métamorphe = 0
+|13JLv.Métamorphe = 0
+|14JLv.Métamorphe = 0
+|15JLv.Métamorphe = 0
+|16JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

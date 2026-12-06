@@ -1,0 +1,194 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Prison de Givre
+|icon = [[Image:Prison de Givre.png]]
+
+|cast = 2s
+|cool = 25s
+|durn = 3s
+
+|tick = 
+|rnge = 16
+|desc = Emprisonne la cible et lui inflige des dégâts sur le temps.
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 18
+|MPpLvl  = MP +8
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Prison de Givre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Emprisonne la cible et lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick = 5% × [[Att.Mag]] +
+|fx1magn = 5
+|fx1pLvl = +5
+|fx1card = +35
+
+|fx3desc = Augmente la menace de
+|fx3magn = 1800
+|fx3pLvl = +100
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 18
+| 2mp = 26
+| 3mp = 34
+| 4mp = 42
+| 5mp = 50
+| 6mp = 58
+| 7mp = 66
+| 8mp = 74
+| 9mp = 82
+|10mp = 90
+|11mp = 98
+|12mp = 106
+|13mp = 114
+|14mp = 122
+|15mp = 130
+|16mp = 138
+|17mp = 146
+|18mp = 154
+|19mp = 162
+|20mp = 170
+|21mp = 178
+|22mp = 186
+|23mp = 194
+|24mp = 202
+|25mp = 210
+|26mp = 218
+|27mp = 226
+|28mp = 234
+|29mp = 242
+|30mp = 250
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts par tick = 5% × [[Att.Mag]] +
+|1fx1 = 5
+|2fx1 = 10
+|3fx1 = 15
+|4fx1 = 20
+|5fx1 = 25
+|6fx1 = 30
+|7fx1 = 35
+|8fx1 = 40
+|9fx1 = 45
+|10fx1 = 50
+|11fx1 = 55
+|12fx1 = 60
+|13fx1 = 65
+|14fx1 = 70
+|15fx1 = 75
+|16fx1 = 80
+|17fx1 = 85
+|18fx1 = 90
+|19fx1 = 95
+|20fx1 = 100
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Impact Glacial]] Lv1
+| 1JLv.Clerc = 30
+| 2JLv.Clerc = 30
+| 3JLv.Clerc = 30
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 30
+| 6JLv.Clerc = 30
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Sage = [[Etincelle Glacée]] Lv1
+|11JLv.Sage = 25
+|12JLv.Sage = 25
+|13JLv.Sage = 25
+|14JLv.Sage = 25
+|15JLv.Sage = 25
+|16JLv.Sage = 25
+|17JLv.Sage = 30
+|18JLv.Sage = 30
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Erudit = [[Trou Noir]] Lv1
+|21JLv.Erudit = 0
+|22JLv.Erudit = 0
+|23JLv.Erudit = 0
+|24JLv.Erudit = 0
+|25JLv.Erudit = 0
+|26JLv.Erudit = 0
+|27JLv.Erudit = 0
+|28JLv.Erudit = 0
+|29JLv.Erudit = 0
+|30JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,69 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Réflexion du Corps
+|icon = [[Image:Réflexion du Corps.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = affects enemies using [[P.Atk]] against caster
+
+|typeMagic = air
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion du Corps Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts magiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit les dégâts subis de
+|fx1magn = 22%
+|fx1pLvl = +2%
+|fx1card = +1%
+
+|fx2desc = incoming (physical) Dégâts reflected
+|fx2magn = 22%
+|fx2pLvl = +2%
+|fx2card = +1%
+
+|fx3desc = Durée
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit les dégâts subis de
+|1fx1 = 22%
+|2fx1 = 24%
+|3fx1 = 26%
+|0fx2 = incoming (physical) Dégâts reflected
+|1fx2 = 22%
+|2fx2 = 24%
+|3fx2 = 26%
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Soutien des Vents]] Lv6
+| 1JLv.Druide = 25
+| 2JLv.Druide = 25
+| 3JLv.Druide = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

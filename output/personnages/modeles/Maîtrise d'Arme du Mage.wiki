@@ -1,0 +1,137 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise d'Arme du Mage
+|icon = [[Image:Maîtrise d'Arme du Mage.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'attaque des dagues et bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Mage Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Dagues et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5  <#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = 12
+|fx1pLvl = 4
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 12
+|2fx1 = 16
+|3fx1 = 20
+|4fx1 = 24
+|5fx1 = 28
+|6fx1 = 32
+|7fx1 = 36
+|8fx1 = 40
+|9fx1 = 44
+|10fx1 = 48
+|11fx1 = 52
+|12fx1 = 56
+|13fx1 = 60
+|14fx1 = 64
+|15fx1 = 68
+|16fx1 = 72
+|17fx1 = 76
+|18fx1 = 80
+|19fx1 = 84
+|20fx1 = 88
+
+<!-- prérequis par classe -->
+|preSkill.Mage = 
+| 1JLv.Mage = 1
+| 2JLv.Mage = 1
+| 3JLv.Mage = 10
+| 4JLv.Mage = 10
+| 5JLv.Mage = 20
+| 6JLv.Mage = 20
+| 7JLv.Mage = 30
+| 8JLv.Mage = 30
+| 9JLv.Mage = 40
+|10JLv.Mage = 40
+
+|preSkill.Elémentaliste = 
+|11JLv.Elémentaliste = 1
+|12JLv.Elémentaliste = 1
+|13JLv.Elémentaliste = 10
+|14JLv.Elémentaliste = 10
+|15JLv.Elémentaliste = 20
+|16JLv.Elémentaliste = 20
+|17JLv.Elémentaliste = 30
+|18JLv.Elémentaliste = 30
+|19JLv.Elémentaliste = 40
+|20JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = 
+|11JLv.Sorcier = 1
+|12JLv.Sorcier = 1
+|13JLv.Sorcier = 10
+|14JLv.Sorcier = 10
+|15JLv.Sorcier = 20
+|16JLv.Sorcier = 20
+|17JLv.Sorcier = 30
+|18JLv.Sorcier = 30
+|19JLv.Sorcier = 40
+|20JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

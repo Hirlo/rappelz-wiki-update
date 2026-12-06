@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Régénération Massive de MP
+|icon = [[Image:Régénération Massive de MP.png]]
+
+|cast = 1.5s
+|cool = 5s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Accélère la régénération des MP des membres du groupe. Draine continuellement vos MP pour la durée du bienfait.
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 110
+|MPpLvl  = MP +10
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Régénération Massive de MP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accélère la régénération des MP des membres du groupe. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 12
+|fx1pLvl = +2
+|fx1card = -0
+
+|fx2desc = party's [[MP.Recov]] increases by
+|fx2magn = 97
+|fx2pLvl = +7
+|fx2card = +7
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 110
+| 2mp = 120
+| 3mp = 130
+| 4mp = 140
+| 5mp = 150
+| 6mp = 160
+| 7mp = 170
+| 8mp = 180
+| 9mp = 190
+|10mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 12
+|2fx1 = 14
+|3fx1 = 16
+|4fx1 = 18
+|5fx1 = 20
+|6fx1 = 22
+|7fx1 = 24
+|8fx1 = 26
+|9fx1 = 28
+|10fx1 = 30
+|0fx2 = party's [[MP.Recov]] increases by
+|1fx2 = 97
+|2fx2 = 104
+|3fx2 = 111
+|4fx2 = 118
+|5fx2 = 125
+|6fx2 = 132
+|7fx2 = 139
+|8fx2 = 146
+|9fx2 = 153
+|10fx2 = 160
+
+<!-- prérequis par classe -->
+|preSkill.Prêtre = [[Régénération Massive de HP]] Lv1
+| 1JLv.Prêtre = 15
+| 2JLv.Prêtre = 15
+| 3JLv.Prêtre = 15
+| 4JLv.Prêtre = 15
+| 5JLv.Prêtre = 20
+| 6JLv.Prêtre = 20
+| 7JLv.Prêtre = 30
+| 8JLv.Prêtre = 30
+| 9JLv.Prêtre = 40
+|10JLv.Prêtre = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

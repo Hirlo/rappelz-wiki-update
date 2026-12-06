@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Guérison Néophyte
+|icon = [[Image:Guérison Néophyte.png]]
+
+|cast = 0s
+|cool = 3min
+|durn = 30s
+
+|tick = 
+|rnge = 1
+|desc = Augmente temporairement votre Attaque Magique et la régénération de HP.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1250
+|MPpLvl  = MP +50
+|MPcard  = MP -38
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison Néophyte<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente temporairement votre Attaque Magique et la régénération de HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30s
+|fx1pLvl = +0
+|fx1card = +0.9s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1250
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = [[Maître de l'Infini]] Lv2
+| 1JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

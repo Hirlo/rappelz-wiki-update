@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=47007 | EN=Molten Skin | icon=icon_redpixie_act_fireshield -->
+{{Compétence Familier 5col
+|Compétence = Bouclier de Feu
+|libellé = Couvre la créature d'une sphère de feu qui endommage tout agresseur.
+|incantation = 2 s
+|réutilisation = 10 min
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Défense
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 10
+|SgnAv1 = +
+|Val1 = 12
+|Inc1 = 12
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 130
+|Inc2 = 10
+|SgnAp2 = 
+|CP = 2
+|Req1 = évo 2
+|Req2 = Stade1évo3 / 6'24"
+|Req3 = Stade2évo2 / 6'36"
+|Req4 = Stade2évo3 / 6'48"
+|Req5 = Stade3évo2 / 7'
+|Req6 = évo 3
+|Req7 = Stade4évo2 / 7'24"
+|Req8 = Stade4évo3 / 7'36"
+|Req9 = Stade5évo2 / 7'48"
+|Req10 = Stade5évo3 / 8'
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

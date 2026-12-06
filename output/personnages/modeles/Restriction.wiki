@@ -1,0 +1,211 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Restriction
+|icon = [[Image:Restriction.png]]
+
+|cast = 0s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = uses weapon's range
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 10
+|MPpLvl  = MP +5
+|MPcard  = MP -1
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restriction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts et diminue la rapidité de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 105%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Réduit la vitesse de déplacement de la cible de
+|fx3magn = 32%
+|fx3pLvl = +2%
+|fx3card = +0%
+
+|fx4desc = Augmente la menace de
+|fx4magn = 30%
+|fx4pLvl = +0
+|fx4card = +0
+
+|fx5desc = Durée
+|fx5magn = 3s
+|fx5pLvl = +0.5s
+|fx5card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 10
+| 2mp = 15
+| 3mp = 20
+| 4mp = 25
+| 5mp = 30
+| 6mp = 35
+| 7mp = 40
+| 8mp = 45
+| 9mp = 50
+|10mp = 55
+|11mp = 60
+|12mp = 65
+|13mp = 70
+|14mp = 75
+|15mp = 80
+|16mp = 85
+|17mp = 90
+|18mp = 95
+|19mp = 100
+|20mp = 105
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.05
+|2fx2 = 1.1
+|3fx2 = 1.15
+|4fx2 = 1.2
+|5fx2 = 1.25
+|6fx2 = 1.3
+|7fx2 = 1.35
+|8fx2 = 1.4
+|9fx2 = 1.45
+|10fx2 = 1.5
+|0fx3 = Réduit la vitesse de déplacement de la cible de
+|1fx3 = 32%
+|2fx3 = 34%
+|3fx3 = 36%
+|4fx3 = 38%
+|5fx3 = 40%
+|6fx3 = 42%
+|7fx3 = 44%
+|8fx3 = 46%
+|9fx3 = 48%
+|10fx3 = 50%
+|0fx5 = Durée
+|1fx5 = 3s
+|2fx5 = 3.5s
+|3fx5 = 4s
+|4fx5 = 4.5s
+|5fx5 = 5s
+|6fx5 = 5.5s
+|7fx5 = 6s
+|8fx5 = 6.5s
+|9fx5 = 7s
+|10fx5 = 7.5s
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Masse Etourdissante]] Lv1
+| 1JLv.Chevalier = 20
+| 2JLv.Chevalier = 20
+| 3JLv.Chevalier = 20
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Paladin = [[Masse Etourdissante]] Lv6
+| 6JLv.Paladin = 20
+| 7JLv.Paladin = 20
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Champion = [[Croix Divine]] Lv11
+| 6JLv.Champion = 15
+| 7JLv.Champion = 15
+| 8JLv.Champion = 20
+| 9JLv.Champion = 30
+|10JLv.Champion = 40
+
+|preSkill.Templier = [[Lame Mystérieuse]] Lv1
+|11JLv.Templier = 0
+|12JLv.Templier = 0
+|13JLv.Templier = 0
+|14JLv.Templier = 0
+|15JLv.Templier = 0
+|16JLv.Templier = 0
+|17JLv.Templier = 0
+|18JLv.Templier = 0
+|19JLv.Templier = 0
+|20JLv.Templier = 0
+
+|preSkill.Héros = [[Duo Fatal]] Lv1
+|11JLv.Héros = 0
+|12JLv.Héros = 0
+|13JLv.Héros = 0
+|14JLv.Héros = 0
+|15JLv.Héros = 0
+|16JLv.Héros = 0
+|17JLv.Héros = 0
+|18JLv.Héros = 0
+|19JLv.Héros = 0
+|20JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

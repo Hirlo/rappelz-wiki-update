@@ -1,0 +1,183 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Frappe de Bouclier
+|icon = [[Image:Frappe de Bouclier.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 3s
+
+|tick = 
+|rnge = 
+|desc = requires shield to stun target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +15
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-10-21 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe de Bouclier Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette le bouclier et étourdi la cible en augmentant le niveau de menace<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 150
+|fx1pLvl = +150
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 110%
+|fx2pLvl = +10%
+|fx2card = +5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 150%
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = stun Durée
+|fx4magn = 3s
+|fx4pLvl = +0
+|fx4card = +0.1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 55
+| 3mp = 70
+| 4mp = 85
+| 5mp = 100
+| 6mp = 115
+| 7mp = 130
+| 8mp = 145
+| 9mp = 160
+|10mp = 175
+|11mp = 190
+|12mp = 205
+|13mp = 220
+|14mp = 235
+|15mp = 250
+|16mp = 265
+|17mp = 280
+|18mp = 295
+|19mp = 310
+|20mp = 325
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 150
+|2fx1 = 300
+|3fx1 = 450
+|4fx1 = 600
+|5fx1 = 750
+|6fx1 = 900
+|7fx1 = 1050
+|8fx1 = 1200
+|9fx1 = 1350
+|10fx1 = 1500
+|11fx1 = 1650
+|12fx1 = 1800
+|13fx1 = 1950
+|14fx1 = 2100
+|15fx1 = 2250
+|16fx1 = 2400
+|17fx1 = 2550
+|18fx1 = 2700
+|19fx1 = 2850
+|20fx1 = 3000
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.1
+|2fx2 = 1.2
+|3fx2 = 1.3
+|4fx2 = 1.4
+|5fx2 = 1.5
+|6fx2 = 1.6
+|7fx2 = 1.7
+|8fx2 = 1.8
+|9fx2 = 1.9
+|10fx2 = 2.0
+|11fx2 = 2.1
+|12fx2 = 2.2
+|13fx2 = 2.3
+|14fx2 = 2.4
+|15fx2 = 2.5
+|16fx2 = 2.6
+|17fx2 = 2.7
+|18fx2 = 2.8
+|19fx2 = 2.9
+|20fx2 = 3.0
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Reflet du Bouclier]] Lv1
+| 1JLv.Chevalier = 15
+| 2JLv.Chevalier = 15
+| 3JLv.Chevalier = 15
+| 4JLv.Chevalier = 15
+| 5JLv.Chevalier = 20
+| 6JLv.Chevalier = 20
+| 7JLv.Chevalier = 30
+| 8JLv.Chevalier = 30
+| 9JLv.Chevalier = 40
+|10JLv.Chevalier = 40
+
+|preSkill.Paladin = [[Reflet du Bouclier]] Lv11
+|11JLv.Paladin = 15
+|12JLv.Paladin = 15
+|13JLv.Paladin = 15
+|14JLv.Paladin = 15
+|15JLv.Paladin = 20
+|16JLv.Paladin = 20
+|17JLv.Paladin = 30
+|18JLv.Paladin = 30
+|19JLv.Paladin = 40
+|20JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

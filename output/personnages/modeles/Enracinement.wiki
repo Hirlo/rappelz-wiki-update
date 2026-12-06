@@ -1,0 +1,136 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Enracinement
+|icon = [[Image:Enracinement.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 2.6s
+
+|tick = 
+|rnge = 16
+|desc = immobilize the target & deliver [[DOT]]
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 36
+|MPpLvl  = MP +16
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enracinement Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Saisit les pieds de la cible et lui cause des dégâts sur le temps en l'emprisonnant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base par tick
+|fx1magn = 16
+|fx1pLvl = +16
+|fx1card = +16
+
+|fx2desc = Dégâts par tick = [[Att.Mag]] ×
+|fx2magn = 5%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 1000
+|fx3pLvl = +200
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 36
+| 2mp = 52
+| 3mp = 68
+| 4mp = 84
+| 5mp = 100
+| 6mp = 116
+| 7mp = 132
+| 8mp = 148
+| 9mp = 164
+|10mp = 180
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base par tick
+|1fx1 = 16
+|2fx1 = 32
+|3fx1 = 48
+|4fx1 = 64
+|5fx1 = 80
+|6fx1 = 96
+|7fx1 = 112
+|8fx1 = 128
+|9fx1 = 144
+|10fx1 = 160
+|0fx2 = Dégâts par tick = [[Att.Mag]] ×
+|1fx2 = .05
+|2fx2 = .1
+|3fx2 = .15
+|4fx2 = .2
+|5fx2 = .25
+|6fx2 = .3
+|7fx2 = .35
+|8fx2 = .4
+|9fx2 = .45
+|10fx2 = .5
+|0fx3 = Augmente la menace de
+|1fx3 = 1000
+|2fx3 = 1200
+|3fx3 = 1400
+|4fx3 = 1600
+|5fx3 = 1800
+|6fx3 = 2000
+|7fx3 = 2200
+|8fx3 = 2400
+|9fx3 = 2600
+|10fx3 = 2800
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Enchantement d'Arme : Terre]] Lv1
+| 1JLv.Mystique = 15
+| 2JLv.Mystique = 15
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Druide = [[Enchantement d'Arme : Terre]] Lv6
+| 6JLv.Druide = 10
+| 7JLv.Druide = 10
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Enchantement d'Arme : Terre]] Lv6
+| 6JLv.Chaman = 10
+| 7JLv.Chaman = 10
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,125 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sphères d'Eau Cristallisée
+|icon = [[Image:Sphères d'Eau Cristallisée.png]]
+
+|cast = 2s
+|cool = 45s
+|durn = 5s
+
+|tick = 
+|rnge = 16
+|desc = may stun the target
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 48
+|MPpLvl  = MP +23
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sphères d'Eau Cristallisée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette trois sphère magiques sur la cible et peut l'étourdir pour infliger des dégâts supplémentaires.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 80
+|fx1pLvl = +80
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 140%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = +100%
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 48
+| 2mp = 71
+| 3mp = 94
+| 4mp = 117
+| 5mp = 140
+| 6mp = 163
+| 7mp = 186
+| 8mp = 209
+| 9mp = 232
+|10mp = 255
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 80
+|2fx1 = 160
+|3fx1 = 240
+|4fx1 = 320
+|5fx1 = 400
+|6fx1 = 480
+|7fx1 = 560
+|8fx1 = 640
+|9fx1 = 720
+|10fx1 = 800
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.4
+|2fx2 = 1.45
+|3fx2 = 1.5
+|4fx2 = 1.55
+|5fx2 = 1.6
+|6fx2 = 1.65
+|7fx2 = 1.7
+|8fx2 = 1.75
+|9fx2 = 1.8
+|10fx2 = 1.85
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Sceau Abyssal]] Lv1
+| 1JLv.Mystique = 30
+| 2JLv.Mystique = 30
+| 3JLv.Mystique = 30
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Druide = [[Sceau Abyssal]] Lv6
+| 6JLv.Druide = 20
+| 7JLv.Druide = 20
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Sceau Abyssal]] Lv6
+| 6JLv.Chaman = 20
+| 7JLv.Chaman = 20
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

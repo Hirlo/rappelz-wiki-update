@@ -1,0 +1,55 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Créature Eclair
+|icon = [[Image:Créature Eclair.png]]
+
+|cast = 1.5s
+|cool = 3s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Donne une chance d'augmenter la Rapidité d'Attaque et d'Incantation lorsque la santé de l'adversaire attaqué est amoindrie.
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 4060
+|MPpLvl  = MP +60
+|MPcard  = MP -247
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Eclair<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'augmenter la Rapidité d'Attaque et d'Incantation lorsque la santé de l'adversaire attaqué est amoindrie.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 20 MP
+|fx1pLvl = +20 MP
+|fx1card = -3.6 MP
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 4060
+| 2mp = 4120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 20 MP
+|2fx1 = 40 MP
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = 
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

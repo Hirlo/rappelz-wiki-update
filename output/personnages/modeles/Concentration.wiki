@@ -1,0 +1,128 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Concentration
+|icon = [[Image:Concentration.png]]
+
+|cast = 2s
+|cool = 10min
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la précision.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 15
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-07-22 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Concentration Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la précision.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Précision de
+|fx1magn = 10
+|fx1pLvl = +5
+|fx1card = +1
+
+|fx2desc = Durée
+|fx2magn = 10min
+|fx2pLvl = +0s
+|fx2card = +1min
+
+|fx3desc = Temps de recharge
+|fx3magn = 15s
+|fx3pLvl = +0s
+|fx3card = -2.5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 15
+| 2mp = 20
+| 3mp = 25
+| 4mp = 30
+| 5mp = 35
+| 6mp = 40
+| 7mp = 45
+| 8mp = 50
+| 9mp = 55
+|10mp = 60
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Précision de
+|1fx1 = 10
+|2fx1 = 15
+|3fx1 = 20
+|4fx1 = 25
+|5fx1 = 30
+|6fx1 = 35
+|7fx1 = 40
+|8fx1 = 45
+|9fx1 = 50
+|10fx1 = 55
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Maître de l'Esquive]] Lv1
+| 1JLv.Rôdeur = 10
+| 2JLv.Rôdeur = 10
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Invocateur = [[Frappe Précise]] Lv1
+| 1JLv.Invocateur = 15
+| 2JLv.Invocateur = 15
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Assassin = 
+| 6JLv.Assassin = 10
+| 7JLv.Assassin = 10
+| 8JLv.Assassin = 20
+| 9JLv.Assassin = 30
+|10JLv.Assassin = 40
+
+|preSkill.Traqueur = 
+| 6JLv.Traqueur = 10
+| 7JLv.Traqueur = 10
+| 8JLv.Traqueur = 20
+| 9JLv.Traqueur = 30
+|10JLv.Traqueur = 40
+
+|preSkill.Cabaliste = [[Triple Assaut]] Lv11
+| 6JLv.Cabaliste = 25
+| 7JLv.Cabaliste = 25
+| 8JLv.Cabaliste = 25
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,70 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Guérison du Poison
+|icon = [[Image:Guérison du Poison.png]]
+
+|cast = 0.9s
+|cool = 5s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = removes some [[DOT]] effects
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 95
+|MPpLvl  = MP +15
+|MPcard  = MP -9
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison du Poison Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Soigne l'empoisonnement dont la cible est atteinte et restaure de ces HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = removes a [[poison]] debuff below level
+|fx1magn = 5
+|fx1pLvl = +5
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 95
+| 2mp = 110
+| 3mp = 125
+| 4mp = 140
+| 5mp = 155
+
+<!-- effets cumulés par niveau -->
+|0fx1 = removes a [[poison]] debuff below level
+|1fx1 = 5
+|2fx1 = 10
+|3fx1 = 15
+|4fx1 = 20
+|5fx1 = 25
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Eau Régénératrice]] Lv11
+| 1JLv.Druide = 15
+| 2JLv.Druide = 15
+| 3JLv.Druide = 20
+| 4JLv.Druide = 30
+| 5JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

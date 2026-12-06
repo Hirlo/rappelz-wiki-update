@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=47030 | EN=Sense of the Wild | icon=icon_ridion_act_attackexpert -->
+{{Compétence Familier 5col
+|Compétence = Esprit Sauvage
+|libellé = Augmente la Force de Critique de la créature en fonction de votre expérience et le niveau de ses compétences actives de combat.
+|incantation = 3 s
+|réutilisation = 10 min
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Force Critique
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 10
+|SgnAv1 = +
+|Val1 = 4
+|Inc1 = 4
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 260
+|Inc2 = 20
+|SgnAp2 = 
+|CP = 2
+|Req1 = évo 2
+|Req2 = Stade1évo3 / 4'24"
+|Req3 = Stade2évo2 / 5'06"
+|Req4 = Stade2évo3 / 5'48"
+|Req5 = Stade3évo2 / 6'30"
+|Req6 = évo 3
+|Req7 = Stade4évo2 / 7'54"
+|Req8 = Stade4évo3 / 8'36"
+|Req9 = Stade5évo2 / 9'18"
+|Req10 = Stade5évo3 / 10'
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=47010 | EN=Eruption of the Wild | icon=icon_wolf_act_savageboom -->
+{{Compétence Familier 5col
+|Compétence = Eruption Sauvage
+|libellé = La peur vous est inconnue et vous attaquez la cible avec une rapidité farouche.
+|incantation = 1 s
+|réutilisation = 36 s
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Rapidité Attaque
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 10
+|SgnAv1 = +
+|Val1 = 44
+|Inc1 = 4
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 130
+|Inc2 = 10
+|SgnAp2 = 
+|CP = 2
+|Req1 = évo 2
+|Req2 = Stade 1 - évo 3
+|Req3 = Stade 2 - évo 2
+|Req4 = Stade 2 - évo 3
+|Req5 = Stade 3 - évo 2
+|Req6 = évo 3
+|Req7 = Stade 4 - évo 2
+|Req8 = Stade 4 - évo 3
+|Req9 = Stade 5 - évo 2
+|Req10 = Stade 5 - évo 3
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

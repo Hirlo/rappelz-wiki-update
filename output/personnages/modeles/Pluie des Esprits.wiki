@@ -1,0 +1,116 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pluie des Esprits
+|icon = [[Image:Pluie des Esprits.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = affects enemies (and allies) within [[AOE]] range
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 506
+|MPpLvl  = MP +51
+|MPcard  = MP -50
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie des Esprits Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un nuage immatériel sur la zone désirée qui soigne les alliés et inflige des dégâts sur le temps aux ennemis.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base (to enemies only)
+|fx1magn = 750
+|fx1pLvl = +67
+|fx1card = +70
+
+|fx2desc = Dégâts (to enemies only)
+|fx2magn = 25%
+|fx2pLvl = +0%
+|fx2card = +0%
+
+|fx3desc = ally's [[HP]] increases by
+|fx3magn = 440
+|fx3pLvl = +40
+|fx3card = +70
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 506
+| 2mp = 557
+| 3mp = 608
+| 4mp = 659
+| 5mp = 710
+| 6mp = 761
+| 7mp = 812
+| 8mp = 863
+| 9mp = 914
+|10mp = 965
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base (to enemies only)
+|1fx1 = 750
+|2fx1 = 817
+|3fx1 = 884
+|4fx1 = 951
+|5fx1 = 1018
+|6fx1 = 1085
+|7fx1 = 1152
+|8fx1 = 1219
+|9fx1 = 1286
+|10fx1 = 1353
+|0fx2 = Dégâts (to enemies only)
+|1fx2 = 440
+|2fx2 = 480
+|3fx2 = 520
+|4fx2 = 560
+|5fx2 = 600
+|6fx2 = 640
+|7fx2 = 680
+|8fx2 = 720
+|9fx2 = 760
+|10fx2 = 800
+
+<!-- prérequis par classe -->
+|preSkill.Chaman = [[Sphères d'Eau Cristallisée]] Lv6
+| 1JLv.Chaman = 30
+| 2JLv.Chaman = 30
+| 3JLv.Chaman = 30
+| 4JLv.Chaman = 30
+| 5JLv.Chaman = 30
+| 6JLv.Chaman = 30
+| 7JLv.Chaman = 30
+| 8JLv.Chaman = 30
+| 9JLv.Chaman = 40
+|10JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

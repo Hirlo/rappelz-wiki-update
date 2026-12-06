@@ -1,0 +1,49 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Trou Noir
+|icon = [[Image:Trou Noir.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente les dégâts de certaines de vos compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Trou Noir<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts de certaines de vos compétences.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet
+|fx1magn = 
+|fx1pLvl = 
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Temps de recharge
+
+<!-- prérequis par classe -->
+|preSkill.Erudit = 
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

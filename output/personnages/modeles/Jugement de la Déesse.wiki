@@ -1,0 +1,92 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Jugement de la Déesse
+|icon = [[Image:Jugement de la Déesse.png]]
+
+|cast = 1.5s
+|cool = 10s
+|durn = 16s
+
+|tick = 
+|rnge = 16
+|desc = Rayon de lumière brûlant infligeant des dégâts sur le temps à votre cible.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Jugement de la Déesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Rayon de lumière brûlant infligeant des dégâts sur le temps à votre cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 105
+|fx1pLvl = +105
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 215%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = Dégâts par tick
+|fx3magn = 72
+|fx3pLvl = +12
+|fx3card = +6
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 105
+|2fx1 = 210
+|3fx1 = 315
+|4fx1 = 420
+|5fx1 = 525
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.15
+|2fx2 = 2.25
+|3fx2 = 2.35
+|4fx2 = 2.45
+|5fx2 = 2.55
+|0fx3 = Dégâts par tick
+|1fx3 = 72
+|2fx3 = 84
+|3fx3 = 96
+|4fx3 = 108
+|5fx3 = 120
+
+<!-- prérequis par classe -->
+|preSkill.Champion = [[Explosion de Lumière]] Lv1
+| 1JLv.Champion = 40
+| 2JLv.Champion = 40
+| 3JLv.Champion = 40
+| 4JLv.Champion = 40
+| 5JLv.Champion = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

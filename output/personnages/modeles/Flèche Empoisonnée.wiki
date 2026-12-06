@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Empoisonnée
+|icon = [[Image:Flèche Empoisonnée.png]]
+
+|cast = 1.5s
+|cool = 5min
+|durn = 5min
+
+|tick = 
+|rnge = 1
+|desc = basic attacks may deliver [[poison]] DOT
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 45
+|MPpLvl  = MP +15
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Empoisonnée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des chances d'empoisonner la cible lors des attaques basiques.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue portée<BR><size:6><BR><size:10><#ffffff>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de poison [[DOT]]
+|fx1magn = 10%
+|fx1pLvl = +0
+|fx1card = +0
+
+|fx2desc = Dégâts par tick
+|fx2magn = 120
+|fx2pLvl = +120
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 45
+| 2mp = 60
+| 3mp = 75
+| 4mp = 90
+| 5mp = 105
+| 6mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de poison [[DOT]]
+|1fx1 = 120
+|2fx1 = 240
+|3fx1 = 360
+|4fx1 = 480
+|5fx1 = 600
+|6fx1 = 720
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Maîtrise de Longue Portée Accélérée]] Lv1
+| 1JLv.Mercenaire = 40
+| 2JLv.Mercenaire = 40
+| 3JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = [[Flèche Ardente]] Lv11
+| 4JLv.Sagittaire = 25
+| 5JLv.Sagittaire = 25
+| 6JLv.Sagittaire = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

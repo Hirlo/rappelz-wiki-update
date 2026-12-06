@@ -1,0 +1,107 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Colporter
+|icon = [[Image:Colporter.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la charge maximale de 2000La réduction de Vitesse de Dépacement de plus de 75% est suppriméeLe niveau de cette compétence n'est pas augmenté par tous les amateurs d'augmentation de niveau de compétence.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Colporter<TP> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la charge maximale de 2000<br>La réduction de Vitesse de Dépacement de plus de 75% est supprimée<BR><size:6><BR><size:10><#ffffcc>Le niveau de cette compétence n'est pas augmenté par tous les amateurs d'augmentation de niveau de compétence.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Poids Max de
+|fx1magn = 2000
+|fx1pLvl = +2000
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Poids Max de
+|1fx1 = 2000
+|2fx1 = 4000
+
+<!-- prérequis par classe -->
+|preSkill.Templier = 
+| 1JLv.Templier = 0
+| 2JLv.Templier = 0
+
+|preSkill.Héros = 
+| 1JLv.Héros = 0
+| 2JLv.Héros = 0
+
+|preSkill.Erudit = 
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+
+|preSkill.Oracle = 
+| 1JLv.Oracle = 0
+| 2JLv.Oracle = 0
+
+|preSkill.Bestiaire = 
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+
+|preSkill.Exécuteur = 
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+
+|preSkill.Prédateur = 
+| 1JLv.Prédateur = 0
+| 2JLv.Prédateur = 0
+
+|preSkill.MagicienduChaos = 
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = 
+| 1JLv.Nécromancien = 0
+| 2JLv.Nécromancien = 0
+
+|preSkill.Démoniste = 
+| 1JLv.Démoniste = 0
+| 2JLv.Démoniste = 0
+
+|preSkill.Berserker = 
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+
+|preSkill.Sentinelle = 
+| 1JLv.Sentinelle = 0
+| 2JLv.Sentinelle = 0
+
+|preSkill.Archidruide = 
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+
+|preSkill.Kahuna = 
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+
+|preSkill.Métamorphe = 
+| 1JLv.Métamorphe = 0
+| 2JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

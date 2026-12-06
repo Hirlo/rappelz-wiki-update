@@ -1,0 +1,70 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Spiracles d'Agilité
+|icon = [[Image:Spiracles d'Agilité.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Agilité à l'aide de Spiracles. Le nombre de Spiracles requis dépend du niveau de la compétence.Note : partage le temps de Recharge avec Spiracles de Dextérité et Spiracles de Vitalité.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles d'Agilité<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Agilité à l'aide de Spiracles. Le nombre de Spiracles requis dépend du niveau de la compétence.<br>Note : partage le temps de Recharge avec Spiracles de Dextérité et Spiracles de Vitalité.<ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +3min
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- prérequis par classe -->
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv1
+| 1JLv.Sentinelle = 0
+| 2JLv.Sentinelle = 0
+| 3JLv.Sentinelle = 0
+| 4JLv.Sentinelle = 0
+| 5JLv.Sentinelle = 0
+| 6JLv.Sentinelle = 0
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+|10JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

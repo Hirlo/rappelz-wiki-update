@@ -1,0 +1,87 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Créature Aura Maitresse
+|icon = [[Image:Créature Aura Maitresse.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Invoque une aura puissante autour des créatures de votre groupe qui sont à proximité. Augmente tous les statuts. Un seul bienfait de groupe peut être actif à la fois.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 207
+|MPpLvl  = MP +44
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Aura Maitresse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une aura puissante autour des créatures de votre groupe qui sont à proximité. Augmente tous les statuts. Un seul bienfait de groupe peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 14
+|fx1pLvl = +3
+|fx1card = -0
+
+|fx2desc = pet's [[Str]],[[Vit]],[[Agi]] increase by
+|fx2magn = 22
+|fx2pLvl = +2
+|fx2card = +2
+
+|fx3desc = pet's [[Int]],[[Wis]],[[Dex]] increase by
+|fx3magn = 22
+|fx3pLvl = +2
+|fx3card = +2
+
+|fx4desc = Augmente [[Luck]] du familier de
+|fx4magn = 5.5
+|fx4pLvl = +0.5
+|fx4card = +0.5
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 207
+| 2mp = 251
+| 3mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 14
+|2fx1 = 17
+|3fx1 = 20
+|0fx2 = pet's [[Str]],[[Vit]],[[Agi]] increase by
+|1fx2 = 22
+|2fx2 = 24
+|3fx2 = 26
+|0fx3 = pet's [[Int]],[[Wis]],[[Dex]] increase by
+|1fx3 = 22
+|2fx3 = 24
+|3fx3 = 26
+|0fx4 = Augmente [[Luck]] du familier de
+|1fx4 = 5.5
+|2fx4 = 6.0
+|3fx4 = 6.5
+
+<!-- prérequis par classe -->
+|preSkill.Cabaliste = [[Contrôle de Créature]] Lv4
+| 1JLv.Cabaliste = 40
+| 2JLv.Cabaliste = 40
+| 3JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,180 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bouclier Divin
+|icon = [[Image:Bouclier Divin.png]]
+
+|cast = 0s
+|cool = 6min
+|durn = 3s
+
+|tick = 
+|rnge = 1
+|desc = Augmente le niveau de menace et diminue la quantité de dégâts reçus.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 29
+|MPpLvl  = MP +15
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le niveau de menace et diminue la quantité de dégâts reçus.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts reduction
+|fx1magn = 13%
+|fx1pLvl = +3%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 6s
+|fx2pLvl = +0.2s
+|fx2card = +0s
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = -0s
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 29
+| 2mp = 44
+| 3mp = 59
+| 4mp = 74
+| 5mp = 89
+| 6mp = 104
+| 7mp = 119
+| 8mp = 134
+| 9mp = 149
+|10mp = 164
+|11mp = 179
+|12mp = 194
+|13mp = 209
+|14mp = 224
+|15mp = 239
+|16mp = 254
+|17mp = 269
+|18mp = 284
+|19mp = 299
+|20mp = 314
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts reduction
+|1fx1 = 13%
+|2fx1 = 16%
+|3fx1 = 19%
+|4fx1 = 22%
+|5fx1 = 25%
+|6fx1 = 28%
+|7fx1 = 31%
+|8fx1 = 34%
+|9fx1 = 37%
+|10fx1 = 40%
+|11fx1 = 43%
+|12fx1 = 46%
+|13fx1 = 49%
+|14fx1 = 52%
+|15fx1 = 55%
+|16fx1 = 58%
+|17fx1 = 61%
+|18fx1 = 64%
+|19fx1 = 67%
+|20fx1 = 70%
+|0fx2 = Durée
+|1fx2 = 6.0s
+|2fx2 = 6.2s
+|3fx2 = 6.4s
+|4fx2 = 6.6s
+|5fx2 = 6.8s
+|6fx2 = 7.0s
+|7fx2 = 7.2s
+|8fx2 = 7.4s
+|9fx2 = 7.6s
+|10fx2 = 7.8s
+|11fx2 = ?
+|12fx2 = ?
+|13fx2 = ?
+|14fx2 = ?
+|15fx2 = ?
+|16fx2 = ?
+|17fx2 = ?
+|18fx2 = ?
+|19fx2 = ?
+|20fx2 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Soins Immédiats]] Lv1
+| 1JLv.Clerc = 40
+| 2JLv.Clerc = 40
+| 3JLv.Clerc = 40
+| 4JLv.Clerc = 40
+| 5JLv.Clerc = 40
+
+|preSkill.Prêtre = [[Armure Scintillante]] Lv1
+| 6JLv.Prêtre = 40
+| 7JLv.Prêtre = 40
+| 8JLv.Prêtre = 40
+| 9JLv.Prêtre = 40
+|10JLv.Prêtre = 40
+
+|preSkill.Oracle = [[Malice d'Ange]] Lv1
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+|17JLv.Oracle = 0
+|18JLv.Oracle = 0
+|19JLv.Oracle = 0
+|20JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,142 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Spiracle Energisant
+|icon = [[Image:Spiracle Energisant.png]]
+
+|cast = 0s
+|cool = 90s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = consume [[spiracle]](s) to recover [[HP]] & [[MP]]
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracle Energisant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise un Spiracle pour restaurer une petite quantité de HP et de MP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Spiracles consommés
+|fx1magn = 1
+|fx1pLvl = +1
+|fx1card = -0
+
+|fx2desc = base [[HP]] recovered
+|fx2magn = 184
+|fx2pLvl = +102
+|fx2card = +30
+
+|fx3desc = scaled [[HP]] recovered = [[HP Max]] *
+|fx3magn = 2%
+|fx3pLvl = +2%
+|fx3card = +0%
+
+|fx4desc = base [[MP]] recovered
+|fx4magn = 36
+|fx4pLvl = +20
+|fx4card = +6
+
+|fx5desc = scaled [[MP]] recovered = [[MP Max]] *
+|fx5magn = 1%
+|fx5pLvl = +1%
+|fx5card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Spiracles consommés
+|1fx1 = 1
+|2fx1 = 2
+|3fx1 = 3
+|4fx1 = 4
+|5fx1 = 5
+|6fx1 = 6
+|0fx2 = base [[HP]] recovered
+|1fx2 = 184
+|2fx2 = 286
+|3fx2 = 388
+|4fx2 = 490
+|5fx2 = 592
+|6fx2 = 694
+|0fx3 = scaled [[HP]] recovered = [[HP Max]] *
+|1fx3 = 2%
+|2fx3 = 4%
+|3fx3 = 6%
+|4fx3 = 8%
+|5fx3 = 10%
+|6fx3 = 12%
+|0fx4 = base [[MP]] recovered
+|1fx4 = 36
+|2fx4 = 56
+|3fx4 = 76
+|4fx4 = 96
+|5fx4 = 116
+|6fx4 = 136
+|0fx5 = scaled [[MP]] recovered = [[MP Max]] *
+|1fx5 = 1%
+|2fx5 = 2%
+|3fx5 = 3%
+|4fx5 = 4%
+|5fx5 = 5%
+|6fx5 = 6%
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Charge de Spiracle]] Lv1
+| 1JLv.Mercenaire = 10
+| 2JLv.Mercenaire = 15
+| 3JLv.Mercenaire = 30
+
+|preSkill.Gladiateur = [[Rafale de Spiracles]] Lv1
+| 4JLv.Gladiateur = 15
+| 5JLv.Gladiateur = 15
+| 6JLv.Gladiateur = 30
+
+|preSkill.Sagittaire = [[Energie Mystérieuse]] Lv1
+| 4JLv.Sagittaire = 15
+| 5JLv.Sagittaire = 15
+| 6JLv.Sagittaire = 30
+
+|preSkill.Berserker = [[Spiracle Fatal]] Lv1
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+|10JLv.Berserker = 0
+
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv1
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+|10JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

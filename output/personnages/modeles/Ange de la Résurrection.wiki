@@ -1,0 +1,64 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Ange de la Résurrection
+|icon = [[Image:Ange de la Résurrection.png]]
+
+|cast = 2s
+|cool = 400s
+|durn = 5min
+
+|tick = 
+|rnge = 30
+|desc = Ressuscite le personnage avec une partie de ses HP sans perte d'expérience et d'effet sur le temps. Vous recevrez également Souffle Miraculeux mais ne pourrez ressusciter d'une autre manière.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1070
+|MPpLvl  = MP +120
+|MPcard  = MP -36
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ange de la Résurrection<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite le personnage avec une partie de ses HP sans perte d'expérience et d'effet sur le temps. Vous recevrez également Souffle Miraculeux mais ne pourrez ressusciter d'une autre manière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences -->
+<!-- effets incrémentaux -->
+|fx1desc = effet Ange de la Résurrection pendant
+|fx1magn = 5min 20sec
+|fx1pLvl = 20sec
+|fx1card = 10sec
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1070
+| 2mp = 1190
+
+<!-- effets cumulés par niveau -->
+|0fx1 = effet Ange de la Résurrection pendant
+|1fx1 = 5min 20sec
+|2fx1 = 5min 40sec
+|3fx1 = 6min 00sec
+|4fx1 = 6min 20sec
+|5fx1 = 6min 40sec
+|0fx2 = Temps de recharge
+|1fx2 = 6min 40sec
+|2fx2 = 6min 40sec
+|3fx2 = 6min 40sec
+|4fx2 = 6min 40sec
+|5fx2 = 6min 40sec
+
+<!-- prérequis par classe -->
+|preSkill.Oracle = 
+| 1JLv.Oracle = 0
+| 2JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,165 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Briseur de Défense
+|icon = [[Image:Briseur de Défense.png]]
+
+|cast = 0s
+|cool = 5s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Attaque qui réduit la défense de la cible tout en infligeant de faibles dégâts.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Briseur de Défense Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque qui réduit la défense de la cible tout en infligeant de faibles dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la [[Déf.Phys]] de la cible de
+|fx1magn = 6
+|fx1pLvl = +4
+|fx1card = +0
+
+|fx2desc = Dégâts de base
+|fx2magn = 20
+|fx2pLvl = +20
+|fx2card = +35
+
+|fx3desc = Dégâts = [[Att.Phys]] ×
+|fx3magn = 85%
+|fx3pLvl = +5%
+|fx3card = +5%
+
+|fx4desc = Temps de recharge
+|fx4magn = 10s
+|fx4pLvl = -0
+|fx4card = -0.2s
+
+|fx5desc = increases menace by
+|fx5magn = 130%
+|fx5pLvl = +0
+|fx5card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 30
+| 3mp = 35
+| 4mp = 40
+| 5mp = 45
+| 6mp = 50
+| 7mp = 55
+| 8mp = 60
+| 9mp = 65
+|10mp = 70
+|11mp = 75
+|12mp = 80
+|13mp = 85
+|14mp = 90
+|15mp = 95
+|16mp = 100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la [[Déf.Phys]] de la cible de
+|1fx1 = 6
+|2fx1 = 10
+|3fx1 = 14
+|4fx1 = 18
+|5fx1 = 22
+|6fx1 = 26
+|7fx1 = 30
+|8fx1 = 34
+|9fx1 = 38
+|10fx1 = 42
+|0fx2 = Dégâts de base
+|1fx2 = 20
+|2fx2 = 30
+|3fx2 = 40
+|4fx2 = 50
+|5fx2 = 60
+|6fx2 = 70
+|7fx2 = 80
+|8fx2 = 90
+|9fx2 = 100
+|10fx2 = 110
+|0fx3 = Dégâts = [[Att.Phys]] ×
+|1fx3 = .85
+|2fx3 = .90
+|3fx3 = .95
+|4fx3 = 1.0
+|5fx3 = 1.05
+|6fx3 = 1.1
+|7fx3 = 1.15
+|8fx3 = 1.2
+|9fx3 = 1.25
+|10fx3 = 1.3
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Expert des Armes à Deux Mains]] Lv1
+| 1JLv.Chevalier = 30
+| 2JLv.Chevalier = 30
+| 3JLv.Chevalier = 30
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Champion = [[Expert des Armes à Deux Mains]] Lv6
+| 6JLv.Champion = 20
+| 7JLv.Champion = 20
+| 8JLv.Champion = 20
+| 9JLv.Champion = 30
+|10JLv.Champion = 40
+
+|preSkill.Héros = [[Charge Sacrée Avancée]] Lv1
+|11JLv.Héros = 0
+|12JLv.Héros = 0
+|13JLv.Héros = 0
+|14JLv.Héros = 0
+|15JLv.Héros = 0
+|16JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,215 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Sanglante
+|icon = [[Image:Flèche Sanglante.png]]
+
+|cast = 2.5s
+|cool = 2min
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = 4 hits at once
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 38
+|MPpLvl  = MP +22
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Sanglante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe une partie des HP de vos créatures pour projeter un série de sphères d'ombre vers la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit [[HP]] du familier de
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +0
+
+|fx2desc = Dégâts = 50% * [[Att.Mag]] +
+|fx2magn = 32
+|fx2pLvl = +16
+|fx2card = +35
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 38
+| 2mp = 60
+| 3mp = 82
+| 4mp = 104
+| 5mp = 126
+| 6mp = 148
+| 7mp = 170
+| 8mp = 192
+| 9mp = 214
+|10mp = 236
+|11mp = 258
+|12mp = 280
+|13mp = 302
+|14mp = 324
+|15mp = 346
+|16mp = 368
+|17mp = 390
+|18mp = 412
+|19mp = 434
+|20mp = 456
+|21mp = 478
+|22mp = 500
+|23mp = 522
+|24mp = 544
+|25mp = 566
+|26mp = 588
+|27mp = 610
+|28mp = 632
+|29mp = 654
+|30mp = 676
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit [[HP]] du familier de
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|11fx1 = 440
+|12fx1 = 480
+|13fx1 = 520
+|14fx1 = 560
+|15fx1 = 600
+|16fx1 = 640
+|17fx1 = 680
+|18fx1 = 720
+|19fx1 = 760
+|20fx1 = 800
+|0fx2 = Dégâts = 50% * [[Att.Mag]] +
+|1fx2 = 32
+|2fx2 = 48
+|3fx2 = 64
+|4fx2 = 80
+|5fx2 = 96
+|6fx2 = 112
+|7fx2 = 128
+|8fx2 = 144
+|9fx2 = 160
+|10fx2 = 176
+|11fx2 = 192
+|12fx2 = 208
+|13fx2 = 224
+|14fx2 = 240
+|15fx2 = 256
+|16fx2 = 272
+|17fx2 = 288
+|18fx2 = 304
+|19fx2 = 320
+|20fx2 = 336
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Soutien Magique]] Lv1
+| 1JLv.Invocateur = 25
+| 2JLv.Invocateur = 25
+| 3JLv.Invocateur = 25
+| 4JLv.Invocateur = 25
+| 5JLv.Invocateur = 25
+| 6JLv.Invocateur = 25
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Soutien Magique]] Lv4
+|11JLv.Cabaliste = 25
+|12JLv.Cabaliste = 25
+|13JLv.Cabaliste = 25
+|14JLv.Cabaliste = 25
+|15JLv.Cabaliste = 25
+|16JLv.Cabaliste = 25
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+|preSkill.Démoniste = [[Maître de l'Infini]] Lv1
+|21JLv.Démoniste = 0
+|22JLv.Démoniste = 0
+|23JLv.Démoniste = 0
+|24JLv.Démoniste = 0
+|25JLv.Démoniste = 0
+|26JLv.Démoniste = 0
+|27JLv.Démoniste = 0
+|28JLv.Démoniste = 0
+|29JLv.Démoniste = 0
+|30JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,176 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flamme Ecorchante
+|icon = [[Image:Flamme Ecorchante.png]]
+
+|cast = 1s
+|cool = 10s
+|durn = 16s
+
+|tick = 
+|rnge = 16
+|desc = Brûle la cible et lui inflige des dégâts sur le temps.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 35
+|MPpLvl  = MP +15
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Ecorchante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brûle la cible et lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base par tick
+|fx1magn = 125
+|fx1pLvl = +20
+|fx1card = +20
+
+|fx2desc = Dégâts par tick = [[Att.Mag]] ×
+|fx2magn = 5%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 35
+| 2mp = 50
+| 3mp = 65
+| 4mp = 80
+| 5mp = 95
+| 6mp = 110
+| 7mp = 125
+| 8mp = 140
+| 9mp = 155
+|10mp = 170
+|11mp = 185
+|12mp = 200
+|13mp = 215
+|14mp = 230
+|15mp = 245
+|16mp = 260
+|17mp = 275
+|18mp = 290
+|19mp = 305
+|20mp = 320
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base par tick
+|1fx1 = 125
+|2fx1 = 145
+|3fx1 = 165
+|4fx1 = 185
+|5fx1 = 205
+|6fx1 = 225
+|7fx1 = 245
+|8fx1 = 265
+|9fx1 = 285
+|10fx1 = 305
+|0fx2 = Dégâts par tick = [[Att.Mag]] ×
+|1fx2 = .05
+|2fx2 = .1
+|3fx2 = .15
+|4fx2 = .2
+|5fx2 = .25
+|6fx2 = .3
+|7fx2 = .35
+|8fx2 = .4
+|9fx2 = .45
+|10fx2 = .5
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Enchantement d'Arme : Feu]] Lv1
+| 1JLv.Mystique = 15
+| 2JLv.Mystique = 15
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Dresseur = [[Rafale de Vent]] Lv1
+| 1JLv.Dresseur = 15
+| 2JLv.Dresseur = 15
+| 3JLv.Dresseur = 15
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Druide = [[Enchantement d'Arme : Feu]] Lv6
+| 6JLv.Druide = 10
+| 7JLv.Druide = 10
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Enchantement d'Arme : Feu]] Lv6
+| 6JLv.Chaman = 10
+| 7JLv.Chaman = 10
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Animiste = [[Rafale de Vent]] Lv11
+| 6JLv.Animiste = 20
+| 7JLv.Animiste = 20
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Archidruide = [[Jugement Dernier]] Lv1
+|11JLv.Archidruide = 0
+|12JLv.Archidruide = 0
+|13JLv.Archidruide = 0
+|14JLv.Archidruide = 0
+|15JLv.Archidruide = 0
+|16JLv.Archidruide = 0
+|17JLv.Archidruide = 0
+|18JLv.Archidruide = 0
+|19JLv.Archidruide = 0
+|20JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

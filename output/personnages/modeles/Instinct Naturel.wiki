@@ -1,0 +1,121 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Instinct Naturel
+|icon = [[Image:Instinct Naturel.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente le Taux de Critique et la Force de Critique, ainsi que celles des alliés à proximité.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +45
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Instinct Naturel<Gaia_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Taux de Critique et la Force de Critique, ainsi que celles des alliés à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = 
+|fx1magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx1pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx1card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+|fx2desc = 
+|fx2magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx2pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx2card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 3340
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 1402600
+| 7jp = 6396000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 160
+| 3mp = 205
+| 4mp = 250
+| 5mp = 295
+| 6mp = 340
+| 7mp = 385
+
+<!-- prérequis par classe -->
+|preSkill.Vagabond = 
+| 1JLv.Vagabond = 1
+
+|preSkill.Mercenaire = 
+| 2JLv.Mercenaire = 25
+| 3JLv.Mercenaire = 25
+
+|preSkill.Mystique = 
+| 2JLv.Mystique = 30
+| 3JLv.Mystique = 30
+
+|preSkill.Dresseur = 
+| 2JLv.Dresseur = 20
+| 3JLv.Dresseur = 20
+
+|preSkill.Gladiateur = 
+| 4JLv.Gladiateur = 1
+| 5JLv.Gladiateur = 1
+
+|preSkill.Sagittaire = 
+| 4JLv.Sagittaire = 1
+| 5JLv.Sagittaire = 1
+
+|preSkill.Druide = 
+| 4JLv.Druide = 1
+| 5JLv.Druide = 1
+
+|preSkill.Chaman = 
+| 4JLv.Chaman = 1
+| 5JLv.Chaman = 1
+
+|preSkill.Animiste = 
+| 4JLv.Animiste = 35
+| 5JLv.Animiste = 35
+
+|preSkill.Berserker = 
+| 6JLv.Berserker = 0
+| 7JLv.Berserker = 0
+
+|preSkill.Sentinelle = 
+| 6JLv.Sentinelle = 0
+| 7JLv.Sentinelle = 0
+
+|preSkill.Archidruide = 
+| 6JLv.Archidruide = 0
+| 7JLv.Archidruide = 0
+
+|preSkill.Kahuna = 
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+
+|preSkill.Métamorphe = 
+| 6JLv.Métamorphe = 0
+| 7JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

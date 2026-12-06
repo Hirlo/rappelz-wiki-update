@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Griffe Divine
+|icon = [[Image:Griffe Divine.png]]
+
+|cast = 1.5s
+|cool = 3s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Ajoute des dégâts supplémentaires de lumière aux attaques de base de la créature ciblée.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 90
+|MPpLvl  = MP +30
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Griffe Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts supplémentaires de lumière aux attaques de base de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les dégâts de
+|fx1magn = 32
+|fx1pLvl = +26
+|fx1card = +8
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 90
+| 2mp = 120
+| 3mp = 150
+| 4mp = 180
+| 5mp = 210
+| 6mp = 240
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les dégâts de
+|1fx1 = 32
+|2fx1 = 58
+|3fx1 = 84
+|4fx1 = 110
+|5fx1 = 136
+|6fx1 = 162
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Restauration de Créature]] Lv1
+| 1JLv.Charmeur = 25
+| 2JLv.Charmeur = 25
+| 3JLv.Charmeur = 30
+
+|preSkill.Belluaire = [[Restauration de Créature]] Lv6
+| 4JLv.Belluaire = 25
+| 5JLv.Belluaire = 25
+| 6JLv.Belluaire = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Apocalypse
+|icon = [[Image:Apocalypse.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Doubles épées ou dagues;[[AOE]];9 coups
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 381
+|MPpLvl  = MP +147
+|MPcard  = MP -50
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apocalypse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Fait appel aux forces du feu pour terrasser tous les ennemis qui vous entourent..<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 210
+|fx1pLvl = +70
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 31%
+|fx2pLvl = +10%
+|fx2card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 381
+| 2mp = 528
+| 3mp = 675
+| 4mp = 822
+| 5mp = 969
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 210
+|2fx1 = 280
+|3fx1 = 350
+|4fx1 = 420
+|5fx1 = 490
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = .31
+|2fx2 = .41
+|3fx2 = .51
+|4fx2 = .61
+|5fx2 = .71
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Croisé Sonique]] Lv1
+| 1JLv.Assassin = 40
+| 2JLv.Assassin = 40
+| 3JLv.Assassin = 40
+| 4JLv.Assassin = 40
+| 5JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

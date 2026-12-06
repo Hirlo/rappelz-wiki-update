@@ -1,0 +1,78 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Créature Aura de l'Esprit
+|icon = [[Image:Créature Aura de l'Esprit.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Invoque une aura spirituelle autour des créatures de votre groupe qui sont à proximité. Augmente la puissance des incantations et les MP. Un seul bienfait de groupe peut être actif à la fois.
+
+|typeMagic = air
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 207
+|MPpLvl  = MP +44
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Aura de l'Esprit Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une aura spirituelle autour des créatures de votre groupe qui sont à proximité. Augmente la puissance des incantations et les MP. Un seul bienfait de groupe peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 14
+|fx1pLvl = +3
+|fx1card = -0
+
+|fx2desc = Augmente l'[[Att.Mag]] du familier de
+|fx2magn = 165
+|fx2pLvl = +35
+|fx2card = +10
+
+|fx3desc = Augmente les [[MP Max]] du familier de
+|fx3magn = 330
+|fx3pLvl = +70
+|fx3card = +20
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 207
+| 2mp = 251
+| 3mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 14
+|2fx1 = 17
+|3fx1 = 20
+|0fx2 = Augmente l'[[Att.Mag]] du familier de
+|1fx2 = 165
+|2fx2 = 200
+|3fx2 = 235
+|0fx3 = Augmente les [[MP Max]] du familier de
+|1fx3 = 330
+|2fx3 = 400
+|3fx3 = 470
+
+<!-- prérequis par classe -->
+|preSkill.Cabaliste = [[Extraction de MP]] Lv6
+| 1JLv.Cabaliste = 35
+| 2JLv.Cabaliste = 35
+| 3JLv.Cabaliste = 35
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,80 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Avènement de Yak
+|icon = [[Image:Avènement de Yak.png]]
+
+|cast = 2s
+|cool = 1min
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = target is unable to use skills or basic attacks
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avènement de Yak Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Transforme la cible en Yak. Cette dernière ne peut ni attaquer ni être attaquée. N'inflige aucun dégât sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 10s
+|fx1pLvl = +0s
+|fx1card = +0s
+
+|fx2desc = decreases [[Att.Phys]] and [[Att.Mag]] by
+|fx2magn = 6%
+|fx2pLvl = +1%
+|fx2card = +0
+
+|fx3desc = accuracy correction
+|fx3magn = +0
+|fx3pLvl = +0
+|fx3card = +1
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 6%
+|2fx1 = 7%
+|3fx1 = 8%
+|4fx1 = 9%
+|5fx1 = 10%
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Sphères d'Eau Cristallisée]] Lv6
+| 1JLv.Druide = 25
+| 2JLv.Druide = 25
+| 3JLv.Druide = 25
+| 4JLv.Druide = 30
+| 5JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

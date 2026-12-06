@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Stabilité de Créature
+|icon = [[Image:Stabilité de Créature.png]]
+
+|cast = 0.5s
+|cool = 15s
+|durn = 10min
+
+|tick = 
+|rnge = 30
+|desc = Diminue le niveau de menace généré par les attaques de base de la créature ciblée.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +10
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Stabilité de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le niveau de menace généré par les attaques de base de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit menace du familier de
+|fx1magn = 19%
+|fx1pLvl = +4%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 600s
+|fx2pLvl = +0
+|fx2card = +18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 50
+| 3mp = 60
+| 4mp = 70
+| 5mp = 80
+| 6mp = 90
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit menace du familier de
+|1fx1 = 19%
+|2fx1 = 23%
+|3fx1 = 27%
+|4fx1 = 31%
+|5fx1 = 35%
+|6fx1 = 39%
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Stimulation de Créature]] Lv2
+| 1JLv.Invocateur = 5
+| 2JLv.Invocateur = 15
+| 3JLv.Invocateur = 30
+
+|preSkill.Cabaliste = [[Stimulation de Créature]] Lv11
+| 4JLv.Cabaliste = 5
+| 5JLv.Cabaliste = 15
+| 6JLv.Cabaliste = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

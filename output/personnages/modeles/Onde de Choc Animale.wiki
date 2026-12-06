@@ -1,0 +1,106 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Onde de Choc Animale
+|icon = [[Image:Onde de Choc Animale.png]]
+
+|cast = 0s
+|cool = 50s
+|durn = 1s
+
+|tick = 
+|rnge = 16
+|desc = ranged attack that stuns target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Onde de Choc Animale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une onde de choc étourdissante qui inflige des dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 176
+|fx1pLvl = +26
+|fx1card = +40
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 100%
+|fx2pLvl = +0%
+|fx2card = +0
+
+|fx3desc = Chances d'étourdissement
+|fx3magn = ?%
+|fx3pLvl = +?%
+|fx3card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 176
+|2fx1 = 202
+|3fx1 = 228
+|4fx1 = 254
+|5fx1 = 280
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.0
+|2fx2 = 1.0
+|3fx2 = 1.0
+|4fx2 = 1.0
+|5fx2 = 1.0
+|0fx3 = Chances d'étourdissement
+|1fx3 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Animiste = [[Déguisement de la Bête]] Lv6
+| 1JLv.Animiste = 40
+| 2JLv.Animiste = 40
+| 3JLv.Animiste = 40
+| 4JLv.Animiste = 40
+| 5JLv.Animiste = 40
+
+|preSkill.Métamorphe = [[Instinct de Créature Maligne]] Lv1
+| 6JLv.Métamorphe = 0
+| 7JLv.Métamorphe = 0
+| 8JLv.Métamorphe = 0
+| 9JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

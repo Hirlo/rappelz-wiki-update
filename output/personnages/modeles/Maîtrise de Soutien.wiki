@@ -1,0 +1,95 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de Soutien
+|icon = [[Image:Maîtrise de Soutien.png]]
+
+|cast = 1.5s
+|cool = 3s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Force, la Vitalité, l'Intelligence, la Sagesse, l'Attaque, l'Attaque magique, la Défense et la Défense magique de vos créatures invoquées.
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1325
+|MPpLvl  = MP +25
+|MPcard  = MP -23
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Soutien<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Force, la Vitalité, l'Intelligence, la Sagesse, l'Attaque, l'Attaque magique, la Défense et la Défense magique de vos créatures invoquées.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 2 MP
+|fx1pLvl = +2 MP
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1325
+| 2mp = 1350
+| 3mp = 1375
+| 4mp = 1400
+| 5mp = 1425
+| 6mp = 1450
+| 7mp = 1475
+| 8mp = 1500
+| 9mp = 1525
+|10mp = 1550
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 2 MP
+|2fx1 = 4 MP
+|3fx1 = 6 MP
+|4fx1 = 8 MP
+|5fx1 = 10 MP
+|6fx1 = 12 MP
+|7fx1 = 14 MP
+|8fx1 = 16 MP
+|9fx1 = 18 MP
+|10fx1 = 20 MP
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = [[Créature Eclair]] Lv1
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+| 3JLv.Bestiaire = 0
+| 4JLv.Bestiaire = 0
+| 5JLv.Bestiaire = 0
+| 6JLv.Bestiaire = 0
+| 7JLv.Bestiaire = 0
+| 8JLv.Bestiaire = 0
+| 9JLv.Bestiaire = 0
+|10JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

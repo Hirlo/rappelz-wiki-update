@@ -1,0 +1,40 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Energie Berserker
+|icon = [[Image:Energie Berserker.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Compétence passive qui augmente la force et la vitalité lors de l'attaque.Cette compétence est affectée à l'objet et à la compétence.
+
+|typeMagic = lumière
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Énergie de Berserker<God of fight(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Compétence passive qui augmente la force et la vitalité lors de l'attaque.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée à l'objet et à la compétence.<#ffffff> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = 
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

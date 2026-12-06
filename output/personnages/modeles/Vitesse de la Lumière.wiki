@@ -1,0 +1,107 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Vitesse de la Lumière
+|icon = [[Image:Vitesse de la Lumière.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 3s
+
+|tick = 
+|rnge = 1
+|desc = Augmente la Vitesse de Déplacement pour une courte durée.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vitesse de la Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse de Déplacement pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la vitesse de déplacement de
+|fx1magn = 32%
+|fx1pLvl = +2%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 6.5s
+|fx2pLvl = +0.5s
+|fx2card = +0.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+|10mp = 300
+|11mp = 320
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la vitesse de déplacement de
+|1fx1 = 32%
+|2fx1 = 34%
+|3fx1 = 36%
+|4fx1 = 38%
+|5fx1 = 40%
+|0fx2 = Durée
+|1fx2 = 6.5s
+|2fx2 = 7s
+|3fx2 = 7.5s
+|4fx2 = 8s
+|5fx2 = 8.5s
+
+<!-- prérequis par classe -->
+|preSkill.Champion = [[Briseur de Mental]] Lv6
+| 1JLv.Champion = 30
+| 2JLv.Champion = 30
+| 3JLv.Champion = 30
+| 4JLv.Champion = 30
+| 5JLv.Champion = 40
+
+|preSkill.Héros = [[Charge Sacrée Avancée]] Lv1
+| 6JLv.Héros = 0
+| 7JLv.Héros = 0
+| 8JLv.Héros = 0
+| 9JLv.Héros = 0
+|10JLv.Héros = 0
+|11JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

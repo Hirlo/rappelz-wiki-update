@@ -1,0 +1,102 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Caresse de la Déesse
+|icon = [[Image:Caresse de la Déesse.png]]
+
+|cast = 1.5s
+|cool = 40s
+|durn = 30s
+
+|tick = 
+|rnge = 30
+|desc = Restaure un certain pourcentage des [[HP]] des joueurs à proximité et régénère leurs HP sur le temps.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 990
+|MPpLvl  = MP +90
+|MPcard  = MP -99
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Caresse de la Déesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure un certain pourcentage des HP des joueurs à proximité et régénère leurs HP sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = party's [[HP]] increase par tick = 6%*[[Att.Mag]] +
+|fx1magn = 520
+|fx1pLvl = +40
+|fx1card = +70
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 990
+| 2mp = 1080
+| 3mp = 1170
+| 4mp = 1260
+| 5mp = 1350
+| 6mp = 1440
+| 7mp = 1530
+| 8mp = 1620
+| 9mp = 1710
+|10mp = 1800
+|11mp = 1890
+
+<!-- effets cumulés par niveau -->
+|0fx1 = party's [[HP]] increase par tick = 6%*[[Att.Mag]] +
+|1fx1 = 440
+|2fx1 = 480
+|3fx1 = 520
+|4fx1 = 560
+|5fx1 = 600
+|0fx2 = party's [[HP]] increase par tick = 15%* MAtk +
+|1fx2 = 220
+|2fx2 = 240
+|3fx2 = 260
+|4fx2 = 280
+|5fx2 = 300
+
+<!-- prérequis par classe -->
+|preSkill.Prêtre = [[Restauration]] Lv6
+| 1JLv.Prêtre = 25
+| 2JLv.Prêtre = 25
+| 3JLv.Prêtre = 25
+| 4JLv.Prêtre = 30
+| 5JLv.Prêtre = 40
+
+|preSkill.Oracle = [[Ange de la Résurrection]] Lv1
+| 6JLv.Oracle = 0
+| 7JLv.Oracle = 0
+| 8JLv.Oracle = 0
+| 9JLv.Oracle = 0
+|10JLv.Oracle = 0
+|11JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

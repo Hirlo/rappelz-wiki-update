@@ -1,0 +1,226 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Absorption de Vie
+|icon = [[Image:Absorption de Vie.png]]
+
+|cast = 1s
+|cool = 100s
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Cause des dégâtes d'ombre à la cible et en transforme une partie en HP qui vous sont restaurés.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +25
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption de Vie Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts d'ombre à la cible et en transforme une partie en HP qui vous sont restaurés.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base =
+|fx1magn = 60
+|fx1pLvl = +60
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 110%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = caster's [[HP]] increase = Dégâts *
+|fx3magn = 13%
+|fx3pLvl = +3%
+|fx3card = +1%
+
+|fx4desc = Augmente la menace de
+|fx4magn = 300%
+|fx4pLvl = +0%
+|fx4card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 75
+| 3mp = 100
+| 4mp = 125
+| 5mp = 150
+| 6mp = 175
+| 7mp = 200
+| 8mp = 225
+| 9mp = 250
+|10mp = 275
+|11mp = 300
+|12mp = 325
+|13mp = 350
+|14mp = 375
+|15mp = 400
+|16mp = 425
+|17mp = 450
+|18mp = 475
+|19mp = 500
+|20mp = 525
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base =
+|1fx1 = 60
+|2fx1 = 120
+|3fx1 = 180
+|4fx1 = 240
+|5fx1 = 300
+|6fx1 = 360
+|7fx1 = 420
+|8fx1 = 480
+|9fx1 = 540
+|10fx1 = 600
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.1
+|2fx2 = 1.15
+|3fx2 = 1.2
+|4fx2 = 1.25
+|5fx2 = 1.3
+|6fx2 = 1.35
+|7fx2 = 1.4
+|8fx2 = 1.45
+|9fx2 = 1.5
+|10fx2 = 1.55
+|0fx3 = caster's [[HP]] increase = Dégâts *
+|1fx3 = .31
+|2fx3 = .32
+|3fx3 = .33
+|4fx3 = .34
+|5fx3 = .35
+|6fx3 = .36
+|7fx3 = .37
+|8fx3 = .38
+|9fx3 = .39
+|10fx3 = .40
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Entraînement Mental]] Lv1
+| 1JLv.Mage = 5
+| 2JLv.Mage = 10
+| 3JLv.Mage = 20
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+|preSkill.Invocateur = [[Flèches Enflammées]] Lv1
+| 1JLv.Invocateur = 10
+| 2JLv.Invocateur = 10
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Elémentaliste = [[Entraînement Mental]] Lv11
+| 1JLv.Elémentaliste = 10
+| 2JLv.Elémentaliste = 10
+| 3JLv.Elémentaliste = 10
+| 4JLv.Elémentaliste = 10
+| 5JLv.Elémentaliste = 10
+| 6JLv.Elémentaliste = 5
+| 7JLv.Elémentaliste = 10
+| 8JLv.Elémentaliste = 20
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = [[Entraînement Mental]] Lv11
+| 6JLv.Sorcier = 5
+| 7JLv.Sorcier = 10
+| 8JLv.Sorcier = 20
+| 9JLv.Sorcier = 30
+|10JLv.Sorcier = 40
+
+|preSkill.Cabaliste = [[Flèches Enflammées]] Lv11
+| 6JLv.Cabaliste = 10
+| 7JLv.Cabaliste = 10
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+|preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv1
+|11JLv.MagicienduChaos = 0
+|12JLv.MagicienduChaos = 0
+|13JLv.MagicienduChaos = 0
+|14JLv.MagicienduChaos = 0
+|15JLv.MagicienduChaos = 0
+|16JLv.MagicienduChaos = 0
+|17JLv.MagicienduChaos = 0
+|18JLv.MagicienduChaos = 0
+|19JLv.MagicienduChaos = 0
+|20JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = [[Frayeur Eternelle]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+|preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1
+|11JLv.Démoniste = 0
+|12JLv.Démoniste = 0
+|13JLv.Démoniste = 0
+|14JLv.Démoniste = 0
+|15JLv.Démoniste = 0
+|16JLv.Démoniste = 0
+|17JLv.Démoniste = 0
+|18JLv.Démoniste = 0
+|19JLv.Démoniste = 0
+|20JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

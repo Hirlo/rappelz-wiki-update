@@ -1,0 +1,91 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fureur Divine
+|icon = [[Image:Fureur Divine.png]]
+
+|cast = 0.6s
+|cool = 10s
+|durn = 3s
+
+|tick = 
+|rnge = 10
+|desc = [[AOE]] damage;gives provoke effect
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 135
+|MPpLvl  = MP +22
+|MPcard  = MP -13
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque les ennemis à proximité à l'aide d'un champ d'énergie qui les poussent à vous attaquer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 180
+|fx1pLvl = +180
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 200%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = temporary menace increased by
+|fx3magn = 110000
+|fx3pLvl = +10000
+|fx3card = +0
+
+|fx4desc = permanent menace increased by
+|fx4magn = 100%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 135
+| 2mp = 157
+| 3mp = 179
+| 4mp = 201
+| 5mp = 223
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 180
+|2fx1 = 360
+|3fx1 = 540
+|4fx1 = 720
+|5fx1 = 900
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2
+|2fx2 = 2.1
+|3fx2 = 2.2
+|4fx2 = 2.3
+|5fx2 = 2.4
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Briseur d'Ame]] Lv1
+| 1JLv.Paladin = 40
+| 2JLv.Paladin = 40
+| 3JLv.Paladin = 40
+| 4JLv.Paladin = 40
+| 5JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

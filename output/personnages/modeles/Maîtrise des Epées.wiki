@@ -1,0 +1,83 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise des Epées
+|icon = [[Image:Maîtrise des Epées.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Attaque et le Taux Critique lorsqu'une épée est équipée.Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise des Epées <Gods Knight(version:7.3)>Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et le Taux Critique lorsqu'une épée est équipée.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = 1050
+|fx1pLvl = +50
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 1050
+|2fx1 = 1100
+|3fx1 = 1150
+|4fx1 = 1200
+|5fx1 = 1250
+|6fx1 = 1300
+|7fx1 = 1350
+|8fx1 = 1400
+|9fx1 = 1450
+|10fx1 = 1500
+
+<!-- prérequis par classe -->
+|preSkill.Templier = [[Lame Mystérieuse]] Lv1
+| 1JLv.Templier = 0
+| 2JLv.Templier = 0
+| 3JLv.Templier = 0
+| 4JLv.Templier = 0
+| 5JLv.Templier = 0
+| 6JLv.Templier = 0
+| 7JLv.Templier = 0
+| 8JLv.Templier = 0
+| 9JLv.Templier = 0
+|10JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

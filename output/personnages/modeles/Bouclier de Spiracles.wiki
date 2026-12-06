@@ -1,0 +1,98 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bouclier de Spiracles
+|icon = [[Image:Bouclier de Spiracles.png]]
+
+|cast = 0.5s
+|cool = 5min
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = consume 5 [[spiracle]]s to apply buff
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 60
+|MPpLvl  = MP +10
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise 5 spiracles afin de brièvement réduire une partie des dégâts reçus.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit les dégâts subis de
+|fx1magn = 53%
+|fx1pLvl = +3%
+|fx1card = 0
+
+|fx2desc = Durée
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = +1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 600s
+|fx3pLvl = -0s
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 60
+| 2mp = 70
+| 3mp = 80
+| 4mp = 90
+| 5mp = 100
+| 6mp = 110
+| 7mp = 120
+| 8mp = 130
+| 9mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit les dégâts subis de
+|1fx1 = 53%
+|2fx1 = 56%
+|3fx1 = 59%
+|4fx1 = 62%
+|5fx1 = 65%
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Spiracles de Vitalité]] Lv4
+| 1JLv.Sagittaire = 35
+| 2JLv.Sagittaire = 35
+| 3JLv.Sagittaire = 35
+| 4JLv.Sagittaire = 35
+| 5JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Spiracle Fatal]] Lv1
+| 6JLv.Sentinelle = 0
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

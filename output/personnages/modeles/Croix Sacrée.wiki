@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Croix Sacrée
+|icon = [[Image:Croix Sacrée.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = two strikes at once
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 64
+|MPpLvl  = MP +10
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croix Sacrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une attaque en croix qui inflige deux coups consécutifs à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 185
+|fx1pLvl = 40
+|fx1card = 70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 103.5%
+|fx2pLvl = +09%
+|fx2card = 10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 64
+| 2mp = 74
+| 3mp = 84
+| 4mp = 94
+| 5mp = 104
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 185
+|2fx1 = 225
+|3fx1 = 265
+|4fx1 = 305
+|5fx1 = 345
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.035
+|2fx2 = 1.125
+|3fx2 = 1.215
+|4fx2 = 1.305
+|5fx2 = 1.395
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Briseur de Physique]] Lv1
+| 1JLv.Paladin = 40
+| 2JLv.Paladin = 40
+| 3JLv.Paladin = 40
+| 4JLv.Paladin = 40
+| 5JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

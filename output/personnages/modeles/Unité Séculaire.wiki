@@ -1,0 +1,55 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Unité Séculaire
+|icon = [[Image:Unité Séculaire.png]]
+
+|cast = 0s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente Vitalité, Force et Attaque mais réduit le niveau de menace.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 250
+|MPpLvl  = MP +20
+|MPcard  = MP -8
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité Séculaire<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente Vitalité, Force et Attaque mais réduit le niveau de menace. <#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 5.5 MP
+|fx1pLvl = +0
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 250
+| 2mp = 270
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 5.5 MP
+|2fx1 = 5.5 MP
+
+<!-- prérequis par classe -->
+|preSkill.Héros = 
+| 1JLv.Héros = 0
+| 2JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

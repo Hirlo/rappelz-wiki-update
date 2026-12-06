@@ -1,0 +1,57 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sceau de Vindicte
+|icon = [[Image:Sceau de Vindicte.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 10s
+
+|tick = 
+|rnge = 20
+|desc = Place un sceau divin à terre diminuant la Défense de tous les ennemis s'y trouvant tout en leur infligeant des dégâts sur le temps.Cumulable jusqu'à 3 fois.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 340
+|MPpLvl  = MP +20
+|MPcard  = MP -10
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sceau de Vindicte<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Place un sceau divin à terre diminuant la Défense de tous les ennemis s'y trouvant tout en leur infligeant des dégâts sur le temps.<br>Cumulable jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 150%
+|fx1pLvl = +0
+|fx1card = +4.5%
+
+|fx2desc = Dégâts de base
+|fx2magn = 120
+|fx2pLvl = +0
+|fx2card = +3.6
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 340
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 150%
+|0fx2 = Dégâts de base
+|1fx2 = 120
+
+<!-- prérequis par classe -->
+|preSkill.Templier = [[Cœur de Prière]] Lv2
+| 1JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

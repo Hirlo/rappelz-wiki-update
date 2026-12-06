@@ -1,0 +1,165 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flamme Déchaînée
+|icon = [[Image:Flamme Déchaînée.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires [[2H]] axe; 3 hit [[AOE]] [[damage]]
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 340
+|MPpLvl  = MP +40
+|MPcard  = MP -34
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Déchaînée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brandissez violemment votre hache enflammée à trois reprises pour atteindre plusieurs ennemis.<#ffffff><BR><size:6><BR><size:10>Nécessite : Haches à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 185
+|fx1pLvl = +70
+|fx1card = +140
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 65%
+|fx2pLvl = +10%
+|fx2card = +8.2%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 679000
+|12jp = 787000
+|13jp = 904000
+|14jp = 1268000
+|15jp = 1427000
+|16jp = 1984000
+|17jp = 2165000
+|18jp = 2350000
+|19jp = 3166000
+|20jp = 3393000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 340
+| 2mp = 380
+| 3mp = 420
+| 4mp = 460
+| 5mp = 500
+| 6mp = 540
+| 7mp = 580
+| 8mp = 620
+| 9mp = 660
+|10mp = 700
+|11mp = 740
+|12mp = 780
+|13mp = 820
+|14mp = 860
+|15mp = 900
+|16mp = 940
+|17mp = 980
+|18mp = 1020
+|19mp = 1060
+|20mp = 1100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 185
+|2fx1 = 255
+|3fx1 = 325
+|4fx1 = 395
+|5fx1 = 465
+|6fx1 = 535
+|7fx1 = 605
+|8fx1 = 675
+|9fx1 = 745
+|10fx1 = 815
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = .65
+|2fx2 = .75
+|3fx2 = .85
+|4fx2 = .95
+|5fx2 = 1.05
+|6fx2 = 1.15
+|7fx2 = 1.25
+|8fx2 = 1.35
+|9fx2 = 1.45
+|10fx2 = 1.55
+
+<!-- prérequis par classe -->
+|preSkill.Gladiateur = [[Avalanche de Pierres]] Lv6
+| 1JLv.Gladiateur = 15
+| 2JLv.Gladiateur = 15
+| 3JLv.Gladiateur = 15
+| 4JLv.Gladiateur = 15
+| 5JLv.Gladiateur = 20
+| 6JLv.Gladiateur = 20
+| 7JLv.Gladiateur = 30
+| 8JLv.Gladiateur = 30
+| 9JLv.Gladiateur = 40
+|10JLv.Gladiateur = 40
+
+|preSkill.Chaman = [[Maîtrise de la Hache à deux mains]] Lv6
+| 1JLv.Chaman = 20
+| 2JLv.Chaman = 20
+| 3JLv.Chaman = 20
+| 4JLv.Chaman = 20
+| 5JLv.Chaman = 20
+| 6JLv.Chaman = 20
+| 7JLv.Chaman = 30
+| 8JLv.Chaman = 30
+| 9JLv.Chaman = 40
+|10JLv.Chaman = 40
+
+|preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1
+|11JLv.Kahuna = 0
+|12JLv.Kahuna = 0
+|13JLv.Kahuna = 0
+|14JLv.Kahuna = 0
+|15JLv.Kahuna = 0
+|16JLv.Kahuna = 0
+|17JLv.Kahuna = 0
+|18JLv.Kahuna = 0
+|19JLv.Kahuna = 0
+|20JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

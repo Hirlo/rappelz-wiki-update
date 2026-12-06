@@ -1,0 +1,139 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Eclat Divin
+|icon = [[Image:Eclat Divin.png]]
+
+|cast = 2s
+|cool = 10s
+|durn = 10min
+
+|tick = 
+|rnge = 1
+|desc = Enchante votre arme avec une puissante énergie lumineuse, infligeant des dégâts supplémentaires.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +20
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-10-20 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclat Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante votre arme avec une puissante énergie lumineuse, infligeant des dégâts supplémentaires.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Phys/Magic attacks: Augmente les dégâts de
+|fx1magn = 10%
+|fx1pLvl = +10%
+|fx1card = +?
+
+|fx2desc = General attacks: Augmente les dégâts de
+|fx2magn = 5%
+|fx2pLvl = +5%
+|fx2card = +?
+
+|fx3desc = Durée
+|fx3magn = 10min
+|fx3pLvl = +0
+|fx3card = +18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 70
+| 3mp = 90
+| 4mp = 110
+| 5mp = 130
+| 6mp = 150
+| 7mp = 170
+| 8mp = 190
+| 9mp = 210
+|10mp = 230
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Phys/Magic attacks: Augmente les dégâts de
+|1fx1 = 10%
+|2fx1 = 20%
+|3fx1 = 30%
+|4fx1 = 40%
+|5fx1 = 50%
+|6fx1 = 60%
+|7fx1 = 70%
+|8fx1 = 80%
+|9fx1 = 90%
+|10fx1 = 100%
+|0fx2 = General attacks: Augmente les dégâts de
+|1fx2 = 5%
+|2fx2 = 10%
+|3fx2 = 15%
+|4fx2 = 20%
+|5fx2 = 25%
+|6fx2 = 30%
+|7fx2 = 35%
+|8fx2 = 40%
+|9fx2 = 45%
+|10fx2 = 50%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Flamme Divine]] Lv1
+| 1JLv.Chevalier = 10
+| 2JLv.Chevalier = 10
+| 3JLv.Chevalier = 20
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Charmeur = [[Impact Lumineux]] Lv1
+| 1JLv.Charmeur = 15
+| 2JLv.Charmeur = 15
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Paladin = [[Flamme Divine]] Lv11
+| 6JLv.Paladin = 10
+| 7JLv.Paladin = 10
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Champion = [[Flamme Divine]] Lv11
+| 6JLv.Champion = 10
+| 7JLv.Champion = 10
+| 8JLv.Champion = 20
+| 9JLv.Champion = 30
+|10JLv.Champion = 40
+
+|preSkill.Belluaire = [[Impact Lumineux]] Lv6
+| 6JLv.Belluaire = 10
+| 7JLv.Belluaire = 10
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

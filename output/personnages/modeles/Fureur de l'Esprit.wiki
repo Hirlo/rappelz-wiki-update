@@ -1,0 +1,102 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fureur de l'Esprit
+|icon = [[Image:Fureur de l'Esprit.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 15s
+
+|tick = 
+|rnge = 20
+|desc = [[DOT]] to enemy within [[AOE]] range of pet
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +20
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur de l'Esprit Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enrage la créature ciblée et draine ses HP-MP pour causer des dégâts sur le temps aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick
+|fx1magn = 140
+|fx1pLvl = +140
+|fx1card = +0
+
+|fx2desc = Réduit Vitesse de déplacement du familier de
+|fx2magn = 100%
+|fx2pLvl = +0
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 60
+| 3mp = 80
+| 4mp = 100
+| 5mp = 120
+| 6mp = 140
+| 7mp = 160
+| 8mp = 180
+| 9mp = 200
+|10mp = 220
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts par tick
+|1fx1 = 140
+|2fx1 = 280
+|3fx1 = 420
+|4fx1 = 560
+|5fx1 = 700
+|6fx1 = 840
+|7fx1 = 980
+|8fx1 = 1120
+|9fx1 = 1260
+|10fx1 = 1400
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Menace Spirituelle]] Lv1
+| 1JLv.Dresseur = 30
+| 2JLv.Dresseur = 30
+| 3JLv.Dresseur = 30
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Menace Spirituelle]] Lv6
+| 6JLv.Animiste = 25
+| 7JLv.Animiste = 25
+| 8JLv.Animiste = 25
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Résistance Inorganique
+|icon = [[Image:Résistance Inorganique.png]]
+
+|cast = 1.5s
+|cool = 3s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la résistance de la créature ciblée contre les morts-vivants et les mechas.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 45
+|MPpLvl  = MP +15
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Résistance Inorganique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la résistance de la créature ciblée contre les morts-vivants et les mechas.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit [[inorganic]] dégâts received de
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = +0.5%
+
+|fx2desc = Durée
+|fx2magn = 1800s
+|fx2pLvl = +0
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 45
+| 2mp = 60
+| 3mp = 75
+| 4mp = 90
+| 5mp = 105
+| 6mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit [[inorganic]] dégâts received de
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Résistance Bionique]] Lv1
+| 1JLv.Charmeur = 20
+| 2JLv.Charmeur = 20
+| 3JLv.Charmeur = 30
+
+|preSkill.Belluaire = [[Résistance Bionique]] Lv4
+| 4JLv.Belluaire = 20
+| 5JLv.Belluaire = 20
+| 6JLv.Belluaire = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

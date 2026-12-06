@@ -1,0 +1,157 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Cauchemar
+|icon = [[Image:Cauchemar.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 4s
+
+|tick = 
+|rnge = 16
+|desc = Endort la cible et réduit sa défense contre la magie durant son sommeil.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +20
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cauchemar Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Endort la cible et réduit sa défense contre la magie durant son sommeil.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = 
+|fx1magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx1pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx1card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+|fx2desc = 
+|fx2magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx2pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx2card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 700
+| 2jp = 1230
+| 3jp = 2190
+| 4jp = 3950
+| 5jp = 7230
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 70
+| 3mp = 90
+| 4mp = 110
+| 5mp = 130
+| 6mp = 150
+| 7mp = 170
+| 8mp = 190
+| 9mp = 210
+|10mp = 230
+|11mp = 250
+|12mp = 270
+|13mp = 290
+|14mp = 310
+|15mp = 330
+|16mp = 350
+|17mp = 370
+|18mp = 390
+|19mp = 410
+|20mp = 430
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Flèches des Ténèbres]] Lv1
+| 1JLv.Mage = 15
+| 2JLv.Mage = 15
+| 3JLv.Mage = 20
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+|preSkill.Invocateur = [[Boule de Feu]] Lv1
+| 1JLv.Invocateur = 30
+| 2JLv.Invocateur = 30
+| 3JLv.Invocateur = 30
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Sorcier = [[Entraînement Mental]] Lv11
+| 6JLv.Sorcier = 5
+| 7JLv.Sorcier = 10
+| 8JLv.Sorcier = 20
+| 9JLv.Sorcier = 30
+|10JLv.Sorcier = 40
+
+|preSkill.Cabaliste = [[Corruption]] Lv6
+| 6JLv.Cabaliste = 25
+| 7JLv.Cabaliste = 25
+| 8JLv.Cabaliste = 25
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+|preSkill.Nécromancien = [[Magie Noire]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+|preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1
+|11JLv.Démoniste = 0
+|12JLv.Démoniste = 0
+|13JLv.Démoniste = 0
+|14JLv.Démoniste = 0
+|15JLv.Démoniste = 0
+|16JLv.Démoniste = 0
+|17JLv.Démoniste = 0
+|18JLv.Démoniste = 0
+|19JLv.Démoniste = 0
+|20JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

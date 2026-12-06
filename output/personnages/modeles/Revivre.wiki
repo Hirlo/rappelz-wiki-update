@@ -1,0 +1,102 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Revivre
+|icon = [[Image:Revivre.png]]
+
+|cast = 1.6s
+|cool = 36h
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Peut être utilisé pour se réanimer quand on est mort. Le niveau de cette compétence n'est pas augmenté par tous les buffs d'augmentation.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Revivre<TP> Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumièrel#@detail@#<BR><size:6><BR><size:10><#ffffcc>Peut être utilisé pour se réanimer quand on est mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Le niveau de cette compétence n'est pas augmenté par tous les buffs d'augmentation.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = 36h
+|fx1pLvl = +nans
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- prérequis par classe -->
+|preSkill.Templier = 
+| 1JLv.Templier = 0
+| 2JLv.Templier = 0
+
+|preSkill.Héros = 
+| 1JLv.Héros = 0
+| 2JLv.Héros = 0
+
+|preSkill.Erudit = 
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+
+|preSkill.Oracle = 
+| 1JLv.Oracle = 0
+| 2JLv.Oracle = 0
+
+|preSkill.Bestiaire = 
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+
+|preSkill.Exécuteur = 
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+
+|preSkill.Prédateur = 
+| 1JLv.Prédateur = 0
+| 2JLv.Prédateur = 0
+
+|preSkill.MagicienduChaos = 
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = 
+| 1JLv.Nécromancien = 0
+| 2JLv.Nécromancien = 0
+
+|preSkill.Démoniste = 
+| 1JLv.Démoniste = 0
+| 2JLv.Démoniste = 0
+
+|preSkill.Berserker = 
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+
+|preSkill.Sentinelle = 
+| 1JLv.Sentinelle = 0
+| 2JLv.Sentinelle = 0
+
+|preSkill.Archidruide = 
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+
+|preSkill.Kahuna = 
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+
+|preSkill.Métamorphe = 
+| 1JLv.Métamorphe = 0
+| 2JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

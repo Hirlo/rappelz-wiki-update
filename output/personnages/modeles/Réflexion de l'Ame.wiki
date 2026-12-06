@@ -1,0 +1,68 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Réflexion de l'Ame
+|icon = [[Image:Réflexion de l'Ame.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = target reflects magical damage
+
+|typeMagic = air
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion de l'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts physiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = magical Dégâts reflected
+|fx1magn = 22%
+|fx1pLvl = +2%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = magical Dégâts reflected
+|1fx1 = 22%
+|2fx1 = 24%
+|3fx1 = 26%
+|4fx1 = 28%
+|5fx1 = 30%
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Réflexion du Corps]] Lv1
+| 1JLv.Druide = 30
+| 2JLv.Druide = 30
+| 3JLv.Druide = 30
+| 4JLv.Druide = 30
+| 5JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,118 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Offrande Céleste
+|icon = [[Image:Offrande Céleste.png]]
+
+|cast = 0.5s
+|cool = 30min
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Sacrifie entièrement les HP-MP de votre créature principale pour vous les restaurer. la créature ne perd pas d'expérience suite à sa mort.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 80
+|MPpLvl  = MP +60
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Offrande Céleste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sacrifie entièrement les HP-MP de votre créature principale pour vous les restaurer. La créature ne perd pas d'expérience suite à sa mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP]] de
+|fx1magn = 41%
+|fx1pLvl = +1.44%
+|fx1card = +0%
+
+|fx2desc = Augmente [[MP]] de
+|fx2magn = 41%
+|fx2pLvl = +1.44%
+|fx2card = +0%
+
+|fx3desc = cooldown
+|fx3magn = 30min
+|fx3pLvl = +0
+|fx3card = -54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 80
+| 2mp = 140
+| 3mp = 200
+| 4mp = 260
+| 5mp = 320
+| 6mp = 380
+| 7mp = 440
+| 8mp = 500
+| 9mp = 560
+|10mp = 620
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP]] de
+|1fx1 = 41%
+|2fx1 = 42%
+|3fx1 = 44%
+|4fx1 = 45%
+|5fx1 = 47%
+|6fx1 = 48%
+|7fx1 = 50%
+|8fx1 = 51%
+|9fx1 = 53%
+|10fx1 = 54%
+|0fx2 = Augmente [[MP]] de
+|1fx2 = 41%
+|2fx2 = 42%
+|3fx2 = 44%
+|4fx2 = 45%
+|5fx2 = 47%
+|6fx2 = 48%
+|7fx2 = 50%
+|8fx2 = 51%
+|9fx2 = 53%
+|10fx2 = 54%
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Résistance Élémentaire]] Lv1
+| 1JLv.Charmeur = 40
+| 2JLv.Charmeur = 40
+| 3JLv.Charmeur = 40
+| 4JLv.Charmeur = 40
+| 5JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Colère Divine]] Lv1
+| 6JLv.Belluaire = 40
+| 7JLv.Belluaire = 40
+| 8JLv.Belluaire = 40
+| 9JLv.Belluaire = 40
+|10JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

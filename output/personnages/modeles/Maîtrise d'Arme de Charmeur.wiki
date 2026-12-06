@@ -1,0 +1,130 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise d'Arme de Charmeur
+|icon = [[Image:Maîtrise d'Arme de Charmeur.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Attaque des armes contondantes et Bâtons lorsqu'ils sont équipés. L'orsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de Charmeur Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des armes contondantes et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5  <#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = 15
+|fx1pLvl = +5
+|fx1card = nc
+
+|fx2desc = Augmente la vitesse d'attaque de
+|fx2magn = 5
+|fx2pLvl = +0
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 15
+|2fx1 = 20
+|3fx1 = 25
+|4fx1 = 30
+|5fx1 = 35
+|6fx1 = 40
+|7fx1 = 45
+|8fx1 = 50
+|9fx1 = 55
+|10fx1 = 60
+|11fx1 = 65
+|12fx1 = 70
+|13fx1 = 75
+|14fx1 = 80
+|15fx1 = 85
+|16fx1 = 90
+|17fx1 = 95
+|18fx1 = 100
+|19fx1 = 105
+|20fx1 = 110
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = 
+| 1JLv.Charmeur = 1
+| 2JLv.Charmeur = 1
+| 3JLv.Charmeur = 10
+| 4JLv.Charmeur = 10
+| 5JLv.Charmeur = 20
+| 6JLv.Charmeur = 20
+| 7JLv.Charmeur = 30
+| 8JLv.Charmeur = 30
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Belluaire = 
+|11JLv.Belluaire = 1
+|12JLv.Belluaire = 1
+|13JLv.Belluaire = 10
+|14JLv.Belluaire = 10
+|15JLv.Belluaire = 20
+|16JLv.Belluaire = 20
+|17JLv.Belluaire = 30
+|18JLv.Belluaire = 30
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

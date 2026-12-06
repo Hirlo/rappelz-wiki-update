@@ -1,0 +1,69 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Faiblesse Enfumée
+|icon = [[Image:Faiblesse Enfumée.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = Explose le cadavre ciblé pour diminuer la défense des ennemis à proximité.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 80
+|MPpLvl  = MP +30
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Faiblesse Enfumée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Incantation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Explose le cadavre ciblé pour diminuer la défense des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 9
+|fx1pLvl = +4
+|fx1card = +?
+
+|fx2desc = Réduit [[Déf.Phys]] de la cible de
+|fx2magn = 165
+|fx2pLvl = +35
+|fx2card = +30
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 80
+| 2mp = 110
+| 3mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 9
+|2fx1 = 13
+|3fx1 = 17
+|0fx2 = Réduit [[Déf.Phys]] de la cible de
+|1fx2 = 165
+|2fx2 = 200
+|3fx2 = 235
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Absorption des MP d'un Cadavre]] Lv6
+| 1JLv.Sorcier = 15
+| 2JLv.Sorcier = 15
+| 3JLv.Sorcier = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

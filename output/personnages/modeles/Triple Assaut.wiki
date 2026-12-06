@@ -1,0 +1,239 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Triple Assaut
+|icon = [[Image:Triple Assaut.png]]
+
+|cast = 0s
+|cool = 1s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Attaque infligeant trois coups consécutifs, causant de lourds dégâts à la cible.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 23
+|MPpLvl  = MP +35
+|MPcard  = MP -30
+
+<!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Triple Assaut Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque infligeant trois coups consécutifs, causant de lourds dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base per hit
+|fx1magn = 55
+|fx1pLvl = +10
+|fx1card = +35
+
+|fx2desc = Dégâts per hit = [[Att.Phys]]*
+|fx2magn = 88%
+|fx2pLvl = +15%
+|fx2card = +3.25%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 23
+| 2mp = 58
+| 3mp = 93
+| 4mp = 128
+| 5mp = 163
+| 6mp = 198
+| 7mp = 233
+| 8mp = 268
+| 9mp = 303
+|10mp = 338
+|11mp = 373
+|12mp = 408
+|13mp = 443
+|14mp = 478
+|15mp = 513
+|16mp = 548
+|17mp = 583
+|18mp = 618
+|19mp = 653
+|20mp = 688
+|21mp = 723
+|22mp = 758
+|23mp = 793
+|24mp = 828
+|25mp = 863
+|26mp = 898
+|27mp = 933
+|28mp = 968
+|29mp = 1003
+|30mp = 1038
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base per hit
+|1fx1 = 55
+|2fx1 = 65
+|3fx1 = 75
+|4fx1 = 85
+|5fx1 = 95
+|6fx1 = 105
+|7fx1 = 115
+|8fx1 = 125
+|9fx1 = 135
+|10fx1 = 145
+|11fx1 = 155
+|12fx1 = 165
+|13fx1 = 175
+|14fx1 = 185
+|15fx1 = 195
+|16fx1 = 205
+|17fx1 = 215
+|18fx1 = 225
+|19fx1 = 235
+|20fx1 = 245
+|0fx2 = Dégâts per hit = [[Att.Phys]]*
+|1fx2 = 0.88
+|2fx2 = 1.03
+|3fx2 = 1.18
+|4fx2 = 1.33
+|5fx2 = 1.48
+|6fx2 = 1.63
+|7fx2 = 1.78
+|8fx2 = 1.93
+|9fx2 = 2.08
+|10fx2 = 2.23
+|11fx2 = 2.38
+|12fx2 = 2.53
+|13fx2 = 2.68
+|14fx2 = 2.83
+|15fx2 = 2.98
+|16fx2 = 3.13
+|17fx2 = 3.28
+|18fx2 = 3.43
+|19fx2 = 3.58
+|20fx2 = 3.73
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Frappe Précise]] Lv1
+| 1JLv.Rôdeur = 10
+| 2JLv.Rôdeur = 10
+| 3JLv.Rôdeur = 10
+| 4JLv.Rôdeur = 10
+| 5JLv.Rôdeur = 20
+| 6JLv.Rôdeur = 20
+| 7JLv.Rôdeur = 30
+| 8JLv.Rôdeur = 30
+| 9JLv.Rôdeur = 40
+|10JLv.Rôdeur = 40
+
+|preSkill.Invocateur = [[Concentration]] Lv1
+| 1JLv.Invocateur = 20
+| 2JLv.Invocateur = 20
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 20
+| 5JLv.Invocateur = 20
+| 6JLv.Invocateur = 20
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Assassin = [[Frappe Précise]] Lv6
+|11JLv.Assassin = 10
+|12JLv.Assassin = 10
+|13JLv.Assassin = 10
+|14JLv.Assassin = 10
+|15JLv.Assassin = 20
+|16JLv.Assassin = 20
+|17JLv.Assassin = 30
+|18JLv.Assassin = 30
+|19JLv.Assassin = 40
+|20JLv.Assassin = 40
+
+|preSkill.Cabaliste = [[Tornade de Poignards]] Lv1
+|11JLv.Cabaliste = 20
+|12JLv.Cabaliste = 20
+|13JLv.Cabaliste = 20
+|14JLv.Cabaliste = 20
+|15JLv.Cabaliste = 20
+|16JLv.Cabaliste = 20
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+|preSkill.Démoniste = [[Double Impact Eclair]] Lv1
+|21JLv.Démoniste = 0
+|22JLv.Démoniste = 0
+|23JLv.Démoniste = 0
+|24JLv.Démoniste = 0
+|25JLv.Démoniste = 0
+|26JLv.Démoniste = 0
+|27JLv.Démoniste = 0
+|28JLv.Démoniste = 0
+|29JLv.Démoniste = 0
+|30JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

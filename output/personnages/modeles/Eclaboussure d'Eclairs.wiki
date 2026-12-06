@@ -1,0 +1,123 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Eclaboussure d'Eclairs
+|icon = [[Image:Eclaboussure d'Eclairs.png]]
+
+|cast = 0.5s
+|cool = 1min
+|durn = 2s
+
+|tick = 
+|rnge = 20
+|desc = Pluie d'éclairs qui s'abat sur les ennemis ciblés avec de grandes chances de les paralyser.
+
+|typeMagic = air
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 255
+|MPpLvl  = MP +120
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclaboussure d'Eclairs Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie d'éclairs qui s'abat sur les ennemis ciblés avec de grandes chances de les paralyser.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 255
+|fx1pLvl = +255
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 155%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Chances de [[stun]]
+|fx3magn = ?%
+|fx3pLvl = +?%
+|fx3card = +?%
+
+|fx4desc = Augmente la menace de
+|fx4magn = 100%
+|fx4pLvl = +0%
+|fx4card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 255
+| 2mp = 375
+| 3mp = 495
+| 4mp = 615
+| 5mp = 735
+| 6mp = 855
+| 7mp = 975
+| 8mp = 1095
+| 9mp = 1215
+|10mp = 1335
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 255
+|2fx1 = 510
+|3fx1 = 765
+|4fx1 = 1020
+|5fx1 = 1275
+|6fx1 = 1530
+|7fx1 = 1785
+|8fx1 = 2040
+|9fx1 = 2295
+|10fx1 = 2550
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.55
+|2fx2 = 1.6
+|3fx2 = 1.65
+|4fx2 = 1.7
+|5fx2 = 1.75
+|6fx2 = 1.8
+|7fx2 = 1.85
+|8fx2 = 1.9
+|9fx2 = 1.95
+|10fx2 = 2.0
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Arme de Vent]] Lv1
+| 1JLv.Mage = 40
+| 2JLv.Mage = 40
+| 3JLv.Mage = 40
+| 4JLv.Mage = 40
+| 5JLv.Mage = 40
+
+|preSkill.Elémentaliste = [[Arme de Vent]] Lv4
+| 6JLv.Elémentaliste = 25
+| 7JLv.Elémentaliste = 25
+| 8JLv.Elémentaliste = 25
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

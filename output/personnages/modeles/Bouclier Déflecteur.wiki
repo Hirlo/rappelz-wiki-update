@@ -1,0 +1,102 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bouclier Déflecteur
+|icon = [[Image:Bouclier Déflecteur.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 6s
+
+|tick = 
+|rnge = 
+|desc = Diminue grandement les dégâts reçus pour une courte durée.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 29
+|MPpLvl  = MP +15
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Déflecteur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue grandement les dégâts reçus pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit les dégâts subis de
+|fx1magn = 70%
+|fx1pLvl = +1%
+|fx1card = +0
+
+|fx2desc = cooldown
+|fx2magn = 10min
+|fx2pLvl = +0
+|fx2card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 29
+| 2mp = 44
+| 3mp = 59
+| 4mp = 74
+| 5mp = 89
+| 6mp = 104
+| 7mp = 119
+| 8mp = 134
+| 9mp = 149
+|10mp = 164
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit les dégâts subis de
+|1fx1 = 70%
+|2fx1 = 71%
+|3fx1 = 72%
+|4fx1 = 73%
+|5fx1 = 74%
+|6fx1 = 75%
+|7fx1 = 76%
+|8fx1 = 77%
+|9fx1 = 78%
+|10fx1 = 79%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Charge de Bouclier]] Lv1
+| 1JLv.Chevalier = 35
+| 2JLv.Chevalier = 35
+| 3JLv.Chevalier = 35
+| 4JLv.Chevalier = 35
+| 5JLv.Chevalier = 40
+
+|preSkill.Paladin = [[Charge de Bouclier]] Lv6
+| 6JLv.Paladin = 30
+| 7JLv.Paladin = 30
+| 8JLv.Paladin = 30
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

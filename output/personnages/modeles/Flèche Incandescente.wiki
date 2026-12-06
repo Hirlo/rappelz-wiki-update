@@ -1,0 +1,140 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Incandescente
+|icon = [[Image:Flèche Incandescente.png]]
+
+|cast = 1.2s
+|cool = 0.6s
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Attaque la cible à l'aide d'une flèche enflammée.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 38
+|MPpLvl  = MP +19
+|MPcard  = MP -3
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Incandescente<Doomsayer, Fiend, Gilgameshi(version:7.3)>Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible à l'aide d'une flèche enflammée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 227%
+|fx1pLvl = +22%
+|fx1card = +12.75%
+
+|fx2desc = Dégâts de base
+|fx2magn = 68
+|fx2pLvl = +68
+|fx2card = +20.4
+
+|fx3desc = Temps de recharge
+|fx3magn = 0.6s
+|fx3pLvl = +0
+|fx3card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 38
+| 2mp = 57
+| 3mp = 76
+| 4mp = 95
+| 5mp = 114
+| 6mp = 133
+| 7mp = 152
+| 8mp = 171
+| 9mp = 190
+|10mp = 209
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 227%
+|2fx1 = 249%
+|3fx1 = 271%
+|4fx1 = 293%
+|5fx1 = 315%
+|6fx1 = 337%
+|7fx1 = 359%
+|8fx1 = 381%
+|9fx1 = 403%
+|10fx1 = 425%
+|0fx2 = Dégâts de base
+|1fx2 = 68
+|2fx2 = 136
+|3fx2 = 204
+|4fx2 = 272
+|5fx2 = 340
+|6fx2 = 408
+|7fx2 = 476
+|8fx2 = 544
+|9fx2 = 612
+|10fx2 = 680
+
+<!-- prérequis par classe -->
+|preSkill.MagicienduChaos = [[Aura de Cristal]] Lv1
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+| 3JLv.MagicienduChaos = 0
+| 4JLv.MagicienduChaos = 0
+| 5JLv.MagicienduChaos = 0
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = [[Mana Vampirique]] Lv1
+| 1JLv.Nécromancien = 0
+| 2JLv.Nécromancien = 0
+| 3JLv.Nécromancien = 0
+| 4JLv.Nécromancien = 0
+| 5JLv.Nécromancien = 0
+| 6JLv.Nécromancien = 0
+| 7JLv.Nécromancien = 0
+| 8JLv.Nécromancien = 0
+| 9JLv.Nécromancien = 0
+|10JLv.Nécromancien = 0
+
+|preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1
+| 1JLv.Démoniste = 0
+| 2JLv.Démoniste = 0
+| 3JLv.Démoniste = 0
+| 4JLv.Démoniste = 0
+| 5JLv.Démoniste = 0
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+| 8JLv.Démoniste = 0
+| 9JLv.Démoniste = 0
+|10JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

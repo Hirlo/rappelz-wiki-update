@@ -1,0 +1,93 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Folie Furieuse
+|icon = [[Image:Folie Furieuse.png]]
+
+|cast = 0s
+|cool = 10min
+|durn = 3s
+
+|tick = 
+|rnge = 16
+|desc = affects caster and summoned pets
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Folie Furieuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre puissance d'attaque et celle de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la vitesse d'attaque de
+|fx1magn = 32%
+|fx1pLvl = +2%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 15s
+|fx2pLvl = +0s
+|fx2card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+| 6mp = 324
+| 7mp = 353
+| 8mp = 382
+| 9mp = 411
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la vitesse d'attaque de
+|1fx1 = 32%
+|2fx1 = 34%
+|3fx1 = 36%
+|4fx1 = 38%
+|5fx1 = 40%
+
+<!-- prérequis par classe -->
+|preSkill.Animiste = [[Harmonie de la Vie]] Lv6
+| 1JLv.Animiste = 40
+| 2JLv.Animiste = 40
+| 3JLv.Animiste = 40
+| 4JLv.Animiste = 40
+| 5JLv.Animiste = 40
+
+|preSkill.Métamorphe = [[Instinct de Créature Maligne]] Lv1
+| 6JLv.Métamorphe = 0
+| 7JLv.Métamorphe = 0
+| 8JLv.Métamorphe = 0
+| 9JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

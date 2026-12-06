@@ -1,0 +1,158 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Corruption
+|icon = [[Image:Corruption.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 13s
+
+|tick = 
+|rnge = 16
+|desc = Attack spell that deals [[Shade]] [[DOT]] [[damage]] to the target.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 35
+|MPpLvl  = MP +20
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Corruption Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enveloppe la cible d'une énergie néfaste qui lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick = 5% × [[Att.Mag]] +
+|fx1magn = 34
+|fx1pLvl = +34
+|fx1card = +15
+
+|fx3desc = Augmente la menace de
+|fx3magn = 300
+|fx3pLvl = +50
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 35
+| 2mp = 55
+| 3mp = 75
+| 4mp = 95
+| 5mp = 115
+| 6mp = 135
+| 7mp = 155
+| 8mp = 175
+| 9mp = 195
+|10mp = 215
+|11mp = 235
+|12mp = 255
+|13mp = 275
+|14mp = 295
+|15mp = 315
+|16mp = 335
+|17mp = 355
+|18mp = 375
+|19mp = 395
+|20mp = 415
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts par tick = 5% × [[Att.Mag]] +
+|1fx1 = 34
+|2fx1 = 68
+|3fx1 = 102
+|4fx1 = 136
+|5fx1 = 170
+|6fx1 = 204
+|7fx1 = 238
+|8fx1 = 272
+|9fx1 = 306
+|10fx1 = 340
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Absorption des MP d'un Cadavre]] Lv1
+| 1JLv.Mage = 40
+| 2JLv.Mage = 40
+| 3JLv.Mage = 40
+| 4JLv.Mage = 40
+| 5JLv.Mage = 40
+
+|preSkill.Invocateur = [[Cauchemar]] Lv1
+| 1JLv.Invocateur = 35
+| 2JLv.Invocateur = 35
+| 3JLv.Invocateur = 35
+| 4JLv.Invocateur = 35
+| 5JLv.Invocateur = 35
+
+|preSkill.Sorcier = [[Transfert de Vie]] Lv6
+| 6JLv.Sorcier = 15
+| 7JLv.Sorcier = 15
+| 8JLv.Sorcier = 20
+| 9JLv.Sorcier = 30
+|10JLv.Sorcier = 40
+
+|preSkill.Cabaliste = [[Boule de Feu]] Lv11
+| 6JLv.Cabaliste = 20
+| 7JLv.Cabaliste = 20
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+|preSkill.Nécromancien = [[Frayeur Eternelle]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,746 @@
+#!/usr/bin/env python3
+"""
+Step 1 (Full Player Skills):
+  1. Parse db_tenacity.rdb -> data/states.json (tick intervals, state names/tooltips, fValue[20])
+  2. Generate all 42 {{Arbre de compétence}} files -> output/personnages/arbres/
+  3. Generate all 609 Modèle:Compétence/* files -> output/personnages/modeles/
+     merging Client FR 2021 exact numbers + existing FR wiki effects + US wiki effects (post-2021 aware).
+  4. Write output/personnages/MANIFEST.md summarizing everything generated.
+"""
+
+import json
+import re
+import struct
+import unicodedata
+from pathlib import Path
+
+RDB_DIR = Path(__file__).resolve().parent.parent / "extracted/rdb"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+OUT_ARBRES = Path(__file__).resolve().parent.parent / "output/personnages/arbres"
+OUT_MODELES = Path(__file__).resolve().parent.parent / "output/personnages/modeles"
+OUT_PAGES = Path(__file__).resolve().parent.parent / "output/personnages/pages"
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.lower().replace("'", " ").replace("’", " ").replace("-", " ")
+    return " ".join(s.split())
+
+
+def safe_filename(name: str) -> str:
+    # On Linux, ':' is valid and preserves exact MediaWiki titles (e.g. "Liens Sacrés : Armure Bestiale")
+    return re.sub(r'[\\/*?"<>|]', "_", name).strip()
+
+
+def fmt_time(cs: int) -> str:
+    if cs <= 0:
+        return "0s"
+    sec = cs / 100.0
+    if sec >= 3600 and sec % 3600 == 0:
+        return f"{int(sec // 3600)}h"
+    if sec >= 60 and sec % 60 == 0:
+        return f"{int(sec // 60)}min"
+    if sec == int(sec):
+        return f"{int(sec)}s"
+    return f"{sec:.1f}s"
+
+
+def parse_tenacity_rdb(path: Path) -> dict[int, dict]:
+    """
+    Parse db_tenacity.rdb (552 bytes/record, MSVC default 8-byte alignment).
+    """
+    b = path.read_bytes()
+    count = struct.unpack_from("<I", b, 128)[0]
+    body = b[132:]
+    rec_sz = len(body) // count
+    assert rec_sz == 552, f"Unexpected db_tenacity.rdb rec_sz={rec_sz}"
+
+    # MSVC alignment for StateInfo (236 bytes) + StateInfoEx (316 bytes) = 552 bytes:
+    # 0..12: id(i), name_id(i), tooltip_id(i)
+    # 12..16: is_harmful(b) + 3x pad
+    # 16..36: state_time_type(i), state_group(i), dup1(i), dup2(i), dup3(i)
+    # 36..42: uf_avatar(b), uf_summon(b), uf_monster(b), pad(b), reiteration_count(h)
+    # 42..44: 2x pad -> offset 44: base_effect_id(i), fire_interval(i), elemental_type(i),
+    #         amplify_base(f), amplify_per_skl(f), add_damage_base(i), add_damage_per_skl(i), effect_type(i) -> offset 76
+    # Wait: double fValue[20] needs 8-byte alignment -> offset 80 (4 bytes pad after 76)?
+    # Let's check: 80 + 160 = 240, 240 + 316 = 556 (too big by 4).
+    # So StateInfo is 236 bytes => double is at offset 76 (4-byte aligned, #pragma pack(4)!) -> 76 + 160 = 236!
+    # 236 + 316 = 552!
+    fmt = "<iiib3xiiiibbbxhiiiffiii20di256s14i"
+    # Verify exact size
+    if struct.calcsize(fmt) != 552:
+        # Check exact alignment: 12 + 1+3 + 20 + 3+1+2 + 2 + 32 + 160 + 4 + 256 + 56 = 552
+        fmt = "<iiib3xiiiiibbbxh2xiiiffiii20di256s14i"
+    assert struct.calcsize(fmt) == 552, f"tenacity fmt size {struct.calcsize(fmt)} != 552"
+
+    states = {}
+    for i in range(count):
+        vals = struct.unpack_from(fmt, body, i * 552)
+        sid = vals[0]
+        name_id = vals[1]
+        tooltip_id = vals[2]
+        is_harmful = vals[3]
+        fire_interval = vals[14]
+        effect_type = vals[20]
+        fvalues = [round(v, 4) for v in vals[21:41]]
+        icon_file = vals[42].split(b"\x00", 1)[0].decode("latin1", errors="replace")
+        states[sid] = {
+            "id": sid,
+            "name_id": name_id,
+            "tooltip_id": tooltip_id,
+            "is_harmful": is_harmful,
+            "fire_interval_cs": fire_interval,
+            "effect_type": effect_type,
+            "fvalue": fvalues,
+            "icon_file": icon_file,
+        }
+    return states
+
+
+def parse_template_params(wikitext: str) -> dict[str, str]:
+    params = {}
+    for line in wikitext.splitlines():
+        m = re.match(r"^\s*\|\s*([^=\|]+?)\s*=\s*(.*?)\s*$", line)
+        if m:
+            params[m.group(1).strip()] = m.group(2).strip()
+    return params
+
+
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def clean_fr_tooltip(s: str) -> str:
+    """Extract clean French human description from db_string_fr.rdb tooltip."""
+    s = TAG_RE.sub("", s)
+    if "#@detail@#" in s:
+        s = s.split("#@detail@#", 1)[1]
+    s = re.sub(r"#@[^#]+@#", " ", s)
+    return " ".join(s.split()).strip()
+
+
+def is_placeholder(s: str) -> bool:
+    low = s.lower()
+    return (
+        not s.strip()
+        or "description de la compétence" in low
+        or "description de l'effet" in low
+        or "<noinclude" in low
+    )
+
+
+# Comprehensive EN -> FR glossary for translating US wiki fx descriptions
+EN_TO_FR_FX = [
+    ("&nbsp;", " "),
+    ("scaled [[damage]] per tick = [[M.Atk]] *", "Dégâts par tick = [[Att.Mag]] ×"),
+    ("scaled [[damage]] per tick = [[P.Atk]] *", "Dégâts par tick = [[Att.Phys]] ×"),
+    ("scaled [[damage]] = [[P.Atk]] *", "Dégâts = [[Att.Phys]] ×"),
+    ("scaled [[damage]] = [[P.Atk]]*", "Dégâts = [[Att.Phys]] ×"),
+    ("scaled [[damage]] = [[M.Atk]] *", "Dégâts = [[Att.Mag]] ×"),
+    ("scaled [[damage]] = [[M.Atk]]*", "Dégâts = [[Att.Mag]] ×"),
+    ("[[damage]] per tick = 5% * [[M.Atk]] +", "Dégâts par tick = 5% × [[Att.Mag]] +"),
+    ("base [[damage]] per tick", "Dégâts de base par tick"),
+    ("[[damage]] per tick", "Dégâts par tick"),
+    ("base [[damage]] =", "Dégâts de base ="),
+    ("base [[damage]]", "Dégâts de base"),
+    ("fixed [[damage]]", "Dégâts fixes"),
+    ("increase [[damage]] by", "Augmente les dégâts de"),
+    ("reduce [[damage]] received by", "Réduit les dégâts subis de"),
+    ("upkeep cost ([[MP]]) per tick", "Coût d'entretien (MP) par tick"),
+    ("increase [[threat]] by", "Augmente la menace de"),
+    ("decrease [[threat]] by", "Réduit la menace de"),
+    ("[[spiracle]]s consumed", "Spiracles consommés"),
+    ("target's [[P.Def]] decreases by", "Réduit la [[Déf.Phys]] de la cible de"),
+    ("target's [[M.Def]] decreases by", "Réduit la [[Déf.Mag]] de la cible de"),
+    ("target's [[P.Atk]] decreases by", "Réduit l'[[Att.Phys]] de la cible de"),
+    ("target's [[M.Atk]] decreases by", "Réduit l'[[Att.Mag]] de la cible de"),
+    ("target's [[MovSpd]] decreases by", "Réduit la vitesse de déplacement de la cible de"),
+    ("target's [[AtkSpd]] decreases by", "Réduit la vitesse d'attaque de la cible de"),
+    ("enemy's [[AtkSpd]] decreases by", "Réduit la vitesse d'attaque de l'ennemi de"),
+    ("enemy's [[MovSpd]] decreases by", "Réduit la vitesse de déplacement de l'ennemi de"),
+    ("target's [[HP]] increases by", "Augmente les [[HP]] de la cible de"),
+    ("pet's [[MaxMP]] increases by", "Augmente les [[MP Max]] du familier de"),
+    ("pet's [[MaxHP]] increases by", "Augmente les [[HP Max]] du familier de"),
+    ("pet's [[P.Atk]] increases by", "Augmente l'[[Att.Phys]] du familier de"),
+    ("pet's [[M.Atk]] increases by", "Augmente l'[[Att.Mag]] du familier de"),
+    ("pet's [[P.Def]] increases by", "Augmente la [[Déf.Phys]] du familier de"),
+    ("pet's [[M.Def]] increases by", "Augmente la [[Déf.Mag]] du familier de"),
+    ("increase [[BlockPer]] by", "Augmente le taux de blocage de"),
+    ("increase [[P.Atk]] by", "Augmente l'[[Att.Phys]] de"),
+    ("increase [[M.Atk]] by", "Augmente l'[[Att.Mag]] de"),
+    ("increase [[P.Def]] by", "Augmente la [[Déf.Phys]] de"),
+    ("increase [[M.Def]] by", "Augmente la [[Déf.Mag]] de"),
+    ("increase P.Def", "Augmente la [[Déf.Phys]] de"),
+    ("increase M.Def", "Augmente la [[Déf.Mag]] de"),
+    ("increase P.Atk", "Augmente l'[[Att.Phys]] de"),
+    ("increase M.Atk", "Augmente l'[[Att.Mag]] de"),
+    ("increase [[MaxHP]] by", "Augmente les [[HP Max]] de"),
+    ("increase [[MaxMP]] by", "Augmente les [[MP Max]] de"),
+    ("increase [[CritRatio]] by", "Augmente le taux critique de"),
+    ("increase [[AtkSpd]] by", "Augmente la vitesse d'attaque de"),
+    ("increase [[CastSpd]] by", "Augmente la vitesse d'incantation de"),
+    ("increase [[MovSpd]] by", "Augmente la vitesse de déplacement de"),
+    ("increase [[Accuracy]] by", "Augmente la précision de"),
+    ("increase [[Evasion]] by", "Augmente l'esquive de"),
+    ("duration target is immobile", "Durée d'immobilisation"),
+    ("chance of stun", "Chances d'étourdissement"),
+    ("chance of success", "Chances de réussite"),
+    ("trap expiry time", "Durée du piège"),
+    ("trigger range", "Portée de déclenchement"),
+    ("cast time", "Temps d'incantation"),
+    ("cool time", "Temps de recharge"),
+    ("duration", "Durée"),
+    ("physical damage", "Dégâts physiques"),
+    ("magical damage", "Dégâts magiques"),
+    ("[[damage]]", "Dégâts"),
+    ("damage", "dégâts"),
+    ("per tick", "par tick"),
+    ("heal", "Soin"),
+    ("requires shield", "Requiert un bouclier"),
+    ("[[P.Atk]]", "[[Att.Phys]]"),
+    ("[[M.Atk]]", "[[Att.Mag]]"),
+    ("[[P.Def]]", "[[Déf.Phys]]"),
+    ("[[M.Def]]", "[[Déf.Mag]]"),
+    ("[[MaxHP]]", "[[HP Max]]"),
+    ("[[MaxMP]]", "[[MP Max]]"),
+    ("[[AtkSpd]]", "Vitesse d'attaque"),
+    ("[[MovSpd]]", "Vitesse de déplacement"),
+    ("[[CastSpd]]", "Vitesse d'incantation"),
+    ("[[threat]]", "menace"),
+]
+
+
+def translate_fx_desc(text: str) -> str:
+    out = " ".join(text.replace("&nbsp;", " ").split())
+    for en, fr in EN_TO_FR_FX:
+        out = re.sub(re.escape(en), fr, out, flags=re.IGNORECASE)
+    # Generic structural EN -> FR patterns for remaining tail phrases
+    out = re.sub(r"\b(target|enemy)'s\s+(.+?)\s+decreases\s+by\b", r"Réduit \2 de la cible de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\b(target|enemy)'s\s+(.+?)\s+increases\s+by\b", r"Augmente \2 de la cible de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bpet's\s+(.+?)\s+increases\s+by\b", r"Augmente \1 du familier de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bpet's\s+(.+?)\s+decreases\s+by\b", r"Réduit \1 du familier de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bincrease\s+(.+?)\s+by\b", r"Augmente \1 de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bdecrease\s+(.+?)\s+by\b", r"Réduit \1 de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\breduce\s+(.+?)\s+by\b", r"Réduit \1 de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bchance of\b", "Chances de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bscaled Dégâts\b", "Dégâts", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats & Ability#P\.Atk\|P\.Atk\]\]", "[[Att.Phys]]", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats & Ability#M\.Atk\|M\.Atk\]\]", "[[Att.Mag]]", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[CriRatio\]\]", "taux critique", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Acc\]\]", "Précision", out, flags=re.IGNORECASE)
+    return " ".join(out.split()).strip()
+
+
+def extract_fx_blocks(params: dict[str, str], translate: bool = False) -> tuple[list[dict], dict[str, str]]:
+    """Extract fx1..fx6 incremental blocks and 0fx1..Nfx6 cumulative values, ignoring empty placeholders."""
+    inc_blocks = []
+    for k in range(1, 7):
+        desc = params.get(f"fx{k}desc", "")
+        magn = params.get(f"fx{k}magn", "")
+        plvl = params.get(f"fx{k}pLvl", "")
+        card = params.get(f"fx{k}card", "")
+        if is_placeholder(desc) and not any((magn, plvl, card)):
+            continue
+        if is_placeholder(desc):
+            desc = ""
+        if any((desc, magn, plvl, card)):
+            inc_blocks.append({
+                "idx": k,
+                "desc": translate_fx_desc(desc) if translate else desc,
+                "magn": magn,
+                "pLvl": plvl,
+                "card": card,
+            })
+    cum_params = {}
+    for k, v in params.items():
+        if re.match(r"^\d+fx[1-6]$", k) and v and not is_placeholder(v):
+            cum_params[k] = translate_fx_desc(v) if (translate and k.startswith("0fx")) else v
+    return inc_blocks, cum_params
+
+
+# Exact stat bitmask from ContentStruct.h (StateInfo)
+STAT_BITMASK_FR = {
+    1 << 0: "Force",
+    1 << 1: "Vitalité",
+    1 << 2: "Dextérité",
+    1 << 3: "Agilité",
+    1 << 4: "Intelligence",
+    1 << 5: "Sagesse",
+    1 << 6: "Chance",
+    1 << 7: "[[Att.Phys]]",
+    1 << 8: "[[Att.Mag]]",
+    1 << 9: "[[Déf.Phys]]",
+    1 << 10: "[[Déf.Mag]]",
+    1 << 11: "Vitesse d'attaque",
+    1 << 12: "Vitesse d'incantation",
+    1 << 13: "Vitesse de déplacement",
+    1 << 14: "Précision",
+    1 << 15: "Précision Magique",
+    1 << 16: "Taux critique",
+    1 << 17: "Taux de blocage",
+    1 << 18: "Défense de blocage",
+    1 << 19: "Esquive",
+    1 << 20: "Résistance Magique",
+    1 << 21: "[[HP Max]]",
+    1 << 22: "[[MP Max]]",
+    1 << 23: "SP Max",
+    1 << 24: "Régénération HP",
+    1 << 25: "Régénération MP",
+    1 << 26: "Régénération SP",
+    1 << 27: "Taux régénération HP",
+    1 << 28: "Taux régénération MP",
+    1 << 30: "Poids Max",
+}
+
+
+def decode_stat_mask(mask_val: float) -> str:
+    m = int(round(mask_val))
+    if m <= 0:
+        return ""
+    names = [label for bit, label in STAT_BITMASK_FR.items() if m & bit]
+    return " / ".join(names)
+
+
+def fmt_num(x: float) -> str:
+    return str(int(round(x))) if abs(x - round(x)) < 1e-3 else f"{x:.2f}".rstrip("0").rstrip(".")
+
+
+def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int) -> tuple[list[dict], dict[str, str]]:
+    """
+    Infer fx1..fx6 incremental blocks + 0fx1..Nfx6 cumulative values directly from
+    db_skill.rdb (effect_type, var[0..19], delays) and db_tenacity.rdb (state fvalue[0..19]).
+    """
+    blocks: list[dict] = []
+    cum: dict[str, str] = {}
+    et = skill["effect_type"]
+    v = skill["var"]
+
+    def add_block(desc: str, lv1_val: float, per_lv: float, per_card: float = 0.0, is_pct: bool = False, unit: str = ""):
+        idx = len(blocks) + 1
+        if idx > 6:
+            return
+        suf = "%" if is_pct else unit
+        magn_s = f"{fmt_num(lv1_val)}{suf}"
+        plvl_s = f"{'+' if per_lv >= 0 else ''}{fmt_num(per_lv)}{suf}" if abs(per_lv) > 1e-6 else "+0"
+        card_s = f"{'+' if per_card >= 0 else ''}{fmt_num(per_card)}{suf}" if abs(per_card) > 1e-6 else ""
+        blocks.append({"idx": idx, "desc": desc, "magn": magn_s, "pLvl": plvl_s, "card": card_s})
+        cum[f"0fx{idx}"] = desc
+        for lv in range(1, max_lv + 1):
+            val = lv1_val + per_lv * (lv - 1)
+            cum[f"{lv}fx{idx}"] = f"{fmt_num(val)}{suf}"
+
+    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022, 32301, 32302)
+    if et in (3, 4, 10021, 10022, 32301, 32302):
+        stat_name = decode_stat_mask(v[0])
+        if stat_name and (abs(v[1]) > 1e-6 or abs(v[2]) > 1e-6):
+            is_amp = et in (4, 10022) or (abs(v[1]) < 5 and abs(v[2]) < 2 and (v[1] != int(v[1]) or v[2] != int(v[2])))
+            mult = 100.0 if is_amp else 1.0
+            lv1 = (v[1] + v[2]) * mult
+            plv = v[2] * mult
+            verb = "Augmente" if lv1 >= 0 else "Réduit"
+            add_block(f"{verb} {stat_name} de", abs(lv1), abs(plv), is_pct=is_amp)
+
+    # 2. Weapon Mastery (10001)
+    elif et == 10001 and (v[0] > 0 or v[1] > 0):
+        add_block("Augmente l'[[Att.Phys]] de", v[0] + v[1], v[1])
+
+    # 3. Physical / Magical Attack skills
+    elif (101 <= et <= 152 or 30001 <= et <= 30017) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+        add_block("Dégâts = [[Att.Phys]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
+    elif (201 <= et <= 273) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+        add_block("Dégâts = [[Att.Mag]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
+        if v[3] > 0 or v[4] > 0:
+            add_block("Dégâts de base", v[3] + v[4], v[4], v[5])
+
+    # 4. Toggle Aura upkeep (701, 702)
+    if et in (701, 702) and v[0] > 0:
+        add_block("Coût d'entretien (MP) par tick", v[0], v[1], v[2], unit=" MP")
+
+    # 5. State effects from db_tenacity.rdb (STATE_PARAMETER_INCREASE=1, STATE_PARAMETER_AMPLIFY=2)
+    if state and state["effect_type"] in (1, 2):
+        is_amp = (state["effect_type"] == 2)
+        mult = 100.0 if is_amp else 1.0
+        fv = state["fvalue"]
+        slv_base = skill["state_level_base"]
+        slv_per = skill["state_level_per_skl"]
+        slv_card = skill["state_level_per_enhance"]
+        for offset in (0, 3, 6):
+            stat_name = decode_stat_mask(fv[offset])
+            if not stat_name:
+                continue
+            s_base = fv[offset + 1]
+            s_inc = fv[offset + 2]
+            if abs(s_base) < 1e-6 and abs(s_inc) < 1e-6:
+                continue
+            lv1_slv = slv_base + slv_per
+            lv1_val = (s_base + s_inc * lv1_slv) * mult
+            per_lv_val = (s_inc * slv_per) * mult
+            per_card_val = (s_inc * slv_card) * mult
+            verb = "Augmente" if lv1_val >= 0 else "Réduit"
+            add_block(f"{verb} {stat_name} de", abs(lv1_val), per_lv_val if lv1_val >= 0 else -per_lv_val, per_card_val if lv1_val >= 0 else -per_card_val, is_pct=is_amp)
+
+    # 6. Duration / Cooldown / Cast time scaling or card bonus
+    if skill["state_second_cs"] > 0 and (skill["state_second_per_skl_cs"] != 0 or skill["state_second_per_enhance_cs"] != 0):
+        idx = len(blocks) + 1
+        if idx <= 6:
+            d1 = fmt_time(skill["state_second_cs"] + skill["state_second_per_skl_cs"])
+            dp = f"+{fmt_time(skill['state_second_per_skl_cs'])}" if skill["state_second_per_skl_cs"] > 0 else "+0"
+            dc = f"+{fmt_time(skill['state_second_per_enhance_cs'])}" if skill["state_second_per_enhance_cs"] > 0 else ""
+            blocks.append({"idx": idx, "desc": "Durée", "magn": d1, "pLvl": dp, "card": dc})
+
+    if skill["delay_cooltime_cs"] > 0 and (skill["delay_cooltime_per_skl_cs"] != 0 or abs(skill["delay_cooltime_mod_per_enhance"]) > 1e-5):
+        idx = len(blocks) + 1
+        if idx <= 6:
+            c1 = fmt_time(skill["delay_cooltime_cs"])
+            cp = f"{skill['delay_cooltime_per_skl_cs']/100:+.1f}s" if skill["delay_cooltime_per_skl_cs"] != 0 else "+0"
+            cc = f"{skill['delay_cooltime_mod_per_enhance']*100:+.1f}%" if abs(skill["delay_cooltime_mod_per_enhance"]) > 1e-5 else ""
+            blocks.append({"idx": idx, "desc": "Temps de recharge", "magn": c1, "pLvl": cp, "card": cc})
+
+    return blocks, cum
+
+
+def build_skill_tree_wikitext(job: dict, displays: dict, skill_by_id: dict, existing_params: dict[str, str]) -> str:
+    grid = {}
+    for row in displays.get(str(job["id"]), []):
+        v = row["slot_v"]
+        for col, sid in enumerate(row["skills"], start=1):
+            if sid > 0 and sid in skill_by_id:
+                grid[(col, v)] = skill_by_id[sid]["name_fr"]
+
+    imagename = existing_params.get("IMAGENAME", f"{job['name_fr'].lower()}.png")
+    job_change = existing_params.get("JOB CHANGE", str(job["job_depth"]))
+
+    lines = [
+        "{{Arbre de compétence",
+        f"| NAME       = {job['name_fr']}",
+        f"| IMAGENAME  = {imagename}",
+    ]
+    for idx in range(4):
+        jk = f"JOB{idx}"
+        if jk in existing_params and existing_params[jk]:
+            lines.append(f"| {jk}       = {existing_params[jk]}")
+    lines.append(f"| JOB CHANGE = {job_change}")
+    for row_idx in range(1, 10):
+        for col_idx in range(1, 6):
+            val = grid.get((col_idx, row_idx), "")
+            lines.append(f"| SKILL{col_idx}{row_idx}    = {val}")
+    lines.append("}}")
+    return "\n".join(lines) + "\n"
+
+
+def build_skill_template(
+    skill: dict,
+    trees: dict,
+    tree_to_job: dict[int, dict],
+    skill_by_id: dict,
+    states_by_id: dict,
+    fr_existing: dict | None,
+    us_existing: dict | None,
+) -> tuple[str, str]:
+    sid = skill["id"]
+    per_job: dict[str, list[dict]] = {}
+    max_lv = 1
+    jp_ratio = 1.0
+    for tid, job in sorted(tree_to_job.items()):
+        entries = trees.get(str(tid), [])
+        jname = job["name_fr"]
+        for e in entries:
+            if e["skill_id"] == sid:
+                per_job.setdefault(jname, []).append(e)
+                if e["max_skill_lv"] > max_lv:
+                    max_lv = e["max_skill_lv"]
+                if e["jp_ratio"] > 0:
+                    jp_ratio = e["jp_ratio"]
+
+    # Exact French keywords required by Modèle:Skilltype on Wiki FR:
+    #   typeMagic: lumière, ombre, terre, eau, air, feu
+    #   typeAttck: cac, distance, magie, piège, passif
+    #   typeBenef: autobuff, toggle, ciblé
+    elem_map = {0: "", 1: "feu", 2: "eau", 3: "air", 4: "terre", 5: "lumière", 6: "ombre"}
+    type_magic = elem_map.get(skill["elemental"], "") if skill["is_spell_act"] else ""
+
+    if not skill["is_active"]:
+        type_attck = "passif"
+    elif skill["effect_type"] in (381, 382, 384):
+        type_attck = "piège"
+    elif skill["is_harmful"]:
+        if skill["is_spell_act"]:
+            type_attck = "magie"
+        elif skill["cast_range"] >= 60:
+            type_attck = "distance"
+        else:
+            type_attck = "cac"
+    else:
+        type_attck = ""
+
+    uf = skill["uf"]
+    if skill["is_toggle"]:
+        type_benef = "toggle"
+    elif not skill["is_harmful"] and skill["is_active"]:
+        if uf["self"] and not uf["party"] and not uf["neutral"]:
+            type_benef = "autobuff"
+        elif uf["party"] or uf["neutral"] or uf["guild"]:
+            type_benef = "ciblé"
+        else:
+            type_benef = "autobuff" if uf["self"] else ""
+    else:
+        type_benef = ""
+
+    state = states_by_id.get(skill["state_id"]) if skill["state_id"] > 0 else None
+    tick_str = fmt_time(state["fire_interval_cs"]) if (state and state["fire_interval_cs"] >= 10) else ""
+
+    # Determine desc: ALWAYS prefer French (existing FR wiki desc if valid, else official FR client tooltip!)
+    fr_tooltip_clean = clean_fr_tooltip(skill["tooltip_fr"])
+    desc_note = ""
+    if fr_existing and not is_placeholder(fr_existing["params"].get("desc", "")):
+        desc_note = fr_existing["params"]["desc"]
+    elif fr_tooltip_clean:
+        desc_note = fr_tooltip_clean
+    elif skill["vf_shield_only"]:
+        desc_note = "Requiert un bouclier"
+
+    # Determine effect source: prefer US if updated post-2021 (translated to FR), else FR existing, else US existing
+    fx_source = "rdb_only"
+    inc_blocks, cum_params = [], {}
+
+    us_post_2021 = bool(us_existing and us_existing["timestamp"] >= "2021-04-06")
+    if fr_existing and not us_post_2021:
+        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=False)
+        if inc_blocks:
+            fx_source = "wiki_fr"
+    if not inc_blocks and us_existing:
+        inc_blocks, cum_params = extract_fx_blocks(us_existing["params"], translate=True)
+        if inc_blocks:
+            fx_source = f"wiki_us_{us_existing['timestamp'][:10]}"
+    if not inc_blocks and fr_existing:
+        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=False)
+        if inc_blocks:
+            fx_source = "wiki_fr"
+    if not inc_blocks:
+        inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv)
+        if inc_blocks:
+            fx_source = "rdb_inferred"
+
+    mp_lv1 = skill["cost_mp"] + skill["cost_mp_per_skl"]
+    mp_inc = skill["cost_mp_per_skl"]
+    mp_card = skill["cost_mp_per_enhance"]
+
+    lines = [
+        "{{ {{{1}}} |{{{2|}}}|",
+        f"|name = {skill['name_fr']}",
+        f"|icon = [[Image:{skill['name_fr']}.png]]",
+        "",
+        f"|cast = {fmt_time(skill['delay_cast_cs'])}",
+        f"|cool = {fmt_time(skill['delay_cooltime_cs'])}",
+        f"|durn = {fmt_time(skill['state_second_cs']) if skill['state_second_cs'] > 0 else ''}",
+        "",
+        f"|tick = {tick_str}",
+        f"|rnge = {skill['cast_range'] if skill['cast_range'] > 0 else ''}",
+        f"|desc = {desc_note}",
+        "",
+        f"|typeMagic = {type_magic}",
+        f"|typeAttck = {type_attck}",
+        f"|typeBenef = {type_benef}",
+        "",
+        "<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->",
+        f"|MPmagn  = {f'MP {mp_lv1}' if mp_lv1 > 0 else ''}",
+        f"|MPpLvl  = {f'MP +{mp_inc}' if mp_inc > 0 else ''}",
+        f"|MPcard  = {f'MP {mp_card:+d}' if mp_card != 0 else ''}",
+        "",
+        f"<!-- Source effets: {fx_source} | Tooltip FR: {skill['tooltip_fr'].replace(chr(10), ' ')} -->",
+    ]
+
+    if inc_blocks:
+        lines.append("<!-- effets incrémentaux -->")
+        for blk in inc_blocks:
+            k = blk["idx"]
+            lines.append(f"|fx{k}desc = {blk['desc']}")
+            lines.append(f"|fx{k}magn = {blk['magn']}")
+            lines.append(f"|fx{k}pLvl = {blk['pLvl']}")
+            lines.append(f"|fx{k}card = {blk['card']}")
+            lines.append("")
+
+    lines.append("<!-- niveaux de compétence -->")
+    for lv in range(1, max_lv + 1):
+        lines.append(f"|{lv:2d}lv = {lv}")
+
+    lines += ["", "<!-- coût en JP par niveau -->"]
+    for lv in range(1, max_lv + 1):
+        raw_jp = skill["need_jp"][lv - 1] if lv - 1 < len(skill["need_jp"]) else 0
+        if raw_jp < 0:
+            lines.append(f"|{lv:2d}jp = 1 PT")
+        else:
+            jp = int(round(raw_jp * jp_ratio))
+            lines.append(f"|{lv:2d}jp = {jp}")
+
+    if mp_lv1 > 0:
+        lines += ["", "<!-- coût en MP par utilisation -->"]
+        for lv in range(1, max_lv + 1):
+            mp = skill["cost_mp"] + skill["cost_mp_per_skl"] * lv
+            lines.append(f"|{lv:2d}mp = {mp}")
+
+    if cum_params:
+        # Ensure 0fx{k} matches fx{k}desc if present (fixes US wiki copy-paste typos)
+        desc_by_idx = {blk["idx"]: blk["desc"] for blk in inc_blocks if blk["desc"]}
+        for idx, dtext in desc_by_idx.items():
+            if f"0fx{idx}" in cum_params:
+                cum_params[f"0fx{idx}"] = dtext
+        lines += ["", "<!-- effets cumulés par niveau -->"]
+        for k in sorted(cum_params.keys(), key=lambda x: (int(x.split("fx")[1]), int(x.split("fx")[0]))):
+            lines.append(f"|{k:>4s} = {cum_params[k]}")
+
+    lines += ["", "<!-- prérequis par classe -->"]
+    for jname, entries in per_job.items():
+        entries_sorted = sorted(entries, key=lambda x: (x["min_skill_lv"], x["max_skill_lv"], x["job_lv"]))
+        pre_parts = []
+        first = entries_sorted[0]
+        for pid, plv in zip(first["need_skill_id"], first["need_skill_lv"]):
+            if pid > 0 and pid in skill_by_id:
+                pre_parts.append(f"[[{skill_by_id[pid]['name_fr']}]] Lv{plv}")
+        jkey = jname.replace(" ", "")
+        lines.append(f"|preSkill.{jkey} = {', '.join(pre_parts)}")
+        # Compute minimum job_lv per level (handles overlapping min_skill_lv..max_skill_lv ranges)
+        jlv_by_lv: dict[int, int] = {}
+        for e in entries_sorted:
+            for lv in range(e["min_skill_lv"], e["max_skill_lv"] + 1):
+                if lv not in jlv_by_lv or e["job_lv"] < jlv_by_lv[lv]:
+                    jlv_by_lv[lv] = e["job_lv"]
+        for lv in sorted(jlv_by_lv.keys()):
+            lines.append(f"|{lv:2d}JLv.{jkey} = {jlv_by_lv[lv]}")
+        lines.append("")
+
+    lines += [
+        "}}<noinclude>",
+        "{{Compétence/présentation}}",
+        "{{Compétence/format}}",
+        "[[Catégorie:Skill data records]]",
+        "</noinclude>",
+    ]
+    return "\n".join(lines) + "\n", fx_source
+
+
+def main():
+    OUT_ARBRES.mkdir(parents=True, exist_ok=True)
+    OUT_MODELES.mkdir(parents=True, exist_ok=True)
+    OUT_PAGES.mkdir(parents=True, exist_ok=True)
+
+    print("1. Parsing db_tenacity.rdb...")
+    states = parse_tenacity_rdb(RDB_DIR / "db_tenacity.rdb")
+    (DATA_DIR / "states.json").write_text(json.dumps({str(k): v for k, v in states.items()}, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"   Parsed {len(states)} states -> data/states.json")
+
+    jobs = json.loads((DATA_DIR / "jobs.json").read_text(encoding="utf-8"))
+    skills = json.loads((DATA_DIR / "skills.json").read_text(encoding="utf-8"))
+    trees = json.loads((DATA_DIR / "skilltrees.json").read_text(encoding="utf-8"))
+    displays = json.loads((DATA_DIR / "skilltreedisplay.json").read_text(encoding="utf-8"))
+    wiki_fr = json.loads((DATA_DIR / "wiki_fr_snapshot.json").read_text(encoding="utf-8"))
+    wiki_us = json.loads((DATA_DIR / "wiki_us_snapshot.json").read_text(encoding="utf-8"))
+
+    jobs_by_id = {j["id"]: j for j in jobs}
+    skill_by_id = {s["id"]: s for s in skills}
+
+    # Index FR/US wiki templates
+    fr_tpls = {}
+    for title, info in wiki_fr["skill_templates"].items():
+        short = title.split("Modèle:Compétence/", 1)[-1]
+        if short in ("présentation", "format", "doc") or short.endswith("/doc"):
+            continue
+        fr_tpls[norm(short)] = {"title": title, "timestamp": info["timestamp"], "params": parse_template_params(info["wikitext"])}
+
+    us_tpls = {}
+    for title, info in wiki_us["skill_templates"].items():
+        short = title.split("Template:Skill/", 1)[-1]
+        if short.endswith("/doc"):
+            continue
+        us_tpls[norm(short)] = {"title": title, "timestamp": info["timestamp"], "params": parse_template_params(info["wikitext"])}
+
+    fr_class_pages = {norm(t): parse_template_params(info["wikitext"]) for t, info in wiki_fr["class_tree_pages"].items()}
+
+    # 2. Generate all 42 class skill trees
+    print("2. Generating all 42 {{Arbre de compétence}} files...")
+    all_player_skill_ids = set()
+    for j in sorted(jobs, key=lambda x: x["id"]):
+        for row in displays.get(str(j["id"]), []):
+            for sid in row["skills"]:
+                if sid > 0 and sid in skill_by_id:
+                    all_player_skill_ids.add(sid)
+        existing_p = fr_class_pages.get(norm(j["name_fr"]), {})
+        wt = build_skill_tree_wikitext(j, displays, skill_by_id, existing_p)
+        (OUT_ARBRES / f"{safe_filename(j['name_fr'])}.wiki").write_text(wt, encoding="utf-8")
+    print(f"   Generated {len(jobs)} class trees in {OUT_ARBRES}")
+
+    # Build exact 1-to-1 map: player skill_tree_id (1..42) -> job dict (Jaccard=1.000)
+    disp_sets = {
+        int(jid_s): {sid for r in rows for sid in r["skills"] if sid > 0}
+        for jid_s, rows in displays.items()
+        if int(jid_s) in jobs_by_id
+    }
+    tree_to_job: dict[int, dict] = {}
+    for tid_s, entries in trees.items():
+        tid = int(tid_s)
+        if tid > 42:
+            continue
+        tset = {e["skill_id"] for e in entries if e["skill_id"] > 0}
+        best_jid = max(
+            disp_sets.keys(),
+            key=lambda jid: len(tset & disp_sets[jid]) / max(1, len(tset | disp_sets[jid])),
+        )
+        tree_to_job[tid] = jobs_by_id[best_jid]
+
+    # 3. Generate all unique player Modèle:Compétence/*
+    print("3. Generating all unique player Modèle:Compétence/* files...")
+    player_unique = {}
+    for sid in sorted(all_player_skill_ids):
+        s = skill_by_id[sid]
+        if s["name_fr"]:
+            nfr = norm(s["name_fr"])
+            if nfr not in player_unique:
+                player_unique[nfr] = s
+
+    stats = {"wiki_fr": 0, "wiki_us": 0, "rdb_inferred": 0, "rdb_only": 0}
+    manifest_rows = []
+    for nfr, s in sorted(player_unique.items(), key=lambda kv: kv[1]["name_fr"]):
+        fr_ex = fr_tpls.get(nfr)
+        us_ex = us_tpls.get(norm(s["name_en"])) if s["name_en"] else None
+        wt, fx_src = build_skill_template(s, trees, tree_to_job, skill_by_id, states, fr_ex, us_ex)
+        fname = f"{safe_filename(s['name_fr'])}.wiki"
+        (OUT_MODELES / fname).write_text(wt, encoding="utf-8")
+        # Also generate standard main-namespace skill page (used when page doesn't exist yet on Wiki FR)
+        main_page_wt = (
+            "{{Compétence/contribuer}}\n\n"
+            "{{Compétence/{{PAGENAME}}|skilltab}}\n\n"
+            "{{Compétence/{{PAGENAME}}|skilldetails|{{PAGENAME}}}}\n\n"
+            "[[Catégorie:Données des compétences]]\n"
+        )
+        (OUT_PAGES / fname).write_text(main_page_wt, encoding="utf-8")
+        if fx_src.startswith("wiki_us"):
+            stats["wiki_us"] += 1
+        elif fx_src == "wiki_fr":
+            stats["wiki_fr"] += 1
+        elif fx_src == "rdb_inferred":
+            stats["rdb_inferred"] += 1
+        else:
+            stats["rdb_only"] += 1
+        status = "existant_maj" if fr_ex else "nouveau"
+        manifest_rows.append((s["id"], s["name_fr"], s["name_en"], status, fx_src, fname))
+
+    manifest_lines = [
+        "# Manifeste — Compétences Personnages générées",
+        "",
+        f"- **42 arbres de classes** : `output/personnages/arbres/`",
+        f"- **{len(manifest_rows)} modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`",
+        f"  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **{stats['wiki_us']}**",
+        f"  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **{stats['wiki_fr']}**",
+        f"  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **{stats['rdb_only']}**",
+        "",
+        "| ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |",
+        "|---:|---|---|---|---|---|",
+    ]
+    for r in manifest_rows:
+        manifest_lines.append(f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]} | `{r[5]}` |")
+    (OUT_ARBRES.parent / "MANIFEST.md").write_text("\n".join(manifest_lines) + "\n", encoding="utf-8")
+    print(f"   Generated {len(manifest_rows)} skill templates: {stats}")
+
+
+if __name__ == "__main__":
+    main()

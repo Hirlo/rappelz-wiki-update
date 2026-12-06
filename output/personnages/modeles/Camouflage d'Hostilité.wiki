@@ -1,0 +1,98 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Camouflage d'Hostilité
+|icon = [[Image:Camouflage d'Hostilité.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Diminue le niveau de menace engendré par les attaques d'Arbalètes et d'Arcs.Nécessite : Arbalète ~ Arc
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Camouflage d'Hostilité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le niveau de menace engendré par les attaques d'Arbalètes et d'Arcs.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la menace de
+|fx1magn = 12%
+|fx1pLvl = +2%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 60s
+|fx2pLvl = +0s
+|fx2card = +2s
+
+|fx3desc = Temps de recharge
+|fx3magn = 120s
+|fx3pLvl = +0s
+|fx3card = -3.6s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 60
+| 3mp = 70
+| 4mp = 80
+| 5mp = 90
+| 6mp = 100
+| 7mp = 110
+| 8mp = 120
+| 9mp = 130
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la menace de
+|1fx1 = 12%
+|2fx1 = 14%
+|3fx1 = 16%
+|4fx1 = 18%
+|5fx1 = 20%
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Tir Rapide]] Lv1
+| 1JLv.Traqueur = 30
+| 2JLv.Traqueur = 30
+| 3JLv.Traqueur = 30
+| 4JLv.Traqueur = 30
+| 5JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Volonté d'Acier]] Lv1
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+| 8JLv.Prédateur = 0
+| 9JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

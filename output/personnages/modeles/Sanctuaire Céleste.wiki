@@ -1,0 +1,86 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sanctuaire Céleste
+|icon = [[Image:Sanctuaire Céleste.png]]
+
+|cast = 1.5s
+|cool = 10min
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Restaure les HP et MP des créatures à proximité de la créature ciblée.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 340
+|MPpLvl  = MP +40
+|MPcard  = MP -34
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sanctuaire Céleste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure les HP et MP des créatures à proximité de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP]] du familier de
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = +0
+
+|fx2desc = Augmente [[MP]] du familier de
+|fx2magn = 5%
+|fx2pLvl = +5%
+|fx2card = +0
+
+|fx3desc = cooltime
+|fx3magn = 10min
+|fx3pLvl = +0s
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 340
+| 2mp = 380
+| 3mp = 420
+| 4mp = 460
+| 5mp = 500
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP]] du familier de
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|4fx1 = 20%
+|5fx1 = 25%
+|0fx2 = Augmente [[MP]] du familier de
+|1fx2 = 5%
+|2fx2 = 10%
+|3fx2 = 15%
+|4fx2 = 20%
+|5fx2 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Belluaire = [[Créature Résurrection]] Lv6
+| 1JLv.Belluaire = 35
+| 2JLv.Belluaire = 35
+| 3JLv.Belluaire = 35
+| 4JLv.Belluaire = 35
+| 5JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

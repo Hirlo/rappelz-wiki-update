@@ -1,0 +1,143 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Force du Feu Sacré
+|icon = [[Image:Force du Feu Sacré.png]]
+
+|cast = 2s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la puissance d'attaque de la cible.
+
+|typeMagic = feu
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +40
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force du Feu Sacré Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] de la cible de
+|fx1magn = 22
+|fx1pLvl = +17
+|fx1card = +5
+
+|fx2desc = Durée
+|fx2magn = 1800s
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+| 2mp = 140
+| 3mp = 180
+| 4mp = 220
+| 5mp = 260
+| 6mp = 300
+| 7mp = 340
+| 8mp = 380
+| 9mp = 420
+|10mp = 460
+|11mp = 500
+|12mp = 540
+|13mp = 580
+|14mp = 620
+|15mp = 660
+|16mp = 700
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] de la cible de
+|1fx1 = 22
+|2fx1 = 39
+|3fx1 = 56
+|4fx1 = 73
+|5fx1 = 90
+|6fx1 = 107
+|7fx1 = 124
+|8fx1 = 141
+|9fx1 = 158
+|10fx1 = 175
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Flamme Ecorchante]] Lv1
+| 1JLv.Mystique = 25
+| 2JLv.Mystique = 25
+| 3JLv.Mystique = 25
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Druide = [[Flamme Ecorchante]] Lv6
+| 6JLv.Druide = 15
+| 7JLv.Druide = 15
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Flamme Ecorchante]] Lv6
+| 6JLv.Chaman = 15
+| 7JLv.Chaman = 15
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Archidruide = [[Enchantement Céleste]] Lv1
+|11JLv.Archidruide = 0
+|12JLv.Archidruide = 0
+|13JLv.Archidruide = 0
+|14JLv.Archidruide = 0
+|15JLv.Archidruide = 0
+|16JLv.Archidruide = 0
+
+|preSkill.Kahuna = [[Enchantement Céleste]] Lv1
+|11JLv.Kahuna = 0
+|12JLv.Kahuna = 0
+|13JLv.Kahuna = 0
+|14JLv.Kahuna = 0
+|15JLv.Kahuna = 0
+|16JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,60 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Charge de Spiracle Ultime Renforcée
+|icon = [[Image:Charge de Spiracle Ultime Renforcée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Diminue le temps de Recharge de la compétence Charge de Spiracle Ultime.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Spiracle Ultime Renforcée<God of fight, Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Charge de Spiracle Ultime.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = [[Charge de Spiracle Ultime]] Lv1
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+| 3JLv.Berserker = 0
+| 4JLv.Berserker = 102
+| 5JLv.Berserker = 105
+| 6JLv.Berserker = 110
+
+|preSkill.Sentinelle = [[Charge de Spiracle Ultime]] Lv1
+| 1JLv.Sentinelle = 0
+| 2JLv.Sentinelle = 0
+| 3JLv.Sentinelle = 0
+| 4JLv.Sentinelle = 102
+| 5JLv.Sentinelle = 105
+| 6JLv.Sentinelle = 110
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

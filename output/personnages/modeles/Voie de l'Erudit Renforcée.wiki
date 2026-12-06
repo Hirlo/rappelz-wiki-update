@@ -1,0 +1,61 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Voie de l'Erudit Renforcée
+|icon = [[Image:Voie de l'Erudit Renforcée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente le nombre de points de mana reçus par l'effet Voie de l'Erudit.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Voie de l'Erudit Renforcée<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le nombre de points de mana reçus par l'effet Voie de l'Erudit.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet
+|fx1magn = 
+|fx1pLvl = 
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Temps de recharge
+
+<!-- prérequis par classe -->
+|preSkill.Erudit = [[Voie de l'Erudit]] Lv1
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+| 3JLv.Erudit = 0
+| 4JLv.Erudit = 100
+| 5JLv.Erudit = 103
+| 6JLv.Erudit = 106
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

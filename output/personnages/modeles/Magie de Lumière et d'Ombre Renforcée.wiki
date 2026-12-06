@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Magie de Lumière et d'Ombre Renforcée
+|icon = [[Image:Magie de Lumière et d'Ombre Renforcée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Diminue le temps de Recharge de la compétence Magie de Lumière et d'Ombre.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie de Lumière et d'Ombre Renforcée<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Magie de Lumière et d'Ombre.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = [[Magie de Lumière et d'Ombre]] Lv1
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+| 3JLv.Berserker = 0
+| 4JLv.Berserker = 101
+| 5JLv.Berserker = 104
+| 6JLv.Berserker = 108
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

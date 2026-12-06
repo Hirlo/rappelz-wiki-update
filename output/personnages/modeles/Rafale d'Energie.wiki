@@ -1,0 +1,135 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Rafale d'Energie
+|icon = [[Image:Rafale d'Energie.png]]
+
+|cast = 1.2s
+|cool = 0.6s
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Inflige des dégâts à l'aide d'une explosion d'énergie. Partage le temps de recharge avec les autres compétences d'énergie.
+
+|typeMagic = lumière
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 38
+|MPpLvl  = MP +19
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rafale d'Energie<Archmage, Saint, Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à l'aide d'une explosion d'énergie.<br>Partage le temps de Recharge avec les autres compétences d'énergie.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 90
+|fx1pLvl = +90
+|fx1card = +?
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 300%
+|fx2pLvl = +30%
+|fx2card = +?%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 38
+| 2mp = 57
+| 3mp = 76
+| 4mp = 95
+| 5mp = 114
+| 6mp = 133
+| 7mp = 152
+| 8mp = 171
+| 9mp = 190
+|10mp = 209
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 90
+|2fx1 = 180
+|3fx1 = 270
+|4fx1 = 360
+|5fx1 = 450
+|6fx1 = 540
+|7fx1 = 630
+|8fx1 = 720
+|9fx1 = 810
+|10fx1 = 900
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 3.0
+|2fx2 = 3.3
+|3fx2 = 3.6
+|4fx2 = 3.9
+|5fx2 = 4.2
+|6fx2 = 4.5
+|7fx2 = 4.8
+|8fx2 = 5.1
+|9fx2 = 5.4
+|10fx2 = 5.7
+
+<!-- prérequis par classe -->
+|preSkill.Erudit = [[Masque Magique]] Lv1
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+| 3JLv.Erudit = 0
+| 4JLv.Erudit = 0
+| 5JLv.Erudit = 0
+| 6JLv.Erudit = 0
+| 7JLv.Erudit = 0
+| 8JLv.Erudit = 0
+| 9JLv.Erudit = 0
+|10JLv.Erudit = 0
+
+|preSkill.Oracle = [[Malice d'Ange]] Lv1
+| 1JLv.Oracle = 0
+| 2JLv.Oracle = 0
+| 3JLv.Oracle = 0
+| 4JLv.Oracle = 0
+| 5JLv.Oracle = 0
+| 6JLv.Oracle = 0
+| 7JLv.Oracle = 0
+| 8JLv.Oracle = 0
+| 9JLv.Oracle = 0
+|10JLv.Oracle = 0
+
+|preSkill.Bestiaire = [[Marais Magique]] Lv1
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+| 3JLv.Bestiaire = 0
+| 4JLv.Bestiaire = 0
+| 5JLv.Bestiaire = 0
+| 6JLv.Bestiaire = 0
+| 7JLv.Bestiaire = 0
+| 8JLv.Bestiaire = 0
+| 9JLv.Bestiaire = 0
+|10JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

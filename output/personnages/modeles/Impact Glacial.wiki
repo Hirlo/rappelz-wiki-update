@@ -1,0 +1,190 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Impact Glacial
+|icon = [[Image:Impact Glacial.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 3s
+
+|tick = 
+|rnge = 16
+|desc = Projette une lance de glace qui réduit la rapidité d'attaque de la cible et lui inflige des dégâts.
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +25
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact Glacial Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une lance de glace qui réduit la rapidité d'attaque de la cible et lui inflige des dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 75
+|fx1pLvl = +75
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 125%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Réduit la vitesse d'attaque de la cible de
+|fx3magn = 16%
+|fx3pLvl = +1%
+|fx3card = +0%
+
+|fx4desc = Augmente la menace de
+|fx4magn = 25%
+|fx4pLvl = +0%
+|fx4card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 75
+| 3mp = 100
+| 4mp = 125
+| 5mp = 150
+| 6mp = 175
+| 7mp = 200
+| 8mp = 225
+| 9mp = 250
+|10mp = 275
+|11mp = 300
+|12mp = 325
+|13mp = 350
+|14mp = 375
+|15mp = 400
+|16mp = 425
+|17mp = 450
+|18mp = 475
+|19mp = 500
+|20mp = 525
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 75
+|2fx1 = 150
+|3fx1 = 225
+|4fx1 = 300
+|5fx1 = 375
+|6fx1 = 450
+|7fx1 = 525
+|8fx1 = 600
+|9fx1 = 675
+|10fx1 = 750
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.25
+|2fx2 = 1.3
+|3fx2 = 1.35
+|4fx2 = 1.4
+|5fx2 = 1.45
+|6fx2 = 1.5
+|7fx2 = 1.55
+|8fx2 = 1.6
+|9fx2 = 1.65
+|10fx2 = 1.7
+|0fx3 = Réduit la vitesse d'attaque de la cible de
+|1fx3 = 16%
+|2fx3 = 17%
+|3fx3 = 18%
+|4fx3 = 19%
+|5fx3 = 20%
+|6fx3 = 21%
+|7fx3 = 22%
+|8fx3 = 23%
+|9fx3 = 24%
+|10fx3 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Bénédiction d'Intelligence]] Lv1
+| 1JLv.Clerc = 25
+| 2JLv.Clerc = 25
+| 3JLv.Clerc = 25
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Charmeur = [[Arme Lumineuse]] Lv1
+| 1JLv.Charmeur = 30
+| 2JLv.Charmeur = 30
+| 3JLv.Charmeur = 30
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Sage = [[Bénédiction d'Intelligence]] Lv6
+| 6JLv.Sage = 15
+| 7JLv.Sage = 15
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Belluaire = [[Arme Lumineuse]] Lv11
+| 6JLv.Belluaire = 30
+| 7JLv.Belluaire = 30
+| 8JLv.Belluaire = 30
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Erudit = [[Trou Noir]] Lv1
+|11JLv.Erudit = 0
+|12JLv.Erudit = 0
+|13JLv.Erudit = 0
+|14JLv.Erudit = 0
+|15JLv.Erudit = 0
+|16JLv.Erudit = 0
+|17JLv.Erudit = 0
+|18JLv.Erudit = 0
+|19JLv.Erudit = 0
+|20JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

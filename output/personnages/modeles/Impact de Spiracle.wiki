@@ -1,0 +1,165 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Impact de Spiracle
+|icon = [[Image:Impact de Spiracle.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 2s
+
+|tick = 
+|rnge = 
+|desc = longbow and [[spiracle]] used to knock target back 2m and stun
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 41
+|MPpLvl  = MP +16
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact de Spiracle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts, étourdi et repousse la cible à l'aide d'un spiracle.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 45
+|fx1pLvl = +45
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 115%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Spiracles consommés
+|fx3magn = 1
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = Augmente la menace de
+|fx4magn = 100%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 41
+| 2mp = 57
+| 3mp = 73
+| 4mp = 89
+| 5mp = 105
+| 6mp = 121
+| 7mp = 137
+| 8mp = 153
+| 9mp = 169
+|10mp = 185
+|11mp = 201
+|12mp = 217
+|13mp = 233
+|14mp = 249
+|15mp = 265
+|16mp = 281
+|17mp = 297
+|18mp = 313
+|19mp = 329
+|20mp = 345
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 45
+|2fx1 = 90
+|3fx1 = 135
+|4fx1 = 180
+|5fx1 = 225
+|6fx1 = 270
+|7fx1 = 315
+|8fx1 = 360
+|9fx1 = 405
+|10fx1 = 450
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.15
+|2fx2 = 1.2
+|3fx2 = 1.25
+|4fx2 = 1.3
+|5fx2 = 1.35
+|6fx2 = 1.4
+|7fx2 = 1.45
+|8fx2 = 1.5
+|9fx2 = 1.55
+|10fx2 = 1.6
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Flèche Ardente]] Lv1
+| 1JLv.Mercenaire = 30
+| 2JLv.Mercenaire = 30
+| 3JLv.Mercenaire = 30
+| 4JLv.Mercenaire = 30
+| 5JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = [[Maîtrise de Longue Portée Accélérée]] Lv6
+| 6JLv.Sagittaire = 10
+| 7JLv.Sagittaire = 10
+| 8JLv.Sagittaire = 20
+| 9JLv.Sagittaire = 30
+|10JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Energie de Mana]] Lv1
+|11JLv.Sentinelle = 0
+|12JLv.Sentinelle = 0
+|13JLv.Sentinelle = 0
+|14JLv.Sentinelle = 0
+|15JLv.Sentinelle = 0
+|16JLv.Sentinelle = 0
+|17JLv.Sentinelle = 0
+|18JLv.Sentinelle = 0
+|19JLv.Sentinelle = 0
+|20JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

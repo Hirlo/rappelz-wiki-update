@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Aura de Cristal
+|icon = [[Image:Aura de Cristal.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente le Max MP du personnage et augmente son Attaque Magique en fonction de son Max MP.Ne peut être cumuléCette compétence ne s'applique pas aux effets augmentant les Max MP (comme les bienfaits).
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura de Cristal<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Max MP du personnage et augmente son Attaque Magique en fonction de son Max MP.<br>Ne peut être cumulé<br>Cette compétence ne s'applique pas aux effets augmentant les Max MP (comme les bienfaits). -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[MP Max]] de
+|fx1magn = 10%
+|fx1pLvl = +5%
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[MP Max]] de
+|1fx1 = 10%
+|2fx1 = 15%
+
+<!-- prérequis par classe -->
+|preSkill.MagicienduChaos = 
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

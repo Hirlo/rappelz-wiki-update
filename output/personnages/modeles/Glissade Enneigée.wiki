@@ -1,0 +1,125 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Glissade Enneigée
+|icon = [[Image:Glissade Enneigée.png]]
+
+|cast = 1s
+|cool = 6min
+|durn = 8s
+
+|tick = 
+|rnge = 16
+|desc = Avalanche qui paralyse tous les occupants de la zone. Les alliés sont libérés plus rapidement que les ennemis.
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +15
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Glissade Enneigée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Avalanche qui paralyse tous les occupants de la zone. Les alliés sont libérés plus rapidement que les ennemis.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 325
+|fx1pLvl = +135
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 25%
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = Durée enemy is immobile
+|fx3magn = 15s
+|fx3pLvl = +0s
+|fx3card = +0s
+
+|fx4desc = Durée ally is immobile
+|fx4magn = 15s
+|fx4pLvl = +0s
+|fx4card = +0s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 130
+| 3mp = 145
+| 4mp = 160
+| 5mp = 175
+| 6mp = 190
+| 7mp = 205
+| 8mp = 220
+| 9mp = 235
+|10mp = 250
+|11mp = 265
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 15s
+|2fx1 = 15s
+|3fx1 = 15s
+|4fx1 = 15s
+|5fx1 = 15s
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = ?
+|0fx3 = Durée enemy is immobile
+|1fx3 = 325
+|2fx3 = 460
+|3fx3 = 595
+|4fx3 = 730
+|5fx3 = 865
+|0fx4 = Durée ally is immobile
+|1fx4 = 0.25
+|2fx4 = 0.25
+|3fx4 = 0.25
+|4fx4 = 0.25
+|5fx4 = 0.25
+
+<!-- prérequis par classe -->
+|preSkill.Sage = [[Antidote]] Lv6
+| 1JLv.Sage = 40
+| 2JLv.Sage = 40
+| 3JLv.Sage = 40
+| 4JLv.Sage = 40
+| 5JLv.Sage = 40
+
+|preSkill.Erudit = [[Trou Noir]] Lv1
+| 6JLv.Erudit = 0
+| 7JLv.Erudit = 0
+| 8JLv.Erudit = 0
+| 9JLv.Erudit = 0
+|10JLv.Erudit = 0
+|11JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

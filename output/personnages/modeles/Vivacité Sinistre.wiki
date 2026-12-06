@@ -1,0 +1,126 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Vivacité Sinistre
+|icon = [[Image:Vivacité Sinistre.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Rapidité d'Attaque et la Vitesse d'Incantation, ainsi que celles des alliés à proximité.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +45
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vivacité Sinistre<Asura_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque et la Vitesse d'Incantation, ainsi que celles des alliés à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Stats_%26_Ability#Atk.Spd|Atk.Spd]] &amp; [[Stats_%26_Ability#Cast Spd|Cast Spd]] de
+|fx1magn = 1
+|fx1pLvl = +1.5
+|fx1card = 0?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 3340
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 1402600
+| 7jp = 6396000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 160
+| 3mp = 205
+| 4mp = 250
+| 5mp = 295
+| 6mp = 340
+| 7mp = 385
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Stats_%26_Ability#Atk.Spd|Atk.Spd]] &amp; [[Stats_%26_Ability#Cast Spd|Cast Spd]] de
+|1fx1 = 1
+|2fx1 = 2.5
+|3fx1 = 4
+|4fx1 = ?
+|5fx1 = ?
+|6fx1 = ?
+|7fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Adepte = 
+| 1JLv.Adepte = 1
+
+|preSkill.Rôdeur = 
+| 2JLv.Rôdeur = 30
+| 3JLv.Rôdeur = 30
+
+|preSkill.Mage = 
+| 2JLv.Mage = 10
+| 3JLv.Mage = 10
+
+|preSkill.Invocateur = 
+| 2JLv.Invocateur = 25
+| 3JLv.Invocateur = 25
+
+|preSkill.Assassin = 
+| 4JLv.Assassin = 15
+| 5JLv.Assassin = 15
+
+|preSkill.Traqueur = 
+| 4JLv.Traqueur = 25
+| 5JLv.Traqueur = 25
+
+|preSkill.Elémentaliste = 
+| 4JLv.Elémentaliste = 35
+| 5JLv.Elémentaliste = 35
+
+|preSkill.Sorcier = 
+| 4JLv.Sorcier = 40
+| 5JLv.Sorcier = 40
+
+|preSkill.Cabaliste = 
+| 4JLv.Cabaliste = 40
+| 5JLv.Cabaliste = 40
+
+|preSkill.Exécuteur = 
+| 6JLv.Exécuteur = 0
+| 7JLv.Exécuteur = 0
+
+|preSkill.Prédateur = 
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+
+|preSkill.MagicienduChaos = 
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = 
+| 6JLv.Nécromancien = 0
+| 7JLv.Nécromancien = 0
+
+|preSkill.Démoniste = 
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

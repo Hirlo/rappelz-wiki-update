@@ -1,0 +1,163 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Puissance des Ténèbres
+|icon = [[Image:Puissance des Ténèbres.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 30min
+
+|tick = 
+|rnge = 1
+|desc = Ajoute possiblement des dégâts supplémentaires d'ombre et augmente la puissance des attaques et des incantations.
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 152
+|MPpLvl  = MP +15
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Puissance des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute possiblement des dégâts supplémentaires d'ombre et augmente la puissance des attaques et des incantations.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = 91
+|fx1pLvl = +11
+|fx1card = +0
+
+|fx2desc = Augmente l'[[Att.Mag]] de
+|fx2magn = 91
+|fx2pLvl = +11
+|fx2card = +0
+
+|fx3desc = Chances de [[shade]] dégâts
+|fx3magn = 10%
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = Augmente les dégâts de
+|fx4magn = 132
+|fx4pLvl = +12
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 152
+| 2mp = 167
+| 3mp = 182
+| 4mp = 197
+| 5mp = 212
+| 6mp = 227
+| 7mp = 242
+| 8mp = 257
+| 9mp = 272
+|10mp = 287
+|11mp = 302
+|12mp = 317
+|13mp = 332
+|14mp = 347
+|15mp = 362
+|16mp = 377
+|17mp = 392
+|18mp = 407
+|19mp = 422
+|20mp = 437
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Augmente l'[[Att.Mag]] de
+|1fx2 = 91
+|2fx2 = 102
+|3fx2 = 113
+|4fx2 = 124
+|5fx2 = 135
+|6fx2 = 146
+|7fx2 = 157
+|8fx2 = 168
+|9fx2 = 179
+|10fx2 = 190
+|0fx3 = Chances de [[shade]] dégâts
+|1fx3 = 132
+|2fx3 = 144
+|3fx3 = 156
+|4fx3 = 168
+|5fx3 = 180
+|6fx3 = 192
+|7fx3 = 204
+|8fx3 = 216
+|9fx3 = 228
+|10fx3 = 240
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Corruption]] Lv6
+| 1JLv.Sorcier = 20
+| 2JLv.Sorcier = 20
+| 3JLv.Sorcier = 20
+| 4JLv.Sorcier = 20
+| 5JLv.Sorcier = 20
+| 6JLv.Sorcier = 20
+| 7JLv.Sorcier = 30
+| 8JLv.Sorcier = 30
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Magie Noire]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

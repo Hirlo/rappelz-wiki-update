@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=48127 | EN=Beta Burn | icon=icon_pick_act_jellystance_lampprison -->
+{{Compétence Familier 5col
+|Compétence = Enlisement
+|libellé = Inflige des dégâts tout en figeant la cible.Utilise 8 charges d'Aura Glacée.Ne peut être utilisé sans aucune aura.
+|incantation = 1 s
+|réutilisation = 30 s
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Attaque
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 5
+|SgnAv1 = 
+|Val1 = 236
+|Inc1 = 172
+|SgnAp1 = % Att.Phys
+|SgnAv2 = 
+|Val2 = 162
+|Inc2 = 27
+|SgnAp2 = 
+|CP = 2
+|Req1 = évo 2
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = 
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

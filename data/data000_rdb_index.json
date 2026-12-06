@@ -1,0 +1,429 @@
+[
+  {
+    "enc_name": "U{W.Y(_ZdT!JV",
+    "name": "db_item.rdb",
+    "data_file": "data.003",
+    "offset": 584877888,
+    "size": 6493828
+  },
+  {
+    "enc_name": "EpkR@2MG!`A {s",
+    "name": "db_quest.rdb",
+    "data_file": "data.005",
+    "offset": 540431571,
+    "size": 274296
+  },
+  {
+    "enc_name": "@I5.fD76ST%Xwd);DXTZTd+ngV~",
+    "name": "fr_20080802_db_string.rdb",
+    "data_file": "data.001",
+    "offset": 46947863,
+    "size": 3371830
+  },
+  {
+    "enc_name": "OZc7o1En8BPVT#; mFv`A {q",
+    "name": "db_charactermotion.rdb",
+    "data_file": "data.003",
+    "offset": 65513910,
+    "size": 865776
+  },
+  {
+    "enc_name": "Z)F+ec0]VY2!X_r 8J",
+    "name": "db_basicstat.rdb",
+    "data_file": "data.001",
+    "offset": 68908403,
+    "size": 62900
+  },
+  {
+    "enc_name": ";MXFGbt]47a0u4BjWH;g{PAN{bn ^_",
+    "name": "db_setitemeffectresource.rdb",
+    "data_file": "data.003",
+    "offset": 87905089,
+    "size": 12268
+  },
+  {
+    "enc_name": "Jgv@QW,#H ^ Y7Hd'5",
+    "name": "db_string_de.rdb",
+    "data_file": "data.003",
+    "offset": 591371716,
+    "size": 6657504
+  },
+  {
+    "enc_name": "W{(K#U.b.PVdgnj7Hd'v",
+    "name": "db_mixcategory.rdb",
+    "data_file": "data.005",
+    "offset": 105995034,
+    "size": 6407
+  },
+  {
+    "enc_name": "&{^MlZ]3b'{AdW(pSrr) bUn^VYvg6#",
+    "name": "db_titleconditionresource.rdb",
+    "data_file": "data.001",
+    "offset": 122394636,
+    "size": 18807
+  },
+  {
+    "enc_name": "Rwta-B2d} Fx",
+    "name": "db_pet.rdb",
+    "data_file": "data.007",
+    "offset": 211130270,
+    "size": 62396
+  },
+  {
+    "enc_name": "`6,J5HBE43vG( nuEn!%,",
+    "name": "db_creaturefarm.rdb",
+    "data_file": "data.003",
+    "offset": 131979337,
+    "size": 636
+  },
+  {
+    "enc_name": "o~3SaH;hD]v7VvRdH@jGH ,N",
+    "name": "db_creatureenhance.rdb",
+    "data_file": "data.003",
+    "offset": 132431773,
+    "size": 204
+  },
+  {
+    "enc_name": "S ZbY9R3XDI-dVYvg60",
+    "name": "db_skillstage.rdb",
+    "data_file": "data.005",
+    "offset": 540705867,
+    "size": 254212
+  },
+  {
+    "enc_name": "BHwGAUC}_@,ld5Q`A {C",
+    "name": "db_npcresource.rdb",
+    "data_file": "data.005",
+    "offset": 538962858,
+    "size": 1468713
+  },
+  {
+    "enc_name": "ZXOQg4AdSC}rJ;)gnb)ovdRL",
+    "name": "db_dungeonresource.rdb",
+    "data_file": "data.003",
+    "offset": 350689171,
+    "size": 15924
+  },
+  {
+    "enc_name": "d2_@(,r`7t `$A!N5",
+    "name": "db_tenacity.rdb",
+    "data_file": "data.006",
+    "offset": 207399316,
+    "size": 1318860
+  },
+  {
+    "enc_name": "p'`YZDghUOXp_+ZnOc!tHahMrd-U",
+    "name": "db_modeleffectresource.rdb",
+    "data_file": "data.005",
+    "offset": 162316378,
+    "size": 1840488
+  },
+  {
+    "enc_name": "X}w$kuV%tXtgLw} F8",
+    "name": "db_questlink.rdb",
+    "data_file": "data.007",
+    "offset": 34336360,
+    "size": 14509
+  },
+  {
+    "enc_name": "-hGYZD3mOvOH1vW'!T brGH ,U",
+    "name": "db_motioneventhander.rdb",
+    "data_file": "data.002",
+    "offset": 172701530,
+    "size": 10940
+  },
+  {
+    "enc_name": "w{6Kx%w.f8Y3mgvd+ngVv",
+    "name": "db_localcommand.rdb",
+    "data_file": "data.004",
+    "offset": 181097574,
+    "size": 2238
+  },
+  {
+    "enc_name": "oeTeuRnyPVMYx08tBS}Q!MtHsM$A!N+",
+    "name": "db_monsterspeciesresource.rdb",
+    "data_file": "data.006",
+    "offset": 191997847,
+    "size": 2136
+  },
+  {
+    "enc_name": "lwvbV2w4(eR00]o D}'nd%yuv7y_r 80",
+    "name": "db_auctioncategoryresource.rdb",
+    "data_file": "data.004",
+    "offset": 182066787,
+    "size": 1044
+  },
+  {
+    "enc_name": "3`U;_0)0Ur{}d=Crg;I",
+    "name": "db_combineres.rdb",
+    "data_file": "data.006",
+    "offset": 574152302,
+    "size": 1605048
+  },
+  {
+    "enc_name": "1bR78{C n ^q",
+    "name": "db_job.rdb",
+    "data_file": "data.006",
+    "offset": 212339231,
+    "size": 12396
+  },
+  {
+    "enc_name": "[Pi.]of#Yr$H;M{dAN{bn ^V",
+    "name": "db_textureresource.rdb",
+    "data_file": "data.002",
+    "offset": 236912747,
+    "size": 2732
+  },
+  {
+    "enc_name": "F3ZoyqUmFpAj) ZO 31`$A!N~",
+    "name": "db_skilltreedisplay.rdb",
+    "data_file": "data.008",
+    "offset": 248598240,
+    "size": 10744
+  },
+  {
+    "enc_name": "HXTDoP%3n!=!T_r 8o",
+    "name": "db_string_fr.rdb",
+    "data_file": "data.007",
+    "offset": 583908675,
+    "size": 6753828
+  },
+  {
+    "enc_name": "ZvHSaD;h3]d78H!MN",
+    "name": "db_creature.rdb",
+    "data_file": "data.003",
+    "offset": 265623976,
+    "size": 3360246
+  },
+  {
+    "enc_name": "EA(-PXUJ1TbJEZ!oEw} Fr",
+    "name": "db_titleresource.rdb",
+    "data_file": "data.006",
+    "offset": 288678705,
+    "size": 39006
+  },
+  {
+    "enc_name": "LfEN^kX& 0ndYT",
+    "name": "db_skill.rdb",
+    "data_file": "data.002",
+    "offset": 457471699,
+    "size": 2473689
+  },
+  {
+    "enc_name": "6{M7,iIl8}rBvg0U L2xiBnd)q",
+    "name": "db_summonrandomskill.rdb",
+    "data_file": "data.006",
+    "offset": 299870983,
+    "size": 10468
+  },
+  {
+    "enc_name": "J&I^gYUD6uWfE!Qgn~^0ndY{",
+    "name": "db_defaultmodelres.rdb",
+    "data_file": "data.005",
+    "offset": 285505072,
+    "size": 68420
+  },
+  {
+    "enc_name": "Lsd.(&OXYx)PJ3C2d}X1povdRV",
+    "name": "db_fieldtypematerial.rdb",
+    "data_file": "data.002",
+    "offset": 289817293,
+    "size": 14692
+  },
+  {
+    "enc_name": "f.tQ3yS]NT&Zg_&JAdDL",
+    "name": "db_motionfxset.rdb",
+    "data_file": "data.003",
+    "offset": 330522593,
+    "size": 47256
+  },
+  {
+    "enc_name": "YVny A;iGg4M35}2gXH{C;T Ki",
+    "name": "db_groundmaterialres.rdb",
+    "data_file": "data.006",
+    "offset": 331974872,
+    "size": 2988
+  },
+  {
+    "enc_name": "NfE@yu4,aIT+K. A1b~}gc5",
+    "name": "db_effectresource.rdb",
+    "data_file": "data.008",
+    "offset": 315537799,
+    "size": 368032
+  },
+  {
+    "enc_name": "[PxNlM}S3'net^2xlJ2fDT btJ fA1D%&n~ojH!OT",
+    "name": "db_monsteraffiliationdetailresource.rdb",
+    "data_file": "data.008",
+    "offset": 332251313,
+    "size": 15732
+  },
+  {
+    "enc_name": "qYTFrU^V}saZ3Gnla nygO4H'OQr!=_",
+    "name": "db_npceventperiodresource.rdb",
+    "data_file": "data.007",
+    "offset": 98902696,
+    "size": 420
+  },
+  {
+    "enc_name": "RGVJ{TbE}R0;iP DxMrd-,",
+    "name": "db_enhanceeffect.rdb",
+    "data_file": "data.007",
+    "offset": 339777302,
+    "size": 7419977
+  },
+  {
+    "enc_name": "-bN;surp1)GiPCr){dUn^VYvg6I",
+    "name": "db_huntaholicresource.rdb",
+    "data_file": "data.004",
+    "offset": 356239001,
+    "size": 152
+  },
+  {
+    "enc_name": "{OT;DI)ZTded}0ndYI",
+    "name": "db_string_en.rdb",
+    "data_file": "data.008",
+    "offset": 592920879,
+    "size": 6459664
+  },
+  {
+    "enc_name": "BUt;aJv)duSBB#d)rO}deI",
+    "name": "db_worldlocation.rdb",
+    "data_file": "data.005",
+    "offset": 351367962,
+    "size": 7737099
+  },
+  {
+    "enc_name": "U;Y6eZ]dT K`",
+    "name": "db_exp.rdb",
+    "data_file": "data.001",
+    "offset": 395862918,
+    "size": 12132
+  },
+  {
+    "enc_name": "cWKs!TN(!n^!4bn ^'",
+    "name": "db_dropgroup.rdb",
+    "data_file": "data.003",
+    "offset": 379409279,
+    "size": 6936
+  },
+  {
+    "enc_name": "$DdaPPJI-iTK(HBSd]AV+0ndYx",
+    "name": "db_fieldpropresource.rdb",
+    "data_file": "data.001",
+    "offset": 402760557,
+    "size": 550698
+  },
+  {
+    "enc_name": "P2wMt8bB@}`=adRbYiA(AdYvg6N",
+    "name": "fr_20080808_db_string.rdb",
+    "data_file": "data.008",
+    "offset": 453565424,
+    "size": 3371696
+  },
+  {
+    "enc_name": "m}ByU^AY2BrGW&X&Uj&tOngQeMtHsM$A!Ni",
+    "name": "db_monsteraffiliationresource.rdb",
+    "data_file": "data.006",
+    "offset": 443669652,
+    "size": 252
+  },
+  {
+    "enc_name": "78I7,L8PuWv Y7Hd'q",
+    "name": "db_skilltree.rdb",
+    "data_file": "data.002",
+    "offset": 459945388,
+    "size": 779096
+  },
+  {
+    "enc_name": "QBxRZa=[@BP(i{%!#JHO}des",
+    "name": "db_lowqualitywater.rdb",
+    "data_file": "data.006",
+    "offset": 472003561,
+    "size": 438276
+  },
+  {
+    "enc_name": "+YADJ%1EHw!7Hd'o",
+    "name": "db_enhance.rdb",
+    "data_file": "data.002",
+    "offset": 457342904,
+    "size": 25687
+  },
+  {
+    "enc_name": "eTyQ3Sn']ogMrd-L",
+    "name": "db_monster.rdb",
+    "data_file": "data.002",
+    "offset": 544018604,
+    "size": 4690476
+  },
+  {
+    "enc_name": "2vrS)0]D!T0bR4d6~O}deN",
+    "name": "db_soundresource.rdb",
+    "data_file": "data.006",
+    "offset": 483757284,
+    "size": 181872
+  },
+  {
+    "enc_name": "en2yU^AYGBrlMX3Rgy$IYvg6i",
+    "name": "db_monstermotionset.rdb",
+    "data_file": "data.003",
+    "offset": 511315428,
+    "size": 35232
+  },
+  {
+    "enc_name": "#gE;6)H6MAdVA EI",
+    "name": "db_banword.rdb",
+    "data_file": "data.005",
+    "offset": 491918277,
+    "size": 263300
+  },
+  {
+    "enc_name": "4Wu^ct6IFv~g&`A {{",
+    "name": "db_summonexp.rdb",
+    "data_file": "data.007",
+    "offset": 555748896,
+    "size": 5172
+  },
+  {
+    "enc_name": "-Oxe2X+(CMXhBPnyY!4H'OQr!=+",
+    "name": "db_itemeffectresource.rdb",
+    "data_file": "data.006",
+    "offset": 524179674,
+    "size": 869294
+  },
+  {
+    "enc_name": "LxUK#QH-.OA@0nO1gXTb~}gcv",
+    "name": "db_monster_creature.rdb",
+    "data_file": "data.008",
+    "offset": 557119650,
+    "size": 18051
+  },
+  {
+    "enc_name": "qTvbX32tOKeR PZU%Ap1iVd+K.fA1b~}gc0",
+    "name": "db_titleconditiontyperesource.rdb",
+    "data_file": "data.004",
+    "offset": 538269129,
+    "size": 6732
+  },
+  {
+    "enc_name": "`BpJ@YEU(1;H n0GH ,,",
+    "name": "db_battlearena.rdb",
+    "data_file": "data.001",
+    "offset": 542212576,
+    "size": 648
+  },
+  {
+    "enc_name": "sdXwe'vmvdeHga$",
+    "name": "db_string.rdb",
+    "data_file": "data.001",
+    "offset": 548031530,
+    "size": 6727276
+  },
+  {
+    "enc_name": "PCD@ G,,P40 Y7Hd'5",
+    "name": "db_decompose.rdb",
+    "data_file": "data.007",
+    "offset": 574797848,
+    "size": 3172
+  }
+]

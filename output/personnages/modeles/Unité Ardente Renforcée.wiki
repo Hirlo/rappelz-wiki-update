@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Unité Ardente Renforcée
+|icon = [[Image:Unité Ardente Renforcée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente les dégâts sur le temps de la compétence Unité Ardente.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité Ardente Renforcée<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts sur le temps de la compétence Unité Ardente.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Archidruide = [[Unité Ardente]] Lv1
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+| 3JLv.Archidruide = 0
+| 4JLv.Archidruide = 101
+| 5JLv.Archidruide = 104
+| 6JLv.Archidruide = 108
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

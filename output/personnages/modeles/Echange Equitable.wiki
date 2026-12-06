@@ -1,0 +1,37 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Echange Equitable
+|icon = [[Image:Echange Equitable.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = La puissance des attaques physiques augmente en fonction du Max HP de la créature et celle des attaques magiques en fonction du Max MP. Affecte toutes les créatures invoquées.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echange Equitable<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>La puissance des attaques physiques augmente en fonction du Max HP de la créature et celle des attaques magiques en fonction du Max MP. Affecte toutes les créatures invoquées. -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = [[Créature Eclair]] Lv2
+| 1JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

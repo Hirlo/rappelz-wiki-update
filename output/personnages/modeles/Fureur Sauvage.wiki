@@ -1,0 +1,165 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fureur Sauvage
+|icon = [[Image:Fureur Sauvage.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 4s
+
+|tick = 
+|rnge = 30
+|desc = Augmente la puissance d'attaque et d'incantation de vos créatures ainsi que votre résistance aux dégâts critiques.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'incantation de vos créatures ainsi que votre résistance aux dégâts critiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] and [[Att.Mag]] de
+|fx1magn = 26%
+|fx1pLvl = +1%
+|fx1card = +0
+
+|fx2desc = Augmente [[Element|elem/non-elem]] resistance de
+|fx2magn = 15%
+|fx2pLvl = +5%
+|fx2card = +0
+
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = -0
+|fx3card = -9s
+
+|fx4desc = Durée
+|fx4magn = 18s
+|fx4pLvl = +0
+|fx4card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 30
+| 3mp = 35
+| 4mp = 40
+| 5mp = 45
+| 6mp = 50
+| 7mp = 55
+| 8mp = 60
+| 9mp = 65
+|10mp = 70
+|11mp = 75
+|12mp = 80
+|13mp = 85
+|14mp = 90
+|15mp = 95
+|16mp = 100
+|17mp = 105
+|18mp = 110
+|19mp = 115
+|20mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] and [[Att.Mag]] de
+|1fx1 = 26%
+|2fx1 = 27%
+|3fx1 = 28%
+|4fx1 = 29%
+|5fx1 = 30%
+|6fx1 = 31%
+|7fx1 = 32%
+|8fx1 = 33%
+|9fx1 = 34%
+|10fx1 = 35%
+|0fx2 = Augmente [[Element|elem/non-elem]] resistance de
+|1fx2 = 15%
+|2fx2 = 20%
+|3fx2 = 25%
+|4fx2 = 30%
+|5fx2 = 35%
+|6fx2 = 40%
+|7fx2 = 45%
+|8fx2 = 50%
+|9fx2 = 55%
+|10fx2 = 60%
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Menace Sauvage]] Lv1
+| 1JLv.Dresseur = 30
+| 2JLv.Dresseur = 30
+| 3JLv.Dresseur = 30
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Menace Sauvage]] Lv6
+| 6JLv.Animiste = 25
+| 7JLv.Animiste = 25
+| 8JLv.Animiste = 25
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Métamorphe = [[Rapidité de la Bête]] Lv1
+|11JLv.Métamorphe = 0
+|12JLv.Métamorphe = 0
+|13JLv.Métamorphe = 0
+|14JLv.Métamorphe = 0
+|15JLv.Métamorphe = 0
+|16JLv.Métamorphe = 0
+|17JLv.Métamorphe = 0
+|18JLv.Métamorphe = 0
+|19JLv.Métamorphe = 0
+|20JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

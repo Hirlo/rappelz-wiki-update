@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Mana Extrême
+|icon = [[Image:Mana Extrême.png]]
+
+|cast = 0.5s
+|cool = 1min
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Inflige des dégâts dévastateurs en utilisant l'intégralité des MP.Nécessite : Dagues
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 33
+|MPpLvl  = MP +3
+|MPcard  = MP -1
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mana Extrême<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts dévastateurs en utilisant l'intégralité des MP.<#ffffff><BR><size:6><BR><size:10>Nécessite : Dagues<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 10s
+|fx1pLvl = +0
+|fx1card = +0.3s
+
+|fx2desc = Temps de recharge
+|fx2magn = 1min
+|fx2pLvl = +0
+|fx2card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 33
+
+<!-- prérequis par classe -->
+|preSkill.Démoniste = [[Double Impact Eclair]] Lv2
+| 1JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

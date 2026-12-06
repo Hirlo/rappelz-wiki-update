@@ -1,0 +1,84 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Force d'Illumination Mentale
+|icon = [[Image:Force d'Illumination Mentale.png]]
+
+|cast = 0s
+|cool = 10min
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente la puissance d'attaque magique de votre prochain sort.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 140
+|MPpLvl  = MP +40
+|MPcard  = MP -14
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force d'Illumination Mentale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque magique de votre prochain sort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Mag]] de
+|fx1magn = 13%
+|fx1pLvl = +3%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 10s
+|fx2pLvl = +2s
+|fx2card = +2s
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = -0s
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 78900
+| 3jp = 146000
+| 4jp = 14026000
+| 5jp = 63960000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 140
+| 2mp = 180
+| 3mp = 220
+| 4mp = 260
+| 5mp = 300
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Mag]] de
+|1fx1 = 13%
+|2fx1 = 16%
+|3fx1 = 19%
+|0fx2 = Durée
+|1fx2 = 10s
+|2fx2 = 12s
+|3fx2 = 14s
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Peau d'Armure]] Lv1
+| 1JLv.Elémentaliste = 30
+| 2JLv.Elémentaliste = 30
+| 3JLv.Elémentaliste = 30
+
+|preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv1
+| 4JLv.MagicienduChaos = 0
+| 5JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

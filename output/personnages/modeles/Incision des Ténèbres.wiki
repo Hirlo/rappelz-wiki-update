@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Incision des Ténèbres
+|icon = [[Image:Incision des Ténèbres.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Attaque et l'Attaque magique. Améliore l'Ignorance de Défense et de Défense Magique.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Incision des Ténèbres<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et l'Attaque magique. Améliore l'Ignorance de Défense et de Défense Magique.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx1magn = 17.5%
+|fx1pLvl = +7.5%
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx1 = 17.5%
+|2fx1 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = 
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

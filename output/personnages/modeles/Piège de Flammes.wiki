@@ -1,0 +1,110 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège de Flammes
+|icon = [[Image:Piège de Flammes.png]]
+
+|cast = 0.3s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = affects enemies within [[AOE]] range of trap
+
+|typeMagic = 
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège de Flammes Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège qui explose à l'approche d'un ennemi et inflige des dégâts sur le temps à tous les ennemis alentours. <#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Magic Dégâts
+|fx1magn = 110
+|fx1pLvl = +110
+|fx1card = +0
+
+|fx2desc = Temps d'incantation
+|fx2magn = 1s
+|fx2pLvl = -0s
+|fx2card = -0.1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = -0s
+|fx3card = -0.9s
+
+|fx4desc = Activation Distance
+|fx4magn = 1m
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 60
+| 3mp = 70
+| 4mp = 80
+| 5mp = 90
+| 6mp = 100
+| 7mp = 110
+| 8mp = 120
+| 9mp = 130
+|10mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Magic Dégâts
+|1fx1 = +110
+|2fx1 = +220
+|3fx1 = +330
+|4fx1 = +440
+|5fx1 = +550
+|6fx1 = +660
+|7fx1 = +770
+|8fx1 = +880
+|9fx1 = +990
+|10fx1 = +1100
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Piège Réfrigérant]] Lv1
+| 1JLv.Sagittaire = 30
+| 2JLv.Sagittaire = 30
+| 3JLv.Sagittaire = 30
+| 4JLv.Sagittaire = 30
+| 5JLv.Sagittaire = 30
+| 6JLv.Sagittaire = 30
+| 7JLv.Sagittaire = 30
+| 8JLv.Sagittaire = 30
+| 9JLv.Sagittaire = 40
+|10JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

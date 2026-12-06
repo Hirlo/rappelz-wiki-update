@@ -1,0 +1,144 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Absorption des MP d'un Cadavre
+|icon = [[Image:Absorption des MP d'un Cadavre.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = Draine l'essence du cadavre ciblé, afin d'absorber une partie des [[MP]] qu'il contient.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 5
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des MP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Draine l'essence du cadavre ciblé, afin d'absorber une partie des MP qu'il contient.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[MP]] de
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+|fx2desc = Temps de recharge
+|fx2magn = 1min
+|fx2pLvl = -0s
+|fx2card = -1.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 5
+| 2mp = 10
+| 3mp = 15
+| 4mp = 20
+| 5mp = 25
+| 6mp = 30
+| 7mp = 35
+| 8mp = 40
+| 9mp = 45
+|10mp = 50
+|11mp = 55
+|12mp = 60
+|13mp = 65
+|14mp = 70
+|15mp = 75
+|16mp = 80
+|17mp = 85
+|18mp = 90
+|19mp = 95
+|20mp = 100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[MP]] de
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Absorption des HP d'un Cadavre]] Lv1
+| 1JLv.Mage = 35
+| 2JLv.Mage = 35
+| 3JLv.Mage = 35
+| 4JLv.Mage = 35
+| 5JLv.Mage = 40
+
+|preSkill.Sorcier = [[Absorption des HP d'un Cadavre]] Lv6
+| 6JLv.Sorcier = 10
+| 7JLv.Sorcier = 10
+| 8JLv.Sorcier = 20
+| 9JLv.Sorcier = 30
+|10JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Mana Vampirique]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

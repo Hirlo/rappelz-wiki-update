@@ -1,0 +1,158 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Charge de l'Ombre
+|icon = [[Image:Charge de l'Ombre.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 2s
+
+|tick = 
+|rnge = 
+|desc = Pour les dagues et les épées à une et à deux mains. Paralyse la cible en exerçant un point de pression. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque. Cette compétence peut être affectée par des objets et d'autres compétences.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 102
+|MPpLvl  = MP +30
+|MPcard  = MP -20
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les dagues et les épées à une et à deux mains. Paralyse la cible en exerçant un point de pression. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 46
+|fx1pLvl = +46
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 180%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = Durée
+|fx3magn = 2s
+|fx3pLvl = +0
+|fx3card = +0.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 102
+| 2mp = 132
+| 3mp = 162
+| 4mp = 192
+| 5mp = 222
+| 6mp = 252
+| 7mp = 282
+| 8mp = 312
+| 9mp = 342
+|10mp = 372
+|11mp = 402
+|12mp = 432
+|13mp = 462
+|14mp = 492
+|15mp = 522
+|16mp = 552
+|17mp = 582
+|18mp = 612
+|19mp = 642
+|20mp = 672
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 46
+|2fx1 = 92
+|3fx1 = 138
+|4fx1 = 184
+|5fx1 = 230
+|6fx1 = 276
+|7fx1 = 322
+|8fx1 = 368
+|9fx1 = 414
+|10fx1 = 460
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.8
+|2fx2 = 1.9
+|3fx2 = 2
+|4fx2 = 2.1
+|5fx2 = 2.2
+|6fx2 = 2.3
+|7fx2 = 2.4
+|8fx2 = 2.5
+|9fx2 = 2.6
+|10fx2 = 2.7
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Distorsion de la Rage]] Lv1
+| 1JLv.Assassin = 20
+| 2JLv.Assassin = 20
+| 3JLv.Assassin = 20
+| 4JLv.Assassin = 20
+| 5JLv.Assassin = 20
+| 6JLv.Assassin = 20
+| 7JLv.Assassin = 30
+| 8JLv.Assassin = 30
+| 9JLv.Assassin = 40
+|10JLv.Assassin = 40
+
+|preSkill.Exécuteur = [[Incision des Ténèbres]] Lv1
+|11JLv.Exécuteur = 0
+|12JLv.Exécuteur = 0
+|13JLv.Exécuteur = 0
+|14JLv.Exécuteur = 0
+|15JLv.Exécuteur = 0
+|16JLv.Exécuteur = 0
+|17JLv.Exécuteur = 0
+|18JLv.Exécuteur = 0
+|19JLv.Exécuteur = 0
+|20JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

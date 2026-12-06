@@ -1,0 +1,104 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fureur de l'Assassin
+|icon = [[Image:Fureur de l'Assassin.png]]
+
+|cast = 2s
+|cool = 10min
+|durn = 2min
+
+|tick = 
+|rnge = 
+|desc = dual wield only; two attacks
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +25
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur de l'Assassin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 3min
+|fx1pLvl = +1min
+|fx1card = +1.5min
+
+|fx2desc = Chances de two hits
+|fx2magn = 40%
+|fx2pLvl = +5%
+|fx2card = +0
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = -0
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+| 7jp = 14026000
+| 8jp = 63960000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 75
+| 3mp = 100
+| 4mp = 125
+| 5mp = 150
+| 6mp = 175
+| 7mp = 200
+| 8mp = 225
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 3min
+|2fx1 = 4min
+|3fx1 = 5min
+|4fx1 = 6min
+|5fx1 = 7min
+|6fx1 = 8min
+|0fx2 = Chances de two hits
+|1fx2 = 40%
+|2fx2 = 45%
+|3fx2 = 50%
+|4fx2 = 55%
+|5fx2 = 60%
+|6fx2 = 65%
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Expert des Doubles Armes]] Lv1
+| 1JLv.Rôdeur = 35
+| 2JLv.Rôdeur = 35
+| 3JLv.Rôdeur = 35
+
+|preSkill.Assassin = [[Expert des Doubles Armes]] Lv6
+| 4JLv.Assassin = 10
+| 5JLv.Assassin = 15
+| 6JLv.Assassin = 30
+
+|preSkill.Exécuteur = [[Attaque de l'Ombre Avancée]] Lv1
+| 7JLv.Exécuteur = 0
+| 8JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

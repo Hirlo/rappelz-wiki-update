@@ -1,0 +1,127 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sombre Spirale
+|icon = [[Image:Sombre Spirale.png]]
+
+|cast = 1.5s
+|cool = 90s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Inflige d'importants dégâts à la cible et aux ennemis qui l'entourent et leurs infligent des dégâts d'ombre sur le temps.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 680
+|MPpLvl  = MP +80
+|MPcard  = MP -68
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sombre Spirale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige d'importants dégâts à la cible et aux ennemis qui l'entourent et leurs infligent des dégâts d'ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 230
+|fx1pLvl = +60
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 78%
+|fx2pLvl = +10%
+|fx2card = +3%
+
+|fx3desc = number of attacks
+|fx3magn = 4
+|fx3pLvl = +1
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 680
+| 2mp = 760
+| 3mp = 840
+| 4mp = 920
+| 5mp = 1000
+| 6mp = 1080
+| 7mp = 1160
+| 8mp = 1240
+| 9mp = 1320
+|10mp = 1400
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 230
+|2fx1 = 290
+|3fx1 = 350
+|4fx1 = 410
+|5fx1 = 470
+|6fx1 = 530
+|7fx1 = 590
+|8fx1 = 650
+|9fx1 = 710
+|10fx1 = 770
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = .78
+|2fx2 = .88
+|3fx2 = .98
+|4fx2 = 1.08
+|5fx2 = 1.18
+|6fx2 = 1.28
+|7fx2 = 1.38
+|8fx2 = 1.48
+|9fx2 = 1.58
+|10fx2 = 1.68
+|0fx3 = number of attacks
+|1fx3 = 4
+|2fx3 = 5
+|3fx3 = 6
+|4fx3 = 7
+|5fx3 = 8
+|6fx3 = 9
+|7fx3 = 10
+|8fx3 = 11
+|9fx3 = 12
+|10fx3 = 13
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Force des Ténèbres]] Lv6
+| 1JLv.Elémentaliste = 20
+| 2JLv.Elémentaliste = 20
+| 3JLv.Elémentaliste = 20
+| 4JLv.Elémentaliste = 20
+| 5JLv.Elémentaliste = 20
+| 6JLv.Elémentaliste = 20
+| 7JLv.Elémentaliste = 30
+| 8JLv.Elémentaliste = 30
+| 9JLv.Elémentaliste = 40
+|10JLv.Elémentaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

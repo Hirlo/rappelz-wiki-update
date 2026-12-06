@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Aura Bestiale
+|icon = [[Image:Aura Bestiale.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente considérablement les statistiques des créatures se trouvant dans l'aura (Atq., Atq. Mag., HP/MP Max.).
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1430
+|MPpLvl  = MP +30
+|MPcard  = MP -23
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura Bestiale<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente considérablement les statistiques des créatures se trouvant dans l'aura (Atq., Atq. Mag., HP/MP Max.).<BR><#ffffff><size:6><BR><size:10><#ffffcc><#ffffff><BR><size:6><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +3min
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1430
+| 2mp = 1460
+| 3mp = 1490
+| 4mp = 1520
+| 5mp = 1550
+| 6mp = 1580
+| 7mp = 1610
+| 8mp = 1640
+| 9mp = 1670
+|10mp = 1700
+
+<!-- prérequis par classe -->
+|preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1
+| 1JLv.Démoniste = 0
+| 2JLv.Démoniste = 0
+| 3JLv.Démoniste = 0
+| 4JLv.Démoniste = 0
+| 5JLv.Démoniste = 0
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+| 8JLv.Démoniste = 0
+| 9JLv.Démoniste = 0
+|10JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

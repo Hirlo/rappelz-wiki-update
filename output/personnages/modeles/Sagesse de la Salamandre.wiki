@@ -1,0 +1,87 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sagesse de la Salamandre
+|icon = [[Image:Sagesse de la Salamandre.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = Les dégâts sur le temps augmentent en fonction de l'Intelligence du personnage.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 830
+|MPpLvl  = MP +30
+|MPcard  = MP -33
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sagesse de la Salamandre<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Les dégâts sur le temps augmentent en fonction de l'Intelligence du personnage.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +3min
+
+|fx2desc = Temps de recharge
+|fx2magn = 15s
+|fx2pLvl = +0
+|fx2card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 830
+| 2mp = 860
+| 3mp = 890
+| 4mp = 920
+| 5mp = 950
+| 6mp = 980
+| 7mp = 1010
+| 8mp = 1040
+| 9mp = 1070
+|10mp = 1100
+
+<!-- prérequis par classe -->
+|preSkill.MagicienduChaos = [[Aura de Cristal]] Lv2
+| 1JLv.MagicienduChaos = 0
+| 2JLv.MagicienduChaos = 0
+| 3JLv.MagicienduChaos = 0
+| 4JLv.MagicienduChaos = 0
+| 5JLv.MagicienduChaos = 0
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

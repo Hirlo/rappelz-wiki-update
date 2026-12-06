@@ -1,0 +1,152 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Protection Divine
+|icon = [[Image:Protection Divine.png]]
+
+|cast = 0.5s
+|cool = 90s
+|durn = 5min
+
+|tick = 
+|rnge = 
+|desc = Réduit les dégâts reçus sur un certaine période.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 75
+|MPpLvl  = MP +15
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Protection Divine<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit les dégâts reçus sur un certaine période.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit les dégâts subis de
+|fx1magn = 51%
+|fx1pLvl = +1%
+|fx1card = +0%
+
+|fx2desc = Réduit Vitesse d'attaque de
+|fx2magn = 50%
+|fx2pLvl = +0%
+|fx2card = +0%
+
+|fx3desc = Durée
+|fx3magn = 20s
+|fx3pLvl = +0
+|fx3card = +1s
+
+|fx4desc = Temps de recharge
+|fx4magn = 90s
+|fx4pLvl = -0
+|fx4card = -2.7s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 75
+| 2mp = 90
+| 3mp = 105
+| 4mp = 120
+| 5mp = 135
+| 6mp = 150
+| 7mp = 165
+| 8mp = 180
+| 9mp = 195
+|10mp = 210
+|11mp = 225
+|12mp = 240
+|13mp = 255
+|14mp = 270
+|15mp = 285
+|16mp = 300
+|17mp = 315
+|18mp = 330
+|19mp = 345
+|20mp = 360
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit les dégâts subis de
+|1fx1 = 51%
+|2fx1 = 52%
+|3fx1 = 53%
+|4fx1 = 54%
+|5fx1 = 55%
+|6fx1 = 56%
+|7fx1 = 57%
+|8fx1 = 58%
+|9fx1 = 59%
+|10fx1 = 60%
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Maîtrise du Bouclier]] Lv11
+| 1JLv.Paladin = 5
+| 2JLv.Paladin = 5
+| 3JLv.Paladin = 10
+| 4JLv.Paladin = 10
+| 5JLv.Paladin = 20
+| 6JLv.Paladin = 20
+| 7JLv.Paladin = 30
+| 8JLv.Paladin = 30
+| 9JLv.Paladin = 40
+|10JLv.Paladin = 40
+
+|preSkill.Templier = [[Lame Mystérieuse]] Lv1
+|11JLv.Templier = 0
+|12JLv.Templier = 0
+|13JLv.Templier = 0
+|14JLv.Templier = 0
+|15JLv.Templier = 0
+|16JLv.Templier = 0
+|17JLv.Templier = 0
+|18JLv.Templier = 0
+|19JLv.Templier = 0
+|20JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

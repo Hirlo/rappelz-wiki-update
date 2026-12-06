@@ -1,0 +1,121 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège Explosif
+|icon = [[Image:Piège Explosif.png]]
+
+|cast = 1.5s
+|cool = 90s
+|durn = 11s
+
+|tick = 
+|rnge = 
+|desc = Invoque un piège immatériel qui s'active à l'approche d'un ennemi et inflige des dégâts et des dégâts sur le temps à l'intrus et aux ennemis qui l'entourent.
+
+|typeMagic = 
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 82
+|MPpLvl  = MP +12
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège Explosif Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un piège immatériel qui s'active à l'approche d'un ennemi et inflige des dégâts et des dégâts sur le temps à l'intrus et aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = initial Dégâts
+|fx1magn = 220
+|fx1pLvl = +220
+|fx1card = +0
+
+|fx2desc = Dégâts par tick
+|fx2magn = 112
+|fx2pLvl = +12
+|fx2card = +0
+
+|fx3desc = Durée du piège
+|fx3magn = 60s
+|fx3pLvl = +0s
+|fx3card = +0s
+
+|fx4desc = Portée de déclenchement
+|fx4magn = 1m
+|fx4pLvl = +0m
+|fx4card = +0m
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 82
+| 2mp = 94
+| 3mp = 106
+| 4mp = 118
+| 5mp = 130
+| 6mp = 142
+| 7mp = 154
+| 8mp = 166
+| 9mp = 178
+|10mp = 190
+
+<!-- effets cumulés par niveau -->
+|0fx1 = initial Dégâts
+|1fx1 = 220
+|2fx1 = 440
+|3fx1 = 660
+|4fx1 = 880
+|5fx1 = 1100
+|6fx1 = 1320
+|7fx1 = 1540
+|8fx1 = 1760
+|9fx1 = 1980
+|10fx1 = 2200
+|0fx2 = Dégâts par tick
+|1fx2 = 112
+|2fx2 = 124
+|3fx2 = 136
+|4fx2 = 148
+|5fx2 = 160
+|6fx2 = 172
+|7fx2 = 184
+|8fx2 = 196
+|9fx2 = 208
+|10fx2 = 220
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Peau d'Armure]] Lv1
+| 1JLv.Sorcier = 35
+| 2JLv.Sorcier = 35
+| 3JLv.Sorcier = 35
+| 4JLv.Sorcier = 35
+| 5JLv.Sorcier = 35
+| 6JLv.Sorcier = 35
+| 7JLv.Sorcier = 35
+| 8JLv.Sorcier = 35
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

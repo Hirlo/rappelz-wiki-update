@@ -1,0 +1,246 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Flèche Ardente
+|icon = [[Image:Flèche Ardente.png]]
+
+|cast = 0.5s
+|cool = 6s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = requires longbow
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 77
+|MPpLvl  = MP +9
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Ardente Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Lance une flèche enflammée qui cause des dégâts sur le temps durant 10 secondes.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 20
+|fx1pLvl = +20
+|fx1card = +40
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 118%
+|fx2pLvl = +8%
+|fx2card = +6%
+
+|fx3desc = Dégâts par tick
+|fx3magn = 9
+|fx3pLvl = +9
+|fx3card = +8
+
+|fx4desc = Augmente la menace de
+|fx4magn = 30%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 77
+| 2mp = 86
+| 3mp = 95
+| 4mp = 104
+| 5mp = 113
+| 6mp = 122
+| 7mp = 131
+| 8mp = 140
+| 9mp = 149
+|10mp = 158
+|11mp = 167
+|12mp = 176
+|13mp = 185
+|14mp = 194
+|15mp = 203
+|16mp = 212
+|17mp = 221
+|18mp = 230
+|19mp = 239
+|20mp = 248
+|21mp = 257
+|22mp = 266
+|23mp = 275
+|24mp = 284
+|25mp = 293
+|26mp = 302
+|27mp = 311
+|28mp = 320
+|29mp = 329
+|30mp = 338
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 20
+|2fx1 = 40
+|3fx1 = 60
+|4fx1 = 80
+|5fx1 = 100
+|6fx1 = 120
+|7fx1 = 140
+|8fx1 = 160
+|9fx1 = 180
+|10fx1 = 200
+|11fx1 = 220
+|12fx1 = 240
+|13fx1 = 260
+|14fx1 = 280
+|15fx1 = 300
+|16fx1 = 320
+|17fx1 = 340
+|18fx1 = 360
+|19fx1 = 380
+|20fx1 = 400
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.18
+|2fx2 = 1.26
+|3fx2 = 1.34
+|4fx2 = 1.42
+|5fx2 = 1.5
+|6fx2 = 1.58
+|7fx2 = 1.66
+|8fx2 = 1.74
+|9fx2 = 1.82
+|10fx2 = 1.9
+|11fx2 = 1.98
+|12fx2 = 2.06
+|13fx2 = 2.14
+|14fx2 = 2.22
+|15fx2 = 2.3
+|16fx2 = 2.38
+|17fx2 = 2.46
+|18fx2 = 2.54
+|19fx2 = 2.62
+|20fx2 = 2.7
+|0fx3 = Dégâts par tick
+|1fx3 = 9
+|2fx3 = 18
+|3fx3 = 27
+|4fx3 = 36
+|5fx3 = 45
+|6fx3 = 54
+|7fx3 = 63
+|8fx3 = 72
+|9fx3 = 81
+|10fx3 = 90
+|11fx3 = 99
+|12fx3 = 108
+|13fx3 = 117
+|14fx3 = 126
+|15fx3 = 135
+|16fx3 = 144
+|17fx3 = 153
+|18fx3 = 162
+|19fx3 = 171
+|20fx3 = 180
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Charge Contraignante]] Lv1
+| 1JLv.Mercenaire = 15
+| 2JLv.Mercenaire = 15
+| 3JLv.Mercenaire = 15
+| 4JLv.Mercenaire = 15
+| 5JLv.Mercenaire = 20
+| 6JLv.Mercenaire = 20
+| 7JLv.Mercenaire = 30
+| 8JLv.Mercenaire = 30
+| 9JLv.Mercenaire = 40
+|10JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = [[Charge Contraignante]] Lv11
+|11JLv.Sagittaire = 20
+|12JLv.Sagittaire = 20
+|13JLv.Sagittaire = 20
+|14JLv.Sagittaire = 20
+|15JLv.Sagittaire = 20
+|16JLv.Sagittaire = 20
+|17JLv.Sagittaire = 30
+|18JLv.Sagittaire = 30
+|19JLv.Sagittaire = 40
+|20JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Energie de Mana]] Lv1
+|21JLv.Sentinelle = 0
+|22JLv.Sentinelle = 0
+|23JLv.Sentinelle = 0
+|24JLv.Sentinelle = 0
+|25JLv.Sentinelle = 0
+|26JLv.Sentinelle = 0
+|27JLv.Sentinelle = 0
+|28JLv.Sentinelle = 0
+|29JLv.Sentinelle = 0
+|30JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

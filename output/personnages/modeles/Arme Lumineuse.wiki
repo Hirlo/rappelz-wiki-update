@@ -1,0 +1,188 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Arme Lumineuse
+|icon = [[Image:Arme Lumineuse.png]]
+
+|cast = 1.5s
+|cool = 1.5s
+|durn = 30min
+
+|tick = 
+|rnge = 1
+|desc = Enchante votre arme avec une énergie lumineuse, infligeant des dégâts supplémentaires. Imprègne l'arme de la Puissance de Lumière.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme Lumineuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante votre arme avec une énergie lumineuse, infligeant des dégâts supplémentaires. Imprègne l'arme de la Puissance de Lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les dégâts de
+|fx1magn = 4
+|fx1pLvl = +4
+|fx1card = +4
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 35
+| 3mp = 45
+| 4mp = 55
+| 5mp = 65
+| 6mp = 75
+| 7mp = 85
+| 8mp = 95
+| 9mp = 105
+|10mp = 115
+|11mp = 125
+|12mp = 135
+|13mp = 145
+|14mp = 155
+|15mp = 165
+|16mp = 175
+|17mp = 185
+|18mp = 195
+|19mp = 205
+|20mp = 215
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les dégâts de
+|1fx1 = 4
+|2fx1 = 8
+|3fx1 = 12
+|4fx1 = 16
+|5fx1 = 20
+|6fx1 = 24
+|7fx1 = 28
+|8fx1 = 32
+|9fx1 = 36
+|10fx1 = 40
+|11fx1 = 44
+|12fx1 = 48
+|13fx1 = 52
+|14fx1 = 56
+|15fx1 = 60
+|16fx1 = 64
+|17fx1 = 68
+|18fx1 = 72
+|19fx1 = 76
+|20fx1 = 80
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Flash]] Lv1
+| 1JLv.Clerc = 15
+| 2JLv.Clerc = 15
+| 3JLv.Clerc = 15
+| 4JLv.Clerc = 15
+| 5JLv.Clerc = 20
+| 6JLv.Clerc = 20
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Charmeur = [[Premiers Soins]] Lv2
+| 1JLv.Charmeur = 20
+| 2JLv.Charmeur = 20
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 20
+| 5JLv.Charmeur = 20
+| 6JLv.Charmeur = 20
+| 7JLv.Charmeur = 30
+| 8JLv.Charmeur = 30
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Sage = [[Entraînement Mental]] Lv11
+|11JLv.Sage = 5
+|12JLv.Sage = 5
+|13JLv.Sage = 10
+|14JLv.Sage = 10
+|15JLv.Sage = 20
+|16JLv.Sage = 20
+|17JLv.Sage = 30
+|18JLv.Sage = 30
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Prêtre = [[Entraînement Mental]] Lv11
+|11JLv.Prêtre = 5
+|12JLv.Prêtre = 5
+|13JLv.Prêtre = 10
+|14JLv.Prêtre = 10
+|15JLv.Prêtre = 20
+|16JLv.Prêtre = 20
+|17JLv.Prêtre = 30
+|18JLv.Prêtre = 30
+|19JLv.Prêtre = 40
+|20JLv.Prêtre = 40
+
+|preSkill.Belluaire = [[Premiers Soins]] Lv6
+|11JLv.Belluaire = 20
+|12JLv.Belluaire = 20
+|13JLv.Belluaire = 20
+|14JLv.Belluaire = 20
+|15JLv.Belluaire = 20
+|16JLv.Belluaire = 20
+|17JLv.Belluaire = 30
+|18JLv.Belluaire = 30
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

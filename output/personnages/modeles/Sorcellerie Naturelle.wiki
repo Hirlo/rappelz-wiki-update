@@ -1,0 +1,183 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sorcellerie Naturelle
+|icon = [[Image:Sorcellerie Naturelle.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Attaque Magique de 5 à chaque niveau.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-06-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie Naturelle Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque Magique de 5 à chaque niveau.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Mag]] de
+|fx1magn = 15
+|fx1pLvl = +5
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Mag]] de
+|1fx1 = 15
+|2fx1 = 20
+|3fx1 = 25
+|4fx1 = 30
+|5fx1 = 35
+|6fx1 = 40
+|7fx1 = 45
+|8fx1 = 50
+|9fx1 = 55
+|10fx1 = 60
+|11fx1 = 65
+|12fx1 = 70
+|13fx1 = 75
+|14fx1 = 80
+|15fx1 = 85
+|16fx1 = 90
+|17fx1 = 95
+|18fx1 = 100
+|19fx1 = 105
+|20fx1 = 110
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = 
+| 1JLv.Mystique = 1
+| 2JLv.Mystique = 1
+| 3JLv.Mystique = 10
+| 4JLv.Mystique = 10
+| 5JLv.Mystique = 20
+| 6JLv.Mystique = 20
+| 7JLv.Mystique = 30
+| 8JLv.Mystique = 30
+| 9JLv.Mystique = 40
+|10JLv.Mystique = 40
+
+|preSkill.Dresseur = 
+| 1JLv.Dresseur = 1
+| 2JLv.Dresseur = 10
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Druide = 
+|11JLv.Druide = 1
+|12JLv.Druide = 1
+|13JLv.Druide = 10
+|14JLv.Druide = 10
+|15JLv.Druide = 20
+|16JLv.Druide = 20
+|17JLv.Druide = 30
+|18JLv.Druide = 30
+|19JLv.Druide = 40
+|20JLv.Druide = 40
+
+|preSkill.Chaman = 
+|11JLv.Chaman = 1
+|12JLv.Chaman = 1
+|13JLv.Chaman = 10
+|14JLv.Chaman = 10
+|15JLv.Chaman = 20
+|16JLv.Chaman = 20
+|17JLv.Chaman = 30
+|18JLv.Chaman = 30
+|19JLv.Chaman = 40
+|20JLv.Chaman = 40
+
+|preSkill.Animiste = 
+| 6JLv.Animiste = 1
+| 7JLv.Animiste = 10
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Archidruide = [[Jugement Dernier]] Lv1
+|21JLv.Archidruide = 0
+|22JLv.Archidruide = 0
+|23JLv.Archidruide = 0
+|24JLv.Archidruide = 0
+|25JLv.Archidruide = 0
+|26JLv.Archidruide = 0
+|27JLv.Archidruide = 0
+|28JLv.Archidruide = 0
+|29JLv.Archidruide = 0
+|30JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

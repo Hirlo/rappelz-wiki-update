@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=7827 | EN=Shining Dragon | icon=icon_skill_active_7827 -->
+{{Compétence Familier 5col
+|Compétence = Dragon Rayonnant
+|libellé = Invoque un dragon de lumière pour attaquer les ennemis et soigner les alliés. Cette compétence est affectée par les objets et les compétences.
+|incantation = 1.5 s
+|réutilisation = 90 s
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Attaque
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 1
+|SgnAv1 = 
+|Val1 = 9
+|Inc1 = 1
+|SgnAp1 = % Att.Mag
+|SgnAv2 = 
+|Val2 = 506
+|Inc2 = 51
+|SgnAp2 = 
+|CP = 1
+|Req1 = 
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = 
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

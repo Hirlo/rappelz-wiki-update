@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Force d'Immortalité
+|icon = [[Image:Force d'Immortalité.png]]
+
+|cast = 0s
+|cool = 3min
+|durn = 15s
+
+|tick = 
+|rnge = 
+|desc = Rend temporairement immortel lorsque la compétence est active. Restaure des HP une fois l'effet estompé.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 620
+|MPpLvl  = MP +50
+|MPcard  = MP -19
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force d'Immortalité<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Rend temporairement immortel lorsque la compétence est active. Restaure des HP une fois l'effet estompé.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 15s
+|fx1pLvl = +0
+|fx1card = +0.5s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 620
+
+<!-- prérequis par classe -->
+|preSkill.Héros = [[Duo Fatal]] Lv2
+| 1JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

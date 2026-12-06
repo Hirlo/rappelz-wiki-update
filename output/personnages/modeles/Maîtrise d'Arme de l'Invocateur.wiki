@@ -1,0 +1,162 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise d'Arme de l'Invocateur
+|icon = [[Image:Maîtrise d'Arme de l'Invocateur.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Attaque des Dagues et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de l'Invocateur Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Dagues et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = 13.5
+|fx1pLvl = 4.5
+|fx1card = nc
+
+|fx2desc = Augmente la vitesse d'attaque de
+|fx2magn = 5
+|fx2pLvl = +0
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 385000
+|22jp = 433000
+|23jp = 481000
+|24jp = 529000
+|25jp = 577000
+|26jp = 625000
+|27jp = 673000
+|28jp = 721000
+|29jp = 769000
+|30jp = 817000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 13.5
+|2fx1 = 18.0
+|3fx1 = 22.5
+|4fx1 = 27.0
+|5fx1 = 31.5
+|6fx1 = 36.0
+|7fx1 = 40.5
+|8fx1 = 45.0
+|9fx1 = 49.5
+|10fx1 = 54.0
+|11fx1 = 58.5
+|12fx1 = 63.0
+|13fx1 = 67.5
+|14fx1 = 72.0
+|15fx1 = 76.5
+|16fx1 = 81.0
+|17fx1 = 85.5
+|18fx1 = 90.0
+|19fx1 = 94.5
+|20fx1 = 99.0
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = 
+| 1JLv.Invocateur = 1
+| 2JLv.Invocateur = 1
+| 3JLv.Invocateur = 10
+| 4JLv.Invocateur = 10
+| 5JLv.Invocateur = 20
+| 6JLv.Invocateur = 20
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Cabaliste = 
+|11JLv.Cabaliste = 1
+|12JLv.Cabaliste = 1
+|13JLv.Cabaliste = 10
+|14JLv.Cabaliste = 10
+|15JLv.Cabaliste = 20
+|16JLv.Cabaliste = 20
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+|preSkill.Démoniste = [[Maîtrise d'Arme de l'Invocateur]] Lv20
+|21JLv.Démoniste = 55
+|22JLv.Démoniste = 60
+|23JLv.Démoniste = 65
+|24JLv.Démoniste = 70
+|25JLv.Démoniste = 75
+|26JLv.Démoniste = 80
+|27JLv.Démoniste = 85
+|28JLv.Démoniste = 90
+|29JLv.Démoniste = 95
+|30JLv.Démoniste = 100
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

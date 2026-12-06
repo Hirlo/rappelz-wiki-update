@@ -1,0 +1,137 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Style du Crépuscule
+|icon = [[Image:Style du Crépuscule.png]]
+
+|cast = 0s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente la Vitalité et le max HP, mais diminue la Dextérité et l'Agilité.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style du Crépuscule Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de l'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitalité et le max HP, mais diminue la Dextérité et l'Agilité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 13
+|fx1pLvl = +2
+|fx1card = -0
+
+|fx2desc = increases Vitesse d'incantation by
+|fx2magn = 5%
+|fx2pLvl = +2%
+|fx2card = +0
+
+|fx3desc = increases Précision by
+|fx3magn = 6%
+|fx3pLvl = +1%
+|fx3card = +0
+
+|fx4desc = decreases menace by
+|fx4magn = 30%
+|fx4pLvl = +30%
+|fx4card = +0
+
+|fx5desc = decreases [[HP Max]] by
+|fx5magn = 2.5%
+|fx5pLvl = -0.5%
+|fx5card = -0
+
+|fx6desc = Temps de recharge
+|fx6magn = 20s
+|fx6pLvl = -0s
+|fx6card = -1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 13
+|2fx1 = 15
+|3fx1 = 17
+|4fx1 = 19
+|5fx1 = 21
+|0fx2 = increases Vitesse d'incantation by
+|1fx2 = 5%
+|2fx2 = 7%
+|3fx2 = 9%
+|4fx2 = 11%
+|5fx2 = 13%
+|0fx3 = increases Précision by
+|1fx3 = 6%
+|2fx3 = 7%
+|3fx3 = 8%
+|4fx3 = 9%
+|5fx3 = 10%
+|0fx4 = decreases menace by
+|1fx4 = 30%
+|2fx4 = 60%
+|3fx4 = 90%
+|4fx4 = 120%
+|5fx4 = 150%
+|0fx5 = decreases [[HP Max]] by
+|1fx5 = 2.5%
+|2fx5 = 2.0%
+|3fx5 = 1.5%
+|4fx5 = 1.0%
+|5fx5 = 0.5%
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Expert de l'Arbalète]] Lv6
+| 1JLv.Traqueur = 10
+| 2JLv.Traqueur = 10
+| 3JLv.Traqueur = 20
+| 4JLv.Traqueur = 30
+| 5JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Volonté d'Acier]] Lv1
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+| 8JLv.Prédateur = 0
+| 9JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

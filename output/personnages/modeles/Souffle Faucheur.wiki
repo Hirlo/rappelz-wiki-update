@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Souffle Faucheur
+|icon = [[Image:Souffle Faucheur.png]]
+
+|cast = 0.5s
+|cool = 1.5s
+|durn = 2s
+
+|tick = 
+|rnge = 16
+|desc = Inflige des dégâts à la fois physiques et magiques à la cible. Donne une chance de réduire la Vitesse de déplacement de la cible.
+
+|typeMagic = air
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +15
+|MPcard  = MP -6
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle Faucheur<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à la fois physiques et magiques à la cible. Donne une chance de réduire la Vitesse de déplacement de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 3s
+|fx1pLvl = +1s
+|fx1card = +0.4s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 45
+| 3mp = 60
+| 4mp = 75
+| 5mp = 90
+| 6mp = 105
+| 7mp = 120
+| 8mp = 135
+| 9mp = 150
+|10mp = 165
+
+<!-- prérequis par classe -->
+|preSkill.Archidruide = [[Jugement Dernier]] Lv1
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+| 3JLv.Archidruide = 0
+| 4JLv.Archidruide = 0
+| 5JLv.Archidruide = 0
+| 6JLv.Archidruide = 0
+| 7JLv.Archidruide = 0
+| 8JLv.Archidruide = 0
+| 9JLv.Archidruide = 0
+|10JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

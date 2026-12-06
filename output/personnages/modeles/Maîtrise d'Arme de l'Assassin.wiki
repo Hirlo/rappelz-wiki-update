@@ -1,0 +1,177 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise d'Arme de l'Assassin
+|icon = [[Image:Maîtrise d'Arme de l'Assassin.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = enhance dagger and sword attacks
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de l'Assassin Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Epées et Dagues lorsqu'elles sont équipées.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] de
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = nc
+
+|fx2desc = Augmente [[Att.Mag]] de
+|fx2magn = 1.5%
+|fx2pLvl = +1.5%
+|fx2card = nc
+
+|fx3desc = Augmente [[Stats & Ability#P.Pierce|P.Pierce]] de
+|fx3magn = 1%
+|fx3pLvl = +1%
+|fx3card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] de
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+|7fx1 = 14%
+|8fx1 = 16%
+|9fx1 = 18%
+|10fx1 = 20%
+|11fx1 = 22%
+|12fx1 = 24%
+|13fx1 = 26%
+|14fx1 = 28%
+|15fx1 = 30%
+|16fx1 = 32%
+|17fx1 = 34%
+|18fx1 = 36%
+|19fx1 = 38%
+|20fx1 = 40%
+|0fx2 = Augmente [[Att.Mag]] de
+|1fx2 = 1.5%
+|2fx2 = 3%
+|3fx2 = 4.5%
+|4fx2 = 6%
+|5fx2 = 7.5%
+|6fx2 = 9%
+|7fx2 = 10.5%
+|8fx2 = 12%
+|9fx2 = 13.5%
+|10fx2 = 15%
+|11fx2 = 16.5%
+|12fx2 = 18%
+|13fx2 = 19.5%
+|14fx2 = 21%
+|15fx2 = 22.5%
+|16fx2 = 24%
+|17fx2 = 25.5%
+|18fx2 = 27%
+|19fx2 = 28.5%
+|20fx2 = 30%
+|0fx3 = Augmente [[Stats & Ability#P.Pierce|P.Pierce]] de
+|1fx3 = 1%
+|2fx3 = 2%
+|3fx3 = 3%
+|4fx3 = 4%
+|5fx3 = 5%
+|6fx3 = 6%
+|7fx3 = 7%
+|8fx3 = 8%
+|9fx3 = 9%
+|10fx3 = 10%
+|11fx3 = 11%
+|12fx3 = 12%
+|13fx3 = 13%
+|14fx3 = 14%
+|15fx3 = 15%
+|16fx3 = 16%
+|17fx3 = 17%
+|18fx3 = 18%
+|19fx3 = 19%
+|20fx3 = 20%
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = 
+| 1JLv.Rôdeur = 1
+| 2JLv.Rôdeur = 1
+| 3JLv.Rôdeur = 10
+| 4JLv.Rôdeur = 10
+| 5JLv.Rôdeur = 20
+| 6JLv.Rôdeur = 20
+| 7JLv.Rôdeur = 30
+| 8JLv.Rôdeur = 30
+| 9JLv.Rôdeur = 40
+|10JLv.Rôdeur = 40
+
+|preSkill.Assassin = 
+|11JLv.Assassin = 1
+|12JLv.Assassin = 1
+|13JLv.Assassin = 10
+|14JLv.Assassin = 10
+|15JLv.Assassin = 20
+|16JLv.Assassin = 20
+|17JLv.Assassin = 30
+|18JLv.Assassin = 30
+|19JLv.Assassin = 40
+|20JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

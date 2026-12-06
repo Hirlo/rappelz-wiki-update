@@ -1,0 +1,56 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Interception de Sorts
+|icon = [[Image:Interception de Sorts.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 2s
+
+|tick = 
+|rnge = 1
+|desc = disables target from casting magic; silence
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-11 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Interception de Sorts Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule l'incantation de la cible.<#ffffff><BR><size:2><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 280
+|fx1pLvl = +0
+|fx1card = +?
+
+|fx2desc = Chances de disrupting cast
+|fx2magn = 80%
+|fx2pLvl = +0
+|fx2card = +2%
+
+|fx3desc = Durée of [[silence]]
+|fx3magn = 2s
+|fx3pLvl = +0
+|fx3card = +?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+
+<!-- prérequis par classe -->
+|preSkill.Paladin = [[Frappe de Bouclier]] Lv11
+| 1JLv.Paladin = 20
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

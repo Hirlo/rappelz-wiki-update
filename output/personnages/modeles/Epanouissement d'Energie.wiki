@@ -1,0 +1,73 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Epanouissement d'Energie
+|icon = [[Image:Epanouissement d'Energie.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 4s
+
+|tick = 
+|rnge = 
+|desc = Octroie un effet sur le temps lorsque vous utilisez des attaques magiques. Le taux d'activation augmente en même temps que le niveau de la compétence. Peut être cumuler jusqu'à 10 fois.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Epanouissement d'Energie<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie un effet sur le temps lorsque vous utilisez des attaques magiques. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 10 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet
+|fx1magn = 
+|fx1pLvl = 
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Temps de recharge
+
+<!-- prérequis par classe -->
+|preSkill.Oracle = 
+| 1JLv.Oracle = 0
+| 2JLv.Oracle = 0
+| 3JLv.Oracle = 0
+| 4JLv.Oracle = 0
+| 5JLv.Oracle = 0
+| 6JLv.Oracle = 0
+| 7JLv.Oracle = 0
+| 8JLv.Oracle = 0
+| 9JLv.Oracle = 0
+|10JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

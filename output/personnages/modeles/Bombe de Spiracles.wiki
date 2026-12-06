@@ -1,0 +1,158 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bombe de Spiracles
+|icon = [[Image:Bombe de Spiracles.png]]
+
+|cast = 0.8s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = fires 5 spiracles at target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 401
+|MPpLvl  = MP +67
+|MPcard  = MP -40
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bombe de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette 5 Spiracles sur une cible distante, infligeant de multiples dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 12
+|fx1pLvl = +12
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 48.5%
+|fx2pLvl = +10%
+|fx2card = +7%
+
+|fx3desc = Spiracles consommés
+|fx3magn = 5
+|fx3pLvl = +0
+|fx3card = -0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 401
+| 2mp = 468
+| 3mp = 535
+| 4mp = 602
+| 5mp = 669
+| 6mp = 736
+| 7mp = 803
+| 8mp = 870
+| 9mp = 937
+|10mp = 1004
+|11mp = 1071
+|12mp = 1138
+|13mp = 1205
+|14mp = 1272
+|15mp = 1339
+|16mp = 1406
+|17mp = 1473
+|18mp = 1540
+|19mp = 1607
+|20mp = 1674
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 12
+|2fx1 = 24
+|3fx1 = 36
+|4fx1 = 48
+|5fx1 = 60
+|6fx1 = 72
+|7fx1 = 84
+|8fx1 = 96
+|9fx1 = 108
+|10fx1 = 120
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 48.5%
+|2fx2 = 58.5%
+|3fx2 = 68.5%
+|4fx2 = 78.5%
+|5fx2 = 88.5%
+|6fx2 = 98.5%
+|7fx2 = 108.5%
+|8fx2 = 118.5%
+|9fx2 = 128.5%
+|10fx2 = 138.5%
+
+<!-- prérequis par classe -->
+|preSkill.Gladiateur = [[Spiracles de Vitalité]] Lv4
+| 1JLv.Gladiateur = 35
+| 2JLv.Gladiateur = 35
+| 3JLv.Gladiateur = 35
+| 4JLv.Gladiateur = 35
+| 5JLv.Gladiateur = 35
+| 6JLv.Gladiateur = 35
+| 7JLv.Gladiateur = 35
+| 8JLv.Gladiateur = 35
+| 9JLv.Gladiateur = 40
+|10JLv.Gladiateur = 40
+
+|preSkill.Berserker = [[Spiracle Fatal]] Lv1
+|11JLv.Berserker = 0
+|12JLv.Berserker = 0
+|13JLv.Berserker = 0
+|14JLv.Berserker = 0
+|15JLv.Berserker = 0
+|16JLv.Berserker = 0
+|17JLv.Berserker = 0
+|18JLv.Berserker = 0
+|19JLv.Berserker = 0
+|20JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

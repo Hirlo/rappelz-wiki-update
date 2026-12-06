@@ -1,0 +1,130 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Endurance de Surate
+|icon = [[Image:Endurance de Surate.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente les [[HP]] et [[MP]] Max en fonction du Taux d'Esquive du personnage. Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Endurance de Surate<Asura_Special(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP et MP Max en fonction du Taux d'Esquive du personnage.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences..<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = [[Stats_%26_Ability#Max.HP|Max.HP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|fx1magn = ?
+|fx1pLvl = +?
+|fx1card = 0?
+
+|fx2desc = [[Stats_%26_Ability#Max.HP|Max.MP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|fx2magn = ?
+|fx2pLvl = +?
+|fx2card = 0?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 3340
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 1402600
+| 7jp = 6396000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = [[Stats_%26_Ability#Max.HP|Max.HP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|1fx1 = ?
+|2fx1 = ?
+|3fx1 = 510%
+|4fx1 = ?
+|5fx1 = ?
+|6fx1 = ?
+|7fx1 = ?
+|0fx2 = [[Stats_%26_Ability#Max.HP|Max.MP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|1fx2 = ?
+|2fx2 = ?
+|3fx2 = 60%
+|4fx2 = ?
+|5fx2 = ?
+|6fx2 = ?
+|7fx2 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Adepte = 
+| 1JLv.Adepte = 1
+
+|preSkill.Rôdeur = 
+| 2JLv.Rôdeur = 35
+| 3JLv.Rôdeur = 35
+
+|preSkill.Mage = 
+| 2JLv.Mage = 15
+| 3JLv.Mage = 15
+
+|preSkill.Invocateur = 
+| 2JLv.Invocateur = 40
+| 3JLv.Invocateur = 40
+
+|preSkill.Assassin = 
+| 4JLv.Assassin = 30
+| 5JLv.Assassin = 30
+
+|preSkill.Traqueur = 
+| 4JLv.Traqueur = 30
+| 5JLv.Traqueur = 30
+
+|preSkill.Elémentaliste = 
+| 4JLv.Elémentaliste = 40
+| 5JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = 
+| 4JLv.Sorcier = 40
+| 5JLv.Sorcier = 40
+
+|preSkill.Cabaliste = 
+| 4JLv.Cabaliste = 40
+| 5JLv.Cabaliste = 40
+
+|preSkill.Exécuteur = 
+| 6JLv.Exécuteur = 0
+| 7JLv.Exécuteur = 0
+
+|preSkill.Prédateur = 
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+
+|preSkill.MagicienduChaos = 
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = 
+| 6JLv.Nécromancien = 0
+| 7JLv.Nécromancien = 0
+
+|preSkill.Démoniste = 
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

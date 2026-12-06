@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Guérison de Créature
+|icon = [[Image:Guérison de Créature.png]]
+
+|cast = 2s
+|cool = 5s
+|durn = 16s
+
+|tick = 
+|rnge = 20
+|desc = Régénère les HP de votre créature. Draine continuellement vos MP pour la durée du bienfait.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 64
+|MPpLvl  = MP +42
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Guérison Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère les HP de votre créature. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = pet's [[HP]] increase par tick
+|fx1magn = 28
+|fx1pLvl = +28
+|fx1card = +7
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 64
+| 2mp = 106
+| 3mp = 148
+| 4mp = 190
+| 5mp = 232
+| 6mp = 274
+| 7mp = 316
+| 8mp = 358
+| 9mp = 400
+|10mp = 442
+
+<!-- effets cumulés par niveau -->
+|0fx1 = pet's [[HP]] increase par tick
+|1fx1 = 28
+|2fx1 = 56
+|3fx1 = 84
+|4fx1 = 112
+|5fx1 = 140
+|6fx1 = 168
+|7fx1 = 196
+|8fx1 = 224
+|9fx1 = 252
+|10fx1 = 280
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Union de Force]] Lv1
+| 1JLv.Dresseur = 15
+| 2JLv.Dresseur = 15
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Union de Force]] Lv6
+| 6JLv.Animiste = 15
+| 7JLv.Animiste = 15
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

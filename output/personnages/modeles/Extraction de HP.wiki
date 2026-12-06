@@ -1,0 +1,113 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Extraction de HP
+|icon = [[Image:Extraction de HP.png]]
+
+|cast = 2s
+|cool = 45s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Absorbe une partie des HP de la créature ciblée pour restaurer vos HP.
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 88
+|MPpLvl  = MP +56
+|MPcard  = MP -8
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de HP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe une partie des HP de la créature ciblée pour restaurer vos HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = caster's [[HP]] increases by
+|fx1magn = 88
+|fx1pLvl = +56
+|fx1card = +35
+
+|fx2desc = Réduit [[HP]] du familier de
+|fx2magn = 88
+|fx2pLvl = +56
+|fx2card = +35
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 88
+| 2mp = 144
+| 3mp = 200
+| 4mp = 256
+| 5mp = 312
+| 6mp = 368
+| 7mp = 424
+| 8mp = 480
+| 9mp = 536
+|10mp = 592
+
+<!-- effets cumulés par niveau -->
+|0fx1 = caster's [[HP]] increases by
+|1fx1 = 88
+|2fx1 = 144
+|3fx1 = 200
+|4fx1 = 256
+|5fx1 = 312
+|6fx1 = 368
+|7fx1 = 424
+|8fx1 = 480
+|9fx1 = 536
+|10fx1 = 592
+|0fx2 = Réduit [[HP]] du familier de
+|1fx2 = 88
+|2fx2 = 144
+|3fx2 = 200
+|4fx2 = 256
+|5fx2 = 312
+|6fx2 = 368
+|7fx2 = 424
+|8fx2 = 480
+|9fx2 = 536
+|10fx2 = 592
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Griffe du Lion]] Lv1
+| 1JLv.Invocateur = 30
+| 2JLv.Invocateur = 30
+| 3JLv.Invocateur = 30
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Griffe du Lion]] Lv6
+| 6JLv.Cabaliste = 30
+| 7JLv.Cabaliste = 30
+| 8JLv.Cabaliste = 30
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

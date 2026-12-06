@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Expertise du Traqueur
+|icon = [[Image:Expertise du Traqueur.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = Augmente les effets sur le temps en fonction de l'Agilité et de la Dextérité du personnage.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 480
+|MPpLvl  = MP +30
+|MPcard  = MP -23
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Expertise du Traqueur<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les effets sur le temps en fonction de l'Agilité et de la Dextérité du personnage.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 480
+| 2mp = 510
+| 3mp = 540
+| 4mp = 570
+| 5mp = 600
+| 6mp = 630
+| 7mp = 660
+| 8mp = 690
+| 9mp = 720
+|10mp = 750
+
+<!-- prérequis par classe -->
+|preSkill.Prédateur = [[Instinct Sauvage]] Lv1
+| 1JLv.Prédateur = 0
+| 2JLv.Prédateur = 0
+| 3JLv.Prédateur = 0
+| 4JLv.Prédateur = 0
+| 5JLv.Prédateur = 0
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+| 8JLv.Prédateur = 0
+| 9JLv.Prédateur = 0
+|10JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

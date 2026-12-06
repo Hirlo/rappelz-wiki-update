@@ -1,0 +1,69 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Distorsion de la Rage
+|icon = [[Image:Distorsion de la Rage.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 12
+|desc = Annule le niveau de menace des monstres qui vous entourent.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 55
+|MPpLvl  = MP +15
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Distorsion de la Rage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule le niveau de menace des monstres qui vous entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la menace de
+|fx1magn = 100%
+|fx1pLvl = +0
+|fx1card = +0
+
+|fx2desc = Chances de réussite
+|fx2magn = 65%
+|fx2pLvl = +5%
+|fx2card = +2%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 87700
+| 3jp = 162000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 55
+| 2mp = 70
+| 3mp = 85
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la menace de
+|1fx1 = 100%
+|2fx1 = 100%
+|3fx1 = 100%
+|0fx2 = Chances de réussite
+|1fx2 = 65%
+|2fx2 = 70%
+|3fx2 = 75%
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Frappe de l'Ombre]] Lv1
+| 1JLv.Assassin = 15
+| 2JLv.Assassin = 15
+| 3JLv.Assassin = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

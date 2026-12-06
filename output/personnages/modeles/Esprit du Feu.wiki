@@ -1,0 +1,112 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Esprit du Feu
+|icon = [[Image:Esprit du Feu.png]]
+
+|cast = 1s
+|cool = 5min
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Augmente les dégâts infligés par les incantations de feu.
+
+|typeMagic = feu
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +10
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit du Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts infligés par les incantations de feu.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Mag]] de
+|fx1magn = 9%
+|fx1pLvl = +2%
+|fx1card = +0%
+
+|fx2desc = Durée
+|fx2magn = 35s
+|fx2pLvl = +5s
+|fx2card = +3s
+
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = -0s
+|fx3card = -9s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 50
+| 3mp = 60
+| 4mp = 70
+| 5mp = 80
+| 6mp = 90
+| 7mp = 100
+| 8mp = 110
+| 9mp = 120
+|10mp = 130
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Mag]] de
+|1fx1 = 9%
+|2fx1 = 11%
+|3fx1 = 13%
+|4fx1 = 15%
+|5fx1 = 17%
+|6fx1 = 19%
+|0fx2 = Durée
+|1fx2 = 35s
+|2fx2 = 40s
+|3fx2 = 45s
+|4fx2 = 50s
+|5fx2 = 55s
+|6fx2 = 60s
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Mur de Feu]] Lv1
+| 1JLv.Mage = 30
+| 2JLv.Mage = 30
+| 3JLv.Mage = 30
+
+|preSkill.Elémentaliste = [[Mur de Feu]] Lv6
+| 4JLv.Elémentaliste = 20
+| 5JLv.Elémentaliste = 20
+| 6JLv.Elémentaliste = 30
+
+|preSkill.MagicienduChaos = [[Aura de Cristal]] Lv1
+| 7JLv.MagicienduChaos = 0
+| 8JLv.MagicienduChaos = 0
+| 9JLv.MagicienduChaos = 0
+|10JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

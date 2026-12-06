@@ -1,0 +1,107 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Peau d'Armure
+|icon = [[Image:Peau d'Armure.png]]
+
+|cast = 0s
+|cool = 5min
+|durn = 5min
+
+|tick = 
+|rnge = 1
+|desc = Un pourcentage des dégâts physiques reçus est prélevé dans vos MP plutôt que d'être infligé à vos HP.
+
+|typeMagic = feu
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Peau d'Armure Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Un pourcentage des dégâts physiques reçus est prélevé dans vos MP plutôt que d'être infligé à vos HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit Dégâts de
+|fx1magn = 17%
+|fx1pLvl = +2%
+|fx1card = +1%
+
+|fx2desc = caster's [[MP]] decrease = Dégâts *
+|fx2magn = 17%
+|fx2pLvl = +2%
+|fx2card = +1%
+
+|fx3desc = Durée
+|fx3magn = 5min
+|fx3pLvl = +0s
+|fx3card = +10s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+| 6jp = 14026000
+| 7jp = 63960000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+| 6mp = 324
+| 7mp = 353
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit Dégâts de
+|1fx1 = 17%
+|2fx1 = 19%
+|3fx1 = 21%
+|4fx1 = 23%
+|5fx1 = 25%
+|0fx2 = caster's [[MP]] decrease = Dégâts *
+|1fx2 = .17
+|2fx2 = .19
+|3fx2 = .21
+|4fx2 = .23
+|5fx2 = .25
+
+<!-- prérequis par classe -->
+|preSkill.Elémentaliste = [[Esprit du Feu]] Lv4
+| 1JLv.Elémentaliste = 25
+| 2JLv.Elémentaliste = 25
+| 3JLv.Elémentaliste = 25
+| 4JLv.Elémentaliste = 30
+| 5JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = [[Brûlure de Mana]] Lv1
+| 1JLv.Sorcier = 25
+| 2JLv.Sorcier = 25
+| 3JLv.Sorcier = 25
+| 4JLv.Sorcier = 30
+| 5JLv.Sorcier = 40
+
+|preSkill.MagicienduChaos = [[Inversion du Temps]] Lv1
+| 6JLv.MagicienduChaos = 0
+| 7JLv.MagicienduChaos = 0
+
+|preSkill.Nécromancien = [[Mana Vampirique]] Lv1
+| 6JLv.Nécromancien = 0
+| 7JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

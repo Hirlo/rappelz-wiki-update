@@ -1,0 +1,104 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Echo d'Onde de Choc
+|icon = [[Image:Echo d'Onde de Choc.png]]
+
+|cast = 0.3s
+|cool = 15s
+|durn = 2s
+
+|tick = 
+|rnge = 
+|desc = Chance to stun enemies within [[AOE]] range of target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 170
+|MPpLvl  = MP +20
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echo d'Onde de Choc Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches étourdissantes sur la cible et les ennemis qui l'entourent. Consomme 2 Spiracles.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base =
+|fx1magn = 160
+|fx1pLvl = +180
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 205%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+|fx3desc = Spiracles consommés
+|fx3magn = 2
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 170
+| 2mp = 190
+| 3mp = 210
+| 4mp = 230
+| 5mp = 250
+| 6mp = 270
+| 7mp = 290
+| 8mp = 310
+| 9mp = 330
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base =
+|1fx1 = 160
+|2fx1 = 340
+|3fx1 = 520
+|4fx1 = 700
+|5fx1 = 880
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.05
+|2fx2 = 2.15
+|3fx2 = 2.25
+|4fx2 = 2.35
+|5fx2 = 2.45
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Pilier de Feu]] Lv1
+| 1JLv.Sagittaire = 35
+| 2JLv.Sagittaire = 35
+| 3JLv.Sagittaire = 35
+| 4JLv.Sagittaire = 35
+| 5JLv.Sagittaire = 40
+
+|preSkill.Sentinelle = [[Second Souffle]] Lv1
+| 6JLv.Sentinelle = 0
+| 7JLv.Sentinelle = 0
+| 8JLv.Sentinelle = 0
+| 9JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

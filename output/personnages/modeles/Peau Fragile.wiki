@@ -1,0 +1,77 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Peau Fragile
+|icon = [[Image:Peau Fragile.png]]
+
+|cast = 0.5s
+|cool = 30s
+|durn = 15s
+
+|tick = 
+|rnge = 16
+|desc = Une malédiction qui réduit la défense de la cible en attendrissant sa peau.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 45
+|MPpLvl  = MP +15
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Peau Fragile Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une malédiction qui réduit la défense de la cible en attendrissant sa peau.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la [[Déf.Phys]] de la cible de
+|fx1magn = 60
+|fx1pLvl = +30
+|fx1card = +10
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 45
+| 2mp = 60
+| 3mp = 75
+| 4mp = 90
+| 5mp = 105
+| 6mp = 120
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la [[Déf.Phys]] de la cible de
+|1fx1 = 60
+|2fx1 = 90
+|3fx1 = 120
+|4fx1 = 150
+|5fx1 = 180
+|6fx1 = 210
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Cauchemar]] Lv1
+| 1JLv.Mage = 20
+| 2JLv.Mage = 20
+| 3JLv.Mage = 30
+
+|preSkill.Sorcier = [[Cauchemar]] Lv6
+| 4JLv.Sorcier = 10
+| 5JLv.Sorcier = 15
+| 6JLv.Sorcier = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

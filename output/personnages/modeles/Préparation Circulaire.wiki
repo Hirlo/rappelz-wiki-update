@@ -1,0 +1,87 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Préparation Circulaire
+|icon = [[Image:Préparation Circulaire.png]]
+
+|cast = 4s
+|cool = 90s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Restaure la Mana progressivement. La restauration s'interrompt lorsque vous êtes attaqué. Cette compétence peut être affectée par des objets et d'autres compétences.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 3550
+|MPpLvl  = MP +50
+|MPcard  = MP -170
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Préparation Circulaire<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure la Mana progressivement. La restauration s'interrompt lorsque vous êtes attaqué.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 10s
+|fx1pLvl = +0
+|fx1card = +0.3s
+
+|fx2desc = Temps de recharge
+|fx2magn = 90s
+|fx2pLvl = +nans
+|fx2card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 3550
+| 2mp = 3600
+| 3mp = 3650
+| 4mp = 3700
+| 5mp = 3750
+| 6mp = 3800
+| 7mp = 3850
+| 8mp = 3900
+| 9mp = 3950
+|10mp = 4000
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 0
+| 5JLv.Kahuna = 0
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+| 8JLv.Kahuna = 0
+| 9JLv.Kahuna = 0
+|10JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

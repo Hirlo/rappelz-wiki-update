@@ -1,0 +1,134 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Brise Crâne
+|icon = [[Image:Brise Crâne.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 3s
+
+|tick = 
+|rnge = 
+|desc = Attaque qui inflige des dégâts à la tête et provoque la peur au cœur de l'ennemi.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 37
+|MPpLvl  = MP +25
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Brise Crâne Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque qui inflige des dégâts à la tête et provoque la peur au cœur de l'ennemi.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 84
+|fx1pLvl = +100
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]]*
+|fx2magn = 220%
+|fx2pLvl = +50%
+|fx2card = +5%
+
+|fx3desc = Durée
+|fx3magn = 3.3s
+|fx3pLvl = +0.3s
+|fx3card = +0s
+
+|fx4desc = Augmente la menace de
+|fx4magn = 100%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 37
+| 2mp = 62
+| 3mp = 87
+| 4mp = 112
+| 5mp = 137
+| 6mp = 162
+| 7mp = 187
+| 8mp = 212
+| 9mp = 237
+|10mp = 262
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 84
+|2fx1 = 184
+|3fx1 = 284
+|4fx1 = 384
+|5fx1 = 484
+|6fx1 = 584
+|7fx1 = 684
+|8fx1 = 784
+|9fx1 = 884
+|10fx1 = 984
+|0fx2 = Dégâts = [[Att.Phys]]*
+|1fx2 = 2.2
+|2fx2 = 2.7
+|3fx2 = 3.2
+|4fx2 = 3.7
+|5fx2 = 4.2
+|6fx2 = 4.7
+|7fx2 = 5.2
+|8fx2 = 5.7
+|9fx2 = 6.2
+|10fx2 = 6.7
+|0fx3 = Durée
+|1fx3 = 3.3
+|2fx3 = 3.6
+|3fx3 = 3.9
+|4fx3 = 4.2
+|5fx3 = 4.5
+|6fx3 = 4.8
+|7fx3 = 5.1
+|8fx3 = 5.4
+|9fx3 = 5.7
+|10fx3 = 6.0
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Poussière Soporifique]] Lv1
+| 1JLv.Rôdeur = 30
+| 2JLv.Rôdeur = 30
+| 3JLv.Rôdeur = 30
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Assassin = [[Poussière Soporifique]] Lv6
+| 6JLv.Assassin = 25
+| 7JLv.Assassin = 25
+| 8JLv.Assassin = 25
+| 9JLv.Assassin = 30
+|10JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

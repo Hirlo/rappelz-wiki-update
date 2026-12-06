@@ -1,0 +1,58 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maître de l'Infini
+|icon = [[Image:Maître de l'Infini.png]]
+
+|cast = 2s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Le décompte de Double Invocation se fige lorsque l'effet est actif. Une fois l'effet arrêté, le temps restant de Double Invocation tombe à 15 secondes.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 2700
+|MPpLvl  = MP +225
+|MPcard  = MP -278
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître de l'Infini<Master Summoner(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Le décompte de Double Invocation se fige lorsque l'effet est actif. Une fois l'effet arrêté, le temps restant de Double Invocation tombe à 15 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 520
+|fx1pLvl = -440
+|fx1card = -?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 2700
+| 2mp = 2925
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = 
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+
+|preSkill.Démoniste = 
+| 1JLv.Démoniste = 0
+| 2JLv.Démoniste = 0
+
+|preSkill.Métamorphe = 
+| 1JLv.Métamorphe = 0
+| 2JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

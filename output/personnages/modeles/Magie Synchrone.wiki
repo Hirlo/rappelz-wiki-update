@@ -1,0 +1,85 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Magie Synchrone
+|icon = [[Image:Magie Synchrone.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 10s
+
+|tick = 
+|rnge = 30
+|desc = Augmente temporairement votre Attaque Magique tout en diminuant celle de la cible.
+
+|typeMagic = lumière
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1620
+|MPpLvl  = MP +20
+|MPcard  = MP -27
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Synchrone<For storage><version:7.3> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente temporairement votre Attaque Magique tout en diminuant celle de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet
+|fx1magn = 
+|fx1pLvl = 
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1620
+| 2mp = 1640
+| 3mp = 1660
+| 4mp = 1680
+| 5mp = 1700
+| 6mp = 1720
+| 7mp = 1740
+| 8mp = 1760
+| 9mp = 1780
+|10mp = 1800
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Temps de recharge
+
+<!-- prérequis par classe -->
+|preSkill.Erudit = [[Formule Soignante]] Lv1
+| 1JLv.Erudit = 0
+| 2JLv.Erudit = 0
+| 3JLv.Erudit = 0
+| 4JLv.Erudit = 0
+| 5JLv.Erudit = 0
+| 6JLv.Erudit = 0
+| 7JLv.Erudit = 0
+| 8JLv.Erudit = 0
+| 9JLv.Erudit = 0
+|10JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

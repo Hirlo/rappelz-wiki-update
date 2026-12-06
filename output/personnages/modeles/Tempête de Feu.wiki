@@ -1,0 +1,113 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tempête de Feu
+|icon = [[Image:Tempête de Feu.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 9s
+
+|tick = 
+|rnge = 20
+|desc = Invoque une tempête de feu qui inflige une grande quantité de dégâts à la cible et des dégâts sur le temps aux ennemis qui l'entourent.
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 180
+|MPpLvl  = MP +90
+|MPcard  = MP -18
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tempête de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une tempête de feu qui inflige une grande quantité de dégâts à la cible et des dégâts sur le temps aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = initial Dégâts = 25% * [[Att.Mag]] +
+|fx1magn = 255
+|fx1pLvl = +120
+|fx1card = +30
+
+|fx3desc = Dégâts par tick
+|fx3magn = 30
+|fx3pLvl = +30
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 180
+| 2mp = 270
+| 3mp = 360
+| 4mp = 450
+| 5mp = 540
+| 6mp = 630
+| 7mp = 720
+| 8mp = 810
+| 9mp = 900
+|10mp = 990
+
+<!-- effets cumulés par niveau -->
+|0fx1 = initial Dégâts = 25% * [[Att.Mag]] +
+|1fx1 = 255
+|2fx1 = 375
+|3fx1 = 495
+|4fx1 = 615
+|5fx1 = 735
+|6fx1 = 855
+|7fx1 = 975
+|8fx1 = 1095
+|9fx1 = 1215
+|10fx1 = 1335
+|0fx3 = Dégâts par tick
+|1fx3 = 30
+|2fx3 = 60
+|3fx3 = 90
+|4fx3 = 120
+|5fx3 = 150
+|6fx3 = 180
+|7fx3 = 210
+|8fx3 = 240
+|9fx3 = 270
+|10fx3 = 300
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Esprit du Feu]] Lv1
+| 1JLv.Mage = 40
+| 2JLv.Mage = 40
+| 3JLv.Mage = 40
+| 4JLv.Mage = 40
+| 5JLv.Mage = 40
+
+|preSkill.Elémentaliste = [[Esprit du Feu]] Lv4
+| 6JLv.Elémentaliste = 25
+| 7JLv.Elémentaliste = 25
+| 8JLv.Elémentaliste = 25
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

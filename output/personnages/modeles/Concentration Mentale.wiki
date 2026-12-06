@@ -1,0 +1,126 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Concentration Mentale
+|icon = [[Image:Concentration Mentale.png]]
+
+|cast = 0s
+|cool = 90s
+|durn = 25s
+
+|tick = 
+|rnge = 
+|desc = Augmente grandement les chances de coups critiques pour une courte durée.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 26
+|MPpLvl  = MP +12
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Concentration Mentale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement les chances de coups critiques pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente taux critique de
+|fx1magn = +12%
+|fx1pLvl = +2%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 25s
+|fx2pLvl = +0s
+|fx2card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 2250
+| 4jp = 8720
+| 5jp = 21500
+| 6jp = 43400
+| 7jp = 78700
+| 8jp = 135000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 26
+| 2mp = 38
+| 3mp = 50
+| 4mp = 62
+| 5mp = 74
+| 6mp = 86
+| 7mp = 98
+| 8mp = 110
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente taux critique de
+|1fx1 = 12%
+|2fx1 = 14%
+|3fx1 = 16%
+|4fx1 = 18%
+|5fx1 = 20%
+|6fx1 = 22%
+|7fx1 = 24%
+|8fx1 = 26%
+
+<!-- prérequis par classe -->
+|preSkill.Vagabond = [[Frappe Centrée]] Lv1
+| 1JLv.Vagabond = 4
+
+|preSkill.Mercenaire = 
+| 2JLv.Mercenaire = 5
+| 3JLv.Mercenaire = 10
+| 4JLv.Mercenaire = 20
+| 5JLv.Mercenaire = 30
+
+|preSkill.Mystique = [[Frappe Centrifuge]] Lv1
+| 2JLv.Mystique = 15
+| 3JLv.Mystique = 15
+| 4JLv.Mystique = 20
+| 5JLv.Mystique = 30
+
+|preSkill.Dresseur = [[Avalanche de Pierres]] Lv1
+| 2JLv.Dresseur = 30
+| 3JLv.Dresseur = 30
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 30
+
+|preSkill.Gladiateur = 
+| 6JLv.Gladiateur = 30
+| 7JLv.Gladiateur = 30
+| 8JLv.Gladiateur = 30
+
+|preSkill.Sagittaire = 
+| 6JLv.Sagittaire = 30
+| 7JLv.Sagittaire = 30
+| 8JLv.Sagittaire = 30
+
+|preSkill.Druide = 
+| 6JLv.Druide = 30
+| 7JLv.Druide = 30
+| 8JLv.Druide = 30
+
+|preSkill.Chaman = [[Flamme Déchaînée]] Lv1
+| 6JLv.Chaman = 30
+| 7JLv.Chaman = 30
+| 8JLv.Chaman = 30
+
+|preSkill.Animiste = [[Vague Perçante]] Lv1
+| 6JLv.Animiste = 30
+| 7JLv.Animiste = 30
+| 8JLv.Animiste = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

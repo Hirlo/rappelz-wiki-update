@@ -1,0 +1,113 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Extraction de MP
+|icon = [[Image:Extraction de MP.png]]
+
+|cast = 2s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Restaure une partie de vos MP en les absorbant sur votre créature principale.
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 14
+|MPpLvl  = MP +4
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de MP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une partie de vos MP en les absorbant sur votre créature principale.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = caster's [[MP]] increases by
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +10
+
+|fx2desc = Réduit [[MP]] du familier de
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +10
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 14
+| 2mp = 18
+| 3mp = 22
+| 4mp = 26
+| 5mp = 30
+| 6mp = 34
+| 7mp = 38
+| 8mp = 42
+| 9mp = 46
+|10mp = 50
+
+<!-- effets cumulés par niveau -->
+|0fx1 = caster's [[MP]] increases by
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|0fx2 = Réduit [[MP]] du familier de
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Flèche Sanglante]] Lv1
+| 1JLv.Invocateur = 30
+| 2JLv.Invocateur = 30
+| 3JLv.Invocateur = 30
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Flèche Sanglante]] Lv11
+| 6JLv.Cabaliste = 30
+| 7JLv.Cabaliste = 30
+| 8JLv.Cabaliste = 30
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

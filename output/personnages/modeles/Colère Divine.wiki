@@ -1,0 +1,71 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Colère Divine
+|icon = [[Image:Colère Divine.png]]
+
+|cast = 2.5s
+|cool = 5min
+|durn = 5s
+
+|tick = 
+|rnge = 16
+|desc = Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Colère Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = cool down
+|fx1magn = 5min
+|fx1pLvl = +0
+|fx1card = -9s
+
+|fx2desc = chance to remove creature´s buffs
+|fx2magn = ?
+|fx2pLvl = +?
+|fx2card = +?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = cool down
+|1fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Belluaire = [[Résistance Élémentaire]] Lv6
+| 1JLv.Belluaire = 35
+| 2JLv.Belluaire = 35
+| 3JLv.Belluaire = 35
+| 4JLv.Belluaire = 35
+| 5JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

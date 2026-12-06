@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Union de Dextérité
+|icon = [[Image:Union de Dextérité.png]]
+
+|cast = 1s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente votre mental et celui de votre créature.Ne peut être utilisé avec Unité d'Agilité. Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité de Dextérité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre mental et celui de votre créature.<br>Ne peut être utilisé avec Unité d'Agilité.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 1 MP
+|fx1pLvl = +1 MP
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 60
+| 3mp = 70
+| 4mp = 80
+| 5mp = 90
+| 6mp = 100
+| 7mp = 110
+| 8mp = 120
+| 9mp = 130
+|10mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 1 MP
+|2fx1 = 2 MP
+|3fx1 = 3 MP
+|4fx1 = 4 MP
+|5fx1 = 5 MP
+|6fx1 = 6 MP
+|7fx1 = 7 MP
+|8fx1 = 8 MP
+|9fx1 = 9 MP
+|10fx1 = 10 MP
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Stimulation de Créature]] Lv2
+| 1JLv.Dresseur = 5
+| 2JLv.Dresseur = 10
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Stimulation de Créature]] Lv11
+| 6JLv.Animiste = 5
+| 7JLv.Animiste = 10
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

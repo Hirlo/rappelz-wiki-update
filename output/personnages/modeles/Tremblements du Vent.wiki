@@ -1,0 +1,87 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tremblements du Vent
+|icon = [[Image:Tremblements du Vent.png]]
+
+|cast = 0.5s
+|cool = 2min
+|durn = 12s
+
+|tick = 
+|rnge = 16
+|desc = Une malédiction qui réduit grandement la vitesse d'attaque de la cible en l'engouffrant dans des vents violents.
+
+|typeMagic = air
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 30
+|MPpLvl  = MP +10
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tremblements du Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une malédiction qui réduit grandement la vitesse d'attaque de la cible en l'engouffrant dans des vents violents.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la vitesse d'attaque de la cible de
+|fx1magn = 52%
+|fx1pLvl = +2%
+|fx1card = +2%
+
+|fx2desc = Temps de recharge
+|fx2magn = 120s
+|fx2pLvl = -0s
+|fx2card = -2.4s
+
+|fx3desc = menace
+|fx3magn = 700
+|fx3pLvl = +200
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 30
+| 2mp = 40
+| 3mp = 50
+| 4mp = 60
+| 5mp = 70
+| 6mp = 80
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la vitesse d'attaque de la cible de
+|1fx1 = 52%
+|2fx1 = 54%
+|3fx1 = 56%
+|4fx1 = 58%
+|5fx1 = 60%
+|6fx1 = 62%
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Eclairs]] Lv1
+| 1JLv.Mage = 15
+| 2JLv.Mage = 15
+| 3JLv.Mage = 30
+
+|preSkill.Sorcier = [[Eclair Foudroyant]] Lv11
+| 4JLv.Sorcier = 10
+| 5JLv.Sorcier = 15
+| 6JLv.Sorcier = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

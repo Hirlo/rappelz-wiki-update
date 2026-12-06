@@ -1,0 +1,232 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soins Immédiats
+|icon = [[Image:Soins Immédiats.png]]
+
+|cast = 0.6s
+|cool = 4s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Invocation rapide qui restaure une partie des HP de la cible.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +70
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-11 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Immédiats Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invocation rapide qui restaure une partie des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's base [[HP]] increase:
+|fx1magn = 220
+|fx1pLvl = + 140
+|fx1card = +140
+
+|fx2desc = targ.'s scaled [[HP]] inc.: [[Att.Mag]]*
+|fx2magn = 11%
+|fx2pLvl = +1%
+|fx2card = +0%
+
+|fx3desc = Augmente la menace de:
+|fx3magn = 200%
+|fx3pLvl = +0%
+|fx3card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 185
+| 3mp = 255
+| 4mp = 325
+| 5mp = 395
+| 6mp = 465
+| 7mp = 535
+| 8mp = 605
+| 9mp = 675
+|10mp = 745
+|11mp = 815
+|12mp = 885
+|13mp = 955
+|14mp = 1025
+|15mp = 1095
+|16mp = 1165
+|17mp = 1235
+|18mp = 1305
+|19mp = 1375
+|20mp = 1445
+|21mp = 1515
+|22mp = 1585
+|23mp = 1655
+|24mp = 1725
+|25mp = 1795
+|26mp = 1865
+|27mp = 1935
+|28mp = 2005
+|29mp = 2075
+|30mp = 2145
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's base [[HP]] increase:
+|1fx1 = 220
+|2fx1 = 360
+|3fx1 = 500
+|4fx1 = 640
+|5fx1 = 780
+|6fx1 = 920
+|7fx1 = 1060
+|8fx1 = 1200
+|9fx1 = 1340
+|10fx1 = 1480
+|11fx1 = 1620
+|12fx1 = 1760
+|13fx1 = 1900
+|14fx1 = 2040
+|15fx1 = 2180
+|16fx1 = 2320
+|17fx1 = 2460
+|18fx1 = 2600
+|19fx1 = 2740
+|20fx1 = 2880
+|0fx2 = targ.'s scaled [[HP]] inc.: [[Att.Mag]]*
+|1fx2 = 11%
+|2fx2 = 12%
+|3fx2 = 13%
+|4fx2 = 14%
+|5fx2 = 15%
+|6fx2 = 16%
+|7fx2 = 17%
+|8fx2 = 18%
+|9fx2 = 19%
+|10fx2 = 20%
+|11fx2 = 21%
+|12fx2 = 22%
+|13fx2 = 23%
+|14fx2 = 24%
+|15fx2 = 25%
+|16fx2 = 26%
+|17fx2 = 27%
+|18fx2 = 28%
+|19fx2 = 29%
+|20fx2 = 30%
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Restauration]] Lv1
+| 1JLv.Clerc = 30
+| 2JLv.Clerc = 30
+| 3JLv.Clerc = 30
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 30
+| 6JLv.Clerc = 30
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Prêtre = [[Caresse de la Déesse]] Lv1
+|11JLv.Prêtre = 30
+|12JLv.Prêtre = 30
+|13JLv.Prêtre = 30
+|14JLv.Prêtre = 30
+|15JLv.Prêtre = 30
+|16JLv.Prêtre = 30
+|17JLv.Prêtre = 30
+|18JLv.Prêtre = 30
+|19JLv.Prêtre = 40
+|20JLv.Prêtre = 40
+
+|preSkill.Erudit = [[Formule Soignante]] Lv1
+|21JLv.Erudit = 0
+|22JLv.Erudit = 0
+|23JLv.Erudit = 0
+|24JLv.Erudit = 0
+|25JLv.Erudit = 0
+|26JLv.Erudit = 0
+|27JLv.Erudit = 0
+|28JLv.Erudit = 0
+|29JLv.Erudit = 0
+|30JLv.Erudit = 0
+
+|preSkill.Oracle = [[Ange de la Résurrection]] Lv1
+|21JLv.Oracle = 0
+|22JLv.Oracle = 0
+|23JLv.Oracle = 0
+|24JLv.Oracle = 0
+|25JLv.Oracle = 0
+|26JLv.Oracle = 0
+|27JLv.Oracle = 0
+|28JLv.Oracle = 0
+|29JLv.Oracle = 0
+|30JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

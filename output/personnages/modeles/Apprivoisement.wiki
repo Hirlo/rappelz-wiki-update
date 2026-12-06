@@ -1,0 +1,251 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Apprivoisement
+|icon = [[Image:Apprivoisement.png]]
+
+|cast = 5s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = [[Pet#Base_rate|*base: common/uncommon/rare =]]<span title="estimates only - your experience may vary"> 45%/15%/5%</span>
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 100
+|MPpLvl  = MP +20
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-29 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apprivoisement Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet d'apprivoiser une créature. Nécessite une carte de créature vide portant le nom de la créature correspondante. Attention : si la tentative échoue, la carte sera détruite !<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de réussite
+|fx1magn = [[Pet#Base_rate|base]]
+|fx1pLvl = +3%
+|fx1card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 180
+| 3jp = 1240
+| 4jp = 4500
+| 5jp = 10900
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 100
+| 2mp = 120
+| 3mp = 140
+| 4mp = 160
+| 5mp = 180
+| 6mp = 200
+| 7mp = 220
+| 8mp = 240
+| 9mp = 260
+|10mp = 280
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de réussite
+|1fx1 = 0
+|2fx1 = 3
+|3fx1 = 6
+|4fx1 = 9
+|5fx1 = 12
+|6fx1 = 15
+|7fx1 = 18
+|8fx1 = 21
+|9fx1 = 24
+|10fx1 = 27
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = [[Invocation de Créature]] Lv1
+| 1JLv.Disciple = 5
+
+|preSkill.Chevalier = 
+| 2JLv.Chevalier = 40
+| 3JLv.Chevalier = 40
+| 4JLv.Chevalier = 40
+| 5JLv.Chevalier = 40
+
+|preSkill.Clerc = 
+| 2JLv.Clerc = 40
+| 3JLv.Clerc = 40
+| 4JLv.Clerc = 40
+| 5JLv.Clerc = 40
+
+|preSkill.Charmeur = 
+| 2JLv.Charmeur = 40
+| 3JLv.Charmeur = 40
+| 4JLv.Charmeur = 40
+| 5JLv.Charmeur = 40
+
+|preSkill.Paladin = 
+| 6JLv.Paladin = 15
+| 7JLv.Paladin = 15
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Champion = 
+| 6JLv.Champion = 15
+| 7JLv.Champion = 15
+| 8JLv.Champion = 20
+| 9JLv.Champion = 30
+|10JLv.Champion = 40
+
+|preSkill.Sage = 
+| 6JLv.Sage = 15
+| 7JLv.Sage = 15
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = 
+| 6JLv.Prêtre = 15
+| 7JLv.Prêtre = 15
+| 8JLv.Prêtre = 20
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+|preSkill.Belluaire = [[Invocation Double]] Lv1
+| 6JLv.Belluaire = 15
+| 7JLv.Belluaire = 15
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Vagabond = [[Invocation de Créature]] Lv1
+| 1JLv.Vagabond = 5
+
+|preSkill.Mercenaire = 
+| 2JLv.Mercenaire = 40
+| 3JLv.Mercenaire = 40
+| 4JLv.Mercenaire = 40
+| 5JLv.Mercenaire = 40
+
+|preSkill.Mystique = 
+| 2JLv.Mystique = 40
+| 3JLv.Mystique = 40
+| 4JLv.Mystique = 40
+| 5JLv.Mystique = 40
+
+|preSkill.Dresseur = 
+| 2JLv.Dresseur = 40
+| 3JLv.Dresseur = 40
+| 4JLv.Dresseur = 40
+| 5JLv.Dresseur = 40
+
+|preSkill.Gladiateur = 
+| 6JLv.Gladiateur = 15
+| 7JLv.Gladiateur = 15
+| 8JLv.Gladiateur = 20
+| 9JLv.Gladiateur = 30
+|10JLv.Gladiateur = 40
+
+|preSkill.Sagittaire = 
+| 6JLv.Sagittaire = 15
+| 7JLv.Sagittaire = 15
+| 8JLv.Sagittaire = 20
+| 9JLv.Sagittaire = 30
+|10JLv.Sagittaire = 40
+
+|preSkill.Druide = 
+| 6JLv.Druide = 15
+| 7JLv.Druide = 15
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = 
+| 6JLv.Chaman = 15
+| 7JLv.Chaman = 15
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Animiste = [[Double invocation]] Lv1
+| 6JLv.Animiste = 15
+| 7JLv.Animiste = 15
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Adepte = [[Invocation de Créature]] Lv1
+| 1JLv.Adepte = 5
+
+|preSkill.Rôdeur = 
+| 2JLv.Rôdeur = 40
+| 3JLv.Rôdeur = 40
+| 4JLv.Rôdeur = 40
+| 5JLv.Rôdeur = 40
+
+|preSkill.Mage = 
+| 2JLv.Mage = 40
+| 3JLv.Mage = 40
+| 4JLv.Mage = 40
+| 5JLv.Mage = 40
+
+|preSkill.Invocateur = 
+| 2JLv.Invocateur = 40
+| 3JLv.Invocateur = 40
+| 4JLv.Invocateur = 40
+| 5JLv.Invocateur = 40
+
+|preSkill.Assassin = 
+| 6JLv.Assassin = 15
+| 7JLv.Assassin = 15
+| 8JLv.Assassin = 20
+| 9JLv.Assassin = 30
+|10JLv.Assassin = 40
+
+|preSkill.Traqueur = 
+| 6JLv.Traqueur = 15
+| 7JLv.Traqueur = 15
+| 8JLv.Traqueur = 20
+| 9JLv.Traqueur = 30
+|10JLv.Traqueur = 40
+
+|preSkill.Elémentaliste = 
+| 6JLv.Elémentaliste = 15
+| 7JLv.Elémentaliste = 15
+| 8JLv.Elémentaliste = 20
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = 
+| 6JLv.Sorcier = 15
+| 7JLv.Sorcier = 15
+| 8JLv.Sorcier = 20
+| 9JLv.Sorcier = 30
+|10JLv.Sorcier = 40
+
+|preSkill.Cabaliste = [[Invocation Double]] Lv1
+| 6JLv.Cabaliste = 15
+| 7JLv.Cabaliste = 15
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

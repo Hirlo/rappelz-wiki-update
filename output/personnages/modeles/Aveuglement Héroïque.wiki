@@ -1,0 +1,50 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Aveuglement Héroïque
+|icon = [[Image:Aveuglement Héroïque.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 10s
+
+|tick = 
+|rnge = 20
+|desc = Réduit la Précision, la Précision Magique et la Vitesse de Déplacement des ennemis à proximité.
+
+|typeMagic = eau
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1680
+|MPpLvl  = 
+|MPcard  = MP -50
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aveuglement Héroïque<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la Précision, la Précision Magique et la Vitesse de Déplacement des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 100%
+|fx1pLvl = +0
+|fx1card = +3%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1680
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 100%
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Prière de Surate]] Lv2
+| 1JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

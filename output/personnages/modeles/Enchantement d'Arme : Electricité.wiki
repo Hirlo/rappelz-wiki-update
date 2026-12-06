@@ -1,0 +1,151 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Enchantement d'Arme : Electricité
+|icon = [[Image:Enchantement d'Arme : Electricité.png]]
+
+|cast = 1s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 1
+|desc = Enhances basic attacks. Only one enchant weapon toggle may be active at any time.
+
+|typeMagic = air
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +10
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Electricité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Forme un champ électrique autour de l'utilisateur pour enchanter son arme et ajouter des chances d'étourdir la cible avec ses attaques de base. Ne se combine pas aux autres compétences d'Enchantement d'Arme.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 4
+|fx1pLvl = +2
+|fx1card = -0
+
+|fx2desc = Augmente les dégâts de
+|fx2magn = 16
+|fx2pLvl = +10
+|fx2card = +0
+
+|fx3desc = Chances d'étourdissement
+|fx3magn = 10%
+|fx3pLvl = +0%
+|fx3card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 50
+| 3mp = 60
+| 4mp = 70
+| 5mp = 80
+| 6mp = 90
+| 7mp = 100
+| 8mp = 110
+| 9mp = 120
+|10mp = 130
+|11mp = 140
+|12mp = 150
+|13mp = 160
+|14mp = 170
+|15mp = 180
+|16mp = 190
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 4
+|2fx1 = 6
+|3fx1 = 8
+|4fx1 = 10
+|5fx1 = 12
+|6fx1 = 14
+|7fx1 = 16
+|8fx1 = 18
+|9fx1 = 20
+|10fx1 = 22
+|0fx2 = Augmente les dégâts de
+|1fx2 = 16
+|2fx2 = 26
+|3fx2 = 36
+|4fx2 = 46
+|5fx2 = 56
+|6fx2 = 66
+|7fx2 = 76
+|8fx2 = 86
+|9fx2 = 96
+|10fx2 = 106
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Sorcellerie Naturelle]] Lv1
+| 1JLv.Mystique = 5
+| 2JLv.Mystique = 10
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Druide = [[Sorcellerie Naturelle]] Lv11
+| 6JLv.Druide = 5
+| 7JLv.Druide = 10
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Sorcellerie Naturelle]] Lv11
+| 6JLv.Chaman = 5
+| 7JLv.Chaman = 10
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Archidruide = [[Enchantement Céleste]] Lv1
+|11JLv.Archidruide = 0
+|12JLv.Archidruide = 0
+|13JLv.Archidruide = 0
+|14JLv.Archidruide = 0
+|15JLv.Archidruide = 0
+|16JLv.Archidruide = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

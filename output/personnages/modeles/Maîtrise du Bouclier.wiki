@@ -1,0 +1,169 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise du Bouclier
+|icon = [[Image:Maîtrise du Bouclier.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires shield
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise du Bouclier Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de blocages lorsqu'un bouclier est équipé.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente le taux de blocage de
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+|31lv = 31
+|32lv = 32
+|33lv = 33
+|34lv = 34
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 385000
+|22jp = 433000
+|23jp = 481000
+|24jp = 529000
+|25jp = 577000
+|26jp = 625000
+|27jp = 673000
+|28jp = 721000
+|29jp = 769000
+|30jp = 817000
+|31jp = 865000
+|32jp = 913000
+|33jp = 961000
+|34jp = 1009000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente le taux de blocage de
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
+|7fx1 = 7%
+|8fx1 = 8%
+|9fx1 = 9%
+|10fx1 = 10%
+|11fx1 = 11%
+|12fx1 = 12%
+|13fx1 = 13%
+|14fx1 = 14%
+|15fx1 = 15%
+|16fx1 = 16%
+|17fx1 = 17%
+|18fx1 = 18%
+|19fx1 = 19%
+|20fx1 = 20%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = 
+| 1JLv.Chevalier = 1
+| 2JLv.Chevalier = 1
+| 3JLv.Chevalier = 10
+| 4JLv.Chevalier = 10
+| 5JLv.Chevalier = 20
+| 6JLv.Chevalier = 20
+| 7JLv.Chevalier = 30
+| 8JLv.Chevalier = 30
+| 9JLv.Chevalier = 40
+|10JLv.Chevalier = 40
+
+|preSkill.Paladin = 
+|11JLv.Paladin = 1
+|12JLv.Paladin = 1
+|13JLv.Paladin = 10
+|14JLv.Paladin = 10
+|15JLv.Paladin = 20
+|16JLv.Paladin = 20
+|17JLv.Paladin = 30
+|18JLv.Paladin = 30
+|19JLv.Paladin = 40
+|20JLv.Paladin = 40
+
+|preSkill.Templier = [[Maîtrise du Bouclier]] Lv20
+|21JLv.Templier = 55
+|22JLv.Templier = 60
+|23JLv.Templier = 65
+|24JLv.Templier = 70
+|25JLv.Templier = 75
+|26JLv.Templier = 80
+|27JLv.Templier = 85
+|28JLv.Templier = 90
+|29JLv.Templier = 95
+|30JLv.Templier = 100
+|31JLv.Templier = 105
+|32JLv.Templier = 110
+|33JLv.Templier = 115
+|34JLv.Templier = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

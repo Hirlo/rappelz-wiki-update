@@ -1,0 +1,95 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Souffle d'Energie
+|icon = [[Image:Souffle d'Energie.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente les HP/MP max. et leur régénération.Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle d'Energie Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP/MP max. et leur régénération.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP Max]] / [[MP Max]] de
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP Max]] / [[MP Max]] de
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
+|7fx1 = 7%
+|8fx1 = 8%
+|9fx1 = 9%
+|10fx1 = 10%
+
+<!-- prérequis par classe -->
+|preSkill.Archidruide = [[Enchantement Céleste]] Lv1
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+| 3JLv.Archidruide = 0
+| 4JLv.Archidruide = 0
+| 5JLv.Archidruide = 0
+| 6JLv.Archidruide = 0
+| 7JLv.Archidruide = 0
+| 8JLv.Archidruide = 0
+| 9JLv.Archidruide = 0
+|10JLv.Archidruide = 0
+
+|preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 0
+| 5JLv.Kahuna = 0
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+| 8JLv.Kahuna = 0
+| 9JLv.Kahuna = 0
+|10JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

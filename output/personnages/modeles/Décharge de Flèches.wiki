@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Décharge de Flèches
+|icon = [[Image:Décharge de Flèches.png]]
+
+|cast = 0.3s
+|cool = 9s
+|durn = 
+
+|tick = 
+|rnge = 10
+|desc = effective range is 11m
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 360
+|MPpLvl  = MP +60
+|MPcard  = MP -36
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Décharge de Flèches  Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette plusieurs flèches d'électricité sur la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue Portée<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base =
+|fx1magn = 160
+|fx1pLvl = +180
+|fx1card = +140
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 210%
+|fx2pLvl = +10%
+|fx2card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 360
+| 2mp = 420
+| 3mp = 480
+| 4mp = 540
+| 5mp = 600
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base =
+|1fx1 = 160
+|2fx1 = 340
+|3fx1 = 520
+|4fx1 = 700
+|5fx1 = 880
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.1
+|2fx2 = 2.2
+|3fx2 = 2.3
+|4fx2 = 2.4
+|5fx2 = 2.5
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Echo d'Onde de Choc]] Lv1
+| 1JLv.Sagittaire = 40
+| 2JLv.Sagittaire = 40
+| 3JLv.Sagittaire = 40
+| 4JLv.Sagittaire = 40
+| 5JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Double invocation
+|icon = [[Image:Double invocation.png]]
+
+|cast = 2s
+|cool = 5min
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Fige brièvement le compteur de temps lorsque vous invoquez deux créatures simultanément.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 102
+|MPpLvl  = MP +10
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Double invocation Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Fige brièvement le compteur de temps lorsque vous invoquez deux créatures simultanément.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 6s
+|fx1pLvl = +6s
+|fx1card = +4s
+
+|fx2desc = 2nd pet's autorecall timer
+|fx2magn = 20s
+|fx2pLvl = +10s
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 102
+| 2mp = 112
+| 3mp = 122
+| 4mp = 132
+| 5mp = 142
+| 6mp = 152
+| 7mp = 162
+| 8mp = 172
+| 9mp = 182
+|10mp = 192
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 6s
+|2fx1 = 12s
+|3fx1 = 18s
+|4fx1 = 24s
+|5fx1 = 30s
+|6fx1 = 36s
+|7fx1 = 42s
+|8fx1 = 48s
+|9fx1 = 54s
+|10fx1 = 60s
+|0fx2 = 2nd pet's autorecall timer
+|1fx2 = 20s
+|2fx2 = 30s
+|3fx2 = 40s
+|4fx2 = 50s
+|5fx2 = 60s
+|6fx2 = 70s
+|7fx2 = 80s
+|8fx2 = 90s
+|9fx2 = 100s
+|10fx2 = 110s
+
+<!-- prérequis par classe -->
+|preSkill.Animiste = [[Sagesse de Créature]] Lv6
+| 1JLv.Animiste = 10
+| 2JLv.Animiste = 10
+| 3JLv.Animiste = 10
+| 4JLv.Animiste = 10
+| 5JLv.Animiste = 20
+| 6JLv.Animiste = 20
+| 7JLv.Animiste = 30
+| 8JLv.Animiste = 30
+| 9JLv.Animiste = 40
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

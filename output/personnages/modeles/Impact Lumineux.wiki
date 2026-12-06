@@ -1,0 +1,134 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Impact Lumineux
+|icon = [[Image:Impact Lumineux.png]]
+
+|cast = 0s
+|cool = 10s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Ajoute une force divine à l'arme et attaque la cible.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 78
+|MPpLvl  = MP +11
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-09-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact Lumineux Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute une force divine à l'arme et attaque la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 40
+|fx1pLvl = +42
+|fx1card = +40
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 107.2%
+|fx2pLvl = +8.8%
+|fx2card = +6%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 78
+| 2mp = 89
+| 3mp = 100
+| 4mp = 111
+| 5mp = 122
+| 6mp = 133
+| 7mp = 144
+| 8mp = 155
+| 9mp = 166
+|10mp = 177
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 40
+|2fx1 = 82
+|3fx1 = 124
+|4fx1 = 166
+|5fx1 = 208
+|6fx1 = 250
+|7fx1 = 292
+|8fx1 = 334
+|9fx1 = 376
+|10fx1 = 418
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.072
+|2fx2 = 1.160
+|3fx2 = 1.248
+|4fx2 = 1.336
+|5fx2 = 1.424
+|6fx2 = 1.512
+|7fx2 = 1.600
+|8fx2 = 1.688
+|9fx2 = 1.776
+|10fx2 = 1.864
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Maîtrise d'Arme du Mercenaire]] Lv1
+| 1JLv.Chevalier = 5
+| 2JLv.Chevalier = 10
+| 3JLv.Chevalier = 20
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Charmeur = [[Maîtrise d'Arme de Charmeur]] Lv1
+| 1JLv.Charmeur = 10
+| 2JLv.Charmeur = 10
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Paladin = [[Maîtrise d'Arme du Mercenaire]] Lv11
+| 6JLv.Paladin = 5
+| 7JLv.Paladin = 10
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Champion = [[Maîtrise d'Arme du Mercenaire]] Lv11
+| 6JLv.Champion = 5
+| 7JLv.Champion = 10
+| 8JLv.Champion = 20
+| 9JLv.Champion = 30
+|10JLv.Champion = 40
+
+|preSkill.Belluaire = [[Maîtrise d'Arme de Charmeur]] Lv11
+| 6JLv.Belluaire = 5
+| 7JLv.Belluaire = 10
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

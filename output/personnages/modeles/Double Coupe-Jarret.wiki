@@ -1,0 +1,98 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Double Coupe-Jarret
+|icon = [[Image:Double Coupe-Jarret.png]]
+
+|cast = 0s
+|cool = 5s
+|durn = 5s
+
+|tick = 
+|rnge = 
+|desc = gives [[hold]] effect;dual-wield only;2 strikes
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 162
+|MPpLvl  = MP +15
+|MPcard  = MP -16
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Double Coupe-Jarret Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige deux coups rapides qui ralentissent votre cible et augmente votre niveau de menace.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 160
+|fx1pLvl = +?
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 105%
+|fx2pLvl = +?%
+|fx2card = +8.8%
+
+|fx3desc = Durée d'immobilisation
+|fx3magn = 5s
+|fx3pLvl = +0s
+|fx3card = +0s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 162
+| 2mp = 177
+| 3mp = 192
+| 4mp = 207
+| 5mp = 222
+| 6mp = 237
+| 7mp = 252
+| 8mp = 267
+| 9mp = 282
+|10mp = 297
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = ?
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Champion = [[Déluge de Lames]] Lv1
+| 1JLv.Champion = 40
+| 2JLv.Champion = 40
+| 3JLv.Champion = 40
+| 4JLv.Champion = 40
+| 5JLv.Champion = 40
+| 6JLv.Champion = 40
+| 7JLv.Champion = 40
+| 8JLv.Champion = 40
+| 9JLv.Champion = 40
+|10JLv.Champion = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

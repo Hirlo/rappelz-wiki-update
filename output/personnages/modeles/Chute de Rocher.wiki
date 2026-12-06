@@ -1,0 +1,185 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Chute de Rocher
+|icon = [[Image:Chute de Rocher.png]]
+
+|cast = 2.5s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 16
+|desc = affects enemies within [[AOE]] range of target
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 95
+|MPpLvl  = MP +45
+|MPcard  = MP -9
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chute de Rocher Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque la chute d'un énorme rocher sur les cibles alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 135
+|fx1pLvl = +135
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 145%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 95
+| 2mp = 140
+| 3mp = 185
+| 4mp = 230
+| 5mp = 275
+| 6mp = 320
+| 7mp = 365
+| 8mp = 410
+| 9mp = 455
+|10mp = 500
+|11mp = 545
+|12mp = 590
+|13mp = 635
+|14mp = 680
+|15mp = 725
+|16mp = 770
+|17mp = 815
+|18mp = 860
+|19mp = 905
+|20mp = 950
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 135
+|2fx1 = 270
+|3fx1 = 405
+|4fx1 = 540
+|5fx1 = 675
+|6fx1 = 810
+|7fx1 = 945
+|8fx1 = 1080
+|9fx1 = 1215
+|10fx1 = 1350
+|11fx1 = 1485
+|12fx1 = 1620
+|13fx1 = 1755
+|14fx1 = 1890
+|15fx1 = 2025
+|16fx1 = 2160
+|17fx1 = 2295
+|18fx1 = 2430
+|19fx1 = 2565
+|20fx1 = 2700
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 1.45
+|2fx2 = 1.5
+|3fx2 = 1.55
+|4fx2 = 1.6
+|5fx2 = 1.65
+|6fx2 = 1.7
+|7fx2 = 1.75
+|8fx2 = 1.8
+|9fx2 = 1.85
+|10fx2 = 1.9
+|11fx2 = 1.95
+|12fx2 = 2.0
+|13fx2 = 2.05
+|14fx2 = 2.1
+|15fx2 = 2.15
+|16fx2 = 2.2
+|17fx2 = 2.25
+|18fx2 = 2.3
+|19fx2 = 2.35
+|20fx2 = 2.4
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Energie de la Pierre]] Lv1
+| 1JLv.Mystique = 35
+| 2JLv.Mystique = 35
+| 3JLv.Mystique = 35
+| 4JLv.Mystique = 35
+| 5JLv.Mystique = 35
+| 6JLv.Mystique = 35
+| 7JLv.Mystique = 35
+| 8JLv.Mystique = 35
+| 9JLv.Mystique = 40
+|10JLv.Mystique = 40
+
+|preSkill.Druide = [[Energie de la Pierre]] Lv6
+|11JLv.Druide = 20
+|12JLv.Druide = 20
+|13JLv.Druide = 20
+|14JLv.Druide = 20
+|15JLv.Druide = 20
+|16JLv.Druide = 20
+|17JLv.Druide = 30
+|18JLv.Druide = 30
+|19JLv.Druide = 40
+|20JLv.Druide = 40
+
+|preSkill.Chaman = [[Energie de la Pierre]] Lv6
+|11JLv.Chaman = 25
+|12JLv.Chaman = 25
+|13JLv.Chaman = 25
+|14JLv.Chaman = 25
+|15JLv.Chaman = 25
+|16JLv.Chaman = 25
+|17JLv.Chaman = 30
+|18JLv.Chaman = 30
+|19JLv.Chaman = 40
+|20JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

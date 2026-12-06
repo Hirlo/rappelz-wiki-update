@@ -1,0 +1,100 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soins Ricochet
+|icon = [[Image:Soins Ricochet.png]]
+
+|cast = 1s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Lance un sort de guérison qui bondit d'un membre du groupe à l'autre jusqu'à un maximum de 4 fois.Chaque bond réduit l'efficacité des soins.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1440
+|MPpLvl  = MP +40
+|MPcard  = MP -27
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Ricochet<Maestro(version:7.3)> Niv. #@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Lance un sort de guérison qui bondit d'un membre du groupe à l'autre jusqu'à un maximum de 4 fois.<br>Chaque bond réduit l'efficacité des soins.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Targets HP increase = [[Att.Mag]]*
+|fx1magn = 40%
+|fx1pLvl = nc
+|fx1card = +?
+
+|fx2desc = Bounces Soin reduction
+|fx2magn = 20%
+|fx2pLvl = nc
+|fx2card = -?
+
+|fx3desc = Bounces
+|fx3magn = 4
+|fx3pLvl = nc
+|fx3card = +?
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1440
+| 2mp = 1480
+| 3mp = 1520
+| 4mp = 1560
+| 5mp = 1600
+| 6mp = 1640
+| 7mp = 1680
+| 8mp = 1720
+| 9mp = 1760
+|10mp = 1800
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Targets HP increase = [[Att.Mag]]*
+|1fx1 = 40%
+|0fx2 = Bounces Soin reduction
+|1fx2 = 20%
+|0fx3 = Bounces
+|1fx3 = 4
+
+<!-- prérequis par classe -->
+|preSkill.Bestiaire = [[Maître de l'Infini]] Lv1
+| 1JLv.Bestiaire = 0
+| 2JLv.Bestiaire = 0
+| 3JLv.Bestiaire = 0
+| 4JLv.Bestiaire = 0
+| 5JLv.Bestiaire = 0
+| 6JLv.Bestiaire = 0
+| 7JLv.Bestiaire = 0
+| 8JLv.Bestiaire = 0
+| 9JLv.Bestiaire = 0
+|10JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

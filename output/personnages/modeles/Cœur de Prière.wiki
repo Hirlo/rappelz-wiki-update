@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Cœur de Prière
+|icon = [[Image:Cœur de Prière.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente les HP Max proportionnellement à votre Défense.L'Attaque et l'Attaque Magique augmentent proportionnellement à vos HP Max.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cœur de Prière<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP Max proportionnellement à votre Défense.<br>L'Attaque et l'Attaque Magique augmentent proportionnellement à vos HP Max. -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP Max]] de
+|fx1magn = 200%
+|fx1pLvl = +50%
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP Max]] de
+|1fx1 = 200%
+|2fx1 = 250%
+
+<!-- prérequis par classe -->
+|preSkill.Templier = 
+| 1JLv.Templier = 0
+| 2JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

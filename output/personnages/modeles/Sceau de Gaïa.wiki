@@ -1,0 +1,70 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sceau de Gaïa
+|icon = [[Image:Sceau de Gaïa.png]]
+
+|cast = 2s
+|cool = 10min
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = blocks target from summoning pet
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sceau de Gaïa Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Empêche la cible d'invoquer une créature.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 12s
+|fx1pLvl = +2s
+|fx1card = +1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 12s
+|2fx1 = 14s
+|3fx1 = 16s
+|4fx1 = 18s
+|5fx1 = 20s
+
+<!-- prérequis par classe -->
+|preSkill.Animiste = [[Contrôle de Créature]] Lv4
+| 1JLv.Animiste = 30
+| 2JLv.Animiste = 30
+| 3JLv.Animiste = 30
+| 4JLv.Animiste = 30
+| 5JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

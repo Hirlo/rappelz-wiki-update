@@ -1,0 +1,98 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bourrasque de Flèches
+|icon = [[Image:Bourrasque de Flèches.png]]
+
+|cast = 0s
+|cool = 150s
+|durn = 6s
+
+|tick = 
+|rnge = 
+|desc = Augmente la rapidité d'attaque mais rend brièvement les mouvements impossibles.Nécessite : Arbalète
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bourrasque de Flèches Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la rapidité d'attaque mais rend brièvement les mouvements impossibles.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la vitesse d'attaque de
+|fx1magn = 28
+|fx1pLvl = +2
+|fx1card = +0
+
+|fx2desc = Durée
+|fx2magn = 15s
+|fx2pLvl = +0
+|fx2card = +1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 600s
+|fx3pLvl = -0s
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la vitesse d'attaque de
+|1fx1 = 28
+|2fx1 = 30
+|3fx1 = 32
+|4fx1 = 34
+|5fx1 = 36
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Visée]] Lv1
+| 1JLv.Traqueur = 35
+| 2JLv.Traqueur = 35
+| 3JLv.Traqueur = 35
+| 4JLv.Traqueur = 35
+| 5JLv.Traqueur = 40
+
+|preSkill.Prédateur = [[Harmonie de Combat]] Lv1
+| 6JLv.Prédateur = 0
+| 7JLv.Prédateur = 0
+| 8JLv.Prédateur = 0
+| 9JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

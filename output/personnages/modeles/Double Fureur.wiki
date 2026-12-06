@@ -1,0 +1,89 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Double Fureur
+|icon = [[Image:Double Fureur.png]]
+
+|cast = 2s
+|cool = 10min
+|durn = 2min
+
+|tick = 
+|rnge = 
+|desc = Augmente les chances d'infliger deux attaques consécutives.Nécessite : Epée à une main ~ Poignard
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +25
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Double Fureur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée à une main ~ Poignard<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de 2 hits
+|fx1magn = 15%
+|fx1pLvl = +5%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 180s
+|fx2pLvl = +60s
+|fx2card = +5s
+
+|fx3desc = Temps de recharge
+|fx3magn = 600s
+|fx3pLvl = -0s
+|fx3card = -18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 14026000
+| 5jp = 63960000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 75
+| 3mp = 100
+| 4mp = 125
+| 5mp = 150
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de 2 hits
+|1fx1 = 15%
+|2fx1 = 20%
+|3fx1 = 25%
+|0fx2 = Durée
+|1fx2 = 180s
+|2fx2 = 240s
+|3fx2 = 300s
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Brise Crâne]] Lv1
+| 1JLv.Rôdeur = 40
+| 2JLv.Rôdeur = 40
+| 3JLv.Rôdeur = 40
+
+|preSkill.Cabaliste = [[Esquive Ultime]] Lv6
+| 1JLv.Cabaliste = 35
+| 2JLv.Cabaliste = 35
+| 3JLv.Cabaliste = 35
+
+|preSkill.Démoniste = [[Double Impact Eclair]] Lv1
+| 4JLv.Démoniste = 0
+| 5JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

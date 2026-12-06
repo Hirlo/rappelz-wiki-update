@@ -1,0 +1,239 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pluie Acide
+|icon = [[Image:Pluie Acide.png]]
+
+|cast = 0s
+|cool = 45s
+|durn = 18s
+
+|tick = 
+|rnge = 16
+|desc = Diminue la défense et défense magique de l'ennemi. Inflige des dégâts sur le temps.
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 20
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie Acide Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue la défense et défense magique de l'ennemi. Inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick = 5% × [[Att.Mag]] +
+|fx1magn = 13
+|fx1pLvl = +13
+|fx1card = +7
+
+|fx3desc = Réduit la [[Déf.Phys]] de la cible de
+|fx3magn = 39
+|fx3pLvl = +39
+|fx3card = +21
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 20
+| 2mp = 30
+| 3mp = 40
+| 4mp = 50
+| 5mp = 60
+| 6mp = 70
+| 7mp = 80
+| 8mp = 90
+| 9mp = 100
+|10mp = 110
+|11mp = 120
+|12mp = 130
+|13mp = 140
+|14mp = 150
+|15mp = 160
+|16mp = 170
+|17mp = 180
+|18mp = 190
+|19mp = 200
+|20mp = 210
+|21mp = 220
+|22mp = 230
+|23mp = 240
+|24mp = 250
+|25mp = 260
+|26mp = 270
+|27mp = 280
+|28mp = 290
+|29mp = 300
+|30mp = 310
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts par tick = 5% × [[Att.Mag]] +
+|1fx1 = 13
+|2fx1 = 26
+|3fx1 = 39
+|4fx1 = 52
+|5fx1 = 65
+|6fx1 = 78
+|7fx1 = 91
+|8fx1 = 104
+|9fx1 = 117
+|10fx1 = 130
+|11fx1 = 143
+|12fx1 = 156
+|13fx1 = 169
+|14fx1 = 182
+|15fx1 = 195
+|16fx1 = 208
+|17fx1 = 221
+|18fx1 = 234
+|19fx1 = 247
+|20fx1 = 260
+|0fx3 = Réduit la [[Déf.Phys]] de la cible de
+|1fx3 = 39
+|2fx3 = 78
+|3fx3 = 117
+|4fx3 = 156
+|5fx3 = 195
+|6fx3 = 234
+|7fx3 = 273
+|8fx3 = 312
+|9fx3 = 351
+|10fx3 = 390
+|11fx3 = 429
+|12fx3 = 468
+|13fx3 = 507
+|14fx3 = 546
+|15fx3 = 585
+|16fx3 = 624
+|17fx3 = 663
+|18fx3 = 702
+|19fx3 = 741
+|20fx3 = 780
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Marais d'Acide]] Lv1
+| 1JLv.Clerc = 35
+| 2JLv.Clerc = 35
+| 3JLv.Clerc = 35
+| 4JLv.Clerc = 35
+| 5JLv.Clerc = 35
+| 6JLv.Clerc = 35
+| 7JLv.Clerc = 35
+| 8JLv.Clerc = 35
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Charmeur = [[Impact Glacial]] Lv1
+| 1JLv.Charmeur = 40
+| 2JLv.Charmeur = 40
+| 3JLv.Charmeur = 40
+| 4JLv.Charmeur = 40
+| 5JLv.Charmeur = 40
+| 6JLv.Charmeur = 40
+| 7JLv.Charmeur = 40
+| 8JLv.Charmeur = 40
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Sage = [[Marais d'Acide]] Lv6
+|11JLv.Sage = 35
+|12JLv.Sage = 35
+|13JLv.Sage = 35
+|14JLv.Sage = 35
+|15JLv.Sage = 35
+|16JLv.Sage = 35
+|17JLv.Sage = 35
+|18JLv.Sage = 35
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Belluaire = [[Impact Glacial]] Lv6
+|11JLv.Belluaire = 40
+|12JLv.Belluaire = 40
+|13JLv.Belluaire = 40
+|14JLv.Belluaire = 40
+|15JLv.Belluaire = 40
+|16JLv.Belluaire = 40
+|17JLv.Belluaire = 40
+|18JLv.Belluaire = 40
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+|preSkill.Bestiaire = [[Marais Magique]] Lv1
+|21JLv.Bestiaire = 0
+|22JLv.Bestiaire = 0
+|23JLv.Bestiaire = 0
+|24JLv.Bestiaire = 0
+|25JLv.Bestiaire = 0
+|26JLv.Bestiaire = 0
+|27JLv.Bestiaire = 0
+|28JLv.Bestiaire = 0
+|29JLv.Bestiaire = 0
+|30JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

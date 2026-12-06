@@ -1,0 +1,129 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soutien d'Intelligence
+|icon = [[Image:Soutien d'Intelligence.png]]
+
+|cast = 1.5s
+|cool = 3s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente l'intelligence et la puissance des incantations de la créature ciblée.
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 40
+|MPpLvl  = MP +10
+|MPcard  = MP -4
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien d'Intelligence Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'intelligence et la puissance des incantations de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 4
+|fx1pLvl = +2
+|fx1card = -0
+
+|fx2desc = Augmente [[Int]] du familier de
+|fx2magn = 2
+|fx2pLvl = +2
+|fx2card = +1
+
+|fx3desc = Augmente l'[[Att.Mag]] du familier de
+|fx3magn = 10
+|fx3pLvl = +10
+|fx3card = +5
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 40
+| 2mp = 50
+| 3mp = 60
+| 4mp = 70
+| 5mp = 80
+| 6mp = 90
+| 7mp = 100
+| 8mp = 110
+| 9mp = 120
+|10mp = 130
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 4
+|2fx1 = 6
+|3fx1 = 8
+|4fx1 = 10
+|5fx1 = 12
+|6fx1 = 14
+|7fx1 = 16
+|8fx1 = 18
+|9fx1 = 20
+|10fx1 = 22
+|0fx2 = Augmente [[Int]] du familier de
+|1fx2 = 2
+|2fx2 = 4
+|3fx2 = 6
+|4fx2 = 8
+|5fx2 = 10
+|6fx2 = 12
+|7fx2 = 14
+|8fx2 = 16
+|9fx2 = 18
+|10fx2 = 20
+|0fx3 = Augmente l'[[Att.Mag]] du familier de
+|1fx3 = 10
+|2fx3 = 20
+|3fx3 = 30
+|4fx3 = 40
+|5fx3 = 50
+|6fx3 = 60
+|7fx3 = 70
+|8fx3 = 80
+|9fx3 = 90
+|10fx3 = 100
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Soutien de Puissance]] Lv1
+| 1JLv.Charmeur = 10
+| 2JLv.Charmeur = 10
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Soutien de Puissance]] Lv6
+| 6JLv.Belluaire = 10
+| 7JLv.Belluaire = 10
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

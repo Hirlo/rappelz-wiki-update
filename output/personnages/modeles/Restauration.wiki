@@ -1,0 +1,190 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Restauration
+|icon = [[Image:Restauration.png]]
+
+|cast = 0s
+|cool = 1s
+|durn = 31s
+
+|tick = 
+|rnge = 30
+|desc = Restaure instantanément un certain pourcentage des [[HP]] de la cible et lui permet de se régénérer sur le temps.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 126
+|MPpLvl  = MP +84
+|MPcard  = MP -12
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure instantanément un certain pourcentage des HP de la cible et lui permet de se régénérer sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's [[HP]] increase initially
+|fx1magn = 60
+|fx1pLvl = +60
+|fx1card = +0
+
+|fx2desc = target's [[HP]] increase par tick = 6%*[[Att.Mag]] +
+|fx2magn = 42
+|fx2pLvl = +28
+|fx2card = +13
+
+|fx3desc = caster's menace increases by
+|fx3magn = 300
+|fx3pLvl = +300
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 126
+| 2mp = 210
+| 3mp = 294
+| 4mp = 378
+| 5mp = 462
+| 6mp = 546
+| 7mp = 630
+| 8mp = 714
+| 9mp = 798
+|10mp = 882
+|11mp = 966
+|12mp = 1050
+|13mp = 1134
+|14mp = 1218
+|15mp = 1302
+|16mp = 1386
+|17mp = 1470
+|18mp = 1554
+|19mp = 1638
+|20mp = 1722
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's [[HP]] increase initially
+|1fx1 = 60
+|2fx1 = 120
+|3fx1 = 180
+|4fx1 = 240
+|5fx1 = 300
+|6fx1 = 360
+|7fx1 = 420
+|8fx1 = 480
+|9fx1 = 540
+|10fx1 = 600
+|0fx2 = target's [[HP]] increase par tick = 6%*[[Att.Mag]] +
+|1fx2 = 42
+|2fx2 = 70
+|3fx2 = 98
+|4fx2 = 126
+|5fx2 = 154
+|6fx2 = 182
+|7fx2 = 210
+|8fx2 = 238
+|9fx2 = 266
+|10fx2 = 294
+|0fx3 = caster's menace increases by
+|1fx3 = 300
+|2fx3 = 600
+|3fx3 = 900
+|4fx3 = 1200
+|5fx3 = 1500
+|6fx3 = 1800
+|7fx3 = 2100
+|8fx3 = 2400
+|9fx3 = 2700
+|10fx3 = 3000
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Résurrection]] Lv1
+| 1JLv.Clerc = 20
+| 2JLv.Clerc = 20
+| 3JLv.Clerc = 20
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Sage = [[Soins]] Lv11
+| 6JLv.Sage = 20
+| 7JLv.Sage = 20
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = [[Guérison Massive]] Lv1
+| 6JLv.Prêtre = 20
+| 7JLv.Prêtre = 20
+| 8JLv.Prêtre = 20
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+|preSkill.Erudit = [[Formule Soignante]] Lv1
+|11JLv.Erudit = 0
+|12JLv.Erudit = 0
+|13JLv.Erudit = 0
+|14JLv.Erudit = 0
+|15JLv.Erudit = 0
+|16JLv.Erudit = 0
+|17JLv.Erudit = 0
+|18JLv.Erudit = 0
+|19JLv.Erudit = 0
+|20JLv.Erudit = 0
+
+|preSkill.Oracle = [[Ange de la Résurrection]] Lv1
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+|17JLv.Oracle = 0
+|18JLv.Oracle = 0
+|19JLv.Oracle = 0
+|20JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,327 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Entraînement Mental
+|icon = [[Image:Entraînement Mental.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la puissance des Incantation.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement Mental Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance des Incantations.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Mag]] de
+|fx1magn = +15
+|fx1pLvl = +5
+|fx1card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+|31lv = 31
+|32lv = 32
+|33lv = 33
+|34lv = 34
+|35lv = 35
+|36lv = 36
+|37lv = 37
+|38lv = 38
+|39lv = 39
+|40lv = 40
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 385000
+|22jp = 433000
+|23jp = 481000
+|24jp = 529000
+|25jp = 577000
+|26jp = 625000
+|27jp = 673000
+|28jp = 721000
+|29jp = 769000
+|30jp = 817000
+|31jp = 865000
+|32jp = 913000
+|33jp = 961000
+|34jp = 1009000
+|35jp = 1057000
+|36jp = 1105000
+|37jp = 1153000
+|38jp = 1201000
+|39jp = 1249000
+|40jp = 1297000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Mag]] de
+|1fx1 = 15
+|2fx1 = 20
+|3fx1 = 25
+|4fx1 = 30
+|5fx1 = 35
+|6fx1 = 40
+|7fx1 = 45
+|8fx1 = 50
+|9fx1 = 55
+|10fx1 = 60
+|11fx1 = 65
+|12fx1 = 70
+|13fx1 = 75
+|14fx1 = 80
+|15fx1 = 85
+|16fx1 = 90
+|17fx1 = 95
+|18fx1 = 100
+|19fx1 = 105
+|20fx1 = 110
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = 
+| 1JLv.Clerc = 1
+| 2JLv.Clerc = 1
+| 3JLv.Clerc = 10
+| 4JLv.Clerc = 10
+| 5JLv.Clerc = 20
+| 6JLv.Clerc = 20
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Charmeur = 
+| 1JLv.Charmeur = 1
+| 2JLv.Charmeur = 1
+| 3JLv.Charmeur = 10
+| 4JLv.Charmeur = 10
+| 5JLv.Charmeur = 20
+| 6JLv.Charmeur = 20
+| 7JLv.Charmeur = 30
+| 8JLv.Charmeur = 30
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Sage = 
+|11JLv.Sage = 1
+|12JLv.Sage = 1
+|13JLv.Sage = 10
+|14JLv.Sage = 10
+|15JLv.Sage = 20
+|16JLv.Sage = 20
+|17JLv.Sage = 30
+|18JLv.Sage = 30
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Prêtre = 
+|11JLv.Prêtre = 1
+|12JLv.Prêtre = 1
+|13JLv.Prêtre = 10
+|14JLv.Prêtre = 10
+|15JLv.Prêtre = 20
+|16JLv.Prêtre = 20
+|17JLv.Prêtre = 30
+|18JLv.Prêtre = 30
+|19JLv.Prêtre = 40
+|20JLv.Prêtre = 40
+
+|preSkill.Belluaire = 
+|11JLv.Belluaire = 1
+|12JLv.Belluaire = 1
+|13JLv.Belluaire = 10
+|14JLv.Belluaire = 10
+|15JLv.Belluaire = 20
+|16JLv.Belluaire = 20
+|17JLv.Belluaire = 30
+|18JLv.Belluaire = 30
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+|preSkill.Mage = 
+| 1JLv.Mage = 1
+| 2JLv.Mage = 1
+| 3JLv.Mage = 10
+| 4JLv.Mage = 10
+| 5JLv.Mage = 20
+| 6JLv.Mage = 20
+| 7JLv.Mage = 30
+| 8JLv.Mage = 30
+| 9JLv.Mage = 40
+|10JLv.Mage = 40
+
+|preSkill.Invocateur = 
+| 1JLv.Invocateur = 1
+| 2JLv.Invocateur = 1
+| 3JLv.Invocateur = 10
+| 4JLv.Invocateur = 10
+| 5JLv.Invocateur = 20
+| 6JLv.Invocateur = 20
+| 7JLv.Invocateur = 30
+| 8JLv.Invocateur = 30
+| 9JLv.Invocateur = 40
+|10JLv.Invocateur = 40
+
+|preSkill.Elémentaliste = 
+|11JLv.Elémentaliste = 1
+|12JLv.Elémentaliste = 1
+|13JLv.Elémentaliste = 10
+|14JLv.Elémentaliste = 10
+|15JLv.Elémentaliste = 20
+|16JLv.Elémentaliste = 20
+|17JLv.Elémentaliste = 30
+|18JLv.Elémentaliste = 30
+|19JLv.Elémentaliste = 40
+|20JLv.Elémentaliste = 40
+
+|preSkill.Sorcier = 
+|11JLv.Sorcier = 1
+|12JLv.Sorcier = 1
+|13JLv.Sorcier = 10
+|14JLv.Sorcier = 10
+|15JLv.Sorcier = 20
+|16JLv.Sorcier = 20
+|17JLv.Sorcier = 30
+|18JLv.Sorcier = 30
+|19JLv.Sorcier = 40
+|20JLv.Sorcier = 40
+
+|preSkill.Cabaliste = 
+|11JLv.Cabaliste = 1
+|12JLv.Cabaliste = 1
+|13JLv.Cabaliste = 10
+|14JLv.Cabaliste = 10
+|15JLv.Cabaliste = 20
+|16JLv.Cabaliste = 20
+|17JLv.Cabaliste = 30
+|18JLv.Cabaliste = 30
+|19JLv.Cabaliste = 40
+|20JLv.Cabaliste = 40
+
+|preSkill.Erudit = [[Entraînement Mental]] Lv20
+|21JLv.Erudit = 55
+|22JLv.Erudit = 55
+|23JLv.Erudit = 60
+|24JLv.Erudit = 60
+|25JLv.Erudit = 65
+|26JLv.Erudit = 65
+|27JLv.Erudit = 70
+|28JLv.Erudit = 70
+|29JLv.Erudit = 75
+|30JLv.Erudit = 75
+|31JLv.Erudit = 80
+|32JLv.Erudit = 80
+|33JLv.Erudit = 85
+|34JLv.Erudit = 85
+|35JLv.Erudit = 90
+|36JLv.Erudit = 90
+|37JLv.Erudit = 95
+|38JLv.Erudit = 95
+|39JLv.Erudit = 100
+|40JLv.Erudit = 100
+
+|preSkill.Oracle = [[Entraînement Mental]] Lv20
+|21JLv.Oracle = 55
+|22JLv.Oracle = 55
+|23JLv.Oracle = 55
+|24JLv.Oracle = 55
+|25JLv.Oracle = 55
+|26JLv.Oracle = 55
+|27JLv.Oracle = 55
+|28JLv.Oracle = 55
+|29JLv.Oracle = 55
+|30JLv.Oracle = 55
+|31JLv.Oracle = 55
+|32JLv.Oracle = 55
+|33JLv.Oracle = 55
+|34JLv.Oracle = 55
+|35JLv.Oracle = 55
+|36JLv.Oracle = 55
+|37JLv.Oracle = 55
+|38JLv.Oracle = 55
+|39JLv.Oracle = 55
+|40JLv.Oracle = 55
+
+|preSkill.Démoniste = [[Entraînement Mental]] Lv20
+|21JLv.Démoniste = 55
+|22JLv.Démoniste = 55
+|23JLv.Démoniste = 60
+|24JLv.Démoniste = 60
+|25JLv.Démoniste = 65
+|26JLv.Démoniste = 65
+|27JLv.Démoniste = 70
+|28JLv.Démoniste = 70
+|29JLv.Démoniste = 75
+|30JLv.Démoniste = 75
+|31JLv.Démoniste = 80
+|32JLv.Démoniste = 80
+|33JLv.Démoniste = 85
+|34JLv.Démoniste = 85
+|35JLv.Démoniste = 90
+|36JLv.Démoniste = 90
+|37JLv.Démoniste = 95
+|38JLv.Démoniste = 95
+|39JLv.Démoniste = 100
+|40JLv.Démoniste = 100
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

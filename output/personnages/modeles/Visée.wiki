@@ -1,0 +1,100 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Visée
+|icon = [[Image:Visée.png]]
+
+|cast = 0.5s
+|cool = 2min
+|durn = 15s
+
+|tick = 
+|rnge = 
+|desc = Augmente les chances de coups critiques lors de vos attaques de base.Nécessite : Arbalète
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 90
+|MPpLvl  = MP +10
+|MPcard  = MP -9
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Visée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques lors de vos attaques de base.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente taux critique de
+|fx1magn = 0.2
+|fx1pLvl = +0.15
+|fx1card = +?
+
+|fx2desc = Durée
+|fx2magn = 15s
+|fx2pLvl = +0
+|fx2card = +.5s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 90
+| 2mp = 100
+| 3mp = 110
+| 4mp = 120
+| 5mp = 130
+| 6mp = 140
+| 7mp = 150
+| 8mp = 160
+| 9mp = 170
+|10mp = 180
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente taux critique de
+|1fx1 = 2%
+|2fx1 = 3%
+|3fx1 = 5%
+|4fx1 = 6%
+|5fx1 = 8%
+|6fx1 = 9%
+|7fx1 = 11%
+|8fx1 = 12%
+|9fx1 = 14%
+|10fx1 = 15%
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Flèches de Destruction]] Lv1
+| 1JLv.Traqueur = 25
+| 2JLv.Traqueur = 25
+| 3JLv.Traqueur = 25
+| 4JLv.Traqueur = 25
+| 5JLv.Traqueur = 25
+| 6JLv.Traqueur = 25
+| 7JLv.Traqueur = 30
+| 8JLv.Traqueur = 30
+| 9JLv.Traqueur = 40
+|10JLv.Traqueur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

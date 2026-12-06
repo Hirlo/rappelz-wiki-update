@@ -1,0 +1,127 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Atrophie de l'Ombre
+|icon = [[Image:Atrophie de l'Ombre.png]]
+
+|cast = 3s
+|cool = 45s
+|durn = 10s
+
+|tick = 
+|rnge = 20
+|desc = Inflige des dégâts sur le temps aux ennemis en vue et diminue leurs défenses physiques et magiques.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 506
+|MPpLvl  = MP +51
+|MPcard  = MP -50
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Atrophie de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts sur le temps aux ennemis en vue et diminue leurs défenses physiques et magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts par tick
+|fx1magn = 100
+|fx1pLvl = +100
+|fx1card = +0
+
+|fx2desc = Réduit [[Déf.Phys]] de la cible de
+|fx2magn = 90
+|fx2pLvl = +10
+|fx2card = +0
+
+|fx3desc = Réduit [[Déf.Mag]] de la cible de
+|fx3magn = 90
+|fx3pLvl = +10
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 506
+| 2mp = 557
+| 3mp = 608
+| 4mp = 659
+| 5mp = 710
+| 6mp = 761
+| 7mp = 812
+| 8mp = 863
+| 9mp = 914
+|10mp = 965
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts par tick
+|1fx1 = 100
+|2fx1 = 200
+|3fx1 = 300
+|4fx1 = 400
+|5fx1 = 500
+|6fx1 = 600
+|7fx1 = 700
+|8fx1 = 800
+|9fx1 = 900
+|10fx1 = 1000
+|0fx2 = Réduit [[Déf.Phys]] de la cible de
+|1fx2 = 90
+|2fx2 = 100
+|3fx2 = 110
+|4fx2 = 120
+|5fx2 = 130
+|6fx2 = 140
+|7fx2 = 150
+|8fx2 = 160
+|9fx2 = 170
+|10fx2 = 180
+|0fx3 = Réduit [[Déf.Mag]] de la cible de
+|1fx3 = 90
+|2fx3 = 100
+|3fx3 = 110
+|4fx3 = 120
+|5fx3 = 130
+|6fx3 = 140
+|7fx3 = 150
+|8fx3 = 160
+|9fx3 = 170
+|10fx3 = 180
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Piège de Terreur]] Lv1
+| 1JLv.Sorcier = 40
+| 2JLv.Sorcier = 40
+| 3JLv.Sorcier = 40
+| 4JLv.Sorcier = 40
+| 5JLv.Sorcier = 40
+| 6JLv.Sorcier = 40
+| 7JLv.Sorcier = 40
+| 8JLv.Sorcier = 40
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,193 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Avalanche de Pierres
+|icon = [[Image:Avalanche de Pierres.png]]
+
+|cast = 0s
+|cool = 40s
+|durn = 1s
+
+|tick = 
+|rnge = 
+|desc = Inflige une lourde frappe causant d'importants dégâts critiques tout en étourdissant la cible. Nécessite : Hache à une main ~ Hache à deux mains ~ Double Haches.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 36
+|MPpLvl  = MP +16
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avalanche de Pierres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige une lourde frappe causant d'importants dégâts critiques tout en étourdissant la cible. <#ffffff><BR><size:6><BR><size:10>Nécessite : Hache à une main ~ Hache à deux mains ~ Double Haches.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 135%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Durée d'immobilisation
+|fx3magn = 4s
+|fx3pLvl = +0s
+|fx3card = +0.3s
+
+|fx4desc = Augmente la menace de
+|fx4magn = 100%
+|fx4pLvl = +0
+|fx4card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 36
+| 2mp = 52
+| 3mp = 68
+| 4mp = 84
+| 5mp = 100
+| 6mp = 116
+| 7mp = 132
+| 8mp = 148
+| 9mp = 164
+|10mp = 180
+|11mp = 196
+|12mp = 212
+|13mp = 228
+|14mp = 244
+|15mp = 260
+|16mp = 276
+|17mp = 292
+|18mp = 308
+|19mp = 324
+|20mp = 340
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.35
+|2fx2 = 1.4
+|3fx2 = 1.45
+|4fx2 = 1.5
+|5fx2 = 1.55
+|6fx2 = 1.6
+|7fx2 = 1.65
+|8fx2 = 1.7
+|9fx2 = 1.75
+|10fx2 = 1.8
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Maîtrise de la Hache à deux mains]] Lv1
+| 1JLv.Mercenaire = 30
+| 2JLv.Mercenaire = 30
+| 3JLv.Mercenaire = 30
+| 4JLv.Mercenaire = 30
+| 5JLv.Mercenaire = 40
+
+|preSkill.Mystique = [[Maîtrise de la Hache à deux mains]] Lv1
+| 1JLv.Mystique = 25
+| 2JLv.Mystique = 25
+| 3JLv.Mystique = 25
+| 4JLv.Mystique = 25
+| 5JLv.Mystique = 40
+
+|preSkill.Dresseur = [[Pourfendeur]] Lv1
+| 1JLv.Dresseur = 20
+| 2JLv.Dresseur = 20
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Gladiateur = [[Maîtrise de la Hache à deux mains]] Lv6
+| 6JLv.Gladiateur = 10
+| 7JLv.Gladiateur = 10
+| 8JLv.Gladiateur = 20
+| 9JLv.Gladiateur = 30
+|10JLv.Gladiateur = 40
+
+|preSkill.Chaman = [[Frappe Centrifuge]] Lv6
+| 6JLv.Chaman = 10
+| 7JLv.Chaman = 10
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Animiste = [[Pourfendeur]] Lv11
+| 6JLv.Animiste = 20
+| 7JLv.Animiste = 20
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1
+|11JLv.Kahuna = 0
+|12JLv.Kahuna = 0
+|13JLv.Kahuna = 0
+|14JLv.Kahuna = 0
+|15JLv.Kahuna = 0
+|16JLv.Kahuna = 0
+|17JLv.Kahuna = 0
+|18JLv.Kahuna = 0
+|19JLv.Kahuna = 0
+|20JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

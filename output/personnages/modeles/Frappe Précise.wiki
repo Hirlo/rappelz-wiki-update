@@ -1,0 +1,127 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Frappe Précise
+|icon = [[Image:Frappe Précise.png]]
+
+|cast = 0s
+|cool = 6s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = requires sword or dagger
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 74
+|MPpLvl  = MP +28
+|MPcard  = MP -15
+
+<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Précise Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre l'énergie pour infliger un coup puissant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 135
+|fx1pLvl = +135
+|fx1card = +61
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 3.07
+|fx2pLvl = +0.45
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 74
+| 2mp = 102
+| 3mp = 130
+| 4mp = 158
+| 5mp = 186
+| 6mp = 214
+| 7mp = 242
+| 8mp = 270
+| 9mp = 298
+|10mp = 326
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 135
+|2fx1 = 270
+|3fx1 = 405
+|4fx1 = 540
+|5fx1 = 675
+|6fx1 = 810
+|7fx1 = 945
+|8fx1 = 1080
+|9fx1 = 1215
+|10fx1 = 1350
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 3.07
+|2fx2 = 3.52
+|3fx2 = 3.97
+|4fx2 = 4.42
+|5fx2 = 4.87
+|6fx2 = 5.32
+|7fx2 = 5.77
+|8fx2 = 6.22
+|9fx2 = 6.67
+|10fx2 = 7.12
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Maîtrise d'Arme de l'Assassin]] Lv1
+| 1JLv.Rôdeur = 5
+| 2JLv.Rôdeur = 10
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+|preSkill.Invocateur = [[Maître de l'Esquive]] Lv1
+| 1JLv.Invocateur = 10
+| 2JLv.Invocateur = 10
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Assassin = [[Maîtrise d'Arme de l'Assassin]] Lv11
+| 6JLv.Assassin = 5
+| 7JLv.Assassin = 10
+| 8JLv.Assassin = 20
+| 9JLv.Assassin = 30
+|10JLv.Assassin = 40
+
+|preSkill.Cabaliste = [[Maître de l'Esquive]] Lv4
+| 6JLv.Cabaliste = 10
+| 7JLv.Cabaliste = 10
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

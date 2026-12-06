@@ -1,0 +1,239 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de l'Arbalète
+|icon = [[Image:Maîtrise de l'Arbalète.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la puissance d'attaque.Nécessite : Arbalète
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de l'Arbalète Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@skill_pattern_ability@#<BR><#ffeab1><size:12> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente l'[[Att.Phys]] de
+|fx1magn = 15
+|fx1pLvl = +5
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+|31lv = 31
+|32lv = 32
+|33lv = 33
+|34lv = 34
+|35lv = 35
+|36lv = 36
+|37lv = 37
+|38lv = 38
+|39lv = 39
+|40lv = 40
+|41lv = 41
+|42lv = 42
+|43lv = 43
+|44lv = 44
+|45lv = 45
+|46lv = 46
+|47lv = 47
+|48lv = 48
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 385000
+|22jp = 433000
+|23jp = 481000
+|24jp = 529000
+|25jp = 577000
+|26jp = 625000
+|27jp = 673000
+|28jp = 721000
+|29jp = 769000
+|30jp = 817000
+|31jp = 865000
+|32jp = 913000
+|33jp = 961000
+|34jp = 1009000
+|35jp = 1057000
+|36jp = 1105000
+|37jp = 1153000
+|38jp = 1201000
+|39jp = 1249000
+|40jp = 1297000
+|41jp = 1345000
+|42jp = 1393000
+|43jp = 1441000
+|44jp = 1489000
+|45jp = 1537000
+|46jp = 1585000
+|47jp = 1633000
+|48jp = 1681000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente l'[[Att.Phys]] de
+|1fx1 = 15
+|2fx1 = 20
+|3fx1 = 25
+|4fx1 = 30
+|5fx1 = 35
+|6fx1 = 40
+|7fx1 = 45
+|8fx1 = 50
+|9fx1 = 55
+|10fx1 = 60
+|11fx1 = 65
+|12fx1 = 70
+|13fx1 = 75
+|14fx1 = 80
+|15fx1 = 85
+|16fx1 = 90
+|17fx1 = 95
+|18fx1 = 100
+|19fx1 = 105
+|20fx1 = 110
+|21fx1 = 115
+|22fx1 = 120
+|23fx1 = 125
+|24fx1 = 130
+|25fx1 = 135
+|26fx1 = 140
+|27fx1 = 145
+|28fx1 = 150
+|29fx1 = 155
+|30fx1 = 160
+|31fx1 = 165
+|32fx1 = 170
+|33fx1 = 175
+|34fx1 = 180
+|35fx1 = 185
+|36fx1 = 190
+|37fx1 = 195
+|38fx1 = 200
+|39fx1 = 205
+|40fx1 = 210
+|41fx1 = 215
+|42fx1 = 220
+|43fx1 = 225
+|44fx1 = 230
+|45fx1 = 235
+|46fx1 = 240
+|47fx1 = 245
+|48fx1 = 250
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = 
+| 1JLv.Rôdeur = 1
+| 2JLv.Rôdeur = 1
+| 3JLv.Rôdeur = 10
+| 4JLv.Rôdeur = 10
+| 5JLv.Rôdeur = 20
+| 6JLv.Rôdeur = 20
+| 7JLv.Rôdeur = 30
+| 8JLv.Rôdeur = 30
+| 9JLv.Rôdeur = 40
+|10JLv.Rôdeur = 40
+
+|preSkill.Traqueur = 
+|11JLv.Traqueur = 1
+|12JLv.Traqueur = 1
+|13JLv.Traqueur = 10
+|14JLv.Traqueur = 10
+|15JLv.Traqueur = 20
+|16JLv.Traqueur = 20
+|17JLv.Traqueur = 30
+|18JLv.Traqueur = 30
+|19JLv.Traqueur = 40
+|20JLv.Traqueur = 40
+
+|preSkill.Prédateur = 
+|21JLv.Prédateur = 55
+|22JLv.Prédateur = 55
+|23JLv.Prédateur = 60
+|24JLv.Prédateur = 60
+|25JLv.Prédateur = 65
+|26JLv.Prédateur = 65
+|27JLv.Prédateur = 70
+|28JLv.Prédateur = 70
+|29JLv.Prédateur = 75
+|30JLv.Prédateur = 75
+|31JLv.Prédateur = 80
+|32JLv.Prédateur = 80
+|33JLv.Prédateur = 85
+|34JLv.Prédateur = 85
+|35JLv.Prédateur = 90
+|36JLv.Prédateur = 90
+|37JLv.Prédateur = 95
+|38JLv.Prédateur = 95
+|39JLv.Prédateur = 100
+|40JLv.Prédateur = 100
+|41JLv.Prédateur = 105
+|42JLv.Prédateur = 105
+|43JLv.Prédateur = 110
+|44JLv.Prédateur = 110
+|45JLv.Prédateur = 115
+|46JLv.Prédateur = 115
+|47JLv.Prédateur = 120
+|48JLv.Prédateur = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

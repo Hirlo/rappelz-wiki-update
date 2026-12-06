@@ -1,0 +1,147 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soins de Créature
+|icon = [[Image:Soins de Créature.png]]
+
+|cast = 1.5s
+|cool = 5s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Restaure rapidement les HP de la créature ciblée.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 55
+|MPpLvl  = MP +35
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure rapidement les HP de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = pet's [[HP]] increase = 30%*[[Att.Mag]] +
+|fx1magn = 110
+|fx1pLvl = +70
+|fx1card = +73
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 55
+| 2mp = 90
+| 3mp = 125
+| 4mp = 160
+| 5mp = 195
+| 6mp = 230
+| 7mp = 265
+| 8mp = 300
+| 9mp = 335
+|10mp = 370
+|11mp = 405
+|12mp = 440
+|13mp = 475
+|14mp = 510
+|15mp = 545
+|16mp = 580
+|17mp = 615
+|18mp = 650
+|19mp = 685
+|20mp = 720
+
+<!-- effets cumulés par niveau -->
+|0fx1 = pet's [[HP]] increase = 30%*[[Att.Mag]] +
+|1fx1 = 110
+|2fx1 = 180
+|3fx1 = 250
+|4fx1 = 320
+|5fx1 = 390
+|6fx1 = 460
+|7fx1 = 530
+|8fx1 = 600
+|9fx1 = 670
+|10fx1 = 740
+|11fx1 = 810
+|12fx1 = 880
+|13fx1 = 950
+|14fx1 = 1020
+|15fx1 = 1090
+|16fx1 = 1160
+|17fx1 = 1230
+|18fx1 = 1300
+|19fx1 = 1370
+|20fx1 = 1440
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Soutien d'Intelligence]] Lv1
+| 1JLv.Charmeur = 15
+| 2JLv.Charmeur = 15
+| 3JLv.Charmeur = 15
+| 4JLv.Charmeur = 15
+| 5JLv.Charmeur = 20
+| 6JLv.Charmeur = 20
+| 7JLv.Charmeur = 30
+| 8JLv.Charmeur = 30
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Soutien d'Intelligence]] Lv6
+|11JLv.Belluaire = 15
+|12JLv.Belluaire = 15
+|13JLv.Belluaire = 15
+|14JLv.Belluaire = 15
+|15JLv.Belluaire = 20
+|16JLv.Belluaire = 20
+|17JLv.Belluaire = 30
+|18JLv.Belluaire = 30
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

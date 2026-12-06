@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Purification de Créature
+|icon = [[Image:Purification de Créature.png]]
+
+|cast = 2.5s
+|cool = 10s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = may remove a debuff from the targeted pet
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 20
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Purification de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule un des effets sur le temps dont votre créature est la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de réussite
+|fx1magn = 31%
+|fx1pLvl = +1%
+|fx1card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 20
+| 2mp = 25
+| 3mp = 30
+| 4mp = 35
+| 5mp = 40
+| 6mp = 45
+| 7mp = 50
+| 8mp = 55
+| 9mp = 60
+|10mp = 65
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de réussite
+|1fx1 = 31%
+|2fx1 = 32%
+|3fx1 = 33%
+|4fx1 = 34%
+|5fx1 = 35%
+|6fx1 = 36%
+|7fx1 = 37%
+|8fx1 = 38%
+|9fx1 = 39%
+|10fx1 = 40%
+
+<!-- prérequis par classe -->
+|preSkill.Dresseur = [[Union d'Agilité]] Lv1
+| 1JLv.Dresseur = 15
+| 2JLv.Dresseur = 15
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = [[Union d'Agilité]] Lv6
+| 6JLv.Animiste = 15
+| 7JLv.Animiste = 15
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

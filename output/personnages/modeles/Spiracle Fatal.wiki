@@ -1,0 +1,44 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Spiracle Fatal
+|icon = [[Image:Spiracle Fatal.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Permet de charger les Spiracles lorsque vous attaquez. La probabilité de gagner un Spiracle augmente en fonction du niveau de la compétence.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracle Fatal<God of fight, Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet de charger les Spiracles lorsque vous attaquez. La probabilité de gagner un Spiracle augmente en fonction du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = 
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+
+|preSkill.Sentinelle = 
+| 1JLv.Sentinelle = 0
+| 2JLv.Sentinelle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

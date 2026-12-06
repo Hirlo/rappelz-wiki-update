@@ -1,0 +1,95 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Mur de Paix
+|icon = [[Image:Mur de Paix.png]]
+
+|cast = 1.5s
+|cool = 2min
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = Fait exploser le cadavre ciblé pour interrompre les compétences d'attaque des ennemis environnants.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +15
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mur de Paix Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Fait exploser le cadavre ciblé pour interrompre les compétences d'attaque des ennemis environnants.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 560
+|fx1pLvl = +560
+|fx1card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 130
+| 3mp = 145
+| 4mp = 160
+| 5mp = 175
+| 6mp = 190
+| 7mp = 205
+| 8mp = 220
+| 9mp = 235
+|10mp = 250
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 560
+|2fx1 = 1020
+|3fx1 = 1580
+|4fx1 = 2140
+|5fx1 = 2800
+|6fx1 = 3360
+|7fx1 = 3920
+|8fx1 = 4480
+|9fx1 = 5140
+|10fx1 = 5600
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Gisement de Cadavres]] Lv1
+| 1JLv.Sorcier = 35
+| 2JLv.Sorcier = 35
+| 3JLv.Sorcier = 35
+| 4JLv.Sorcier = 35
+| 5JLv.Sorcier = 35
+| 6JLv.Sorcier = 35
+| 7JLv.Sorcier = 35
+| 8JLv.Sorcier = 35
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

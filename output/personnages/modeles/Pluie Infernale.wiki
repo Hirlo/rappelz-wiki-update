@@ -1,0 +1,81 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pluie Infernale
+|icon = [[Image:Pluie Infernale.png]]
+
+|cast = 0.3s
+|cool = 1min
+|durn = 1s
+
+|tick = 
+|rnge = 5
+|desc = Sautez et tirez des flèches sur vos ennemis en évitant les attaques physiques.Nécessite : Arbalète ~ Arc
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 401
+|MPpLvl  = MP +67
+|MPcard  = MP -40
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie Infernale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sautez et tirez des flèches sur vos ennemis en évitant les attaques physiques.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 180
+|fx1pLvl = +180
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 205%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 401
+| 2mp = 468
+| 3mp = 535
+| 4mp = 602
+| 5mp = 669
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 180
+|2fx1 = 360
+|3fx1 = 540
+|4fx1 = 720
+|5fx1 = 900
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.05
+|2fx2 = 2.15
+|3fx2 = 2.25
+|4fx2 = 2.35
+|5fx2 = 2.45
+
+<!-- prérequis par classe -->
+|preSkill.Traqueur = [[Fureur du Chasseur]] Lv4
+| 1JLv.Traqueur = 40
+| 2JLv.Traqueur = 40
+| 3JLv.Traqueur = 40
+| 4JLv.Traqueur = 40
+| 5JLv.Traqueur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

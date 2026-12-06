@@ -1,0 +1,147 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction Massive de Coordination
+|icon = [[Image:Bénédiction Massive de Coordination.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Dextérité et l'Agilité de tous les membres de votre groupe.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 120
+|MPpLvl  = MP +20
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Massive de Coordination<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Dextérité et l'Agilité de tous les membres de votre groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 12
+|fx1pLvl = +2
+|fx1card = -0
+
+|fx2desc = party's agility and dexterity increase by
+|fx2magn = 4
+|fx2pLvl = +4
+|fx2card = +1
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 156164
+| 2jp = 312328
+| 3jp = 468492
+| 4jp = 780820
+| 5jp = 1171230
+| 6jp = 1952050
+| 7jp = 2732870
+| 8jp = 3904100
+| 9jp = 5075330
+|10jp = 6090396
+|11jp = 6821243
+|12jp = 7639792
+|13jp = 8556567
+|14jp = 9583356
+|15jp = 10733358
+|16jp = 12021361
+
+<!-- coût en MP par utilisation -->
+| 1mp = 120
+| 2mp = 140
+| 3mp = 160
+| 4mp = 180
+| 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+|10mp = 300
+|11mp = 320
+|12mp = 340
+|13mp = 360
+|14mp = 380
+|15mp = 400
+|16mp = 420
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 12
+|2fx1 = 14
+|3fx1 = 16
+|4fx1 = 18
+|5fx1 = 20
+|6fx1 = 22
+|7fx1 = 24
+|8fx1 = 26
+|9fx1 = 28
+|10fx1 = 30
+|11fx1 = 32
+|12fx1 = 34
+|13fx1 = 36
+|14fx1 = 38
+|15fx1 = 40
+|16fx1 = 42
+|0fx2 = party's agility and dexterity increase by
+|1fx2 = 4
+|2fx2 = 8
+|3fx2 = 12
+|4fx2 = 16
+|5fx2 = 20
+|6fx2 = 24
+|7fx2 = 28
+|8fx2 = 32
+|9fx2 = 36
+|10fx2 = 40
+|11fx2 = 44
+|12fx2 = 48
+|13fx2 = 52
+|14fx2 = 56
+|15fx2 = 60
+|16fx2 = 64
+
+<!-- prérequis par classe -->
+|preSkill.Oracle = [[Bénédiction du Ciel]] Lv1
+| 1JLv.Oracle = 0
+| 2JLv.Oracle = 0
+| 3JLv.Oracle = 0
+| 4JLv.Oracle = 0
+| 5JLv.Oracle = 0
+| 6JLv.Oracle = 0
+| 7JLv.Oracle = 0
+| 8JLv.Oracle = 0
+| 9JLv.Oracle = 0
+|10JLv.Oracle = 0
+|11JLv.Oracle = 0
+|12JLv.Oracle = 0
+|13JLv.Oracle = 0
+|14JLv.Oracle = 0
+|15JLv.Oracle = 0
+|16JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

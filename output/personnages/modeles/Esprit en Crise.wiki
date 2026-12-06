@@ -1,0 +1,137 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Esprit en Crise
+|icon = [[Image:Esprit en Crise.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 15s
+
+|tick = 
+|rnge = 16
+|desc = Réduit la défense magique de la cible.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +15
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit en Crise Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la défense magique de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit la [[Déf.Mag]] de la cible de
+|fx1magn = 121
+|fx1pLvl = +11
+|fx1card = +11
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 130
+| 3mp = 145
+| 4mp = 160
+| 5mp = 175
+| 6mp = 190
+| 7mp = 205
+| 8mp = 220
+| 9mp = 235
+|10mp = 250
+|11mp = 265
+|12mp = 280
+|13mp = 295
+|14mp = 310
+|15mp = 325
+|16mp = 340
+|17mp = 355
+|18mp = 370
+|19mp = 385
+|20mp = 400
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit la [[Déf.Mag]] de la cible de
+|1fx1 = 121
+|2fx1 = 132
+|3fx1 = 143
+|4fx1 = 154
+|5fx1 = 165
+|6fx1 = 176
+|7fx1 = 187
+|8fx1 = 198
+|9fx1 = 209
+|10fx1 = 220
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Peau Fragile]] Lv4
+| 1JLv.Sorcier = 15
+| 2JLv.Sorcier = 15
+| 3JLv.Sorcier = 15
+| 4JLv.Sorcier = 15
+| 5JLv.Sorcier = 20
+| 6JLv.Sorcier = 20
+| 7JLv.Sorcier = 30
+| 8JLv.Sorcier = 30
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+|preSkill.Nécromancien = [[Magie Noire]] Lv1
+|11JLv.Nécromancien = 0
+|12JLv.Nécromancien = 0
+|13JLv.Nécromancien = 0
+|14JLv.Nécromancien = 0
+|15JLv.Nécromancien = 0
+|16JLv.Nécromancien = 0
+|17JLv.Nécromancien = 0
+|18JLv.Nécromancien = 0
+|19JLv.Nécromancien = 0
+|20JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

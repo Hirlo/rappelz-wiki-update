@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=45227 | EN=Freezing Blast | icon=icon_kainen_act_fatalshard -->
+{{Compétence Familier 5col
+|Compétence = Engelures
+|libellé = Diminue temporairement la vitesse de déplacement de la cible et lui cause des dégâts.
+|incantation = 0.5 s
+|réutilisation = 15 s
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Dégâts
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 23
+|SgnAv1 = 
+|Val1 = 200
+|Inc1 = 20
+|SgnAp1 = % Att.mag
+|SgnAv2 = 
+|Val2 = 47
+|Inc2 = 5
+|SgnAp2 = 
+|CP = 1
+|Req1 = 
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = évo 2
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = évo 3
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence active]]

@@ -1,0 +1,209 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Reflet du Bouclier
+|icon = [[Image:Reflet du Bouclier.png]]
+
+|cast = 0s
+|cool = 10s
+|durn = 2s
+
+|tick = 
+|rnge = 3
+|desc = shield; provokes
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-10-21 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Reflet du Bouclier Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque la cible afin d'augmenter votre niveau de menace.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 150
+|fx1pLvl = +150
+|fx1card = +120
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 110%
+|fx2pLvl = +10%
+|fx2card = +20%
+
+|fx3desc = temporary menace increase
+|fx3magn = 110k
+|fx3pLvl = +10k
+|fx3card = +0
+
+|fx4desc = Durée
+|fx4magn = 2s
+|fx4pLvl = +0
+|fx4card = +0.2s
+
+|fx5desc = permanent menace increase
+|fx5magn = 150%
+|fx5pLvl = +0
+|fx5card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 35
+| 3mp = 45
+| 4mp = 55
+| 5mp = 65
+| 6mp = 75
+| 7mp = 85
+| 8mp = 95
+| 9mp = 105
+|10mp = 115
+|11mp = 125
+|12mp = 135
+|13mp = 145
+|14mp = 155
+|15mp = 165
+|16mp = 175
+|17mp = 185
+|18mp = 195
+|19mp = 205
+|20mp = 215
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 150
+|2fx1 = 300
+|3fx1 = 450
+|4fx1 = 600
+|5fx1 = 750
+|6fx1 = 900
+|7fx1 = 1050
+|8fx1 = 1200
+|9fx1 = 1350
+|10fx1 = 1500
+|11fx1 = 1650
+|12fx1 = 1800
+|13fx1 = 1950
+|14fx1 = 2100
+|15fx1 = 2250
+|16fx1 = 2400
+|17fx1 = 2550
+|18fx1 = 2700
+|19fx1 = 2850
+|20fx1 = 3000
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.1
+|2fx2 = 1.2
+|3fx2 = 1.3
+|4fx2 = 1.4
+|5fx2 = 1.5
+|6fx2 = 1.6
+|7fx2 = 1.7
+|8fx2 = 1.8
+|9fx2 = 1.9
+|10fx2 = 2.0
+|11fx2 = 2.1
+|12fx2 = 2.2
+|13fx2 = 2.3
+|14fx2 = 2.4
+|15fx2 = 2.5
+|16fx2 = 2.6
+|17fx2 = 2.7
+|18fx2 = 2.8
+|19fx2 = 2.9
+|20fx2 = 3.0
+|0fx3 = temporary menace increase
+|1fx3 = 110k
+|2fx3 = 120k
+|3fx3 = 130k
+|4fx3 = 140k
+|5fx3 = 150k
+|6fx3 = 160k
+|7fx3 = 170k
+|8fx3 = 180k
+|9fx3 = 190k
+|10fx3 = 200k
+|11fx3 = 210k
+|12fx3 = 220k
+|13fx3 = 230k
+|14fx3 = 240k
+|15fx3 = 250k
+|16fx3 = 260k
+|17fx3 = 270k
+|18fx3 = 280k
+|19fx3 = 290k
+|20fx3 = 300k
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Bouclier Offensif]] Lv1
+| 1JLv.Chevalier = 10
+| 2JLv.Chevalier = 10
+| 3JLv.Chevalier = 10
+| 4JLv.Chevalier = 10
+| 5JLv.Chevalier = 20
+| 6JLv.Chevalier = 20
+| 7JLv.Chevalier = 30
+| 8JLv.Chevalier = 30
+| 9JLv.Chevalier = 40
+|10JLv.Chevalier = 40
+
+|preSkill.Paladin = [[Bouclier Offensif]] Lv6
+|11JLv.Paladin = 10
+|12JLv.Paladin = 10
+|13JLv.Paladin = 10
+|14JLv.Paladin = 10
+|15JLv.Paladin = 20
+|16JLv.Paladin = 20
+|17JLv.Paladin = 30
+|18JLv.Paladin = 30
+|19JLv.Paladin = 40
+|20JLv.Paladin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

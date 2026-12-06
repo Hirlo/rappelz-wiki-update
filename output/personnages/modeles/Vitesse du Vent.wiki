@@ -1,0 +1,143 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Vitesse du Vent
+|icon = [[Image:Vitesse du Vent.png]]
+
+|cast = 2s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Vitesse de Déplacement de la cible.
+
+|typeMagic = air
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 60
+|MPpLvl  = MP +20
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vitesse du Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse de Déplacement de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Vitesse de déplacement de la cible de
+|fx1magn = 21
+|fx1pLvl = +1
+|fx1card = +1
+
+|fx2desc = Durée
+|fx2magn = 20min
+|fx2pLvl = +0
+|fx2card = +36s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 243000
+|12jp = 709000
+|13jp = 2068000
+|14jp = 6035000
+|15jp = 17613000
+|16jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 60
+| 2mp = 80
+| 3mp = 100
+| 4mp = 120
+| 5mp = 140
+| 6mp = 160
+| 7mp = 180
+| 8mp = 200
+| 9mp = 220
+|10mp = 240
+|11mp = 260
+|12mp = 280
+|13mp = 300
+|14mp = 320
+|15mp = 340
+|16mp = 360
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Vitesse de déplacement de la cible de
+|1fx1 = 21
+|2fx1 = 22
+|3fx1 = 23
+|4fx1 = 24
+|5fx1 = 25
+|6fx1 = 26
+|7fx1 = 27
+|8fx1 = 28
+|9fx1 = 29
+|10fx1 = 30
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Rafale de Vent]] Lv1
+| 1JLv.Mystique = 20
+| 2JLv.Mystique = 20
+| 3JLv.Mystique = 20
+| 4JLv.Mystique = 30
+| 5JLv.Mystique = 40
+
+|preSkill.Druide = [[Rafale de Vent]] Lv11
+| 6JLv.Druide = 15
+| 7JLv.Druide = 15
+| 8JLv.Druide = 20
+| 9JLv.Druide = 30
+|10JLv.Druide = 40
+
+|preSkill.Chaman = [[Rafale de Vent]] Lv11
+| 6JLv.Chaman = 15
+| 7JLv.Chaman = 15
+| 8JLv.Chaman = 20
+| 9JLv.Chaman = 30
+|10JLv.Chaman = 40
+
+|preSkill.Archidruide = [[Enchantement Céleste]] Lv1
+|11JLv.Archidruide = 0
+|12JLv.Archidruide = 0
+|13JLv.Archidruide = 0
+|14JLv.Archidruide = 0
+|15JLv.Archidruide = 0
+|16JLv.Archidruide = 0
+
+|preSkill.Kahuna = [[Enchantement Céleste]] Lv1
+|11JLv.Kahuna = 0
+|12JLv.Kahuna = 0
+|13JLv.Kahuna = 0
+|14JLv.Kahuna = 0
+|15JLv.Kahuna = 0
+|16JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

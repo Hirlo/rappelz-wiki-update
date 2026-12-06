@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Racines de Mère Nature
+|icon = [[Image:Racines de Mère Nature.png]]
+
+|cast = 2s
+|cool = 40s
+|durn = 5s
+
+|tick = 
+|rnge = 16
+|desc = [[AOE]] hold effect and earth [[DOT]]
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 65
+|MPpLvl  = MP +15
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Racines de Mère Nature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Paralyse un groupe d'ennemis en causant des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base par tick
+|fx1magn = 66
+|fx1pLvl = +6
+|fx1card = +6
+
+|fx2desc = Dégâts par tick = [[Att.Mag]] ×
+|fx2magn = 10%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 65
+| 2mp = 80
+| 3mp = 95
+| 4mp = 110
+| 5mp = 125
+| 6mp = 140
+| 7mp = 155
+| 8mp = 170
+| 9mp = 185
+|10mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base par tick
+|1fx1 = 66
+|2fx1 = 72
+|3fx1 = 78
+|4fx1 = 84
+|5fx1 = 90
+|6fx1 = 96
+|7fx1 = 102
+|8fx1 = 108
+|9fx1 = 114
+|10fx1 = 120
+|0fx2 = Dégâts par tick = [[Att.Mag]] ×
+|1fx2 = .1
+|2fx2 = .2
+|3fx2 = .3
+|4fx2 = .4
+|5fx2 = .5
+|6fx2 = .6
+|7fx2 = .7
+|8fx2 = .8
+|9fx2 = .9
+|10fx2 = 1.0
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Explosion Pétrifiante]] Lv1
+| 1JLv.Druide = 35
+| 2JLv.Druide = 35
+| 3JLv.Druide = 35
+| 4JLv.Druide = 35
+| 5JLv.Druide = 35
+| 6JLv.Druide = 35
+| 7JLv.Druide = 35
+| 8JLv.Druide = 35
+| 9JLv.Druide = 40
+|10JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

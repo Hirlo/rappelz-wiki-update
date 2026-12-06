@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Rage Barbare
+|icon = [[Image:Rage Barbare.png]]
+
+|cast = 0s
+|cool = 10min
+|durn = 5min
+
+|tick = 
+|rnge = 1
+|desc = basic attacks with an axe might strike twice
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 75
+|MPpLvl  = MP +30
+|MPcard  = MP -7
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rage Barbare Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux coups consécutifs.<#ffffff><BR><size:6><BR><size:10>Nécessite : Hache ~ Hache à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de two hits =
+|fx1magn = 11%
+|fx1pLvl = +3.5%
+|fx1card = +1%
+
+|fx2desc = Durée
+|fx2magn = 300s
+|fx2pLvl = +0s
+|fx2card = +10s
+
+|fx3desc = Temps de recharge
+|fx3magn = 600s
+|fx3pLvl = -0s
+|fx3card = -36s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 3340
+| 3jp = 13800
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 162000
+| 7jp = 14026000
+| 8jp = 63960000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 75
+| 2mp = 105
+| 3mp = 135
+| 4mp = 165
+| 5mp = 195
+| 6mp = 225
+| 7mp = 255
+| 8mp = 285
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de two hits =
+|1fx1 = 11%
+|2fx1 = 14%
+|3fx1 = 18%
+|4fx1 = 21%
+|5fx1 = 25%
+|6fx1 = 28%
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Avalanche de Pierres]] Lv1
+| 1JLv.Mercenaire = 40
+| 2JLv.Mercenaire = 40
+| 3JLv.Mercenaire = 40
+
+|preSkill.Gladiateur = [[Coupure du Vent]] Lv11
+| 4JLv.Gladiateur = 20
+| 5JLv.Gladiateur = 20
+| 6JLv.Gladiateur = 30
+
+|preSkill.Berserker = [[Energie Berserker]] Lv1
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,82 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Frappe Océanique
+|icon = [[Image:Frappe Océanique.png]]
+
+|cast = 0s
+|cool = 5s
+|durn = 1s
+
+|tick = 
+|rnge = 
+|desc = Attaque la cible à l'aide d'eau salée. Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 150
+|MPpLvl  = MP +100
+|MPcard  = MP -55
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Océanique<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible à l'aide d'eau salée.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 1s
+|fx1pLvl = +0
+|fx1card = +0.1s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 150
+| 2mp = 250
+| 3mp = 350
+| 4mp = 450
+| 5mp = 550
+| 6mp = 650
+| 7mp = 750
+| 8mp = 850
+| 9mp = 950
+|10mp = 1050
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = [[Créature Magique]] Lv1
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 0
+| 5JLv.Kahuna = 0
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+| 8JLv.Kahuna = 0
+| 9JLv.Kahuna = 0
+|10JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

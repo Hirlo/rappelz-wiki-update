@@ -1,0 +1,758 @@
+[
+  {
+    "id": 100,
+    "text_id": 10100,
+    "stat_id": 100,
+    "job_class": 10,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 1,
+    "available_job": [
+      10,
+      10,
+      101,
+      102
+    ],
+    "icon_file": "common_mark_job_0018",
+    "name_fr": "Vagabond",
+    "name_en": "Rogue"
+  },
+  {
+    "id": 101,
+    "text_id": 10101,
+    "stat_id": 101,
+    "job_class": 11,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 257,
+    "available_job": [
+      50,
+      40,
+      110,
+      111
+    ],
+    "icon_file": "common_mark_job_0019",
+    "name_fr": "Mercenaire",
+    "name_en": "Fighter"
+  },
+  {
+    "id": 102,
+    "text_id": 10102,
+    "stat_id": 102,
+    "job_class": 12,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 259,
+    "available_job": [
+      50,
+      40,
+      112,
+      113
+    ],
+    "icon_file": "common_mark_job_0020",
+    "name_fr": "Mystique",
+    "name_en": "Kahuna"
+  },
+  {
+    "id": 103,
+    "text_id": 10103,
+    "stat_id": 103,
+    "job_class": 13,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 260,
+    "available_job": [
+      50,
+      40,
+      114,
+      -1
+    ],
+    "icon_file": "common_mark_job_0026",
+    "name_fr": "Dresseur",
+    "name_en": "Spell Singer"
+  },
+  {
+    "id": 110,
+    "text_id": 10110,
+    "stat_id": 110,
+    "job_class": 14,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 513,
+    "available_job": [
+      148,
+      50,
+      120,
+      121
+    ],
+    "icon_file": "common_mark_job_0022",
+    "name_fr": "Gladiateur",
+    "name_en": "Champion"
+  },
+  {
+    "id": 111,
+    "text_id": 10111,
+    "stat_id": 111,
+    "job_class": 15,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 514,
+    "available_job": [
+      148,
+      50,
+      121,
+      120
+    ],
+    "icon_file": "common_mark_job_0023",
+    "name_fr": "Sagittaire",
+    "name_en": "Archer"
+  },
+  {
+    "id": 112,
+    "text_id": 10112,
+    "stat_id": 112,
+    "job_class": 16,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 515,
+    "available_job": [
+      148,
+      50,
+      122,
+      123
+    ],
+    "icon_file": "common_mark_job_0024",
+    "name_fr": "Druide",
+    "name_en": "Druid"
+  },
+  {
+    "id": 113,
+    "text_id": 10113,
+    "stat_id": 113,
+    "job_class": 17,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 515,
+    "available_job": [
+      148,
+      50,
+      123,
+      122
+    ],
+    "icon_file": "common_mark_job_0031",
+    "name_fr": "Chaman",
+    "name_en": "Battle Kahuna"
+  },
+  {
+    "id": 114,
+    "text_id": 10114,
+    "stat_id": 114,
+    "job_class": 18,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 516,
+    "available_job": [
+      148,
+      50,
+      124,
+      -1
+    ],
+    "icon_file": "common_mark_job_0032",
+    "name_fr": "Animiste",
+    "name_en": "Evoker"
+  },
+  {
+    "id": 120,
+    "text_id": 10120,
+    "stat_id": 120,
+    "job_class": 38,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 769,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0027",
+    "name_fr": "Berserker",
+    "name_en": "Berserker"
+  },
+  {
+    "id": 121,
+    "text_id": 10121,
+    "stat_id": 121,
+    "job_class": 39,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 770,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0029",
+    "name_fr": "Sentinelle",
+    "name_en": "Marksman"
+  },
+  {
+    "id": 122,
+    "text_id": 10122,
+    "stat_id": 122,
+    "job_class": 40,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 771,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0028",
+    "name_fr": "Archidruide",
+    "name_en": "Magus"
+  },
+  {
+    "id": 123,
+    "text_id": 10123,
+    "stat_id": 123,
+    "job_class": 41,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 771,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0030",
+    "name_fr": "Kahuna",
+    "name_en": "War Kahuna"
+  },
+  {
+    "id": 124,
+    "text_id": 10124,
+    "stat_id": 124,
+    "job_class": 42,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 772,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_ga_2summon01",
+    "name_fr": "Métamorphe",
+    "name_en": "Beast Master"
+  },
+  {
+    "id": 200,
+    "text_id": 10200,
+    "stat_id": 200,
+    "job_class": 1,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 1,
+    "available_job": [
+      10,
+      10,
+      201,
+      202
+    ],
+    "icon_file": "common_mark_job_0033",
+    "name_fr": "Disciple",
+    "name_en": "Guide"
+  },
+  {
+    "id": 201,
+    "text_id": 10201,
+    "stat_id": 201,
+    "job_class": 2,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 257,
+    "available_job": [
+      50,
+      40,
+      210,
+      211
+    ],
+    "icon_file": "common_mark_job_0002",
+    "name_fr": "Chevalier",
+    "name_en": "Holy Warrior"
+  },
+  {
+    "id": 202,
+    "text_id": 10202,
+    "stat_id": 202,
+    "job_class": 3,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 259,
+    "available_job": [
+      50,
+      40,
+      212,
+      213
+    ],
+    "icon_file": "common_mark_job_0003",
+    "name_fr": "Clerc",
+    "name_en": "Cleric"
+  },
+  {
+    "id": 203,
+    "text_id": 10203,
+    "stat_id": 203,
+    "job_class": 4,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 260,
+    "available_job": [
+      50,
+      40,
+      214,
+      -1
+    ],
+    "icon_file": "common_mark_job_0004",
+    "name_fr": "Charmeur",
+    "name_en": "Breeder"
+  },
+  {
+    "id": 210,
+    "text_id": 10210,
+    "stat_id": 210,
+    "job_class": 5,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 513,
+    "available_job": [
+      148,
+      50,
+      220,
+      221
+    ],
+    "icon_file": "common_mark_job_0034",
+    "name_fr": "Paladin",
+    "name_en": "Knight"
+  },
+  {
+    "id": 211,
+    "text_id": 10211,
+    "stat_id": 211,
+    "job_class": 6,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 513,
+    "available_job": [
+      148,
+      50,
+      221,
+      220
+    ],
+    "icon_file": "common_mark_job_0035",
+    "name_fr": "Champion",
+    "name_en": "Soldier"
+  },
+  {
+    "id": 212,
+    "text_id": 10212,
+    "stat_id": 212,
+    "job_class": 7,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 515,
+    "available_job": [
+      148,
+      50,
+      222,
+      223
+    ],
+    "icon_file": "common_mark_job_0006",
+    "name_fr": "Sage",
+    "name_en": "Bishop"
+  },
+  {
+    "id": 213,
+    "text_id": 10213,
+    "stat_id": 213,
+    "job_class": 8,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 515,
+    "available_job": [
+      148,
+      50,
+      223,
+      222
+    ],
+    "icon_file": "common_mark_job_0007",
+    "name_fr": "Prêtre",
+    "name_en": "Priest"
+  },
+  {
+    "id": 214,
+    "text_id": 10214,
+    "stat_id": 214,
+    "job_class": 9,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 516,
+    "available_job": [
+      148,
+      50,
+      224,
+      -1
+    ],
+    "icon_file": "common_mark_job_0009",
+    "name_fr": "Belluaire",
+    "name_en": "Soul Breeder"
+  },
+  {
+    "id": 220,
+    "text_id": 10220,
+    "stat_id": 220,
+    "job_class": 28,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 769,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0005",
+    "name_fr": "Templier",
+    "name_en": "Templar"
+  },
+  {
+    "id": 221,
+    "text_id": 10221,
+    "stat_id": 221,
+    "job_class": 29,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 769,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_de_2summon01",
+    "name_fr": "Héros",
+    "name_en": "Mercenary"
+  },
+  {
+    "id": 222,
+    "text_id": 10222,
+    "stat_id": 222,
+    "job_class": 30,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 771,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0008",
+    "name_fr": "Erudit",
+    "name_en": "Cardinal"
+  },
+  {
+    "id": 223,
+    "text_id": 10223,
+    "stat_id": 223,
+    "job_class": 31,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 771,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0037",
+    "name_fr": "Oracle",
+    "name_en": "Oracle"
+  },
+  {
+    "id": 224,
+    "text_id": 10224,
+    "stat_id": 224,
+    "job_class": 32,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 772,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0039",
+    "name_fr": "Bestiaire",
+    "name_en": "Master Breeder"
+  },
+  {
+    "id": 300,
+    "text_id": 10300,
+    "stat_id": 300,
+    "job_class": 19,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 1,
+    "available_job": [
+      10,
+      10,
+      301,
+      302
+    ],
+    "icon_file": "common_mark_job_0040",
+    "name_fr": "Adepte",
+    "name_en": "Stepper"
+  },
+  {
+    "id": 301,
+    "text_id": 10301,
+    "stat_id": 301,
+    "job_class": 20,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 257,
+    "available_job": [
+      50,
+      40,
+      310,
+      311
+    ],
+    "icon_file": "common_mark_job_0010",
+    "name_fr": "Rôdeur",
+    "name_en": "Strider"
+  },
+  {
+    "id": 302,
+    "text_id": 10302,
+    "stat_id": 302,
+    "job_class": 21,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 259,
+    "available_job": [
+      50,
+      40,
+      312,
+      313
+    ],
+    "icon_file": "common_mark_job_0011",
+    "name_fr": "Mage",
+    "name_en": "Dark Magician"
+  },
+  {
+    "id": 303,
+    "text_id": 10303,
+    "stat_id": 303,
+    "job_class": 22,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 260,
+    "available_job": [
+      50,
+      40,
+      314,
+      -1
+    ],
+    "icon_file": "common_mark_job_0012",
+    "name_fr": "Invocateur",
+    "name_en": "Sorcerer"
+  },
+  {
+    "id": 310,
+    "text_id": 10310,
+    "stat_id": 310,
+    "job_class": 23,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 513,
+    "available_job": [
+      148,
+      50,
+      320,
+      321
+    ],
+    "icon_file": "common_mark_job_0013",
+    "name_fr": "Assassin",
+    "name_en": "Assassin"
+  },
+  {
+    "id": 311,
+    "text_id": 10311,
+    "stat_id": 311,
+    "job_class": 24,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 514,
+    "available_job": [
+      148,
+      50,
+      321,
+      320
+    ],
+    "icon_file": "common_mark_job_0014",
+    "name_fr": "Traqueur",
+    "name_en": "Shadow Hunter"
+  },
+  {
+    "id": 312,
+    "text_id": 10312,
+    "stat_id": 312,
+    "job_class": 25,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 515,
+    "available_job": [
+      148,
+      50,
+      322,
+      323
+    ],
+    "icon_file": "common_mark_job_0015",
+    "name_fr": "Elémentaliste",
+    "name_en": "Chaos Magician"
+  },
+  {
+    "id": 313,
+    "text_id": 10313,
+    "stat_id": 313,
+    "job_class": 26,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 515,
+    "available_job": [
+      148,
+      50,
+      323,
+      322
+    ],
+    "icon_file": "common_mark_job_0016",
+    "name_fr": "Sorcier",
+    "name_en": "Warlock"
+  },
+  {
+    "id": 314,
+    "text_id": 10314,
+    "stat_id": 314,
+    "job_class": 27,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 516,
+    "available_job": [
+      148,
+      50,
+      324,
+      -1
+    ],
+    "icon_file": "common_mark_job_0017",
+    "name_fr": "Cabaliste",
+    "name_en": "Battle Summoner"
+  },
+  {
+    "id": 320,
+    "text_id": 10320,
+    "stat_id": 320,
+    "job_class": 33,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 769,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0041",
+    "name_fr": "Exécuteur",
+    "name_en": "Slayer"
+  },
+  {
+    "id": 321,
+    "text_id": 10321,
+    "stat_id": 321,
+    "job_class": 34,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 770,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0042",
+    "name_fr": "Prédateur",
+    "name_en": "Deadeye"
+  },
+  {
+    "id": 322,
+    "text_id": 10322,
+    "stat_id": 322,
+    "job_class": 35,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 771,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0043",
+    "name_fr": "Magicien du Chaos",
+    "name_en": "Void Mage"
+  },
+  {
+    "id": 323,
+    "text_id": 10323,
+    "stat_id": 323,
+    "job_class": 36,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 771,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0044",
+    "name_fr": "Nécromancien",
+    "name_en": "Corruptor"
+  },
+  {
+    "id": 324,
+    "text_id": 10324,
+    "stat_id": 324,
+    "job_class": 37,
+    "job_depth": 0,
+    "up_lv": 0,
+    "up_jlv": 772,
+    "available_job": [
+      148,
+      50,
+      -1,
+      -1
+    ],
+    "icon_file": "common_mark_job_0045",
+    "name_fr": "Démoniste",
+    "name_en": "Overlord"
+  }
+]

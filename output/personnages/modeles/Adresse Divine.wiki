@@ -1,0 +1,119 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Adresse Divine
+|icon = [[Image:Adresse Divine.png]]
+
+|cast = 1.5s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Augmente la Précision et la Précision Magique, ainsi que celles des alliés à proximité.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 115
+|MPpLvl  = MP +45
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Adresse Divine<Deva_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Précision et la Précision Magique, ainsi que celles des alliés à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet
+|fx1magn = 
+|fx1pLvl = 
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+
+<!-- coût en JP par niveau -->
+| 1jp = 3
+| 2jp = 200
+| 3jp = 3340
+| 4jp = 43400
+| 5jp = 87700
+| 6jp = 1402600
+| 7jp = 6396000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 115
+| 2mp = 160
+| 3mp = 205
+| 4mp = 250
+| 5mp = 295
+| 6mp = 340
+| 7mp = 385
+
+<!-- effets cumulés par niveau -->
+|0fx2 = Temps de recharge
+
+<!-- prérequis par classe -->
+|preSkill.Disciple = 
+| 1JLv.Disciple = 1
+
+|preSkill.Chevalier = 
+| 2JLv.Chevalier = 30
+| 3JLv.Chevalier = 30
+
+|preSkill.Clerc = 
+| 2JLv.Clerc = 25
+| 3JLv.Clerc = 25
+
+|preSkill.Charmeur = 
+| 2JLv.Charmeur = 35
+| 3JLv.Charmeur = 35
+
+|preSkill.Paladin = 
+| 4JLv.Paladin = 25
+| 5JLv.Paladin = 25
+
+|preSkill.Champion = 
+| 4JLv.Champion = 35
+| 5JLv.Champion = 35
+
+|preSkill.Sage = 
+| 4JLv.Sage = 30
+| 5JLv.Sage = 30
+
+|preSkill.Prêtre = 
+| 4JLv.Prêtre = 40
+| 5JLv.Prêtre = 40
+
+|preSkill.Belluaire = 
+| 4JLv.Belluaire = 25
+| 5JLv.Belluaire = 25
+
+|preSkill.Templier = 
+| 6JLv.Templier = 0
+| 7JLv.Templier = 0
+
+|preSkill.Héros = 
+| 6JLv.Héros = 0
+| 7JLv.Héros = 0
+
+|preSkill.Erudit = 
+| 6JLv.Erudit = 0
+| 7JLv.Erudit = 0
+
+|preSkill.Oracle = 
+| 6JLv.Oracle = 0
+| 7JLv.Oracle = 0
+
+|preSkill.Bestiaire = 
+| 6JLv.Bestiaire = 0
+| 7JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

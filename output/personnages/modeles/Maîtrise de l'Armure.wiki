@@ -1,0 +1,292 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de l'Armure
+|icon = [[Image:Maîtrise de l'Armure.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la [[Défense]] lorsque vous portez une armure.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de l'Armure Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense lorsque vous portez une armure.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Stats & Ability#Max.HP|Max.HP]] de
+|fx1magn = 5.5%
+|fx1pLvl = +0.5%
+|fx1card = nc
+
+|fx2desc = Augmente [[Stats & Ability#P.Def|P.Def]] de
+|fx2magn = 3.3%
+|fx2pLvl = +0.3%
+|fx2card = nc
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+
+<!-- coût en JP par niveau -->
+| 1jp = 240
+| 2jp = 800
+| 3jp = 1650
+| 4jp = 3600
+| 5jp = 6000
+| 6jp = 10400
+| 7jp = 14600
+| 8jp = 19000
+| 9jp = 28800
+|10jp = 35700
+|11jp = 52000
+|12jp = 61700
+|13jp = 72000
+|14jp = 101000
+|15jp = 116000
+|16jp = 162000
+|17jp = 183000
+|18jp = 206000
+|19jp = 289000
+|20jp = 337000
+|21jp = 385000
+|22jp = 433000
+|23jp = 481000
+|24jp = 529000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Stats & Ability#Max.HP|Max.HP]] de
+|1fx1 = 5.5%
+|2fx1 = 6%
+|3fx1 = 6.5%
+|4fx1 = 7%
+|5fx1 = 7.5%
+|6fx1 = 8%
+|7fx1 = 8.5%
+|8fx1 = 9%
+|9fx1 = 9.5%
+|10fx1 = 10%
+|11fx1 = 10.5%
+|12fx1 = 11%
+|13fx1 = 11.5%
+|14fx1 = 12%
+|15fx1 = 12.5%
+|16fx1 = 13%
+|17fx1 = 13.5%
+|18fx1 = 14%
+|19fx1 = 14.5%
+|20fx1 = 15%
+|0fx2 = Augmente [[Stats & Ability#P.Def|P.Def]] de
+|1fx2 = 3.3%
+|2fx2 = 3.6%
+|3fx2 = 3.9%
+|4fx2 = 4.2%
+|5fx2 = 4.5%
+|6fx2 = 4.8%
+|7fx2 = 5.1%
+|8fx2 = 5.4%
+|9fx2 = 5.7%
+|10fx2 = 6%
+|11fx2 = 6.3%
+|12fx2 = 6.6%
+|13fx2 = 6.9%
+|14fx2 = 7.2%
+|15fx2 = 7.5%
+|16fx2 = 7.8%
+|17fx2 = 8.1%
+|18fx2 = 8.4%
+|19fx2 = 8.7%
+|20fx2 = 9%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = 
+| 1JLv.Chevalier = 1
+| 2JLv.Chevalier = 1
+| 3JLv.Chevalier = 10
+| 4JLv.Chevalier = 10
+| 5JLv.Chevalier = 20
+| 6JLv.Chevalier = 20
+| 7JLv.Chevalier = 30
+| 8JLv.Chevalier = 30
+| 9JLv.Chevalier = 40
+|10JLv.Chevalier = 40
+
+|preSkill.Clerc = 
+| 1JLv.Clerc = 1
+| 2JLv.Clerc = 10
+| 3JLv.Clerc = 20
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Charmeur = 
+| 1JLv.Charmeur = 1
+| 2JLv.Charmeur = 10
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Paladin = 
+|11JLv.Paladin = 1
+|12JLv.Paladin = 1
+|13JLv.Paladin = 10
+|14JLv.Paladin = 10
+|15JLv.Paladin = 20
+|16JLv.Paladin = 20
+|17JLv.Paladin = 30
+|18JLv.Paladin = 30
+|19JLv.Paladin = 40
+|20JLv.Paladin = 40
+
+|preSkill.Champion = 
+|11JLv.Champion = 1
+|12JLv.Champion = 1
+|13JLv.Champion = 10
+|14JLv.Champion = 10
+|15JLv.Champion = 20
+|16JLv.Champion = 20
+|17JLv.Champion = 30
+|18JLv.Champion = 30
+|19JLv.Champion = 40
+|20JLv.Champion = 40
+
+|preSkill.Sage = 
+| 6JLv.Sage = 1
+| 7JLv.Sage = 10
+| 8JLv.Sage = 20
+| 9JLv.Sage = 30
+|10JLv.Sage = 40
+
+|preSkill.Prêtre = 
+| 6JLv.Prêtre = 1
+| 7JLv.Prêtre = 10
+| 8JLv.Prêtre = 20
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+|preSkill.Belluaire = 
+| 6JLv.Belluaire = 1
+| 7JLv.Belluaire = 10
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Dresseur = 
+| 1JLv.Dresseur = 1
+| 2JLv.Dresseur = 10
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
+|preSkill.Animiste = 
+| 6JLv.Animiste = 1
+| 7JLv.Animiste = 10
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
+
+|preSkill.Rôdeur = 
+| 1JLv.Rôdeur = 1
+| 2JLv.Rôdeur = 1
+| 3JLv.Rôdeur = 10
+| 4JLv.Rôdeur = 10
+| 5JLv.Rôdeur = 20
+| 6JLv.Rôdeur = 20
+| 7JLv.Rôdeur = 30
+| 8JLv.Rôdeur = 30
+| 9JLv.Rôdeur = 40
+|10JLv.Rôdeur = 40
+
+|preSkill.Invocateur = 
+| 1JLv.Invocateur = 1
+| 2JLv.Invocateur = 10
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Assassin = 
+|11JLv.Assassin = 5
+|12JLv.Assassin = 10
+|13JLv.Assassin = 20
+|14JLv.Assassin = 30
+|15JLv.Assassin = 40
+
+|preSkill.Traqueur = 
+|11JLv.Traqueur = 5
+|12JLv.Traqueur = 10
+|13JLv.Traqueur = 20
+|14JLv.Traqueur = 30
+|15JLv.Traqueur = 40
+
+|preSkill.Cabaliste = 
+| 6JLv.Cabaliste = 1
+| 7JLv.Cabaliste = 10
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+|preSkill.Erudit = [[Maîtrise de l'Armure]] Lv10
+|11JLv.Erudit = 55
+|12JLv.Erudit = 60
+|13JLv.Erudit = 65
+|14JLv.Erudit = 70
+|15JLv.Erudit = 75
+|16JLv.Erudit = 80
+|17JLv.Erudit = 85
+|18JLv.Erudit = 90
+|19JLv.Erudit = 95
+|20JLv.Erudit = 100
+|21JLv.Erudit = 105
+|22JLv.Erudit = 110
+|23JLv.Erudit = 115
+|24JLv.Erudit = 120
+
+|preSkill.Oracle = [[Maîtrise de l'Armure]] Lv10
+|11JLv.Oracle = 55
+|12JLv.Oracle = 60
+|13JLv.Oracle = 65
+|14JLv.Oracle = 70
+|15JLv.Oracle = 75
+|16JLv.Oracle = 80
+|17JLv.Oracle = 85
+|18JLv.Oracle = 90
+|19JLv.Oracle = 95
+|20JLv.Oracle = 100
+|21JLv.Oracle = 105
+|22JLv.Oracle = 110
+|23JLv.Oracle = 115
+|24JLv.Oracle = 120
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

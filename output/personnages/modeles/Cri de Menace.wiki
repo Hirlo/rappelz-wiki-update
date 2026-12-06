@@ -1,0 +1,87 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Cri de Menace
+|icon = [[Image:Cri de Menace.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 4s
+
+|tick = 
+|rnge = 10
+|desc = Un cri puissant et bestial effraie temporairement la cible avec un taux de réussite élevé.Cette compétence ne fonctionne pas sur les humains, les morts-vivants et les mechas.
+
+|typeMagic = 
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 90
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cri de Menace<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Un cri puissant et bestial effraie temporairement la cible avec un taux de réussite élevé.<br>Cette compétence ne fonctionne pas sur les humains, les morts-vivants et les mechas.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = 
+|fx1magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx1pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx1card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+|fx2desc = 
+|fx2magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
+|fx2pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
+|fx2card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 90
+| 2mp = 100
+| 3mp = 110
+| 4mp = 120
+| 5mp = 130
+| 6mp = 140
+| 7mp = 150
+| 8mp = 160
+| 9mp = 170
+|10mp = 180
+
+<!-- prérequis par classe -->
+|preSkill.Métamorphe = [[Maître de l'Infini]] Lv1
+| 1JLv.Métamorphe = 0
+| 2JLv.Métamorphe = 0
+| 3JLv.Métamorphe = 0
+| 4JLv.Métamorphe = 0
+| 5JLv.Métamorphe = 0
+| 6JLv.Métamorphe = 0
+| 7JLv.Métamorphe = 0
+| 8JLv.Métamorphe = 0
+| 9JLv.Métamorphe = 0
+|10JLv.Métamorphe = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

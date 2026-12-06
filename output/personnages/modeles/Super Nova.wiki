@@ -1,0 +1,160 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Super Nova
+|icon = [[Image:Super Nova.png]]
+
+|cast = 3s
+|cool = 45s
+|durn = 1s
+
+|tick = 
+|rnge = 10
+|desc = Brillant flash de lumière qui explose autour de l'utilisateur causant des dégâts et l'étourdissement des ennemis environnants.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 506
+|MPpLvl  = MP +51
+|MPcard  = MP -50
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Super Nova Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brillant flash de lumière qui explose autour de l'utilisateur causant des dégâts et l'étourdissement des ennemis environnants.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances d'étourdissement
+|fx1magn = ?%
+|fx1pLvl = +?%
+|fx1card = +?%
+
+|fx2desc = Dégâts de base
+|fx2magn = 258
+|fx2pLvl = +68
+|fx2card = +70
+
+|fx3desc = Dégâts = [[Att.Mag]] ×
+|fx3magn = 230%
+|fx3pLvl = +10%
+|fx3card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 506
+| 2mp = 557
+| 3mp = 608
+| 4mp = 659
+| 5mp = 710
+| 6mp = 761
+| 7mp = 812
+| 8mp = 863
+| 9mp = 914
+|10mp = 965
+|11mp = 1016
+|12mp = 1067
+|13mp = 1118
+|14mp = 1169
+|15mp = 1220
+|16mp = 1271
+|17mp = 1322
+|18mp = 1373
+|19mp = 1424
+|20mp = 1475
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances d'étourdissement
+|1fx1 = ?
+|0fx2 = Dégâts de base
+|1fx2 = 258
+|2fx2 = 326
+|3fx2 = 394
+|4fx2 = 462
+|5fx2 = 530
+|6fx2 = 598
+|7fx2 = 666
+|8fx2 = 734
+|9fx2 = 802
+|10fx2 = 870
+|0fx3 = Dégâts = [[Att.Mag]] ×
+|1fx3 = 230%
+|2fx3 = 240%
+|3fx3 = 250%
+|4fx3 = 260%
+|5fx3 = 270%
+|6fx3 = 280%
+|7fx3 = 290%
+|8fx3 = 300%
+|9fx3 = 310%
+|10fx3 = 320%
+
+<!-- prérequis par classe -->
+|preSkill.Sage = [[Illumination Divine]] Lv6
+| 1JLv.Sage = 40
+| 2JLv.Sage = 40
+| 3JLv.Sage = 40
+| 4JLv.Sage = 40
+| 5JLv.Sage = 40
+| 6JLv.Sage = 40
+| 7JLv.Sage = 40
+| 8JLv.Sage = 40
+| 9JLv.Sage = 40
+|10JLv.Sage = 40
+
+|preSkill.Erudit = [[Masque Magique]] Lv1
+|11JLv.Erudit = 0
+|12JLv.Erudit = 0
+|13JLv.Erudit = 0
+|14JLv.Erudit = 0
+|15JLv.Erudit = 0
+|16JLv.Erudit = 0
+|17JLv.Erudit = 0
+|18JLv.Erudit = 0
+|19JLv.Erudit = 0
+|20JLv.Erudit = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

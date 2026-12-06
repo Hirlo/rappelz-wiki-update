@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction de la Providence Renforcée
+|icon = [[Image:Bénédiction de la Providence Renforcée.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Diminue les MP consommés toutes les 10 secondes par la compétence Bénédiction de la Providence.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction de la Providence Renforcée<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue les MP consommés toutes les 10 secondes par la compétence Bénédiction de la Providence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Templier = [[Bénédiction de la Providence]] Lv1
+| 1JLv.Templier = 0
+| 2JLv.Templier = 0
+| 3JLv.Templier = 0
+| 4JLv.Templier = 102
+| 5JLv.Templier = 105
+| 6JLv.Templier = 110
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,229 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Masse Etourdissante
+|icon = [[Image:Masse Etourdissante.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 2s
+
+|tick = 
+|rnge = 
+|desc = Frappe la cible avec des chances de l'étourdir durant 4 secondes.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 9
+|MPpLvl  = MP +4
+|MPcard  = MP -3
+
+<!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Masse Etourdissante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible avec des chances de l'étourdir  durant 4 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = base magic Dégâts
+|fx1magn = 120
+|fx1pLvl = +120
+|fx1card = +?
+
+|fx2desc = scaled magic Dégâts = [[Att.Mag]] *
+|fx2magn = 215%
+|fx2pLvl = +15%
+|fx2card = +?%
+
+|fx3desc = base physical Dégâts
+|fx3magn = 40
+|fx3pLvl = +40
+|fx3card = +?
+
+|fx4desc = scaled physical Dégâts = [[Att.Phys]] *
+|fx4magn = 73.1%
+|fx4pLvl = +5.1%
+|fx4card = +?%
+
+|fx5desc = Durée of stun
+|fx5magn = 2s
+|fx5pLvl = +0.2s
+|fx5card = +0.2s
+
+|fx6desc = Temps de recharge
+|fx6magn = 29s
+|fx6pLvl = -1s
+|fx6card = -?s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+| 6jp = 43400
+| 7jp = 60000
+| 8jp = 97100
+| 9jp = 152000
+|10jp = 241000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 9
+| 2mp = 13
+| 3mp = 17
+| 4mp = 21
+| 5mp = 25
+| 6mp = 29
+| 7mp = 33
+| 8mp = 37
+| 9mp = 41
+|10mp = 45
+|11mp = 49
+|12mp = 53
+|13mp = 57
+|14mp = 61
+|15mp = 65
+|16mp = 69
+|17mp = 73
+|18mp = 77
+|19mp = 81
+|20mp = 85
+
+<!-- effets cumulés par niveau -->
+|0fx1 = base magic Dégâts
+|1fx1 = 120
+|2fx1 = 240
+|3fx1 = 360
+|4fx1 = 480
+|5fx1 = 600
+|6fx1 = 720
+|7fx1 = 840
+|8fx1 = 960
+|9fx1 = 1080
+|10fx1 = 1200
+|0fx2 = scaled magic Dégâts = [[Att.Mag]] *
+|1fx2 = 2.15
+|2fx2 = 2.30
+|3fx2 = 2.45
+|4fx2 = 2.60
+|5fx2 = 2.75
+|6fx2 = 2.90
+|7fx2 = 3.05
+|8fx2 = 3.20
+|9fx2 = 3.35
+|10fx2 = 3.50
+|0fx3 = base physical Dégâts
+|1fx3 = 40
+|2fx3 = 80
+|3fx3 = 120
+|4fx3 = 160
+|5fx3 = 200
+|6fx3 = 240
+|7fx3 = 280
+|8fx3 = 320
+|9fx3 = 360
+|10fx3 = 400
+|0fx4 = scaled physical Dégâts = [[Att.Phys]] *
+|1fx4 = 0.731
+|2fx4 = 0.782
+|3fx4 = 0.833
+|4fx4 = 0.884
+|5fx4 = 0.935
+|6fx4 = 0.986
+|7fx4 = 1.037
+|8fx4 = 1.088
+|9fx4 = 1.139
+|10fx4 = 1.190
+|0fx5 = Durée of stun
+|1fx5 = 2.0
+|2fx5 = 2.2
+|3fx5 = 2.4
+|4fx5 = 2.6
+|5fx5 = 2.8
+|6fx5 = 3.0
+|7fx5 = 3.2
+|8fx5 = 3.4
+|9fx5 = 3.6
+|10fx5 = 3.8
+|0fx6 = Temps de recharge
+|1fx6 = 29
+|2fx6 = 28
+|3fx6 = 27
+|4fx6 = 26
+|5fx6 = 25
+|6fx6 = 24
+|7fx6 = 23
+|8fx6 = 22
+|9fx6 = 21
+|10fx6 = 20
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Croix Divine]] Lv1
+| 1JLv.Chevalier = 15
+| 2JLv.Chevalier = 15
+| 3JLv.Chevalier = 20
+| 4JLv.Chevalier = 30
+| 5JLv.Chevalier = 40
+
+|preSkill.Clerc = [[Maîtrise d'Arme du Clerc]] Lv1
+| 1JLv.Clerc = 15
+| 2JLv.Clerc = 15
+| 3JLv.Clerc = 30
+
+|preSkill.Paladin = [[Croix Divine]] Lv11
+| 6JLv.Paladin = 15
+| 7JLv.Paladin = 15
+| 8JLv.Paladin = 20
+| 9JLv.Paladin = 30
+|10JLv.Paladin = 40
+
+|preSkill.Prêtre = [[Maîtrise d'Arme du Clerc]] Lv11
+| 4JLv.Prêtre = 5
+| 5JLv.Prêtre = 15
+| 6JLv.Prêtre = 30
+
+|preSkill.Templier = [[Lame Mystérieuse]] Lv1
+|11JLv.Templier = 0
+|12JLv.Templier = 0
+|13JLv.Templier = 0
+|14JLv.Templier = 0
+|15JLv.Templier = 0
+|16JLv.Templier = 0
+|17JLv.Templier = 0
+|18JLv.Templier = 0
+|19JLv.Templier = 0
+|20JLv.Templier = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

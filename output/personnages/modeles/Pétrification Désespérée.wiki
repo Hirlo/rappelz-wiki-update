@@ -1,0 +1,89 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Pétrification Désespérée
+|icon = [[Image:Pétrification Désespérée.png]]
+
+|cast = 0.5s
+|cool = 30min
+|durn = 10s
+
+|tick = 
+|rnge = 1
+|desc = petrify some enemies within [[AOE]] range of caster
+
+|typeMagic = terre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pétrification Désespérée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit de 10% les HP du lanceur pour avoir une chance de pétrifier les ennemis qui l'entourent. Les cibles pétrifiées ne peuvent être attaquées.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de immobilizing each enemy
+|fx1magn = ?%
+|fx1pLvl = +?%
+|fx1card = +?%
+
+|fx2desc = Durée
+|fx2magn = 10s
+|fx2pLvl = +0s
+|fx2card = +1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 1800s
+|fx3pLvl = -0s
+|fx3card = -54s
+
+|fx4desc = accuracy correction
+|fx4magn = +0
+|fx4pLvl = +0
+|fx4card = +1
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de immobilizing each enemy
+|1fx1 = ?
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Racines de Mère Nature]] Lv1
+| 1JLv.Druide = 40
+| 2JLv.Druide = 40
+| 3JLv.Druide = 40
+| 4JLv.Druide = 40
+| 5JLv.Druide = 40
+| 6JLv.Druide = 40
+| 7JLv.Druide = 40
+| 8JLv.Druide = 40
+| 9JLv.Druide = 40
+|10JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

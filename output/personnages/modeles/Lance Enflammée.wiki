@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lance Enflammée
+|icon = [[Image:Lance Enflammée.png]]
+
+|cast = 2s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 8
+|desc = affects enemies in line of fire with target for [[AOE]] range
+
+|typeMagic = feu
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 506
+|MPpLvl  = MP +51
+|MPcard  = MP -50
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance Enflammée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une lance tournoyante de flammes qui inflige des dégâts à la cible et aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 243
+|fx1pLvl = +68
+|fx1card = +0
+
+|fx2desc = Dégâts = [[Att.Mag]] ×
+|fx2magn = 205%
+|fx2pLvl = +10%
+|fx2card = +10%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 506
+| 2mp = 557
+| 3mp = 608
+| 4mp = 659
+| 5mp = 710
+| 6mp = 761
+| 7mp = 812
+| 8mp = 863
+| 9mp = 914
+|10mp = 965
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 243
+|2fx1 = 311
+|3fx1 = 379
+|4fx1 = 447
+|5fx1 = 515
+|6fx1 = 583
+|7fx1 = 651
+|8fx1 = 719
+|9fx1 = 787
+|10fx1 = 855
+|0fx2 = Dégâts = [[Att.Mag]] ×
+|1fx2 = 2.05
+|2fx2 = 2.15
+|3fx2 = 2.25
+|4fx2 = 2.35
+|5fx2 = 2.45
+|6fx2 = 2.55
+|7fx2 = 2.65
+|8fx2 = 2.75
+|9fx2 = 2.85
+|10fx2 = 2.95
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Bouclier de Feu]] Lv11
+| 1JLv.Druide = 25
+| 2JLv.Druide = 25
+| 3JLv.Druide = 25
+| 4JLv.Druide = 25
+| 5JLv.Druide = 25
+| 6JLv.Druide = 25
+| 7JLv.Druide = 30
+| 8JLv.Druide = 30
+| 9JLv.Druide = 40
+|10JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

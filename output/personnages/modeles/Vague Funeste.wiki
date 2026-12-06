@@ -1,0 +1,107 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Vague Funeste
+|icon = [[Image:Vague Funeste.png]]
+
+|cast = 0.9s
+|cool = 40s
+|durn = 
+
+|tick = 
+|rnge = 15
+|desc = Projette une puissante vague d'énergie qui attaque les ennemis qui vous entourent.Nécessite : Poignard ~ Epée
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 350
+|MPpLvl  = MP +115
+|MPcard  = MP -50
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague Funeste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une puissante vague d'énergie qui attaque les ennemis qui vous entourent.<#ffffff><BR><size:6><BR><size:10>Nécessite : Poignard ~ Epée<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 180
+|fx1pLvl = +180
+|fx1card = +140
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 204%
+|fx2pLvl = +10%
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 350
+| 2mp = 465
+| 3mp = 580
+| 4mp = 695
+| 5mp = 810
+| 6mp = 925
+| 7mp = 1040
+| 8mp = 1155
+| 9mp = 1270
+|10mp = 1385
+|11mp = 1500
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 180
+|2fx1 = 360
+|3fx1 = 540
+|4fx1 = 720
+|5fx1 = 900
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 2.04
+|2fx2 = 2.14
+|3fx2 = 2.24
+|4fx2 = 2.34
+|5fx2 = 2.44
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Tranchant Sonique]] Lv1
+| 1JLv.Assassin = 35
+| 2JLv.Assassin = 35
+| 3JLv.Assassin = 35
+| 4JLv.Assassin = 35
+| 5JLv.Assassin = 40
+
+|preSkill.Exécuteur = [[Prière de Surate]] Lv1
+| 6JLv.Exécuteur = 0
+| 7JLv.Exécuteur = 0
+| 8JLv.Exécuteur = 0
+| 9JLv.Exécuteur = 0
+|10JLv.Exécuteur = 0
+|11JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

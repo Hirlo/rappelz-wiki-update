@@ -1,0 +1,123 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction
+|icon = [[Image:Bénédiction.png]]
+
+|cast = 2s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 
+|desc = Augmente votre capacité maximale de HP.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 75
+|MPpLvl  = MP +30
+|MPcard  = MP -7
+
+<!-- Source effets: wiki_us_2026-10-21 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre capacité maximale de HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les [[HP Max]] de
+|fx1magn = 20.9%
+|fx1pLvl = +0.9%
+|fx1card = +0.6%
+
+|fx2desc = Augmente la [[Déf.Phys]] de
+|fx2magn = 17.6%
+|fx2pLvl = +0.6%
+|fx2card = +0.4%
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0
+|fx3card = +18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+| 7jp = 1173000
+| 8jp = 4279000
+| 9jp = 15609000
+|10jp = 56940000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 75
+| 2mp = 105
+| 3mp = 135
+| 4mp = 165
+| 5mp = 195
+| 6mp = 225
+| 7mp = 255
+| 8mp = 285
+| 9mp = 315
+|10mp = 345
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les [[HP Max]] de
+|1fx1 = 20.9%
+|2fx1 = 21.8%
+|3fx1 = 22.7%
+|4fx1 = 23.6%
+|5fx1 = 24.5%
+|6fx1 = 25.4%
+|0fx2 = Augmente la [[Déf.Phys]] de
+|1fx2 = 17.6%
+|2fx2 = 18.2%
+|3fx2 = 18.8%
+|4fx2 = 19.4%
+|5fx2 = 20.0%
+|6fx2 = 20.6%
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Eclat Divin]] Lv1
+| 1JLv.Chevalier = 20
+| 2JLv.Chevalier = 20
+| 3JLv.Chevalier = 30
+
+|preSkill.Paladin = [[Eclat Divin]] Lv6
+| 4JLv.Paladin = 15
+| 5JLv.Paladin = 15
+| 6JLv.Paladin = 30
+
+|preSkill.Champion = [[Eclat Divin]] Lv6
+| 4JLv.Champion = 15
+| 5JLv.Champion = 15
+| 6JLv.Champion = 30
+
+|preSkill.Templier = [[Charge de Bouclier Avancée]] Lv1
+| 7JLv.Templier = 0
+| 8JLv.Templier = 0
+| 9JLv.Templier = 0
+|10JLv.Templier = 0
+
+|preSkill.Héros = [[Charge Sacrée Avancée]] Lv1
+| 7JLv.Héros = 0
+| 8JLv.Héros = 0
+| 9JLv.Héros = 0
+|10JLv.Héros = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

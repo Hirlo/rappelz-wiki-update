@@ -1,0 +1,89 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soutien de Combat
+|icon = [[Image:Soutien de Combat.png]]
+
+|cast = 1s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Only one support toggle can be active at any time.
+
+|typeMagic = feu
+|typeAttck = 
+|typeBenef = toggle
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 60
+|MPpLvl  = MP +15
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien de Combat Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque de vos créatures invoquées. Un seul soutien à la fois peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 7
+|fx1pLvl = +3
+|fx1card = -0
+
+|fx2desc = Augmente Vitesse d'attaque du familier de
+|fx2magn = 7%
+|fx2pLvl = +1%
+|fx2card = +0.4%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 3010
+| 3jp = 12400
+| 4jp = 39000
+| 5jp = 78900
+| 6jp = 146000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 60
+| 2mp = 75
+| 3mp = 90
+| 4mp = 105
+| 5mp = 120
+| 6mp = 135
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 10
+|2fx1 = 18
+|3fx1 = 26
+|4fx1 = 34
+|5fx1 = 42
+|6fx1 = 50
+|0fx2 = Augmente Vitesse d'attaque du familier de
+|1fx2 = 7%
+|2fx2 = 8%
+|3fx2 = 9%
+|4fx2 = 10%
+|5fx2 = 11%
+|6fx2 = 12%
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Transfert de Vie]] Lv1
+| 1JLv.Invocateur = 20
+| 2JLv.Invocateur = 20
+| 3JLv.Invocateur = 30
+
+|preSkill.Cabaliste = [[Transfert de Vie]] Lv6
+| 4JLv.Cabaliste = 20
+| 5JLv.Cabaliste = 20
+| 6JLv.Cabaliste = 30
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

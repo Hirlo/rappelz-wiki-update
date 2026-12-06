@@ -1,0 +1,169 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bouclier de Feu
+|icon = [[Image:Bouclier de Feu.png]]
+
+|cast = 2s
+|cool = 2min
+|durn = 10min
+
+|tick = 
+|rnge = 
+|desc = Bouclier offensif qui inflige des dégâts aux ennemis qui vous attaque physiquement.
+
+|typeMagic = feu
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-bienfait #@detail@#<BR><size:6><BR><size:10><#ffffcc>Bouclier offensif qui inflige des dégâts de feu aux ennemis qui vous attaquent. Le taux de réflexion des dégâts physiques et magiques peut être amélioré grâce à Réflexion de l'Ame et Réflexion du Corps.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de reflecting dégâts
+|fx1magn = 85%
+|fx1pLvl = +0
+|fx1card = +0
+
+|fx2desc = incoming (melee) Dégâts reflected
+|fx2magn = 10
+|fx2pLvl = +10
+|fx2card = +10
+
+|fx3desc = Durée
+|fx3magn = 10min
+|fx3pLvl = +0
+|fx3card = +18s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 35
+| 3mp = 45
+| 4mp = 55
+| 5mp = 65
+| 6mp = 75
+| 7mp = 85
+| 8mp = 95
+| 9mp = 105
+|10mp = 115
+|11mp = 125
+|12mp = 135
+|13mp = 145
+|14mp = 155
+|15mp = 165
+|16mp = 175
+|17mp = 185
+|18mp = 195
+|19mp = 205
+|20mp = 215
+
+<!-- effets cumulés par niveau -->
+|0fx2 = incoming (melee) Dégâts reflected
+|1fx2 = 10
+|2fx2 = 20
+|3fx2 = 30
+|4fx2 = 40
+|5fx2 = 50
+|6fx2 = 60
+|7fx2 = 70
+|8fx2 = 80
+|9fx2 = 90
+|10fx2 = 100
+|11fx2 = 110
+|12fx2 = 120
+|13fx2 = 130
+|14fx2 = 140
+|15fx2 = 150
+|16fx2 = 160
+|17fx2 = 170
+|18fx2 = 180
+|19fx2 = 190
+|20fx2 = 200
+
+<!-- prérequis par classe -->
+|preSkill.Mystique = [[Force du Feu Sacré]] Lv1
+| 1JLv.Mystique = 35
+| 2JLv.Mystique = 35
+| 3JLv.Mystique = 35
+| 4JLv.Mystique = 35
+| 5JLv.Mystique = 35
+| 6JLv.Mystique = 35
+| 7JLv.Mystique = 35
+| 8JLv.Mystique = 35
+| 9JLv.Mystique = 40
+|10JLv.Mystique = 40
+
+|preSkill.Druide = [[Force du Feu Sacré]] Lv6
+|11JLv.Druide = 20
+|12JLv.Druide = 20
+|13JLv.Druide = 20
+|14JLv.Druide = 20
+|15JLv.Druide = 20
+|16JLv.Druide = 20
+|17JLv.Druide = 30
+|18JLv.Druide = 30
+|19JLv.Druide = 40
+|20JLv.Druide = 40
+
+|preSkill.Chaman = [[Force du Feu Sacré]] Lv6
+|11JLv.Chaman = 25
+|12JLv.Chaman = 25
+|13JLv.Chaman = 25
+|14JLv.Chaman = 25
+|15JLv.Chaman = 25
+|16JLv.Chaman = 25
+|17JLv.Chaman = 30
+|18JLv.Chaman = 30
+|19JLv.Chaman = 40
+|20JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,94 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège d'Eclairs
+|icon = [[Image:Piège d'Eclairs.png]]
+
+|cast = 0.3s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = affects enemies within [[AOE]] range of trap
+
+|typeMagic = 
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 70
+|MPpLvl  = MP +20
+|MPcard  = MP -7
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège d'Eclairs Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège électrifiant qui s'active à l'approche d'un ennemi et inflige des dégâts sur le temps à tous les ennemis alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Magic Dégâts
+|fx1magn = +145
+|fx1pLvl = +145
+|fx1card = +60
+
+|fx2desc = Durée du piège
+|fx2magn = 60s
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = Portée de déclenchement
+|fx3magn = 1m
+|fx3pLvl = +0
+|fx3card = +0
+
+|fx4desc = Temps d'incantation
+|fx4magn = 1s
+|fx4pLvl = +0
+|fx4card = -0.1s
+
+|fx5desc = Temps de recharge
+|fx5magn = 60s
+|fx5pLvl = +0
+|fx5card = -1.8s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 70
+| 2mp = 90
+| 3mp = 110
+| 4mp = 130
+| 5mp = 150
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Magic Dégâts
+|1fx1 = +145
+|2fx1 = +290
+|3fx1 = +435
+|4fx1 = +580
+|5fx1 = +725
+|0fx2 = Durée du piège
+|1fx2 = 60s
+|0fx3 = Portée de déclenchement
+|1fx3 = 1m
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Piège de Flammes]] Lv1
+| 1JLv.Sagittaire = 40
+| 2JLv.Sagittaire = 40
+| 3JLv.Sagittaire = 40
+| 4JLv.Sagittaire = 40
+| 5JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

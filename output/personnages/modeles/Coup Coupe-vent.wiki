@@ -1,0 +1,105 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Coup Coupe-vent
+|icon = [[Image:Coup Coupe-vent.png]]
+
+|cast = 0s
+|cool = 5s
+|durn = 4s
+
+|tick = 
+|rnge = 
+|desc = Attaque qui augmente la Menace et qui inflige des dégâts de Vent sur le temps.L'effet s'ajoute aux ennmis à proximité de la ciblePeut être cumulé jusqu'à 3 fois.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 176
+|MPpLvl  = MP +11
+|MPcard  = MP -4
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coup Coupe-vent<Berserker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque qui augmente la Menace et qui inflige des dégâts de Vent sur le temps.<br>L'effet s'ajoute aux ennmis à proximité de la cible<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 104%
+|fx1pLvl = +24%
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 5s
+|fx2pLvl = +1s
+|fx2card = +0.4s
+
+|fx3desc = Temps de recharge
+|fx3magn = 5s
+|fx3pLvl = +nans
+|fx3card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 176
+| 2mp = 187
+| 3mp = 198
+| 4mp = 209
+| 5mp = 220
+| 6mp = 231
+| 7mp = 242
+| 8mp = 253
+| 9mp = 264
+|10mp = 275
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 104%
+|2fx1 = 128%
+|3fx1 = 152%
+|4fx1 = 176%
+|5fx1 = 200%
+|6fx1 = 224%
+|7fx1 = 248%
+|8fx1 = 272%
+|9fx1 = 296%
+|10fx1 = 320%
+
+<!-- prérequis par classe -->
+|preSkill.Berserker = [[Garde Défensive]] Lv1
+| 1JLv.Berserker = 0
+| 2JLv.Berserker = 0
+| 3JLv.Berserker = 0
+| 4JLv.Berserker = 0
+| 5JLv.Berserker = 0
+| 6JLv.Berserker = 0
+| 7JLv.Berserker = 0
+| 8JLv.Berserker = 0
+| 9JLv.Berserker = 0
+|10JLv.Berserker = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

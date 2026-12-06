@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tempête Electrique
+|icon = [[Image:Tempête Electrique.png]]
+
+|cast = 0s
+|cool = 20s
+|durn = 
+
+|tick = 
+|rnge = 10
+|desc = deliver [[air]] damage (4 hits)
+
+|typeMagic = air
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 424
+|MPpLvl  = MP +40
+|MPcard  = MP -42
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tempête Electrique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Taillade les ennemis à proximité à répétition avec des lames de vent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 210
+|fx1pLvl = +18
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Mag]]*
+|fx2magn = 31%
+|fx2pLvl = +10%
+|fx2card = +7.6%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 424
+| 2mp = 464
+| 3mp = 504
+| 4mp = 544
+| 5mp = 584
+| 6mp = 624
+| 7mp = 664
+| 8mp = 704
+| 9mp = 744
+|10mp = 784
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 210
+|2fx1 = 228
+|3fx1 = 246
+|4fx1 = 264
+|5fx1 = 282
+|6fx1 = 300
+|7fx1 = 318
+|8fx1 = 336
+|9fx1 = 354
+|10fx1 = 372
+|0fx2 = Dégâts = [[Att.Mag]]*
+|1fx2 = 0.31
+|2fx2 = 0.41
+|3fx2 = 0.51
+|4fx2 = 0.61
+|5fx2 = 0.71
+|6fx2 = 0.81
+|7fx2 = 0.91
+|8fx2 = 1.01
+|9fx2 = 1.11
+|10fx2 = 1.21
+
+<!-- prérequis par classe -->
+|preSkill.Chaman = [[Soutien des Vents]] Lv6
+| 1JLv.Chaman = 30
+| 2JLv.Chaman = 30
+| 3JLv.Chaman = 30
+| 4JLv.Chaman = 30
+| 5JLv.Chaman = 30
+| 6JLv.Chaman = 30
+| 7JLv.Chaman = 30
+| 8JLv.Chaman = 30
+| 9JLv.Chaman = 40
+|10JLv.Chaman = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

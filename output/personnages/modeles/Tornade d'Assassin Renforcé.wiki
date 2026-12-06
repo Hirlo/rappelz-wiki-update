@@ -1,0 +1,52 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tornade d'Assassin Renforcé
+|icon = [[Image:Tornade d'Assassin Renforcé.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente la Précision et les Coups Critiques.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tornade d'Assassin Renforcée<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Précision et les Coups Critiques. -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+
+<!-- coût en JP par niveau -->
+| 1jp = 120000000
+| 2jp = 360000000
+| 3jp = 1080000000
+| 4jp = 1580000000
+| 5jp = 2080000000
+| 6jp = 2147483647
+
+<!-- prérequis par classe -->
+|preSkill.Exécuteur = [[Tornade d'Assassin]] Lv1
+| 1JLv.Exécuteur = 0
+| 2JLv.Exécuteur = 0
+| 3JLv.Exécuteur = 0
+| 4JLv.Exécuteur = 102
+| 5JLv.Exécuteur = 105
+| 6JLv.Exécuteur = 110
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

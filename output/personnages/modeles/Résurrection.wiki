@@ -1,0 +1,118 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Résurrection
+|icon = [[Image:Résurrection.png]]
+
+|cast = 4s
+|cool = 10s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Ressuscite un membre du groupe en restituant une partie des points d'expérience perdus.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 65
+|MPpLvl  = MP +15
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Résurrection Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite un membre du groupe en restituant une partie des points d'expérience perdus.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's [[EXP]] restored
+|fx1magn = 16%
+|fx1pLvl = +1%
+|fx1card = +1%
+
+|fx2desc = target's [[HP]] and [[MP]] restored
+|fx2magn = 12%
+|fx2pLvl = +2%
+|fx2card = +2%
+
+|fx3desc = Temps d'incantation
+|fx3magn = 4s
+|fx3pLvl = -0s
+|fx3card = -0.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 65
+| 2mp = 80
+| 3mp = 95
+| 4mp = 110
+| 5mp = 125
+| 6mp = 140
+| 7mp = 155
+| 8mp = 170
+| 9mp = 185
+|10mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's [[EXP]] restored
+|1fx1 = 16%
+|2fx1 = 17%
+|3fx1 = 18%
+|4fx1 = 19%
+|5fx1 = 20%
+|6fx1 = 21%
+|7fx1 = 22%
+|8fx1 = 23%
+|9fx1 = 24%
+|10fx1 = 25%
+|0fx2 = target's [[HP]] and [[MP]] restored
+|1fx2 = 12%
+|2fx2 = 14%
+|3fx2 = 16%
+|4fx2 = 18%
+|5fx2 = 20%
+|6fx2 = 22%
+|7fx2 = 24%
+|8fx2 = 26%
+|9fx2 = 28%
+|10fx2 = 30%
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Soins]] Lv1
+| 1JLv.Clerc = 10
+| 2JLv.Clerc = 10
+| 3JLv.Clerc = 20
+| 4JLv.Clerc = 30
+| 5JLv.Clerc = 40
+
+|preSkill.Prêtre = [[Soins]] Lv11
+| 6JLv.Prêtre = 10
+| 7JLv.Prêtre = 10
+| 8JLv.Prêtre = 20
+| 9JLv.Prêtre = 30
+|10JLv.Prêtre = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

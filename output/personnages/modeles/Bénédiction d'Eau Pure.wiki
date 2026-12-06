@@ -1,0 +1,40 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Bénédiction d'Eau Pure
+|icon = [[Image:Bénédiction d'Eau Pure.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 16s
+
+|tick = 
+|rnge = 
+|desc = Donne un effet sur le temps lorsque l'adversaire est tué ou que de l'expérience est gagnée.Ne fonctionne que sur les adversaires dans votre tranche de niveau (15 niveaux de plus + ou -).
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction d'Eau Pure<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne un effet sur le temps lorsque l'adversaire est tué ou que de l'expérience est gagnée.<br>Ne fonctionne que sur les adversaires dans votre tranche de niveau (15 niveaux de plus + ou -).<#ffffff><BR><size:6><BR><size:10> -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = 
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

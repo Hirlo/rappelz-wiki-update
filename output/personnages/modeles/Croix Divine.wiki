@@ -1,0 +1,209 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Croix Divine
+|icon = [[Image:Croix Divine.png]]
+
+|cast = 0s
+|cool = 15s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Frappe la cible à deux reprises en formant un signe de croix.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 23
+|MPpLvl  = MP +12
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-10-20 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croix Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible à deux reprises en formant un signe de croix.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 106
+|fx1pLvl = +16
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 140%
+|fx2pLvl = +4%
+|fx2card = +5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 23
+| 2mp = 35
+| 3mp = 47
+| 4mp = 59
+| 5mp = 71
+| 6mp = 83
+| 7mp = 95
+| 8mp = 107
+| 9mp = 119
+|10mp = 131
+|11mp = 143
+|12mp = 155
+|13mp = 167
+|14mp = 179
+|15mp = 191
+|16mp = 203
+|17mp = 215
+|18mp = 227
+|19mp = 239
+|20mp = 251
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 106
+|2fx1 = 122
+|3fx1 = 138
+|4fx1 = 154
+|5fx1 = 170
+|6fx1 = 186
+|7fx1 = 202
+|8fx1 = 218
+|9fx1 = 234
+|10fx1 = 250
+|11fx1 = 266
+|12fx1 = 282
+|13fx1 = 298
+|14fx1 = 314
+|15fx1 = 330
+|16fx1 = 346
+|17fx1 = 362
+|18fx1 = 378
+|19fx1 = 394
+|20fx1 = 410
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.40
+|2fx2 = 1.44
+|3fx2 = 1.48
+|4fx2 = 1.52
+|5fx2 = 1.56
+|6fx2 = 1.60
+|7fx2 = 1.64
+|8fx2 = 1.68
+|9fx2 = 1.72
+|10fx2 = 1.76
+|11fx2 = 1.80
+|12fx2 = 1.84
+|13fx2 = 1.88
+|14fx2 = 1.92
+|15fx2 = 1.96
+|16fx2 = 2.00
+|17fx2 = 2.04
+|18fx2 = 2.08
+|19fx2 = 2.12
+|20fx2 = 2.16
+
+<!-- prérequis par classe -->
+|preSkill.Chevalier = [[Impact Lumineux]] Lv1
+| 1JLv.Chevalier = 10
+| 2JLv.Chevalier = 10
+| 3JLv.Chevalier = 10
+| 4JLv.Chevalier = 10
+| 5JLv.Chevalier = 20
+| 6JLv.Chevalier = 20
+| 7JLv.Chevalier = 30
+| 8JLv.Chevalier = 30
+| 9JLv.Chevalier = 40
+|10JLv.Chevalier = 40
+
+|preSkill.Charmeur = [[Eclat Divin]] Lv1
+| 1JLv.Charmeur = 20
+| 2JLv.Charmeur = 20
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 20
+| 5JLv.Charmeur = 20
+| 6JLv.Charmeur = 20
+| 7JLv.Charmeur = 30
+| 8JLv.Charmeur = 30
+| 9JLv.Charmeur = 40
+|10JLv.Charmeur = 40
+
+|preSkill.Paladin = [[Impact Lumineux]] Lv6
+|11JLv.Paladin = 10
+|12JLv.Paladin = 10
+|13JLv.Paladin = 10
+|14JLv.Paladin = 10
+|15JLv.Paladin = 20
+|16JLv.Paladin = 20
+|17JLv.Paladin = 30
+|18JLv.Paladin = 30
+|19JLv.Paladin = 40
+|20JLv.Paladin = 40
+
+|preSkill.Champion = [[Impact Lumineux]] Lv6
+|11JLv.Champion = 10
+|12JLv.Champion = 10
+|13JLv.Champion = 10
+|14JLv.Champion = 10
+|15JLv.Champion = 20
+|16JLv.Champion = 20
+|17JLv.Champion = 30
+|18JLv.Champion = 30
+|19JLv.Champion = 40
+|20JLv.Champion = 40
+
+|preSkill.Belluaire = [[Eclat Divin]] Lv6
+|11JLv.Belluaire = 15
+|12JLv.Belluaire = 15
+|13JLv.Belluaire = 15
+|14JLv.Belluaire = 15
+|15JLv.Belluaire = 20
+|16JLv.Belluaire = 20
+|17JLv.Belluaire = 30
+|18JLv.Belluaire = 30
+|19JLv.Belluaire = 40
+|20JLv.Belluaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

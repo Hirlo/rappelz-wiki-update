@@ -1,0 +1,155 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Restauration de Créature
+|icon = [[Image:Restauration de Créature.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 12s
+
+|tick = 
+|rnge = 30
+|desc = Restaure les HP de la créature et accélère sa régénération.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 42
+|MPpLvl  = MP +42
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure les HP de la créature et accélère sa régénération.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les [[HP]] de la cible de
+|fx1magn = 60
+|fx1pLvl = +60
+|fx1card = +0
+
+|fx2desc = target's [[HP]] increase par tick = 30%*[[Att.Mag]] +
+|fx2magn = 28
+|fx2pLvl = +28
+|fx2card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 42
+| 2mp = 84
+| 3mp = 126
+| 4mp = 168
+| 5mp = 210
+| 6mp = 252
+| 7mp = 294
+| 8mp = 336
+| 9mp = 378
+|10mp = 420
+|11mp = 462
+|12mp = 504
+|13mp = 546
+|14mp = 588
+|15mp = 630
+|16mp = 672
+|17mp = 714
+|18mp = 756
+|19mp = 798
+|20mp = 840
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les [[HP]] de la cible de
+|1fx1 = 60
+|2fx1 = 120
+|3fx1 = 180
+|4fx1 = 240
+|5fx1 = 300
+|6fx1 = 360
+|7fx1 = 420
+|8fx1 = 480
+|9fx1 = 540
+|10fx1 = 600
+|0fx2 = target's [[HP]] increase par tick = 30%*[[Att.Mag]] +
+|1fx2 = 28
+|2fx2 = 56
+|3fx2 = 84
+|4fx2 = 112
+|5fx2 = 140
+|6fx2 = 168
+|7fx2 = 196
+|8fx2 = 224
+|9fx2 = 252
+|10fx2 = 280
+
+<!-- prérequis par classe -->
+|preSkill.Charmeur = [[Soins de Créature]] Lv1
+| 1JLv.Charmeur = 20
+| 2JLv.Charmeur = 20
+| 3JLv.Charmeur = 20
+| 4JLv.Charmeur = 30
+| 5JLv.Charmeur = 40
+
+|preSkill.Belluaire = [[Soins de Créature]] Lv11
+| 6JLv.Belluaire = 20
+| 7JLv.Belluaire = 20
+| 8JLv.Belluaire = 20
+| 9JLv.Belluaire = 30
+|10JLv.Belluaire = 40
+
+|preSkill.Bestiaire = [[Maître de l'Infini]] Lv1
+|11JLv.Bestiaire = 0
+|12JLv.Bestiaire = 0
+|13JLv.Bestiaire = 0
+|14JLv.Bestiaire = 0
+|15JLv.Bestiaire = 0
+|16JLv.Bestiaire = 0
+|17JLv.Bestiaire = 0
+|18JLv.Bestiaire = 0
+|19JLv.Bestiaire = 0
+|20JLv.Bestiaire = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

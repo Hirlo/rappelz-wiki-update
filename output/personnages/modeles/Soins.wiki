@@ -1,0 +1,206 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Soins
+|icon = [[Image:Soins.png]]
+
+|cast = 2.5s
+|cool = 8s
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = Restaure une partie des HP de la cible.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 91
+|MPpLvl  = MP +56
+|MPcard  = MP -10
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une partie des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's [[HP]] increase = 30%*[[Att.Mag]] +
+|fx1magn = 220
+|fx1pLvl = +140
+|fx1card = +140
+
+|fx2desc = Augmente la menace de
+|fx2magn = 200%
+|fx2pLvl = +10%
+|fx2card = +0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
+|22lv = 22
+|23lv = 23
+|24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+|21jp = 131000
+|22jp = 245000
+|23jp = 458000
+|24jp = 856000
+|25jp = 1599000
+|26jp = 2987000
+|27jp = 5578000
+|28jp = 10419000
+|29jp = 19461000
+|30jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 91
+| 2mp = 147
+| 3mp = 203
+| 4mp = 259
+| 5mp = 315
+| 6mp = 371
+| 7mp = 427
+| 8mp = 483
+| 9mp = 539
+|10mp = 595
+|11mp = 651
+|12mp = 707
+|13mp = 763
+|14mp = 819
+|15mp = 875
+|16mp = 931
+|17mp = 987
+|18mp = 1043
+|19mp = 1099
+|20mp = 1155
+|21mp = 1211
+|22mp = 1267
+|23mp = 1323
+|24mp = 1379
+|25mp = 1435
+|26mp = 1491
+|27mp = 1547
+|28mp = 1603
+|29mp = 1659
+|30mp = 1715
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's [[HP]] increase = 30%*[[Att.Mag]] +
+|1fx1 = 220
+|2fx1 = 360
+|3fx1 = 500
+|4fx1 = 640
+|5fx1 = 780
+|6fx1 = 920
+|7fx1 = 1060
+|8fx1 = 1200
+|9fx1 = 1340
+|10fx1 = 1480
+|11fx1 = 1620
+|12fx1 = 1760
+|13fx1 = 1900
+|14fx1 = 2040
+|15fx1 = 2180
+|16fx1 = 2320
+|17fx1 = 2460
+|18fx1 = 2600
+|19fx1 = 2740
+|20fx1 = 2880
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Premiers Soins]] Lv2
+| 1JLv.Clerc = 5
+| 2JLv.Clerc = 5
+| 3JLv.Clerc = 10
+| 4JLv.Clerc = 10
+| 5JLv.Clerc = 20
+| 6JLv.Clerc = 20
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Sage = [[Premiers Soins]] Lv2
+|11JLv.Sage = 5
+|12JLv.Sage = 5
+|13JLv.Sage = 10
+|14JLv.Sage = 10
+|15JLv.Sage = 20
+|16JLv.Sage = 20
+|17JLv.Sage = 30
+|18JLv.Sage = 30
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Prêtre = [[Premiers Soins]] Lv6
+|11JLv.Prêtre = 5
+|12JLv.Prêtre = 5
+|13JLv.Prêtre = 10
+|14JLv.Prêtre = 10
+|15JLv.Prêtre = 20
+|16JLv.Prêtre = 20
+|17JLv.Prêtre = 30
+|18JLv.Prêtre = 30
+|19JLv.Prêtre = 40
+|20JLv.Prêtre = 40
+
+|preSkill.Oracle = [[Ange de la Résurrection]] Lv1
+|21JLv.Oracle = 0
+|22JLv.Oracle = 0
+|23JLv.Oracle = 0
+|24JLv.Oracle = 0
+|25JLv.Oracle = 0
+|26JLv.Oracle = 0
+|27JLv.Oracle = 0
+|28JLv.Oracle = 0
+|29JLv.Oracle = 0
+|30JLv.Oracle = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

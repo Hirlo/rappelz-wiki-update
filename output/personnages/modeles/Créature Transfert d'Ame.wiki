@@ -1,0 +1,97 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Créature Transfert d'Ame
+|icon = [[Image:Créature Transfert d'Ame.png]]
+
+|cast = 1.5s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 20
+|desc = Transfère les MP de l'utilisateur vers la créature ciblée.
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 70
+|MPpLvl  = MP +50
+|MPcard  = MP -7
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Transfert d'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Transfère les MP de l'utilisateur vers la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[MP]] du familier de
+|fx1magn = 40
+|fx1pLvl = +40
+|fx1card = +35
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 70
+| 2mp = 120
+| 3mp = 170
+| 4mp = 220
+| 5mp = 270
+| 6mp = 320
+| 7mp = 370
+| 8mp = 420
+| 9mp = 470
+|10mp = 520
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[MP]] du familier de
+|1fx1 = 40
+|2fx1 = 80
+|3fx1 = 120
+|4fx1 = 160
+|5fx1 = 200
+|6fx1 = 240
+|7fx1 = 280
+|8fx1 = 320
+|9fx1 = 360
+|10fx1 = 400
+
+<!-- prérequis par classe -->
+|preSkill.Invocateur = [[Soutien Spirituel]] Lv1
+| 1JLv.Invocateur = 15
+| 2JLv.Invocateur = 15
+| 3JLv.Invocateur = 20
+| 4JLv.Invocateur = 30
+| 5JLv.Invocateur = 40
+
+|preSkill.Cabaliste = [[Soutien Spirituel]] Lv11
+| 6JLv.Cabaliste = 15
+| 7JLv.Cabaliste = 15
+| 8JLv.Cabaliste = 20
+| 9JLv.Cabaliste = 30
+|10JLv.Cabaliste = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

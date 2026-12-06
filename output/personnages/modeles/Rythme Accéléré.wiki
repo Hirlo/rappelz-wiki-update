@@ -1,0 +1,75 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Rythme Accéléré
+|icon = [[Image:Rythme Accéléré.png]]
+
+|cast = 1.5s
+|cool = 50s
+|durn = 10min
+
+|tick = 
+|rnge = 
+|desc = Augmente la rapidité.
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 20
+|MPpLvl  = MP +5
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rythme Accéléré Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Stats & Ability#Mov.Spd|Mov.Spd]] de
+|fx1magn = 9
+|fx1pLvl = +4
+|fx1card = +1
+
+|fx2desc = Durée
+|fx2magn = 10min
+|fx2pLvl = +0s
+|fx2card = +10s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 1380
+| 3jp = 5000
+| 4jp = 12100
+| 5jp = 24000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 20
+| 2mp = 25
+| 3mp = 30
+| 4mp = 35
+| 5mp = 40
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Stats & Ability#Mov.Spd|Mov.Spd]] de
+|1fx1 = 9
+|2fx1 = 13
+|3fx1 = 17
+|4fx1 = 21
+|5fx1 = 25
+
+<!-- prérequis par classe -->
+|preSkill.Rôdeur = [[Concentration]] Lv1
+| 1JLv.Rôdeur = 15
+| 2JLv.Rôdeur = 15
+| 3JLv.Rôdeur = 20
+| 4JLv.Rôdeur = 30
+| 5JLv.Rôdeur = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

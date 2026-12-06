@@ -1,0 +1,105 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fumée Pétrifiante
+|icon = [[Image:Fumée Pétrifiante.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 10s
+
+|tick = 
+|rnge = 16
+|desc = Explose le cadavre ciblé pour pétrifier les ennemis à proximité.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 110
+|MPpLvl  = MP +10
+|MPcard  = MP -11
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fumée Pétrifiante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Explose le cadavre ciblé pour pétrifier les ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 7
+|fx1pLvl = +2
+|fx1card = +0
+
+|fx2desc = Temps d'incantation
+|fx2magn = 1.5s
+|fx2pLvl = 0
+|fx2card = -7%
+
+|fx3desc = Durée
+|fx3magn = 10s
+|fx3pLvl = +0
+|fx3card = +0.5s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 46200
+| 3jp = 54000
+| 4jp = 76100
+| 5jp = 87400
+| 6jp = 121000
+| 7jp = 137000
+| 8jp = 154000
+| 9jp = 216000
+|10jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 110
+| 2mp = 120
+| 3mp = 130
+| 4mp = 140
+| 5mp = 150
+| 6mp = 160
+| 7mp = 170
+| 8mp = 180
+| 9mp = 190
+|10mp = 200
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 7
+|2fx1 = 9
+|3fx1 = 11
+|4fx1 = 13
+|5fx1 = 15
+|6fx1 = 17
+|7fx1 = 19
+|8fx1 = 21
+|9fx1 = 23
+|10fx1 = 25
+
+<!-- prérequis par classe -->
+|preSkill.Sorcier = [[Faiblesse Enfumée]] Lv1
+| 1JLv.Sorcier = 20
+| 2JLv.Sorcier = 20
+| 3JLv.Sorcier = 20
+| 4JLv.Sorcier = 20
+| 5JLv.Sorcier = 20
+| 6JLv.Sorcier = 20
+| 7JLv.Sorcier = 30
+| 8JLv.Sorcier = 30
+| 9JLv.Sorcier = 40
+|10JLv.Sorcier = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

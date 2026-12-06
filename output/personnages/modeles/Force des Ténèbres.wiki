@@ -1,0 +1,144 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Force des Ténèbres
+|icon = [[Image:Force des Ténèbres.png]]
+
+|cast = 2s
+|cool = 15s
+|durn = 30min
+
+|tick = 
+|rnge = 30
+|desc = Ajoute des dégâts d'ombre à vos attaques de base ainsi qu'aux personnages vous entourant.
+
+|typeMagic = ombre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 60
+|MPpLvl  = MP +20
+|MPcard  = MP -6
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts d'ombre à vos attaques de base ainsi qu'aux personnages vous entourant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente les dégâts de
+|fx1magn = 24
+|fx1pLvl = +16
+|fx1card = +16
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0s
+|fx2card = +54s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 1240
+| 3jp = 4500
+| 4jp = 10900
+| 5jp = 21600
+| 6jp = 39000
+| 7jp = 54000
+| 8jp = 87400
+| 9jp = 137000
+|10jp = 216000
+|11jp = 131000
+|12jp = 245000
+|13jp = 458000
+|14jp = 856000
+|15jp = 1599000
+|16jp = 2987000
+|17jp = 5578000
+|18jp = 10419000
+|19jp = 19461000
+|20jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 60
+| 2mp = 80
+| 3mp = 100
+| 4mp = 120
+| 5mp = 140
+| 6mp = 160
+| 7mp = 180
+| 8mp = 200
+| 9mp = 220
+|10mp = 240
+|11mp = 260
+|12mp = 280
+|13mp = 300
+|14mp = 320
+|15mp = 340
+|16mp = 360
+|17mp = 380
+|18mp = 400
+|19mp = 420
+|20mp = 440
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente les dégâts de
+|1fx1 = 24
+|2fx1 = 40
+|3fx1 = 56
+|4fx1 = 72
+|5fx1 = 88
+|6fx1 = 104
+|7fx1 = 120
+|8fx1 = 136
+|9fx1 = 152
+|10fx1 = 168
+
+<!-- prérequis par classe -->
+|preSkill.Mage = [[Préservation des Ténèbres]] Lv1
+| 1JLv.Mage = 30
+| 2JLv.Mage = 30
+| 3JLv.Mage = 30
+| 4JLv.Mage = 30
+| 5JLv.Mage = 40
+
+|preSkill.Elémentaliste = [[Flèches des Ténèbres]] Lv6
+| 6JLv.Elémentaliste = 15
+| 7JLv.Elémentaliste = 15
+| 8JLv.Elémentaliste = 20
+| 9JLv.Elémentaliste = 30
+|10JLv.Elémentaliste = 40
+
+|preSkill.MagicienduChaos = [[Inversion du Temps]] Lv1
+|11JLv.MagicienduChaos = 0
+|12JLv.MagicienduChaos = 0
+|13JLv.MagicienduChaos = 0
+|14JLv.MagicienduChaos = 0
+|15JLv.MagicienduChaos = 0
+|16JLv.MagicienduChaos = 0
+|17JLv.MagicienduChaos = 0
+|18JLv.MagicienduChaos = 0
+|19JLv.MagicienduChaos = 0
+|20JLv.MagicienduChaos = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

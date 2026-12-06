@@ -1,0 +1,111 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Danse Funeste
+|icon = [[Image:Danse Funeste.png]]
+
+|cast = 0s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Danse funeste qui lacère la cible à de multiples reprises.Nécessite : Double Dagues ~ Double Epées
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 396
+|MPpLvl  = MP +82
+|MPcard  = MP -60
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Danse Funeste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Danse funeste qui lacère la cible à de multiples reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts fixes
+|fx1magn = 138
+|fx1pLvl = +18
+|fx1card = +70
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 38.3%
+|fx2pLvl = +10%
+|fx2card = +6.5%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 396
+| 2mp = 478
+| 3mp = 560
+| 4mp = 642
+| 5mp = 724
+| 6mp = 806
+| 7mp = 888
+| 8mp = 970
+| 9mp = 1052
+|10mp = 1134
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
+|1fx1 = 138
+|2fx1 = 156
+|3fx1 = 174
+|4fx1 = 192
+|5fx1 = 210
+|6fx1 = 228
+|7fx1 = 246
+|8fx1 = 264
+|9fx1 = 282
+|10fx1 = 300
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = .383
+|2fx2 = .483
+|3fx2 = .583
+|4fx2 = .683
+|5fx2 = .783
+|6fx2 = .883
+|7fx2 = .983
+|8fx2 = 1.083
+|9fx2 = 1.183
+|10fx2 = 1.283
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Fureur de l'Assassin]] Lv4
+| 1JLv.Assassin = 20
+| 2JLv.Assassin = 20
+| 3JLv.Assassin = 20
+| 4JLv.Assassin = 20
+| 5JLv.Assassin = 20
+| 6JLv.Assassin = 20
+| 7JLv.Assassin = 30
+| 8JLv.Assassin = 30
+| 9JLv.Assassin = 40
+|10JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

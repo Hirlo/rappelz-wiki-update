@@ -1,0 +1,70 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Cape de l'Ombre
+|icon = [[Image:Cape de l'Ombre.png]]
+
+|cast = 0s
+|cool = 100s
+|durn = 2min
+
+|tick = 
+|rnge = 1
+|desc = make caster hide, also had a chance to give 2 cloaked skill attacks
+
+|typeMagic = 
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 60
+|MPpLvl  = MP +10
+|MPcard  = MP -30
+
+<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cape de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Un camouflage qui rend presque invisible. La rapidité augmente relativement au niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Vitesse de déplacement decreased by
+|fx1magn = 50%
+|fx1pLvl = -2%
+|fx1card = -2%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 60000
+| 3jp = 97100
+| 4jp = 152000
+| 5jp = 241000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 60
+| 2mp = 70
+| 3mp = 80
+| 4mp = 90
+| 5mp = 100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Vitesse de déplacement decreased by
+|1fx1 = 50%
+|2fx1 = 48%
+|3fx1 = 46%
+|4fx1 = 44%
+|5fx1 = 42%
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = 
+| 1JLv.Assassin = 1
+| 2JLv.Assassin = 10
+| 3JLv.Assassin = 20
+| 4JLv.Assassin = 30
+| 5JLv.Assassin = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,50 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Souffle d'Angoisse
+|icon = [[Image:Souffle d'Angoisse.png]]
+
+|cast = 0.5s
+|cool = 10s
+|durn = 
+
+|tick = 
+|rnge = 3
+|desc = Frappe rapidement la cible à plusieurs reprises. Uniquement pour les armes de corps à corps. Cette compétence est affectée par les objets et autres compétences.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 2230
+|MPpLvl  = MP +30
+|MPcard  = MP -45
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle d'Angoisse<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe rapidement la cible à plusieurs reprises. Uniquement pour les armes de corps à corps.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 120%
+|fx1pLvl = +0
+|fx1card = +120000%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 2230
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 120%
+
+<!-- prérequis par classe -->
+|preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv2
+| 1JLv.Kahuna = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

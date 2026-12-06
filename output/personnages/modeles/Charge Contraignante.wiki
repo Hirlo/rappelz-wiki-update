@@ -1,0 +1,178 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Charge Contraignante
+|icon = [[Image:Charge Contraignante.png]]
+
+|cast = 0.5s
+|cool = 40s
+|durn = 3s
+
+|tick = 
+|rnge = 
+|desc = longbow damages and holds the target
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 16
+|MPpLvl  = MP +8
+|MPcard  = MP -2
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge Contraignante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Peut brièvement figer la cible sur place<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc Long<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts de base
+|fx1magn = 30
+|fx1pLvl = +30
+|fx1card = +35
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 100%
+|fx2pLvl = +5%
+|fx2card = +5%
+
+|fx3desc = Augmente la menace de
+|fx3magn = 80%
+|fx3pLvl = +0
+|fx3card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 200
+| 2jp = 670
+| 3jp = 1380
+| 4jp = 3000
+| 5jp = 5000
+| 6jp = 8720
+| 7jp = 12100
+| 8jp = 15800
+| 9jp = 24000
+|10jp = 29800
+|11jp = 43400
+|12jp = 51400
+|13jp = 60000
+|14jp = 84600
+|15jp = 97100
+|16jp = 135000
+|17jp = 152000
+|18jp = 171000
+|19jp = 241000
+|20jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 16
+| 2mp = 24
+| 3mp = 32
+| 4mp = 40
+| 5mp = 48
+| 6mp = 56
+| 7mp = 64
+| 8mp = 72
+| 9mp = 80
+|10mp = 88
+|11mp = 96
+|12mp = 104
+|13mp = 112
+|14mp = 120
+|15mp = 128
+|16mp = 136
+|17mp = 144
+|18mp = 152
+|19mp = 160
+|20mp = 168
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts de base
+|1fx1 = 30
+|2fx1 = 60
+|3fx1 = 90
+|4fx1 = 120
+|5fx1 = 150
+|6fx1 = 180
+|7fx1 = 210
+|8fx1 = 240
+|9fx1 = 270
+|10fx1 = 300
+|11fx1 = 330
+|12fx1 = 360
+|13fx1 = 390
+|14fx1 = 420
+|15fx1 = 450
+|16fx1 = 480
+|17fx1 = 510
+|18fx1 = 540
+|19fx1 = 570
+|20fx1 = 600
+|0fx2 = Dégâts = [[Att.Phys]] ×
+|1fx2 = 1.0
+|2fx2 = 1.05
+|3fx2 = 1.1
+|4fx2 = 1.15
+|5fx2 = 1.2
+|6fx2 = 1.25
+|7fx2 = 1.3
+|8fx2 = 1.35
+|9fx2 = 1.4
+|10fx2 = 1.45
+|11fx2 = 1.5
+|12fx2 = 1.55
+|13fx2 = 1.6
+|14fx2 = 1.65
+|15fx2 = 1.7
+|16fx2 = 1.75
+|17fx2 = 1.8
+|18fx2 = 1.85
+|19fx2 = 1.9
+|20fx2 = 1.95
+
+<!-- prérequis par classe -->
+|preSkill.Mercenaire = [[Flèche Anesthésiante]] Lv1
+| 1JLv.Mercenaire = 10
+| 2JLv.Mercenaire = 10
+| 3JLv.Mercenaire = 10
+| 4JLv.Mercenaire = 10
+| 5JLv.Mercenaire = 20
+| 6JLv.Mercenaire = 20
+| 7JLv.Mercenaire = 30
+| 8JLv.Mercenaire = 30
+| 9JLv.Mercenaire = 40
+|10JLv.Mercenaire = 40
+
+|preSkill.Sagittaire = [[Flèche Anesthésiante]] Lv6
+|11JLv.Sagittaire = 15
+|12JLv.Sagittaire = 15
+|13JLv.Sagittaire = 15
+|14JLv.Sagittaire = 15
+|15JLv.Sagittaire = 20
+|16JLv.Sagittaire = 20
+|17JLv.Sagittaire = 30
+|18JLv.Sagittaire = 30
+|19JLv.Sagittaire = 40
+|20JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

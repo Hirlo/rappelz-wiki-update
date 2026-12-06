@@ -1,0 +1,46 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Acuité
+|icon = [[Image:Acuité.png]]
+
+|cast = 0.5s
+|cool = 15s
+|durn = 1h
+
+|tick = 
+|rnge = 30
+|desc = Augmente l'Attaque, l'Agilité et la Dextérité. Affecte l'ensemble du groupe et les créatures.
+
+|typeMagic = terre
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 670
+|MPpLvl  = MP +10
+|MPcard  = MP -20
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Acuité<Shadow stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque, l'Agilité et la Dextérité. Affecte l'ensemble du groupe et les créatures.<#ffffff><BR><size:10><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 1h
+|fx1pLvl = +0
+|fx1card = +1min
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 670
+
+<!-- prérequis par classe -->
+|preSkill.Prédateur = [[Volonté d'Acier]] Lv2
+| 1JLv.Prédateur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

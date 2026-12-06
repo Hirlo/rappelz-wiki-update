@@ -1,0 +1,51 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Ténèbres Immortelles
+|icon = [[Image:Ténèbres Immortelles.png]]
+
+|cast = 0s
+|cool = 10s
+|durn = 5s
+
+|tick = 
+|rnge = 16
+|desc = Inflige des dégâts d'Ombre sur le temps.
+
+|typeMagic = ombre
+|typeAttck = magie
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 1480
+|MPpLvl  = MP +80
+|MPcard  = MP -44
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ténèbres Immortelles<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts d'Ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 5s
+|fx1pLvl = +0
+|fx1card = +0.2s
+
+|fx2desc = Temps de recharge
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+
+<!-- coût en MP par utilisation -->
+| 1mp = 1480
+
+<!-- prérequis par classe -->
+|preSkill.Nécromancien = [[Frayeur Eternelle]] Lv2
+| 1JLv.Nécromancien = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

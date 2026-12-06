@@ -1,0 +1,146 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Piège Affaiblissant
+|icon = [[Image:Piège Affaiblissant.png]]
+
+|cast = 1s
+|cool = 10s
+|durn = 15s
+
+|tick = 
+|rnge = 
+|desc = affects enemies within [[AOE]] range of trap
+
+|typeMagic = 
+|typeAttck = piège
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 50
+|MPpLvl  = MP +10
+|MPcard  = MP -5
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège Affaiblissant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège qui s'active à l'approche d'un ennemi, infligeant des dégâts à tous les ennemis alentours et diminuant l'attaque et la défense des cibles.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts
+|fx1magn = 430
+|fx1pLvl = +30
+|fx1card = +0
+
+|fx2desc = Réduit [[Att.Phys]] de la cible de
+|fx2magn = 90
+|fx2pLvl = +10
+|fx2card = +0
+
+|fx3desc = Réduit [[Déf.Phys]] de la cible de
+|fx3magn = 90
+|fx3pLvl = +10
+|fx3card = +0
+
+|fx4desc = casting delay
+|fx4magn = +0
+|fx4pLvl = +0
+|fx4card = -10%
+
+|fx5desc = Temps de recharge
+|fx5magn = +0
+|fx5pLvl = +0
+|fx5card = -3%
+
+|fx6desc = Durée du piège
+|fx6magn = 60s
+|fx6pLvl = +0
+|fx6card = +0
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 43400
+| 2jp = 51400
+| 3jp = 60000
+| 4jp = 84600
+| 5jp = 97100
+| 6jp = 135000
+| 7jp = 152000
+| 8jp = 171000
+| 9jp = 241000
+|10jp = 281000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 50
+| 2mp = 60
+| 3mp = 70
+| 4mp = 80
+| 5mp = 90
+| 6mp = 100
+| 7mp = 110
+| 8mp = 120
+| 9mp = 130
+|10mp = 140
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts
+|1fx1 = 430
+|2fx1 = 460
+|3fx1 = 490
+|4fx1 = 520
+|5fx1 = 550
+|6fx1 = 580
+|7fx1 = 610
+|8fx1 = 640
+|9fx1 = 670
+|10fx1 = 700
+|0fx2 = Réduit [[Att.Phys]] de la cible de
+|1fx2 = 90
+|2fx2 = 100
+|3fx2 = 110
+|4fx2 = 120
+|5fx2 = 130
+|6fx2 = 140
+|7fx2 = 150
+|8fx2 = 160
+|9fx2 = 170
+|10fx2 = 180
+|0fx3 = Réduit [[Déf.Phys]] de la cible de
+|1fx3 = 90
+|2fx3 = 100
+|3fx3 = 110
+|4fx3 = 120
+|5fx3 = 130
+|6fx3 = 140
+|7fx3 = 150
+|8fx3 = 160
+|9fx3 = 170
+|10fx3 = 180
+|0fx4 = casting delay
+|1fx4 = 60s
+|0fx5 = Temps de recharge
+|1fx5 = 1m
+
+<!-- prérequis par classe -->
+|preSkill.Sagittaire = [[Œil du Prédateur]] Lv1
+| 1JLv.Sagittaire = 10
+| 2JLv.Sagittaire = 10
+| 3JLv.Sagittaire = 10
+| 4JLv.Sagittaire = 10
+| 5JLv.Sagittaire = 20
+| 6JLv.Sagittaire = 20
+| 7JLv.Sagittaire = 30
+| 8JLv.Sagittaire = 30
+| 9JLv.Sagittaire = 40
+|10JLv.Sagittaire = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

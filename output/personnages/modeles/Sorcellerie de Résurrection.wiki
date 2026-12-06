@@ -1,0 +1,86 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sorcellerie de Résurrection
+|icon = [[Image:Sorcellerie de Résurrection.png]]
+
+|cast = 6s
+|cool = 1min
+|durn = 
+
+|tick = 
+|rnge = 30
+|desc = resurrect target & restore some [[EXP]]
+
+|typeMagic = eau
+|typeAttck = 
+|typeBenef = ciblé
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 179
+|MPpLvl  = MP +29
+|MPcard  = MP -17
+
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie de Résurrection Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite un membre du groupe en restituant une partie de l'expérience perdue.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = target's [[HP]] and [[MP]] restored
+|fx1magn = 22%
+|fx1pLvl = +2%
+|fx1card = +0
+
+|fx2desc = target's [[EXP]] restored
+|fx2magn = 21%
+|fx2pLvl = +1%
+|fx2card = +1%
+
+|fx3desc = Temps d'incantation
+|fx3magn = 6s
+|fx3pLvl = -0s
+|fx3card = -0.2s
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+
+<!-- coût en JP par niveau -->
+| 1jp = 39000
+| 2jp = 54000
+| 3jp = 87400
+| 4jp = 137000
+| 5jp = 216000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 179
+| 2mp = 208
+| 3mp = 237
+| 4mp = 266
+| 5mp = 295
+
+<!-- effets cumulés par niveau -->
+|0fx1 = target's [[HP]] and [[MP]] restored
+|1fx1 = 22%
+|2fx1 = 24%
+|3fx1 = 26%
+|4fx1 = 28%
+|5fx1 = 30%
+|0fx2 = target's [[EXP]] restored
+|1fx2 = 21%
+|2fx2 = 22%
+|3fx2 = 23%
+|4fx2 = 24%
+|5fx2 = 25%
+
+<!-- prérequis par classe -->
+|preSkill.Druide = [[Sorcellerie de l'Ame]] Lv1
+| 1JLv.Druide = 25
+| 2JLv.Druide = 25
+| 3JLv.Druide = 25
+| 4JLv.Druide = 30
+| 5JLv.Druide = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

@@ -1,0 +1,100 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tornade de Dagues Aiguisées
+|icon = [[Image:Tornade de Dagues Aiguisées.png]]
+
+|cast = 0s
+|cool = 30s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Vous permet de frapper votre adversaire aussi vite que l'air en l'attaquant à répétition et en l'assommant légèrement.
+
+|typeMagic = 
+|typeAttck = cac
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 735
+|MPpLvl  = MP +35
+|MPcard  = MP -32
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tornade de Dagues Aiguisées<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous permet de frapper votre adversaire aussi vite que l'air en l'attaquant  à répétition et en l'assommant légèrement.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 55%
+|fx1pLvl = +5%
+|fx1card = 
+
+|fx2desc = Temps de recharge
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = -3.0%
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+
+<!-- coût en JP par niveau -->
+| 1jp = 131000
+| 2jp = 245000
+| 3jp = 458000
+| 4jp = 856000
+| 5jp = 1599000
+| 6jp = 2987000
+| 7jp = 5578000
+| 8jp = 10419000
+| 9jp = 19461000
+|10jp = 36348000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 735
+| 2mp = 770
+| 3mp = 805
+| 4mp = 840
+| 5mp = 875
+| 6mp = 910
+| 7mp = 945
+| 8mp = 980
+| 9mp = 1015
+|10mp = 1050
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 55%
+|2fx1 = 60%
+|3fx1 = 65%
+|4fx1 = 70%
+|5fx1 = 75%
+|6fx1 = 80%
+|7fx1 = 85%
+|8fx1 = 90%
+|9fx1 = 95%
+|10fx1 = 100%
+
+<!-- prérequis par classe -->
+|preSkill.Démoniste = [[Double Impact Eclair]] Lv1
+| 1JLv.Démoniste = 0
+| 2JLv.Démoniste = 0
+| 3JLv.Démoniste = 0
+| 4JLv.Démoniste = 0
+| 5JLv.Démoniste = 0
+| 6JLv.Démoniste = 0
+| 7JLv.Démoniste = 0
+| 8JLv.Démoniste = 0
+| 9JLv.Démoniste = 0
+|10JLv.Démoniste = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

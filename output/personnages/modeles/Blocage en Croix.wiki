@@ -1,0 +1,69 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Blocage en Croix
+|icon = [[Image:Blocage en Croix.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Augmente les chances de blocages si deux épées ou deux poignards sont équipés.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Blocage en Croix Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de blocages si deux épées ou deux poignards sont équipés.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 15s
+|fx1pLvl = +5s
+|fx1card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+
+<!-- coût en JP par niveau -->
+| 1jp = 52000
+| 2jp = 72000
+| 3jp = 116000
+| 4jp = 183000
+| 5jp = 289000
+| 6jp = 1173000
+| 7jp = 4279000
+| 8jp = 15609000
+| 9jp = 56940000
+
+<!-- prérequis par classe -->
+|preSkill.Assassin = [[Expert des Doubles Armes]] Lv6
+| 1JLv.Assassin = 10
+| 2JLv.Assassin = 10
+| 3JLv.Assassin = 20
+| 4JLv.Assassin = 30
+| 5JLv.Assassin = 40
+
+|preSkill.Exécuteur = [[Prière de Surate]] Lv1
+| 6JLv.Exécuteur = 0
+| 7JLv.Exécuteur = 0
+| 8JLv.Exécuteur = 0
+| 9JLv.Exécuteur = 0
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

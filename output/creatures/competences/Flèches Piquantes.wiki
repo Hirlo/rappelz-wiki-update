@@ -1,0 +1,54 @@
+<!-- Client FR 2021-04-05 | skill_id=7709 | EN=Stinging Arrows | icon=icon_skill_passive_7709 -->
+{{Compétence Familier 5col
+|Compétence = Flèches Piquantes
+|libellé = Augmente les dégâts des attaques de base.Cette compétence est affectée par les objets et les compétences.
+|incantation = Passif
+|réutilisation = -
+|Entete1 = Niveau
+|Entete2 = CP
+|Entete3 = Coût en MP
+|Entete4 = Coût en MP
+|Entete5 = Requis
+|Niv = 5
+|SgnAv1 = 
+|Val1 = 0
+|Inc1 = 0
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 0
+|Inc2 = 0
+|SgnAp2 = 
+|CP = 1
+|Req1 = 
+|Req2 = 
+|Req3 = 
+|Req4 = 
+|Req5 = 
+|Req6 = 
+|Req7 = 
+|Req8 = 
+|Req9 = 
+|Req10 = 
+|Req11 = 
+|Req12 = 
+|Req13 = 
+|Req14 = 
+|Req15 = 
+|Req16 = 
+|Req17 = 
+|Req18 = 
+|Req19 = 
+|Req20 = 
+|Req21 = 
+|Req22 = 
+|Req23 = 
+|Req24 = 
+|Req25 = 
+|Req26 = 
+|Req27 = 
+|Req28 = 
+|Req29 = 
+|Req30 = 
+}}
+[[Catégorie:Compétence]]
+[[Catégorie:Compétence passive]]
