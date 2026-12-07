@@ -398,16 +398,26 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
         elif v[4] > 0:
             add_block("Bonus principal", v[4] * 100.0, 0.0, is_pct=True)
 
-    # 5. State effects from db_tenacity.rdb (direct state or proc state in v[0])
-    target_state = state
-    if not target_state and states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10054, 10056, 32032) and v[0] > 0:
-        target_state = states_by_id.get(int(round(v[0])))
+    # 5. State effects from db_tenacity.rdb (direct state, dual-state 300..399 in v[0]/v[5], or proc state in v[0])
+    target_states: list[tuple[dict, bool, str]] = []  # (state_obj, use_skill_slv, suffix_label)
+    if state:
+        target_states.append((state, True, ""))
+    elif states_by_id and 300 <= et <= 399:
+        if v[5] > 100 and int(round(v[5])) in states_by_id:
+            target_states.append((states_by_id[int(round(v[5]))], True, " (lanceur)"))
+        if v[0] > 100 and int(round(v[0])) in states_by_id:
+            lbl = " (cible)" if target_states else ""
+            target_states.append((states_by_id[int(round(v[0]))], True, lbl))
+    elif states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10054, 10056, 32032) and v[0] > 0:
+        st_proc = states_by_id.get(int(round(v[0])))
+        if st_proc:
+            target_states.append((st_proc, False, ""))
 
-    if target_state:
+    for target_state, use_skill_slv, lbl_suf in target_states:
         slv_base = skill["state_level_base"]
         slv_per = skill["state_level_per_skl"]
         slv_card = skill["state_level_per_enhance"]
-        if not state:
+        if not use_skill_slv:
             # Proc state: state level usually scales with skill level (v[2] or 1)
             slv_base = 0
             slv_per = v[2] if (0 < v[2] <= 10) else 1.0
@@ -424,7 +434,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             lv1_slv = slv_base + slv_per
             if abs(ab) > 1e-6 or abs(ap) > 1e-6:
                 add_block(
-                    f"Soin {res_lbl}{tick_lbl} ([[Att.Mag]] ×)",
+                    f"Soin {res_lbl}{tick_lbl} ([[Att.Mag]] ×){lbl_suf}",
                     (ab + ap * lv1_slv) * 100.0,
                     (ap * slv_per) * 100.0,
                     (ap * slv_card) * 100.0,
@@ -432,7 +442,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 )
             if db != 0 or dp != 0:
                 add_block(
-                    f"Soin {res_lbl} fixe{tick_lbl}",
+                    f"Soin {res_lbl} fixe{tick_lbl}{lbl_suf}",
                     db + dp * lv1_slv,
                     dp * slv_per,
                     dp * slv_card,
@@ -444,7 +454,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             lv1_slv = slv_base + slv_per
             if abs(ab) > 1e-6 or abs(ap) > 1e-6:
                 add_block(
-                    f"Dégâts périodiques{tick_lbl} (×)",
+                    f"Dégâts périodiques{tick_lbl} (×){lbl_suf}",
                     (ab + ap * lv1_slv) * 100.0,
                     (ap * slv_per) * 100.0,
                     (ap * slv_card) * 100.0,
@@ -452,7 +462,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 )
             if db != 0 or dp != 0:
                 add_block(
-                    f"Dégâts périodiques fixes{tick_lbl}",
+                    f"Dégâts périodiques fixes{tick_lbl}{lbl_suf}",
                     db + dp * lv1_slv,
                     dp * slv_per,
                     dp * slv_card,
@@ -476,7 +486,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 per_lv_val = (s_inc * slv_per) * mult
                 per_card_val = (s_inc * slv_card) * mult
                 verb = "Augmente" if lv1_val >= 0 else "Réduit"
-                add_block(f"{verb} {stat_name} de", abs(lv1_val), per_lv_val if lv1_val >= 0 else -per_lv_val, per_card_val if lv1_val >= 0 else -per_card_val, is_pct=is_amp)
+                add_block(f"{verb} {stat_name}{lbl_suf} de", abs(lv1_val), per_lv_val if lv1_val >= 0 else -per_lv_val, per_card_val if lv1_val >= 0 else -per_card_val, is_pct=is_amp)
 
     # 6. Duration / Cooldown / Cast time scaling or card bonus
     if skill["state_second_cs"] > 0 and (skill["state_second_per_skl_cs"] != 0 or skill["state_second_per_enhance_cs"] != 0):

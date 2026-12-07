@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Synchrone<For storage><version:7.3> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente temporairement votre Attaque Magique tout en diminuant celle de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 27s
-|fx1pLvl = +2s
-|fx1card = +0.7s
+|fx1desc = Augmente [[Att.Mag]] / Précision Magique (lanceur) de
+|fx1magn = 45.8%
+|fx1pLvl = +0.8%
+|fx1card = +0.2%
 
-|fx2desc = Temps de recharge
-|fx2magn = 1min
-|fx2pLvl = +0
-|fx2card = -3.0%
+|fx2desc = Réduit [[Att.Mag]] / Précision Magique (cible) de
+|fx2magn = 10.8%
+|fx2pLvl = +0.8%
+|fx2card = +0.2%
+
+|fx3desc = Durée
+|fx3magn = 27s
+|fx3pLvl = +2s
+|fx3card = +0.7s
+
+|fx4desc = Temps de recharge
+|fx4magn = 1min
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +76,30 @@
 | 8mp = 1760
 | 9mp = 1780
 |10mp = 1800
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Mag]] / Précision Magique (lanceur) de
+|1fx1 = 45.8%
+|2fx1 = 46.6%
+|3fx1 = 47.4%
+|4fx1 = 48.2%
+|5fx1 = 49%
+|6fx1 = 49.8%
+|7fx1 = 50.6%
+|8fx1 = 51.4%
+|9fx1 = 52.2%
+|10fx1 = 53%
+|0fx2 = Réduit [[Att.Mag]] / Précision Magique (cible) de
+|1fx2 = 10.8%
+|2fx2 = 11.6%
+|3fx2 = 12.4%
+|4fx2 = 13.2%
+|5fx2 = 14%
+|6fx2 = 14.8%
+|7fx2 = 15.6%
+|8fx2 = 16.4%
+|9fx2 = 17.2%
+|10fx2 = 18%
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Formule Soignante]] Lv1
