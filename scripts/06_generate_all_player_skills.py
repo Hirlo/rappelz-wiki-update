@@ -1092,6 +1092,7 @@ def build_skill_template(
         desc_note = fr_tooltip_clean
     elif skill["vf_shield_only"]:
         desc_note = "Requiert un bouclier"
+    desc_note = " ".join(re.sub(r"<br\s*/?>", " ", desc_note, flags=re.I).split()).strip()
 
     # Determine effect source:
     # - Always prefer live 2026 RDB for C++-verified effect types (passives, physical/magic attacks, heals, spiracles, etc.)
@@ -1110,7 +1111,12 @@ def build_skill_template(
     inc_blocks, cum_params = [], {}
     rdb_blocks, rdb_cum = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
 
-    if skill["effect_type"] in RDB_FIRST_EFFECT_TYPES and rdb_blocks:
+    is_rdb_first_buff = (
+        skill["effect_type"] in (301, 302, 311)
+        and state is not None
+        and state.get("effect_type") in (1, 2, 11, 12, 13, 14)
+    )
+    if (skill["effect_type"] in RDB_FIRST_EFFECT_TYPES or is_rdb_first_buff) and rdb_blocks:
         inc_blocks, cum_params = rdb_blocks, rdb_cum
         fx_source = "rdb_inferred"
 
@@ -1128,8 +1134,9 @@ def build_skill_template(
         if inc_blocks:
             fx_source = "wiki_fr"
 
-    # Sanitize residual Wiki US artifacts: sync cooldown & duration rows with 2026 RDB header and drop '?'/'nc' cells
+    # Sanitize residual Wiki US artifacts: sync cast/cooldown/duration rows with 2026 RDB header and drop '?'/'nc'/'NA' cells
     if inc_blocks and not fx_source.startswith("rdb"):
+        rdb_cast_str = fmt_time(skill["delay_cast_cs"])
         rdb_cd_str = fmt_time(skill["delay_cooltime_cs"])
         rdb_dur_cs = skill["state_second_cs"] + skill["state_second_per_skl_cs"]
         rdb_dur_str = fmt_time(rdb_dur_cs) if skill["state_second_cs"] > 0 else ""
@@ -1139,10 +1146,13 @@ def build_skill_template(
             # Drop completely unknown rows where Lv1 itself is '?'
             if "?" in b["magn"]:
                 continue
-            if "?" in b["pLvl"]:
+            if "?" in b["pLvl"] or b["pLvl"].strip().upper() in ("NA", "N/A"):
                 b["pLvl"] = "+0"
-            if "?" in b["card"] or b["card"].strip().lower() == "nc":
+            if "?" in b["card"] or b["card"].strip().lower() in ("nc", "na", "n/a"):
                 b["card"] = ""
+            if b["desc"].lower() == "temps d'incantation" and rdb_cast_str and not b["magn"].startswith("-"):
+                b["magn"] = rdb_cast_str
+                overwritten_descs.add(b["desc"].lower())
             if b["desc"].lower() in ("temps de recharge", "cooldown") and rdb_cd_str and not b["magn"].startswith("-"):
                 b["magn"] = rdb_cd_str
                 overwritten_descs.add(b["desc"].lower())

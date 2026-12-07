@@ -23,7 +23,7 @@
 <!-- effets incrémentaux -->
 |fx1desc = Réduit le nombre de familiers invoqués de
 |fx1magn = 1
-|fx1pLvl = NA
+|fx1pLvl = +0
 |fx1card = 
 
 <!-- niveaux de compétence -->

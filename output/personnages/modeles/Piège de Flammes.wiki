@@ -27,7 +27,7 @@
 |fx1card = +0
 
 |fx2desc = Temps d'incantation
-|fx2magn = 1s
+|fx2magn = 0.3s
 |fx2pLvl = -0s
 |fx2card = -0.1s
 

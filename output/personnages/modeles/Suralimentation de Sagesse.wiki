@@ -19,14 +19,14 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Suralimentation de Sagesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la sagesse de la créature ciblée tant qu'elle reste à proximité de son propriétaire. Un seul sort de Suralimentation peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Suralimentation de Sagesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la sagesse de la créature ciblée tant qu'elle reste à proximité de son propriétaire. Un seul sort de Suralimentation peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Sagesse du familier de
+|fx1desc = Augmente Sagesse de
 |fx1magn = 22
 |fx1pLvl = +2
 |fx1card = +1
 
-|fx2desc = Augmente [[Déf.Mag]] du familier de
+|fx2desc = Augmente [[Déf.Mag]] de
 |fx2magn = 110
 |fx2pLvl = +10
 |fx2card = +5
@@ -58,13 +58,13 @@
 | 5mp = 200
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Sagesse du familier de
+|0fx1 = Augmente Sagesse de
 |1fx1 = 22
 |2fx1 = 24
 |3fx1 = 26
 |4fx1 = 28
 |5fx1 = 30
-|0fx2 = Augmente [[Déf.Mag]] du familier de
+|0fx2 = Augmente [[Déf.Mag]] de
 |1fx2 = 110
 |2fx2 = 120
 |3fx2 = 130

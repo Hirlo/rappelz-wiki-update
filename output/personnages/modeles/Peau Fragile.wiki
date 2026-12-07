@@ -19,12 +19,17 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Peau Fragile Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une malédiction qui réduit la défense de la cible en attendrissant sa peau.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Peau Fragile Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une malédiction qui réduit la défense de la cible en attendrissant sa peau.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la [[Déf.Phys]] de la cible de
-|fx1magn = 60
-|fx1pLvl = +30
-|fx1card = +10
+|fx1desc = Réduit [[Déf.Phys]] de
+|fx1magn = 33%
+|fx1pLvl = +3%
+|fx1card = 
+
+|fx2desc = Temps de recharge
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -51,13 +56,13 @@
 | 6mp = 120
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit la [[Déf.Phys]] de la cible de
-|1fx1 = 60
-|2fx1 = 90
-|3fx1 = 120
-|4fx1 = 150
-|5fx1 = 180
-|6fx1 = 210
+|0fx1 = Réduit [[Déf.Phys]] de
+|1fx1 = 33%
+|2fx1 = 36%
+|3fx1 = 39%
+|4fx1 = 42%
+|5fx1 = 45%
+|6fx1 = 48%
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Cauchemar]] Lv1

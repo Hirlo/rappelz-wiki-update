@@ -19,17 +19,12 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier du Cauchemar Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Bouclier d'ombre augmentant la défense physique et magique et pouvant endormir un ennemi qui vous attaque.<Getting asleep effect will be added later, when being attacked><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier du Cauchemar Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Bouclier d'ombre augmentant la défense physique et magique et pouvant endormir un ennemi qui vous attaque.<Getting asleep effect will be added later, when being attacked><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente la [[Déf.Phys]] de
-|fx1magn = 91
-|fx1pLvl = +11
-|fx1card = +0
-
-|fx2desc = Augmente la [[Déf.Mag]] de
-|fx2magn = 91
-|fx2pLvl = +11
-|fx2card = +0
+|fx1desc = Augmente [[Déf.Phys]] / [[Déf.Mag]] de
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = +0.5%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -86,28 +81,23 @@
 |16mp = 377
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente la [[Déf.Phys]] de
-|1fx1 = 91
-|2fx1 = 102
-|3fx1 = 113
-|4fx1 = 124
-|5fx1 = 135
-|6fx1 = 146
-|7fx1 = 157
-|8fx1 = 168
-|9fx1 = 179
-|10fx1 = 190
-|0fx2 = Augmente la [[Déf.Mag]] de
-|1fx2 = 91
-|2fx2 = 102
-|3fx2 = 113
-|4fx2 = 124
-|5fx2 = 135
-|6fx2 = 146
-|7fx2 = 157
-|8fx2 = 168
-|9fx2 = 179
-|10fx2 = 190
+|0fx1 = Augmente [[Déf.Phys]] / [[Déf.Mag]] de
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
+|7fx1 = 7%
+|8fx1 = 8%
+|9fx1 = 9%
+|10fx1 = 10%
+|11fx1 = 11%
+|12fx1 = 12%
+|13fx1 = 13%
+|14fx1 = 14%
+|15fx1 = 15%
+|16fx1 = 16%
 
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Esprit en Crise]] Lv1

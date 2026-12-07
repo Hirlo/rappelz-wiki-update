@@ -19,14 +19,14 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -7
 
-<!-- Source effets: wiki_us_2026-10-21 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre capacité maximale de HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre capacité maximale de HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les [[HP Max]] de
+|fx1desc = Augmente [[HP Max]] de
 |fx1magn = 20.9%
 |fx1pLvl = +0.9%
 |fx1card = +0.6%
 
-|fx2desc = Augmente la [[Déf.Phys]] de
+|fx2desc = Augmente [[Déf.Phys]] de
 |fx2magn = 17.6%
 |fx2pLvl = +0.6%
 |fx2card = +0.4%
@@ -73,20 +73,28 @@
 |10mp = 345
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les [[HP Max]] de
+|0fx1 = Augmente [[HP Max]] de
 |1fx1 = 20.9%
 |2fx1 = 21.8%
 |3fx1 = 22.7%
 |4fx1 = 23.6%
 |5fx1 = 24.5%
 |6fx1 = 25.4%
-|0fx2 = Augmente la [[Déf.Phys]] de
+|7fx1 = 26.3%
+|8fx1 = 27.2%
+|9fx1 = 28.1%
+|10fx1 = 29%
+|0fx2 = Augmente [[Déf.Phys]] de
 |1fx2 = 17.6%
 |2fx2 = 18.2%
 |3fx2 = 18.8%
 |4fx2 = 19.4%
-|5fx2 = 20.0%
+|5fx2 = 20%
 |6fx2 = 20.6%
+|7fx2 = 21.2%
+|8fx2 = 21.8%
+|9fx2 = 22.4%
+|10fx2 = 23%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Eclat Divin]] Lv1

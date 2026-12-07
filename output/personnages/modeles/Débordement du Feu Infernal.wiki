@@ -19,22 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Débordement du Feu Infernal Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque mais diminue la défense. Draine continuellement vos HP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Débordement du Feu Infernal Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque mais diminue la défense. Draine continuellement vos HP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = 31%
-|fx1pLvl = +1%
-|fx1card = +0%
+|fx1desc = Dégâts périodiques fixes / 3s
+|fx1magn = 8
+|fx1pLvl = +8
+|fx1card = 
 
-|fx2desc = Réduit [[Déf.Phys]] de
-|fx2magn = 20.5%
-|fx2pLvl = +0.5%
-|fx2card = -0%
+|fx2desc = Augmente [[Att.Phys]] de
+|fx2magn = 3%
+|fx2pLvl = +3%
+|fx2card = 
 
-|fx3desc = Dégâts (au lanceur) par tick
-|fx3magn = 10
-|fx3pLvl = +10
-|fx3card = +0
+|fx3desc = Réduit [[Déf.Phys]] de
+|fx3magn = 2%
+|fx3pLvl = +2%
+|fx3card = 
 
 |fx4desc = Durée
 |fx4magn = 11.5s
@@ -43,8 +43,8 @@
 
 |fx5desc = Temps de recharge
 |fx5magn = 2min
-|fx5pLvl = -0
-|fx5card = -18s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -101,39 +101,57 @@
 |16mp = 340
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Phys]] de
-|1fx1 = 31%
-|2fx1 = 32%
-|3fx1 = 33%
-|4fx1 = 34%
-|5fx1 = 35%
-|6fx1 = 36%
-|7fx1 = 37%
-|8fx1 = 38%
-|9fx1 = 39%
-|10fx1 = 40%
-|0fx2 = Réduit [[Déf.Phys]] de
-|1fx2 = 20.5%
-|2fx2 = 21%
-|3fx2 = 21.5%
-|4fx2 = 22%
-|5fx2 = 22.5%
-|6fx2 = 23%
-|7fx2 = 23.5%
+|0fx1 = Dégâts périodiques fixes / 3s
+|1fx1 = 8
+|2fx1 = 16
+|3fx1 = 24
+|4fx1 = 32
+|5fx1 = 40
+|6fx1 = 48
+|7fx1 = 56
+|8fx1 = 64
+|9fx1 = 72
+|10fx1 = 80
+|11fx1 = 88
+|12fx1 = 96
+|13fx1 = 104
+|14fx1 = 112
+|15fx1 = 120
+|16fx1 = 128
+|0fx2 = Augmente [[Att.Phys]] de
+|1fx2 = 3%
+|2fx2 = 6%
+|3fx2 = 9%
+|4fx2 = 12%
+|5fx2 = 15%
+|6fx2 = 18%
+|7fx2 = 21%
 |8fx2 = 24%
-|9fx2 = 24.5%
-|10fx2 = 25%
-|0fx3 = Dégâts (au lanceur) par tick
-|1fx3 = 10
-|2fx3 = 20
-|3fx3 = 30
-|4fx3 = 40
-|5fx3 = 50
-|6fx3 = 60
-|7fx3 = 70
-|8fx3 = 80
-|9fx3 = 90
-|10fx3 = 100
+|9fx2 = 27%
+|10fx2 = 30%
+|11fx2 = 33%
+|12fx2 = 36%
+|13fx2 = 39%
+|14fx2 = 42%
+|15fx2 = 45%
+|16fx2 = 48%
+|0fx3 = Réduit [[Déf.Phys]] de
+|1fx3 = 2%
+|2fx3 = 4%
+|3fx3 = 6%
+|4fx3 = 8%
+|5fx3 = 10%
+|6fx3 = 12%
+|7fx3 = 14%
+|8fx3 = 16%
+|9fx3 = 18%
+|10fx3 = 20%
+|11fx3 = 22%
+|12fx3 = 24%
+|13fx3 = 26%
+|14fx3 = 28%
+|15fx3 = 30%
+|16fx3 = 32%
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Bouclier de Feu]] Lv1

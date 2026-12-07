@@ -19,12 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -11
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit en Crise Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la défense magique de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit en Crise Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la défense magique de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la [[Déf.Mag]] de la cible de
-|fx1magn = 121
-|fx1pLvl = +11
-|fx1card = +11
+|fx1desc = Réduit [[Déf.Mag]] de
+|fx1magn = 22%
+|fx1pLvl = +2%
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 16s
+|fx2pLvl = +1s
+|fx2card = 
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -93,17 +103,27 @@
 |20mp = 400
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit la [[Déf.Mag]] de la cible de
-|1fx1 = 121
-|2fx1 = 132
-|3fx1 = 143
-|4fx1 = 154
-|5fx1 = 165
-|6fx1 = 176
-|7fx1 = 187
-|8fx1 = 198
-|9fx1 = 209
-|10fx1 = 220
+|0fx1 = Réduit [[Déf.Mag]] de
+|1fx1 = 22%
+|2fx1 = 24%
+|3fx1 = 26%
+|4fx1 = 28%
+|5fx1 = 30%
+|6fx1 = 32%
+|7fx1 = 34%
+|8fx1 = 36%
+|9fx1 = 38%
+|10fx1 = 40%
+|11fx1 = 42%
+|12fx1 = 44%
+|13fx1 = 46%
+|14fx1 = 48%
+|15fx1 = 50%
+|16fx1 = 52%
+|17fx1 = 54%
+|18fx1 = 56%
+|19fx1 = 58%
+|20fx1 = 60%
 
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Peau Fragile]] Lv4

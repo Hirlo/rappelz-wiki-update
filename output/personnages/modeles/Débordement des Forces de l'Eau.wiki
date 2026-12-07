@@ -19,32 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Débordement des Forces de l'Eau Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance et la rapidité des incantations ainsi que la restauration de MP, mais diminue la défense magique et physique pour la durée du bienfait.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Débordement des Forces de l'Eau Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance et la rapidité des incantations ainsi que la restauration de MP, mais diminue la défense magique et physique pour la durée du bienfait.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Mag]] de
-|fx1magn = +21%
+|fx1desc = Augmente [[Att.Mag]] de
+|fx1magn = 21%
 |fx1pLvl = +1%
-|fx1card = +0%
+|fx1card = 
 
-|fx2desc = Augmente la vitesse d'incantation de
-|fx2magn = +50%
+|fx2desc = Augmente Vitesse d'incantation de
+|fx2magn = 50%
 |fx2pLvl = +0
-|fx2card = +0
+|fx2card = 
 
-|fx3desc = Réduit [[Déf.Phys]] & [[Déf.Mag]] de
-|fx3magn = 27%
-|fx3pLvl = +0.5%
-|fx3card = +0%
+|fx3desc = Durée
+|fx3magn = 11.5s
+|fx3pLvl = +1.5s
+|fx3card = +1s
 
-|fx4desc = Durée
-|fx4magn = 11.5s
-|fx4pLvl = +1.5s
-|fx4card = +1s
-
-|fx5desc = Temps de recharge
-|fx5magn = 2min
-|fx5pLvl = -0
-|fx5card = -18s
+|fx4desc = Temps de recharge
+|fx4magn = 2min
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -101,7 +96,7 @@
 |16mp = 340
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Mag]] de
+|0fx1 = Augmente [[Att.Mag]] de
 |1fx1 = 21%
 |2fx1 = 22%
 |3fx1 = 23%
@@ -112,17 +107,29 @@
 |8fx1 = 28%
 |9fx1 = 29%
 |10fx1 = 30%
-|0fx2 = Augmente la vitesse d'incantation de
-|1fx2 = 27%
-|2fx2 = 27.5%
-|3fx2 = 28%
-|4fx2 = 28.5%
-|5fx2 = 29%
-|6fx2 = 29.5%
-|7fx2 = 30%
-|8fx2 = 30.5%
-|9fx2 = 31%
-|10fx2 = 31.5%
+|11fx1 = 31%
+|12fx1 = 32%
+|13fx1 = 33%
+|14fx1 = 34%
+|15fx1 = 35%
+|16fx1 = 36%
+|0fx2 = Augmente Vitesse d'incantation de
+|1fx2 = 50%
+|2fx2 = 50%
+|3fx2 = 50%
+|4fx2 = 50%
+|5fx2 = 50%
+|6fx2 = 50%
+|7fx2 = 50%
+|8fx2 = 50%
+|9fx2 = 50%
+|10fx2 = 50%
+|11fx2 = 50%
+|12fx2 = 50%
+|13fx2 = 50%
+|14fx2 = 50%
+|15fx2 = 50%
+|16fx2 = 50%
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Sphères d'Eau Cristallisée]] Lv1

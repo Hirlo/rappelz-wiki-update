@@ -19,27 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Puissance des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute possiblement des dégâts supplémentaires d'ombre et augmente la puissance des attaques et des incantations.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Puissance des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute possiblement des dégâts supplémentaires d'ombre et augmente la puissance des attaques et des incantations.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = 91
-|fx1pLvl = +11
-|fx1card = +0
+|fx1desc = Augmente [[Att.Mag]] de
+|fx1magn = 5.2%
+|fx1pLvl = +0.2%
+|fx1card = 
 
-|fx2desc = Augmente l'[[Att.Mag]] de
-|fx2magn = 91
-|fx2pLvl = +11
-|fx2card = +0
+|fx2desc = Augmente Vitesse de déplacement de
+|fx2magn = 10%
+|fx2pLvl = +0
+|fx2card = 
 
-|fx3desc = Chances de [[shade]] dégâts
-|fx3magn = 10%
+|fx3desc = Durée
+|fx3magn = 30min
 |fx3pLvl = +0
-|fx3card = +0
-
-|fx4desc = Augmente les dégâts de
-|fx4magn = 132
-|fx4pLvl = +12
-|fx4card = +0
+|fx3card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,28 +103,48 @@
 |20mp = 437
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Augmente l'[[Att.Mag]] de
-|1fx2 = 91
-|2fx2 = 102
-|3fx2 = 113
-|4fx2 = 124
-|5fx2 = 135
-|6fx2 = 146
-|7fx2 = 157
-|8fx2 = 168
-|9fx2 = 179
-|10fx2 = 190
-|0fx3 = Chances de [[shade]] dégâts
-|1fx3 = 132
-|2fx3 = 144
-|3fx3 = 156
-|4fx3 = 168
-|5fx3 = 180
-|6fx3 = 192
-|7fx3 = 204
-|8fx3 = 216
-|9fx3 = 228
-|10fx3 = 240
+|0fx1 = Augmente [[Att.Mag]] de
+|1fx1 = 5.2%
+|2fx1 = 5.4%
+|3fx1 = 5.6%
+|4fx1 = 5.8%
+|5fx1 = 6%
+|6fx1 = 6.2%
+|7fx1 = 6.4%
+|8fx1 = 6.6%
+|9fx1 = 6.8%
+|10fx1 = 7%
+|11fx1 = 7.2%
+|12fx1 = 7.4%
+|13fx1 = 7.6%
+|14fx1 = 7.8%
+|15fx1 = 8%
+|16fx1 = 8.2%
+|17fx1 = 8.4%
+|18fx1 = 8.6%
+|19fx1 = 8.8%
+|20fx1 = 9%
+|0fx2 = Augmente Vitesse de déplacement de
+|1fx2 = 10%
+|2fx2 = 10%
+|3fx2 = 10%
+|4fx2 = 10%
+|5fx2 = 10%
+|6fx2 = 10%
+|7fx2 = 10%
+|8fx2 = 10%
+|9fx2 = 10%
+|10fx2 = 10%
+|11fx2 = 10%
+|12fx2 = 10%
+|13fx2 = 10%
+|14fx2 = 10%
+|15fx2 = 10%
+|16fx2 = 10%
+|17fx2 = 10%
+|18fx2 = 10%
+|19fx2 = 10%
+|20fx2 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Corruption]] Lv6

@@ -22,7 +22,7 @@
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Invocation de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une des créatures en formation. Placez vos créatures en formation dans le menu Formation.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Temps d'incantation
-|fx1magn = 8s
+|fx1magn = 8.8s
 |fx1pLvl = -0.8s
 |fx1card = 0
 
@@ -51,14 +51,6 @@
 | 3mp = 120
 | 4mp = 140
 | 5mp = 160
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Temps d'incantation
-|1fx1 = 8.0s
-|2fx1 = 7.2s
-|3fx1 = 6.4s
-|4fx1 = 5.6s
-|5fx1 = 4.8s
 
 <!-- prérequis par classe -->
 |preSkill.Disciple = [[Contrôle de Créature]] Lv1

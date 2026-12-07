@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = Augmente de façon permanente votre [[Attaque Physique]] en fonction de la [[force]] de la créature. <br> Cette compétence est affectée par les objets et autres compétences.
+|desc = Augmente de façon permanente votre [[Attaque Physique]] en fonction de la [[force]] de la créature. Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = passif

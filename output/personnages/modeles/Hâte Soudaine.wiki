@@ -19,12 +19,12 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -7
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Hâte Soudaine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente brièvement la rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Hâte Soudaine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente brièvement la rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente la vitesse de déplacement de
-|fx1magn = 42%
-|fx1pLvl = +2%
-|fx1card = +0
+|fx1desc = Augmente Vitesse de déplacement de
+|fx1magn = 210
+|fx1pLvl = +10
+|fx1card = 
 
 |fx2desc = Durée
 |fx2magn = 10s
@@ -33,8 +33,8 @@
 
 |fx3desc = Temps de recharge
 |fx3magn = 30s
-|fx3pLvl = 0
-|fx3card = -3%
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -58,12 +58,12 @@
 | 5mp = 135
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente la vitesse de déplacement de
-|1fx1 = 42%
-|2fx1 = 44%
-|3fx1 = 46%
-|4fx1 = 48%
-|5fx1 = 50%
+|0fx1 = Augmente Vitesse de déplacement de
+|1fx1 = 210
+|2fx1 = 220
+|3fx1 = 230
+|4fx1 = 240
+|5fx1 = 250
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = 

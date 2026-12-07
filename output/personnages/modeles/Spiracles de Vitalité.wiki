@@ -19,22 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise des spiracles pour augmenter la Vitalité. Le nombre de spiracles requis dépend du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise des spiracles pour augmenter la Vitalité. Le nombre de spiracles requis dépend du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente Vitalité de
-|fx1magn = 4
-|fx1pLvl = +4
-|fx1card = +1
+|fx1magn = 25
+|fx1pLvl = +25
+|fx1card = +10
 
 |fx2desc = Durée
 |fx2magn = 30min
 |fx2pLvl = +0
 |fx2card = +3min
-
-|fx3desc = Temps de recharge
-|fx3magn = 1min
-|fx3pLvl = +0
-|fx3card = -0
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -62,12 +57,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente Vitalité de
-|1fx1 = 4
-|2fx1 = 8
-|3fx1 = 12
-|4fx1 = 16
-|5fx1 = 20
-|6fx1 = 24
+|1fx1 = 25
+|2fx1 = 50
+|3fx1 = 75
+|4fx1 = 100
+|5fx1 = 125
+|6fx1 = 150
+|7fx1 = 175
+|8fx1 = 200
+|9fx1 = 225
+|10fx1 = 250
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Spiracle Energisant]] Lv1

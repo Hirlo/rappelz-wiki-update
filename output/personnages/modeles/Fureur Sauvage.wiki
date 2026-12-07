@@ -19,27 +19,27 @@
 |MPpLvl  = MP +5
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'incantation de vos créatures ainsi que votre résistance aux dégâts critiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'incantation de vos créatures ainsi que votre résistance aux dégâts critiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Att.Phys]] et [[Att.Mag]] de
-|fx1magn = 26%
-|fx1pLvl = +1%
-|fx1card = +0
+|fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx1magn = 7%
+|fx1pLvl = +2%
+|fx1card = 
 
-|fx2desc = Augmente résistance élémentaire / non-élémentaire de
-|fx2magn = 15%
-|fx2pLvl = +5%
-|fx2card = +0
+|fx2desc = Augmente Résistance Magique de
+|fx2magn = 3%
+|fx2pLvl = +3%
+|fx2card = 
 
-|fx3desc = Temps de recharge
-|fx3magn = 5min
-|fx3pLvl = -0
-|fx3card = -9s
+|fx3desc = Durée
+|fx3magn = 5s
+|fx3pLvl = +1s
+|fx3card = +1s
 
-|fx4desc = Durée
-|fx4magn = 5s
-|fx4pLvl = +1s
-|fx4card = +1s
+|fx4desc = Temps de recharge
+|fx4magn = 5min
+|fx4pLvl = +nans
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,28 +108,48 @@
 |20mp = 120
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Att.Phys]] et [[Att.Mag]] de
-|1fx1 = 26%
-|2fx1 = 27%
-|3fx1 = 28%
-|4fx1 = 29%
-|5fx1 = 30%
-|6fx1 = 31%
-|7fx1 = 32%
-|8fx1 = 33%
-|9fx1 = 34%
-|10fx1 = 35%
-|0fx2 = Augmente résistance élémentaire / non-élémentaire de
-|1fx2 = 15%
-|2fx2 = 20%
-|3fx2 = 25%
-|4fx2 = 30%
-|5fx2 = 35%
-|6fx2 = 40%
-|7fx2 = 45%
-|8fx2 = 50%
-|9fx2 = 55%
-|10fx2 = 60%
+|0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx1 = 7%
+|2fx1 = 9%
+|3fx1 = 11%
+|4fx1 = 13%
+|5fx1 = 15%
+|6fx1 = 17%
+|7fx1 = 19%
+|8fx1 = 21%
+|9fx1 = 23%
+|10fx1 = 25%
+|11fx1 = 27%
+|12fx1 = 29%
+|13fx1 = 31%
+|14fx1 = 33%
+|15fx1 = 35%
+|16fx1 = 37%
+|17fx1 = 39%
+|18fx1 = 41%
+|19fx1 = 43%
+|20fx1 = 45%
+|0fx2 = Augmente Résistance Magique de
+|1fx2 = 3%
+|2fx2 = 6%
+|3fx2 = 9%
+|4fx2 = 12%
+|5fx2 = 15%
+|6fx2 = 18%
+|7fx2 = 21%
+|8fx2 = 24%
+|9fx2 = 27%
+|10fx2 = 30%
+|11fx2 = 33%
+|12fx2 = 36%
+|13fx2 = 39%
+|14fx2 = 42%
+|15fx2 = 45%
+|16fx2 = 48%
+|17fx2 = 51%
+|18fx2 = 54%
+|19fx2 = 57%
+|20fx2 = 60%
 
 <!-- prérequis par classe -->
 |preSkill.Dresseur = [[Menace Sauvage]] Lv1

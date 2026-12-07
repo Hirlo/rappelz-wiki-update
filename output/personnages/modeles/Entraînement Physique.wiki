@@ -23,7 +23,7 @@
 <!-- effets incrémentaux -->
 |fx1desc = Augmente les [[HP Max]] de
 |fx1magn = 30
-|fx1pLvl = NA
+|fx1pLvl = +0
 |fx1card = 
 
 <!-- niveaux de compétence -->

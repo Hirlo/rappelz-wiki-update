@@ -19,17 +19,27 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme Lumineuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sort d'auto-bienfait. Enchante votre arme pour augmenter l'Atq. Mag., la vitesse d'incantation et la régénération des MP.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est associée à l'objet et à la compétence.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme Lumineuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sort d'auto-bienfait. Enchante votre arme pour augmenter l'Atq. Mag., la vitesse d'incantation et la régénération des MP.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est associée à l'objet et à la compétence.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les dégâts de
-|fx1magn = 4
-|fx1pLvl = +4
-|fx1card = +4
+|fx1desc = Augmente [[Att.Mag]] de
+|fx1magn = 3.8%
+|fx1pLvl = +0.8%
+|fx1card = +0.4%
 
-|fx2desc = Durée
-|fx2magn = 30min
-|fx2pLvl = +0
-|fx2card = +3min
+|fx2desc = Augmente Vitesse d'incantation de
+|fx2magn = 2.4%
+|fx2pLvl = +0.4%
+|fx2card = +0.2%
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0
+|fx3card = +3min
+
+|fx4desc = Temps de recharge
+|fx4magn = 1.5s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,27 +108,48 @@
 |20mp = 215
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les dégâts de
-|1fx1 = 4
-|2fx1 = 8
-|3fx1 = 12
-|4fx1 = 16
-|5fx1 = 20
-|6fx1 = 24
-|7fx1 = 28
-|8fx1 = 32
-|9fx1 = 36
-|10fx1 = 40
-|11fx1 = 44
-|12fx1 = 48
-|13fx1 = 52
-|14fx1 = 56
-|15fx1 = 60
-|16fx1 = 64
-|17fx1 = 68
-|18fx1 = 72
-|19fx1 = 76
-|20fx1 = 80
+|0fx1 = Augmente [[Att.Mag]] de
+|1fx1 = 3.8%
+|2fx1 = 4.6%
+|3fx1 = 5.4%
+|4fx1 = 6.2%
+|5fx1 = 7%
+|6fx1 = 7.8%
+|7fx1 = 8.6%
+|8fx1 = 9.4%
+|9fx1 = 10.2%
+|10fx1 = 11%
+|11fx1 = 11.8%
+|12fx1 = 12.6%
+|13fx1 = 13.4%
+|14fx1 = 14.2%
+|15fx1 = 15%
+|16fx1 = 15.8%
+|17fx1 = 16.6%
+|18fx1 = 17.4%
+|19fx1 = 18.2%
+|20fx1 = 19%
+|0fx2 = Augmente Vitesse d'incantation de
+|1fx2 = 2.4%
+|2fx2 = 2.8%
+|3fx2 = 3.2%
+|4fx2 = 3.6%
+|5fx2 = 4%
+|6fx2 = 4.4%
+|7fx2 = 4.8%
+|8fx2 = 5.2%
+|9fx2 = 5.6%
+|10fx2 = 6%
+|11fx2 = 6.4%
+|12fx2 = 6.8%
+|13fx2 = 7.2%
+|14fx2 = 7.6%
+|15fx2 = 8%
+|16fx2 = 8.4%
+|17fx2 = 8.8%
+|18fx2 = 9.2%
+|19fx2 = 9.6%
+|20fx2 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Flash]] Lv1

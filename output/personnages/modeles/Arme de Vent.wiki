@@ -19,17 +19,22 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -8
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme de Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme de Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Vitesse d'attaque de la cible de
+|fx1desc = Augmente Vitesse d'attaque / Vitesse d'incantation de
 |fx1magn = 1%
 |fx1pLvl = +1%
-|fx1card = +0%
+|fx1card = +0.5%
 
 |fx2desc = Durée
 |fx2magn = 30min
 |fx2pLvl = +0
 |fx2card = +3min
+
+|fx3desc = Temps de recharge
+|fx3magn = 15s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,13 +73,17 @@
 |10mp = 360
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Vitesse d'attaque de la cible de
+|0fx1 = Augmente Vitesse d'attaque / Vitesse d'incantation de
 |1fx1 = 1%
 |2fx1 = 2%
 |3fx1 = 3%
 |4fx1 = 4%
 |5fx1 = 5%
 |6fx1 = 6%
+|7fx1 = 7%
+|8fx1 = 8%
+|9fx1 = 9%
+|10fx1 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Champ Electrique]] Lv1

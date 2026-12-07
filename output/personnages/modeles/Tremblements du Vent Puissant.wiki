@@ -19,17 +19,22 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tremblements du Vent Puissant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit grandement la rapidité d'attaque de la cible et des ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tremblements du Vent Puissant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit grandement la rapidité d'attaque de la cible et des ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la vitesse d'attaque de l'ennemi de
-|fx1magn = 22%
-|fx1pLvl = +2%
+|fx1desc = Réduit Vitesse d'attaque de
+|fx1magn = 8%
+|fx1pLvl = +3%
 |fx1card = +1%
 
 |fx2desc = Durée
 |fx2magn = 4s
 |fx2pLvl = +2s
 |fx2card = +1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 1min
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -71,12 +76,18 @@
 |11mp = 469
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit la vitesse d'attaque de l'ennemi de
-|1fx1 = 22%
-|2fx1 = 24%
-|3fx1 = 26%
-|4fx1 = 28%
-|5fx1 = 30%
+|0fx1 = Réduit Vitesse d'attaque de
+|1fx1 = 8%
+|2fx1 = 11%
+|3fx1 = 14%
+|4fx1 = 17%
+|5fx1 = 20%
+|6fx1 = 23%
+|7fx1 = 26%
+|8fx1 = 29%
+|9fx1 = 32%
+|10fx1 = 35%
+|11fx1 = 38%
 
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Tremblements du Vent]] Lv4

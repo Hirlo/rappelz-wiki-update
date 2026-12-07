@@ -19,17 +19,27 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Amplification de Gravité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la Vitesse de déplacement et la Rapidité d'Attaque des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Amplification de Gravité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la Vitesse de déplacement et la Rapidité d'Attaque des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la vitesse d'attaque de l'ennemi de
-|fx1magn = 22%
-|fx1pLvl = +2%
-|fx1card = +0%
+|fx1desc = Réduit Vitesse d'attaque de
+|fx1magn = 14%
+|fx1pLvl = +4%
+|fx1card = 
 
-|fx2desc = Réduit la vitesse de déplacement de l'ennemi de
-|fx2magn = 22%
-|fx2pLvl = +2%
-|fx2card = +0%
+|fx2desc = Réduit Vitesse de déplacement de
+|fx2magn = 14%
+|fx2pLvl = +4%
+|fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 3s
+|fx3pLvl = +1s
+|fx3card = +1s
+
+|fx4desc = Temps de recharge
+|fx4magn = 6min
+|fx4pLvl = +nans
+|fx4card = -1.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -65,18 +75,26 @@
 | 9mp = 411
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit la vitesse d'attaque de l'ennemi de
-|1fx1 = 22%
-|2fx1 = 24%
-|3fx1 = 26%
-|4fx1 = 28%
+|0fx1 = Réduit Vitesse d'attaque de
+|1fx1 = 14%
+|2fx1 = 18%
+|3fx1 = 22%
+|4fx1 = 26%
 |5fx1 = 30%
-|0fx2 = Réduit la vitesse de déplacement de l'ennemi de
-|1fx2 = 22%
-|2fx2 = 24%
-|3fx2 = 26%
-|4fx2 = 28%
+|6fx1 = 34%
+|7fx1 = 38%
+|8fx1 = 42%
+|9fx1 = 46%
+|0fx2 = Réduit Vitesse de déplacement de
+|1fx2 = 14%
+|2fx2 = 18%
+|3fx2 = 22%
+|4fx2 = 26%
 |5fx2 = 30%
+|6fx2 = 34%
+|7fx2 = 38%
+|8fx2 = 42%
+|9fx2 = 46%
 
 <!-- prérequis par classe -->
 |preSkill.Chaman = [[Chute de Rocher]] Lv11

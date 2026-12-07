@@ -37,7 +37,7 @@
 |fx3card = +0
 
 |fx4desc = Temps d'incantation
-|fx4magn = 4
+|fx4magn = 4s
 |fx4pLvl = +0s
 |fx4card = -0.2s
 

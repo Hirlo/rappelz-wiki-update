@@ -19,22 +19,27 @@
 |MPpLvl  = MP +40
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction d'Intelligence Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'intelligence et la puissance des incantations des personnages vous entourant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction d'Intelligence Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'intelligence et la puissance des incantations des personnages vous entourant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Intelligence de la cible de
+|fx1desc = Augmente Intelligence de
 |fx1magn = 3
 |fx1pLvl = +3
-|fx1card = +1
+|fx1card = +2.5
 
-|fx2desc = Augmente [[Att.Mag]] de la cible de
+|fx2desc = Augmente [[Att.Mag]] de
 |fx2magn = 15
 |fx2pLvl = +15
-|fx2card = +5
+|fx2card = +12.5
 
 |fx3desc = Durée
 |fx3magn = 30min
 |fx3pLvl = +0
 |fx3card = +3min
+
+|fx4desc = Temps de recharge
+|fx4magn = 15s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -91,7 +96,7 @@
 |16mp = 700
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Intelligence de la cible de
+|0fx1 = Augmente Intelligence de
 |1fx1 = 3
 |2fx1 = 6
 |3fx1 = 9
@@ -102,7 +107,13 @@
 |8fx1 = 24
 |9fx1 = 27
 |10fx1 = 30
-|0fx2 = Augmente [[Att.Mag]] de la cible de
+|11fx1 = 33
+|12fx1 = 36
+|13fx1 = 39
+|14fx1 = 42
+|15fx1 = 45
+|16fx1 = 48
+|0fx2 = Augmente [[Att.Mag]] de
 |1fx2 = 15
 |2fx2 = 30
 |3fx2 = 45
@@ -113,6 +124,12 @@
 |8fx2 = 120
 |9fx2 = 135
 |10fx2 = 150
+|11fx2 = 165
+|12fx2 = 180
+|13fx2 = 195
+|14fx2 = 210
+|15fx2 = 225
+|16fx2 = 240
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Bénédiction de Sagesse]] Lv1

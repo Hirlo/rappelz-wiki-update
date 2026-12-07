@@ -19,17 +19,22 @@
 |MPpLvl  = MP +40
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie de la Pierre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie de la Pierre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente la [[Déf.Phys]] de
+|fx1desc = Augmente [[Déf.Phys]] de
 |fx1magn = 22
 |fx1pLvl = +17
-|fx1card = +5
+|fx1card = +13
 
 |fx2desc = Durée
 |fx2magn = 30min
 |fx2pLvl = +0
 |fx2card = +3min
+
+|fx3desc = Temps de recharge
+|fx3magn = 15s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -86,7 +91,7 @@
 |16mp = 700
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente la [[Déf.Phys]] de
+|0fx1 = Augmente [[Déf.Phys]] de
 |1fx1 = 22
 |2fx1 = 39
 |3fx1 = 56
@@ -97,6 +102,12 @@
 |8fx1 = 141
 |9fx1 = 158
 |10fx1 = 175
+|11fx1 = 192
+|12fx1 = 209
+|13fx1 = 226
+|14fx1 = 243
+|15fx1 = 260
+|16fx1 = 277
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Enracinement]] Lv1

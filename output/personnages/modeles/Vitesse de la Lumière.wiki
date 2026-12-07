@@ -19,17 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vitesse de la Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse de Déplacement pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vitesse de la Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse de Déplacement pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente la vitesse de déplacement de
-|fx1magn = 32%
-|fx1pLvl = +2%
+|fx1desc = Augmente Vitesse de déplacement de
+|fx1magn = 24%
+|fx1pLvl = +4%
 |fx1card = +1%
 
 |fx2desc = Durée
 |fx2magn = 4s
 |fx2pLvl = +1s
 |fx2card = +0.2s
+
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = +nans
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -71,12 +76,18 @@
 |11mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente la vitesse de déplacement de
-|1fx1 = 32%
-|2fx1 = 34%
-|3fx1 = 36%
-|4fx1 = 38%
+|0fx1 = Augmente Vitesse de déplacement de
+|1fx1 = 24%
+|2fx1 = 28%
+|3fx1 = 32%
+|4fx1 = 36%
 |5fx1 = 40%
+|6fx1 = 44%
+|7fx1 = 48%
+|8fx1 = 52%
+|9fx1 = 56%
+|10fx1 = 60%
+|11fx1 = 64%
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Briseur de Mental]] Lv6

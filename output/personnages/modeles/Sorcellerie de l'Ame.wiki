@@ -23,22 +23,22 @@
 <!-- effets incrémentaux -->
 |fx1desc = Temps d'incantation
 |fx1magn = 5s
-|fx1pLvl = NA
+|fx1pLvl = +0
 |fx1card = -0.5s
 
 |fx2desc = Temps de recharge
 |fx2magn = 1h
-|fx2pLvl = NA
+|fx2pLvl = +0
 |fx2card = -108s
 
 |fx3desc = [[HP]] de la cible restaurés
 |fx3magn = 5%
-|fx3pLvl = NA
+|fx3pLvl = +0
 |fx3card = +0
 
 |fx4desc = [[MP]] de la cible restaurés
 |fx4magn = 3%
-|fx4pLvl = NA
+|fx4pLvl = +0
 |fx4card = +0
 
 <!-- niveaux de compétence -->

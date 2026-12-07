@@ -19,22 +19,17 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tremblements du Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une malédiction qui réduit grandement la vitesse d'attaque de la cible en l'engouffrant dans des vents violents.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tremblements du Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une malédiction qui réduit grandement la vitesse d'attaque de la cible en l'engouffrant dans des vents violents.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la vitesse d'attaque de la cible de
+|fx1desc = Réduit Vitesse d'attaque de
 |fx1magn = 52%
 |fx1pLvl = +2%
 |fx1card = +2%
 
 |fx2desc = Temps de recharge
 |fx2magn = 2min
-|fx2pLvl = -0s
-|fx2card = -2.4s
-
-|fx3desc = menace
-|fx3magn = 700
-|fx3pLvl = +200
-|fx3card = +0
+|fx2pLvl = +0
+|fx2card = -2.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,7 +56,7 @@
 | 6mp = 80
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit la vitesse d'attaque de la cible de
+|0fx1 = Réduit Vitesse d'attaque de
 |1fx1 = 52%
 |2fx1 = 54%
 |3fx1 = 56%

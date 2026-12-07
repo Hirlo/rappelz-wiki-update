@@ -19,17 +19,22 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Folie Furieuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre puissance d'attaque et celle de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Folie Furieuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre puissance d'attaque et celle de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente la vitesse d'attaque de
-|fx1magn = 32%
-|fx1pLvl = +2%
-|fx1card = +0%
+|fx1desc = Augmente Vitesse d'attaque de
+|fx1magn = 23%
+|fx1pLvl = +3%
+|fx1card = 
 
 |fx2desc = Durée
 |fx2magn = 4.5s
 |fx2pLvl = +1.5s
 |fx2card = +1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -65,12 +70,16 @@
 | 9mp = 411
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente la vitesse d'attaque de
-|1fx1 = 32%
-|2fx1 = 34%
-|3fx1 = 36%
-|4fx1 = 38%
-|5fx1 = 40%
+|0fx1 = Augmente Vitesse d'attaque de
+|1fx1 = 23%
+|2fx1 = 26%
+|3fx1 = 29%
+|4fx1 = 32%
+|5fx1 = 35%
+|6fx1 = 38%
+|7fx1 = 41%
+|8fx1 = 44%
+|9fx1 = 47%
 
 <!-- prérequis par classe -->
 |preSkill.Animiste = [[Harmonie de la Vie]] Lv6

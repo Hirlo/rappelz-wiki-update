@@ -19,17 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Griffe du Lion Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques générés par les attaques de base de votre créature principale.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Griffe du Lion Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques générés par les attaques de base de votre créature principale.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente taux critique du familier de
-|fx1magn = 11
-|fx1pLvl = +1
+|fx1desc = Augmente Taux critique de
+|fx1magn = 2
+|fx1pLvl = +2
 |fx1card = +1
 
-|fx2desc = Durée
-|fx2magn = 30s
-|fx2pLvl = +0
-|fx2card = +1s
+|fx2desc = Augmente Taux régénération MP de
+|fx2magn = 16.5
+|fx2pLvl = +1.5
+|fx2card = +0.75
+
+|fx3desc = Durée
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = +1s
+
+|fx4desc = Temps de recharge
+|fx4magn = 3min
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,17 +108,48 @@
 |20mp = 430
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente taux critique du familier de
-|1fx1 = 11
-|2fx1 = 12
-|3fx1 = 13
-|4fx1 = 14
-|5fx1 = 15
-|6fx1 = 16
-|7fx1 = 17
-|8fx1 = 18
-|9fx1 = 19
+|0fx1 = Augmente Taux critique de
+|1fx1 = 2
+|2fx1 = 4
+|3fx1 = 6
+|4fx1 = 8
+|5fx1 = 10
+|6fx1 = 12
+|7fx1 = 14
+|8fx1 = 16
+|9fx1 = 18
 |10fx1 = 20
+|11fx1 = 22
+|12fx1 = 24
+|13fx1 = 26
+|14fx1 = 28
+|15fx1 = 30
+|16fx1 = 32
+|17fx1 = 34
+|18fx1 = 36
+|19fx1 = 38
+|20fx1 = 40
+|0fx2 = Augmente Taux régénération MP de
+|1fx2 = 16.5
+|2fx2 = 18
+|3fx2 = 19.5
+|4fx2 = 21
+|5fx2 = 22.5
+|6fx2 = 24
+|7fx2 = 25.5
+|8fx2 = 27
+|9fx2 = 28.5
+|10fx2 = 30
+|11fx2 = 31.5
+|12fx2 = 33
+|13fx2 = 34.5
+|14fx2 = 36
+|15fx2 = 37.5
+|16fx2 = 39
+|17fx2 = 40.5
+|18fx2 = 42
+|19fx2 = 43.5
+|20fx2 = 45
 
 <!-- prérequis par classe -->
 |preSkill.Invocateur = [[Soutien de Combat]] Lv1

@@ -19,17 +19,17 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Ecorchante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brûle la cible et lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Ecorchante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brûle la cible et lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base par tick
-|fx1magn = 125
-|fx1pLvl = +20
-|fx1card = +20
+|fx1desc = Dégâts périodiques / 3s (×)
+|fx1magn = 100%
+|fx1pLvl = +15%
+|fx1card = +20%
 
-|fx2desc = Dégâts par tick = [[Att.Mag]] ×
-|fx2magn = 5%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts périodiques fixes / 3s
+|fx2magn = 165
+|fx2pLvl = +120
+|fx2card = +160
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +98,48 @@
 |20mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base par tick
-|1fx1 = 125
-|2fx1 = 145
-|3fx1 = 165
-|4fx1 = 185
-|5fx1 = 205
-|6fx1 = 225
-|7fx1 = 245
-|8fx1 = 265
-|9fx1 = 285
-|10fx1 = 305
-|0fx2 = Dégâts par tick = [[Att.Mag]] ×
-|1fx2 = .05
-|2fx2 = .1
-|3fx2 = .15
-|4fx2 = .2
-|5fx2 = .25
-|6fx2 = .3
-|7fx2 = .35
-|8fx2 = .4
-|9fx2 = .45
-|10fx2 = .5
+|0fx1 = Dégâts périodiques / 3s (×)
+|1fx1 = 100%
+|2fx1 = 115%
+|3fx1 = 130%
+|4fx1 = 145%
+|5fx1 = 160%
+|6fx1 = 175%
+|7fx1 = 190%
+|8fx1 = 205%
+|9fx1 = 220%
+|10fx1 = 235%
+|11fx1 = 250%
+|12fx1 = 265%
+|13fx1 = 280%
+|14fx1 = 295%
+|15fx1 = 310%
+|16fx1 = 325%
+|17fx1 = 340%
+|18fx1 = 355%
+|19fx1 = 370%
+|20fx1 = 385%
+|0fx2 = Dégâts périodiques fixes / 3s
+|1fx2 = 165
+|2fx2 = 285
+|3fx2 = 405
+|4fx2 = 525
+|5fx2 = 645
+|6fx2 = 765
+|7fx2 = 885
+|8fx2 = 1005
+|9fx2 = 1125
+|10fx2 = 1245
+|11fx2 = 1365
+|12fx2 = 1485
+|13fx2 = 1605
+|14fx2 = 1725
+|15fx2 = 1845
+|16fx2 = 1965
+|17fx2 = 2085
+|18fx2 = 2205
+|19fx2 = 2325
+|20fx2 = 2445
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Enchantement d'Arme : Feu]] Lv1

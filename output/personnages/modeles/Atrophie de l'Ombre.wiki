@@ -19,22 +19,27 @@
 |MPpLvl  = MP +51
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Atrophie de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts sur le temps aux ennemis en vue et diminue leurs défenses physiques et magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Atrophie de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts sur le temps aux ennemis en vue et diminue leurs défenses physiques et magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts par tick
-|fx1magn = 100
-|fx1pLvl = +100
-|fx1card = +0
+|fx1desc = Dégâts périodiques / 1s (×)
+|fx1magn = 56%
+|fx1pLvl = +6%
+|fx1card = +3%
 
-|fx2desc = Réduit [[Déf.Phys]] de la cible de
-|fx2magn = 90
-|fx2pLvl = +10
-|fx2card = +0
+|fx2desc = Dégâts périodiques fixes / 1s
+|fx2magn = 200
+|fx2pLvl = +200
+|fx2card = +100
 
-|fx3desc = Réduit [[Déf.Mag]] de la cible de
-|fx3magn = 90
-|fx3pLvl = +10
-|fx3card = +0
+|fx3desc = Réduit [[Déf.Phys]] / [[Déf.Mag]] de
+|fx3magn = 5.8%
+|fx3pLvl = +0.8%
+|fx3card = +0.4%
+
+|fx4desc = Durée
+|fx4magn = 10s
+|fx4pLvl = +0
+|fx4card = +1s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,39 +78,39 @@
 |10mp = 965
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts par tick
-|1fx1 = 100
-|2fx1 = 200
-|3fx1 = 300
-|4fx1 = 400
-|5fx1 = 500
-|6fx1 = 600
-|7fx1 = 700
-|8fx1 = 800
-|9fx1 = 900
-|10fx1 = 1000
-|0fx2 = Réduit [[Déf.Phys]] de la cible de
-|1fx2 = 90
-|2fx2 = 100
-|3fx2 = 110
-|4fx2 = 120
-|5fx2 = 130
-|6fx2 = 140
-|7fx2 = 150
-|8fx2 = 160
-|9fx2 = 170
-|10fx2 = 180
-|0fx3 = Réduit [[Déf.Mag]] de la cible de
-|1fx3 = 90
-|2fx3 = 100
-|3fx3 = 110
-|4fx3 = 120
-|5fx3 = 130
-|6fx3 = 140
-|7fx3 = 150
-|8fx3 = 160
-|9fx3 = 170
-|10fx3 = 180
+|0fx1 = Dégâts périodiques / 1s (×)
+|1fx1 = 56%
+|2fx1 = 62%
+|3fx1 = 68%
+|4fx1 = 74%
+|5fx1 = 80%
+|6fx1 = 86%
+|7fx1 = 92%
+|8fx1 = 98%
+|9fx1 = 104%
+|10fx1 = 110%
+|0fx2 = Dégâts périodiques fixes / 1s
+|1fx2 = 200
+|2fx2 = 400
+|3fx2 = 600
+|4fx2 = 800
+|5fx2 = 1000
+|6fx2 = 1200
+|7fx2 = 1400
+|8fx2 = 1600
+|9fx2 = 1800
+|10fx2 = 2000
+|0fx3 = Réduit [[Déf.Phys]] / [[Déf.Mag]] de
+|1fx3 = 5.8%
+|2fx3 = 6.6%
+|3fx3 = 7.4%
+|4fx3 = 8.2%
+|5fx3 = 9%
+|6fx3 = 9.8%
+|7fx3 = 10.6%
+|8fx3 = 11.4%
+|9fx3 = 12.2%
+|10fx3 = 13%
 
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Piège de Terreur]] Lv1
