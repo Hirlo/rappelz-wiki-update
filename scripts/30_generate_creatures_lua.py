@@ -185,17 +185,17 @@ def clean_evo_name(s: str) -> str:
 def clean_tooltip(raw: str) -> str:
     if not raw:
         return ""
-    s = raw
-    # Remove first header line (usually skill name + level placeholder)
-    s = re.sub(r"^.*?(?:<BR>|<br\s*/?>)", "", s, count=1, flags=re.I)
-    # Remove color/format tags & engine placeholders
+    # In Rappelz tooltips, the actual effect description is inside <#ffffcc>...<#ffffff>
+    m = re.search(r"<#ffffcc>(.*?)(?:<#ffffff>|\Z)", raw, flags=re.I | re.S)
+    s = m.group(1) if m else re.sub(r"^.*?(?:<BR>|<br\s*/?>)", "", raw, count=1, flags=re.I)
+    # Remove all engine/color/layout tags & placeholders
+    s = re.sub(r"<OFFSET:\d+>", " ", s, flags=re.I)
     s = re.sub(r"<#[^>]+>", "", s)
     s = re.sub(r"</?(?:B|I|size:[^>]+)>", "", s, flags=re.I)
     s = re.sub(r"#@[a-zA-Z0-9_]+@#", "", s)
     s = re.sub(r"@#[a-zA-Z0-9_]+#@", "", s)
     s = re.sub(r"<BR>|<br\s*/?>", " ", s, flags=re.I)
     s = re.sub(r"\s+", " ", s).strip()
-    # Keep concise for tooltip readability
     if len(s) > 260:
         s = s[:257].rsplit(" ", 1)[0] + "…"
     return s
@@ -332,11 +332,11 @@ def main():
                 if sid not in referenced_skills:
                     referenced_skills[sid] = {
                         "n": nm,
-                        "p": 1 if s.get("is_passive") else 0,
+                        "p": 0 if s.get("is_active") else 1,
                         "ic": find_wiki_icon(nm),
                         "d": clean_tooltip(s.get("tooltip_fr") or ""),
-                        "ct": fmt_sec(s.get("cast_time", 0)),
-                        "cd": fmt_sec(s.get("cool_time", 0)),
+                        "ct": fmt_sec(s.get("delay_cast_cs", 0)),
+                        "cd": fmt_sec(s.get("delay_cooltime_cs", 0)),
                     }
 
             sk_sorted = sorted(by_sid.values(), key=lambda x: (x["lv"], x["enh"], referenced_skills[x["sid"]]["n"]))
