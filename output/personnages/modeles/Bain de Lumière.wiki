@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = cause [[DOT]] to enemies within [[AOE]] range of caster
 
-|typeMagic = 
+|typeMagic = lumière
 |typeAttck = 
 |typeBenef = toggle
 

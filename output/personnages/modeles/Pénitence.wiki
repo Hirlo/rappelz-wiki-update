@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente l'Esquive et le max HP pour une courte durée. Activable uniquement lorsque l'effet Prière de Surate est cumulé 7 fois.
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = autobuff
 

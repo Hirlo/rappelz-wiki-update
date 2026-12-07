@@ -29,27 +29,33 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- coût en MP par utilisation -->
 | 1mp = 2700
 | 2mp = 2925
+| 3mp = 3150
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = 
 | 1JLv.Bestiaire = 0
 | 2JLv.Bestiaire = 0
+| 3JLv.Bestiaire = 116
 
 |preSkill.Démoniste = 
 | 1JLv.Démoniste = 0
 | 2JLv.Démoniste = 0
+| 3JLv.Démoniste = 116
 
 |preSkill.Métamorphe = 
 | 1JLv.Métamorphe = 0
 | 2JLv.Métamorphe = 0
+| 3JLv.Métamorphe = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

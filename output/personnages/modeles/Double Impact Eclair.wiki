@@ -29,19 +29,23 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- coût en MP par utilisation -->
 | 1mp = 2100
 | 2mp = 2200
+| 3mp = 2300
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = 
 | 1JLv.Démoniste = 0
 | 2JLv.Démoniste = 0
+| 3JLv.Démoniste = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

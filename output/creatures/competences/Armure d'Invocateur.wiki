@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=40262 | EN=Vital Unit: Summoner Armor | icon=icon_skill_passive_0018 -->
+<!-- Client FR 2021-04-05 | skill_id=40264 | EN=Vital Unit: Summoner Armor | icon=icon_skill_passive_0018 -->
 {{Compétence Familier 5col
 |Compétence = Armure d'Invocateur
 |libellé = Augmente le total de HP de la créature lorsqu'une Armure d'Invocateur est équipée.
@@ -9,7 +9,7 @@
 |Entete3 = Coût en MP
 |Entete4 = Coût en MP
 |Entete5 = Requis
-|Niv = 1
+|Niv = 10
 |SgnAv1 = 
 |Val1 = 0
 |Inc1 = 0

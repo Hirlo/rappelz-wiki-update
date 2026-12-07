@@ -4,27 +4,27 @@
 
 |cast = 1s
 |cool = 30s
-|durn = 5min
+|durn = 30min
 
 |tick = 
 |rnge = 
 |desc = Donne une chance d'ajouter l'effet ralentissement à vos attaques.Peut être cumulé jusqu'à 10 fois.Nécessite : Arbalète ~ Arc
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
-|MPmagn  = MP 1130
-|MPpLvl  = MP +30
-|MPcard  = MP -42
+|MPmagn  = MP 6550
+|MPpLvl  = 
+|MPcard  = MP -65
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Lente<ShadowStalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'ajouter l'effet ralentissement à vos attaques.<br>Peut être cumulé jusqu'à 10 fois.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
-|fx1magn = 5min
+|fx1magn = 30min
 |fx1pLvl = +0
-|fx1card = +9s
+|fx1card = +3min
 
 |fx2desc = Temps de recharge
 |fx2magn = 30s
@@ -56,16 +56,16 @@
 |10jp = 36348000
 
 <!-- coût en MP par utilisation -->
-| 1mp = 1130
-| 2mp = 1160
-| 3mp = 1190
-| 4mp = 1220
-| 5mp = 1250
-| 6mp = 1280
-| 7mp = 1310
-| 8mp = 1340
-| 9mp = 1370
-|10mp = 1400
+| 1mp = 6550
+| 2mp = 6500
+| 3mp = 6450
+| 4mp = 6400
+| 5mp = 6350
+| 6mp = 6300
+| 7mp = 6250
+| 8mp = 6200
+| 9mp = 6150
+|10mp = 6100
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = [[Instinct Sauvage]] Lv1

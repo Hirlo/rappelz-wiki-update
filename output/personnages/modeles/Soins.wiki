@@ -3,7 +3,7 @@
 |icon = [[Image:Soins.png]]
 
 |cast = 2.5s
-|cool = 8s
+|cool = 3s
 |durn = 
 
 |tick = 

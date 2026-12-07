@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=48125 | EN=Beta Mode | icon=icon_pick_act_jellystance_revenger -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Position Glacée : Vengeance
 |libellé = Confère une Aura Glacée aux alliés à proximité. Deux auras peuvent être cumulées lorsque la compétence est maîtrisée.
 |incantation = 1 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 5
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 1650
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 1650
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 2
 |Req1 = évo 2
 |Req2 = 

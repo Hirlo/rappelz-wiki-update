@@ -18,7 +18,7 @@
 | SKILL52    = Bénédiction de Vitalité
 | SKILL13    = Régénération Massive de HP
 | SKILL23    = Résurrection
-| SKILL33    = Armure Lumineuse
+| SKILL33    = Sauveur de lumière
 | SKILL43    = Flash
 | SKILL53    = 
 | SKILL14    = Régénération Massive de MP

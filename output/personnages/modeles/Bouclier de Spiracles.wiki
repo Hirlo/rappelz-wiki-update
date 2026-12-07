@@ -10,7 +10,7 @@
 |rnge = 
 |desc = consume 5 [[spiracle]]s to apply buff
 
-|typeMagic = 
+|typeMagic = lumière
 |typeAttck = 
 |typeBenef = autobuff
 

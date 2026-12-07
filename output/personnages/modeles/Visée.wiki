@@ -3,14 +3,14 @@
 |icon = [[Image:Visée.png]]
 
 |cast = 0.5s
-|cool = 2min
-|durn = 15s
+|cool = 3min
+|durn = 30s
 
 |tick = 
 |rnge = 
 |desc = Augmente les chances de coups critiques lors de vos attaques de base.Nécessite : Arbalète
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = autobuff
 

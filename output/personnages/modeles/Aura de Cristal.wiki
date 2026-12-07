@@ -29,20 +29,24 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente [[MP Max]] de
 |1fx1 = 10%
 |2fx1 = 15%
+|3fx1 = 20%
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = 
 | 1JLv.MagicienduChaos = 0
 | 2JLv.MagicienduChaos = 0
+| 3JLv.MagicienduChaos = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

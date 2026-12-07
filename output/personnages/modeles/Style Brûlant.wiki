@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente l'Agilité et la Dextérité, mais diminue les HP max et la Menace.
 
-|typeMagic = 
+|typeMagic = feu
 |typeAttck = 
 |typeBenef = toggle
 

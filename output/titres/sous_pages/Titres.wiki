@@ -1,0 +1,59 @@
+<!-- CATALOGUE_DEBUT -->
+== Titres complémentaires (21) ==
+Les titres suivants complètent la liste ci-dessus (Devildom, créatures épiques, temps de jeu et événements).
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table sortable" style="width:100%;"
+! scope="col" | Titre
+! scope="col" | Condition d'acquisition
+! scope="col" | For
+! scope="col" | Vit
+! scope="col" | Agi
+! scope="col" | Dex
+! scope="col" | Int
+! scope="col" | Sag
+! scope="col" | Chance
+! scope="col" | Bonus
+|-
+| Génétichien Infernal || Mettre un Cerbère de stade 1 en formation || 5 || -4 || 3 || 10 || 8 || 1 ||  || 
+|-
+| Illusionniste || Apprivoisement de Génie Mystique complété ||  || 9 || -3 || 2 || 9 || 2 ||  || 
+|-
+| Altruiste || Objet de combinaison de l'événement du Ramadan ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +2%
+|-
+| Ange de la Donation || Récompense d'évènement ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +5%
+|-
+| Roi de la Donation || Récompense d'évènement ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +4%
+|-
+| Expert de la Donation || Récompense d'évènement ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +3%
+|-
+| Symboles de Pluton 2016 trouvés || Epreuve de Pluton terminée || 7 || 7 || 7 || 7 || 7 || 7 || 2 || 
+|-
+| Le chercheur de Pluton || Veuillez trouver les Écus de Pluton. || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|-
+| Fanatique d'Halloween || Collectez de nombreux bonbons grâce à l'évènement d'Halloween du portail. || 20 || 20 || 20 || 20 || 20 || 20 ||  || Poids Max +2500
+|-
+| Il faut chaud ici non ? || Golem de Magma (Devildom Niv. 5) vaincu 500 fois || 16 || 5 || 15 || 17 || 12 || 14 ||  || 
+|-
+| Le Début du Voyage || Temps de jeu total : 1 jour || 2 || 2 || 2 || 2 || 2 || 2 ||  || 
+|-
+| Habitué du Serveur || Temps de jeu total : 30 jours || 4 || 4 || 4 || 4 || 4 || 4 ||  || 
+|-
+| Vétéran du Serveur || Temps de jeu total : 90 jours || 6 || 6 || 6 || 6 || 6 || 6 ||  || 
+|-
+| Pilier du Serveur || Temps de jeu total : 1 an || 8 || 8 || 8 || 8 || 8 || 8 ||  || 
+|-
+| Légende du Serveur || Temps de jeu total : 2 ans || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|-
+| Mythe du Serveur || Temps de jeu total : 3 ans || 12 || 12 || 12 || 12 || 12 || 12 ||  || 
+|-
+| Un PNJ Ambulant || Temps de jeu total : 5 ans || 14 || 14 || 14 || 14 || 14 || 14 ||  || 
+|-
+| Aïe ! Quel échec ! || Echouer 100 cartes épiques || 8 || 8 || 8 || 8 || 8 || 8 ||  || 
+|-
+| La mort est à votre service || Apprivoiser le Chevalier de la Mort || 18 || 18 || 18 || 18 || 18 || 18 ||  || 
+|-
+| Champion Epique || Faire évoluer une créature épique || 12 || 12 || 12 || 12 || 12 || 12 ||  || 
+|-
+| Trillionaire || Obtenir 1 trillions de Rupys || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|}
+<!-- CATALOGUE_FIN -->

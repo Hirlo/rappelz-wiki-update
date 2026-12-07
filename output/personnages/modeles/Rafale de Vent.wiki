@@ -3,7 +3,7 @@
 |icon = [[Image:Rafale de Vent.png]]
 
 |cast = 0.5s
-|cool = 45s
+|cool = 30s
 |durn = 10s
 
 |tick = 

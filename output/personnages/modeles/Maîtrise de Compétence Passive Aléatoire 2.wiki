@@ -1,0 +1,43 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de Compétence Passive Aléatoire 2
+|icon = [[Image:Maîtrise de Compétence Passive Aléatoire 2.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = L'une des compétences passives en matière de PT peut être apprise au hasard.[Sorts Disponibles]Liaison Fatale (Compétence aléatoire)Tromperie Angélique (Compétence aléatoire)Résonance Critique (Compétence aléatoire)Lames Phaseuses (Compétence aléatoire)Aura de Cristal (Compétence aléatoire)Génie (Compétence aléatoire)Energie du Berserker (Compétence aléatoire)Chant de la Victoire (Compétence aléatoire)Flambeur (Compétence aléatoire)Foule de Magie (Compétence aléatoire)Déchirer et Lacérer (Compétence aléatoire)
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Compétence Passive Aléatoire 2<Gods Knight> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>L'une des compétences passives en matière de PT peut être apprise au hasard.<BR><BR>[Sorts Disponibles]<BR><BR>Liaison Fatale (Compétence aléatoire)<BR>Tromperie Angélique (Compétence aléatoire)<BR>Résonance Critique (Compétence aléatoire)<BR>Lames Phaseuses (Compétence aléatoire)<BR>Aura de Cristal (Compétence aléatoire)<BR>Génie (Compétence aléatoire)<BR>Energie du Berserker (Compétence aléatoire)<BR>Chant de la Victoire (Compétence aléatoire)<BR>Flambeur (Compétence aléatoire)<BR>Foule de Magie (Compétence aléatoire)<BR>Déchirer et Lacérer (Compétence aléatoire) -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 0
+| 3jp = 0
+
+<!-- prérequis par classe -->
+|preSkill.Templier = 
+| 1JLv.Templier = 110
+| 2JLv.Templier = 120
+| 3JLv.Templier = 125
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

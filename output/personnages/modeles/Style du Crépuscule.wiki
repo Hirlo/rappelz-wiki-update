@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente la Vitalité et le max HP, mais diminue la Dextérité et l'Agilité.
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = toggle
 

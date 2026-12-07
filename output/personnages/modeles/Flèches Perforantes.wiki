@@ -3,7 +3,7 @@
 |icon = [[Image:Flèches Perforantes.png]]
 
 |cast = 0.5s
-|cool = 40s
+|cool = 30s
 |durn = 
 
 |tick = 

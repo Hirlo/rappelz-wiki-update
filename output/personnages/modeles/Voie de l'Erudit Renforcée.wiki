@@ -33,6 +33,9 @@
 | 4lv = 4
 | 5lv = 5
 | 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
 
 <!-- coût en JP par niveau -->
 | 1jp = 120000000
@@ -40,7 +43,10 @@
 | 3jp = 1080000000
 | 4jp = 1580000000
 | 5jp = 2080000000
-| 6jp = 2147483647
+| 6jp = 2100000000
+| 7jp = 2100000000
+| 8jp = 2100000000
+| 9jp = 2100000000
 
 <!-- effets cumulés par niveau -->
 |0fx2 = Temps de recharge
@@ -53,6 +59,9 @@
 | 4JLv.Erudit = 100
 | 5JLv.Erudit = 103
 | 6JLv.Erudit = 106
+| 7JLv.Erudit = 109
+| 8JLv.Erudit = 115
+| 9JLv.Erudit = 118
 
 }}<noinclude>
 {{Compétence/présentation}}

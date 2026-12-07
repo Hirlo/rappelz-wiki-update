@@ -1,0 +1,97 @@
+Le '''démontage''' permet de déconstruire des équipements, cartes de créatures ou matériaux afin de récupérer des composants d'artisanat. Cette page recense les '''44 formules de démontage''' disponibles.
+
+Voir aussi : [[Améliorations]] | [[Combinaisons]] | [[Enchantement de l'équipement]]
+
+{| class="wikitable sortable" style="width:100%;"
+! Objet démonté !! Coût !! Taux !! Résultat obtenu !! Quantité
+|-
+| Équipement Rang 2 (Normal) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 1
+|-
+| Équipement Rang 2 (Rare) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 1 à 2
+|-
+| Équipement Rang 2 (Légendaire) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 2 à 4
+|-
+| Équipement Rang 2 (Unique) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 4 à 7
+|-
+| Équipement Rang 3 (Normal) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 2
+|-
+| Équipement Rang 3 (Rare) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 2 à 3
+|-
+| Équipement Rang 3 (Légendaire) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 3 à 5
+|-
+| Équipement Rang 3 (Unique) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 4 à 8
+|-
+| Équipement Rang 4 (Normal) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 2 à 4
+|-
+| Équipement Rang 4 (Rare) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 3 à 5
+|-
+| Équipement Rang 4 (Légendaire) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 4 à 7
+|-
+| Équipement Rang 4 (Unique) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 5 à 10
+|-
+| Équipement Rang 5 (Normal) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 4 à 7
+|-
+| Équipement Rang 5 (Rare) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 4 à 8
+|-
+| Équipement Rang 5 (Légendaire) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 5 à 10
+|-
+| Équipement Rang 5 (Unique) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 7 à 13
+|-
+| Équipement Rang 6 (Normal) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 6 à 11
+|-
+| Équipement Rang 6 (Rare) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 6 à 12
+|-
+| Équipement Rang 6 (Légendaire) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 7 à 14
+|-
+| Équipement Rang 6 (Unique) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 9 à 17
+|-
+| Équipement Rang 7 (Normal) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 8 à 15
+|-
+| Équipement Rang 7 (Rare) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 8 à 16
+|-
+| Équipement Rang 7 (Légendaire) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 9 à 18
+|-
+| Équipement Rang 7 (Unique) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 11 à 21
+|-
+| Équipement Rang 7 (Qualité 4) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 13 à 25
+|-
+| Équipement Rang 7 (Qualité 5) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 15 à 30
+|-
+| Équipement Rang 7 (Qualité 6) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 18 à 36
+|-
+| Équipement Rang 7 (Qualité 7) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 22 à 43
+|-
+| Accessoire || style="text-align:right;" | 100 000 Rupys || style="text-align:center;" | 100% || Matériau d'accessoire || style="text-align:center;" | 3
+|-
+| Carte de créature (Basique) || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Basique) || style="text-align:center;" | 1
+|-
+| Carte de créature (Commun) || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Commun) || style="text-align:center;" | 1
+|-
+| Carte de créature (Rare) || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Rare) || style="text-align:center;" | 1
+|-
+| Carte de créature (Légendaire) || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Légendaire) || style="text-align:center;" | 1
+|-
+| Carte de créature (Unique) || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Unique) || style="text-align:center;" | 1
+|-
+| Carte de créature Carte d'Appropriation de l'Ame [Commune Rare] || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Commun) || style="text-align:center;" | 1
+|-
+| Carte de créature Carte d'Appropriation de l'Ame [Rare] || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Rare) || style="text-align:center;" | 1
+|-
+| Carte de créature Carte d'Appropriation de l'Ame [Légendaire] || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Légendaire) || style="text-align:center;" | 1
+|-
+| Carte de créature Carte d'Appropriation de l'Ame [Unique] || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Essence / Poudre d'âme de créature (Unique) || style="text-align:center;" | 1
+|-
+| Équipement Rang 7 (Qualité 8) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 22 à 43
+|-
+| Équipement Rang 7 (Qualité 9) || style="text-align:right;" | 5 100 Rupys || style="text-align:center;" | 100% || Poudre d'Acier / Acier (matériau d'équipement) || style="text-align:center;" | 22 à 43
+|-
+| Équipement Rang 8 (Éthéré (Normal)) Accessoire / Équipement || style="text-align:right;" | 510 000 Rupys || style="text-align:center;" | 100% || Matériau d'équipement éthéré || style="text-align:center;" | 1
+|-
+| Équipement Rang 8 (Éthéré (Rare)) Accessoire / Équipement || style="text-align:right;" | 510 000 Rupys || style="text-align:center;" | 100% || Matériau d'équipement éthéré || style="text-align:center;" | 1
+|-
+| Acier Séculaire || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Acier Inoxydable || style="text-align:center;" | 10
+|-
+| Acier Blanc || style="text-align:right;" | Gratuit || style="text-align:center;" | 100% || Acier Séculaire || style="text-align:center;" | 10
+|}
+
+[[Catégorie:Améliorations]]

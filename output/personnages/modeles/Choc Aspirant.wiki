@@ -3,8 +3,8 @@
 |icon = [[Image:Choc Aspirant.png]]
 
 |cast = 0.5s
-|cool = 40s
-|durn = 5s
+|cool = 30s
+|durn = 11s
 
 |tick = 
 |rnge = 16

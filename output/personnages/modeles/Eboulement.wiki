@@ -3,7 +3,7 @@
 |icon = [[Image:Eboulement.png]]
 
 |cast = 1s
-|cool = 1min
+|cool = 40s
 |durn = 10s
 
 |tick = 

@@ -3,8 +3,8 @@
 |icon = [[Image:Soins Boomerang.png]]
 
 |cast = 1s
-|cool = 40s
-|durn = 16s
+|cool = 58s
+|durn = 22s
 
 |tick = 
 |rnge = 30

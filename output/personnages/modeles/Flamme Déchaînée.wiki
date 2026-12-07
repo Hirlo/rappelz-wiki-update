@@ -146,6 +146,18 @@
 | 9JLv.Chaman = 40
 |10JLv.Chaman = 40
 
+|preSkill.Berserker = [[Garde Défensive]] Lv1
+|11JLv.Berserker = 0
+|12JLv.Berserker = 0
+|13JLv.Berserker = 0
+|14JLv.Berserker = 0
+|15JLv.Berserker = 0
+|16JLv.Berserker = 0
+|17JLv.Berserker = 0
+|18JLv.Berserker = 0
+|19JLv.Berserker = 0
+|20JLv.Berserker = 0
+
 |preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1
 |11JLv.Kahuna = 0
 |12JLv.Kahuna = 0

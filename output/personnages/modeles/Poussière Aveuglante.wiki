@@ -4,14 +4,14 @@
 
 |cast = 0s
 |cool = 30s
-|durn = 4s
+|durn = 6s
 
 |tick = 
 |rnge = 4
 |desc = blind effect;basic attacks sealed
 
-|typeMagic = 
-|typeAttck = cac
+|typeMagic = ombre
+|typeAttck = magie
 |typeBenef = 
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->

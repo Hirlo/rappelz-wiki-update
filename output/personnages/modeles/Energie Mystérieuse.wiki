@@ -10,7 +10,7 @@
 |rnge = 
 |desc = Transforme 3 spiracles en HP si vous infligez un coup critique dans le délai imparti.
 
-|typeMagic = 
+|typeMagic = eau
 |typeAttck = 
 |typeBenef = autobuff
 

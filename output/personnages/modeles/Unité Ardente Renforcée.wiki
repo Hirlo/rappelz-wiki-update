@@ -27,6 +27,9 @@
 | 4lv = 4
 | 5lv = 5
 | 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
 
 <!-- coût en JP par niveau -->
 | 1jp = 120000000
@@ -35,6 +38,9 @@
 | 4jp = 1580000000
 | 5jp = 2080000000
 | 6jp = 2147483647
+| 7jp = 2147483647
+| 8jp = 0
+| 9jp = 0
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Unité Ardente]] Lv1
@@ -44,6 +50,9 @@
 | 4JLv.Archidruide = 101
 | 5JLv.Archidruide = 104
 | 6JLv.Archidruide = 108
+| 7JLv.Archidruide = 111
+| 8JLv.Archidruide = 116
+| 9JLv.Archidruide = 119
 
 }}<noinclude>
 {{Compétence/présentation}}

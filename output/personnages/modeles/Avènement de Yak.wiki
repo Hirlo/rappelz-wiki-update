@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 1min
-|durn = 10s
+|durn = 3s
 
 |tick = 
 |rnge = 16
@@ -19,7 +19,7 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avènement de Yak Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Transforme la cible en Yak. Cette dernière ne peut ni attaquer ni être attaquée. N'inflige aucun dégât sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avènement de Yak Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Sort d'attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Changez l'apparence d'un groupe d'ennemis en un Yak, qui bloque les compétences et les attaques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
 |fx1magn = 10s

@@ -27,6 +27,9 @@
 | 4lv = 4
 | 5lv = 5
 | 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
 
 <!-- coût en JP par niveau -->
 | 1jp = 120000000
@@ -34,7 +37,10 @@
 | 3jp = 1080000000
 | 4jp = 1580000000
 | 5jp = 2080000000
-| 6jp = 2147483647
+| 6jp = 2100000000
+| 7jp = 2100000000
+| 8jp = 2100000000
+| 9jp = 2100000000
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Charge de Spiracle Ultime]] Lv1
@@ -44,6 +50,9 @@
 | 4JLv.Berserker = 102
 | 5JLv.Berserker = 105
 | 6JLv.Berserker = 110
+| 7JLv.Berserker = 114
+| 8JLv.Berserker = 117
+| 9JLv.Berserker = 120
 
 |preSkill.Sentinelle = [[Charge de Spiracle Ultime]] Lv1
 | 1JLv.Sentinelle = 0
@@ -52,6 +61,9 @@
 | 4JLv.Sentinelle = 102
 | 5JLv.Sentinelle = 105
 | 6JLv.Sentinelle = 110
+| 7JLv.Sentinelle = 114
+| 8JLv.Sentinelle = 117
+| 9JLv.Sentinelle = 120
 
 }}<noinclude>
 {{Compétence/présentation}}

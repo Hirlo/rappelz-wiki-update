@@ -3,7 +3,7 @@
 |icon = [[Image:Fureur Divine.png]]
 
 |cast = 0.6s
-|cool = 10s
+|cool = 6s
 |durn = 3s
 
 |tick = 

@@ -7,7 +7,7 @@
 |durn = 
 
 |tick = 
-|rnge = 20
+|rnge = 16
 |desc = Frappe la cible face à l'utilisateur avec une épée d'électricité.
 
 |typeMagic = air

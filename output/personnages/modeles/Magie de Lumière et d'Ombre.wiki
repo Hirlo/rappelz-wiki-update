@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Diminue la Vitesse d'Incantation de la cible et augmente votre Vitesse d'Attaque.N'affecte pas les monstres.Cumulable 10 fois.
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = toggle
 

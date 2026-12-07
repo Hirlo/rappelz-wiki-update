@@ -4,13 +4,13 @@
 
 |cast = 3s
 |cool = 5h
-|durn = 30min
+|durn = 45min
 
 |tick = 
 |rnge = 
 |desc = Augmente de 50% l’expérience gagnée en tuant des monstres, ainsi que le taux de butin (objets gagnés en tuant des monstres)
 
-|typeMagic = 
+|typeMagic = lumière
 |typeAttck = 
 |typeBenef = autobuff
 
@@ -38,63 +38,12 @@
 
 <!-- niveaux de compétence -->
 | 1lv = 1
-| 2lv = 2
-| 3lv = 3
-| 4lv = 4
-| 5lv = 5
-| 6lv = 6
-| 7lv = 7
-| 8lv = 8
-| 9lv = 9
-|10lv = 10
-|11lv = 11
-|12lv = 12
-|13lv = 13
-|14lv = 14
-|15lv = 15
-|16lv = 16
-|17lv = 17
-|18lv = 18
 
 <!-- coût en JP par niveau -->
 | 1jp = 1
-| 2jp = 1
-| 3jp = 1
-| 4jp = 1
-| 5jp = 1
-| 6jp = 1
-| 7jp = 1
-| 8jp = 1
-| 9jp = 1
-|10jp = 1
-|11jp = 1
-|12jp = 1
-|13jp = 1
-|14jp = 1
-|15jp = 1
-|16jp = 1
-|17jp = 1
-|18jp = 1
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1
-| 2mp = 1
-| 3mp = 1
-| 4mp = 1
-| 5mp = 1
-| 6mp = 1
-| 7mp = 1
-| 8mp = 1
-| 9mp = 1
-|10mp = 1
-|11mp = 1
-|12mp = 1
-|13mp = 1
-|14mp = 1
-|15mp = 1
-|16mp = 1
-|17mp = 1
-|18mp = 1
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Durée
@@ -158,63 +107,12 @@
 <!-- prérequis par classe -->
 |preSkill.Disciple = 
 | 1JLv.Disciple = 1
-| 2JLv.Disciple = 1
-| 3JLv.Disciple = 1
-| 4JLv.Disciple = 1
-| 5JLv.Disciple = 1
-| 6JLv.Disciple = 1
-| 7JLv.Disciple = 1
-| 8JLv.Disciple = 1
-| 9JLv.Disciple = 1
-|10JLv.Disciple = 1
-|11JLv.Disciple = 1
-|12JLv.Disciple = 1
-|13JLv.Disciple = 1
-|14JLv.Disciple = 1
-|15JLv.Disciple = 1
-|16JLv.Disciple = 1
-|17JLv.Disciple = 1
-|18JLv.Disciple = 1
 
 |preSkill.Vagabond = 
 | 1JLv.Vagabond = 1
-| 2JLv.Vagabond = 1
-| 3JLv.Vagabond = 1
-| 4JLv.Vagabond = 1
-| 5JLv.Vagabond = 1
-| 6JLv.Vagabond = 1
-| 7JLv.Vagabond = 1
-| 8JLv.Vagabond = 1
-| 9JLv.Vagabond = 1
-|10JLv.Vagabond = 1
-|11JLv.Vagabond = 1
-|12JLv.Vagabond = 1
-|13JLv.Vagabond = 1
-|14JLv.Vagabond = 1
-|15JLv.Vagabond = 1
-|16JLv.Vagabond = 1
-|17JLv.Vagabond = 1
-|18JLv.Vagabond = 1
 
 |preSkill.Adepte = 
 | 1JLv.Adepte = 1
-| 2JLv.Adepte = 1
-| 3JLv.Adepte = 1
-| 4JLv.Adepte = 1
-| 5JLv.Adepte = 1
-| 6JLv.Adepte = 1
-| 7JLv.Adepte = 1
-| 8JLv.Adepte = 1
-| 9JLv.Adepte = 1
-|10JLv.Adepte = 1
-|11JLv.Adepte = 1
-|12JLv.Adepte = 1
-|13JLv.Adepte = 1
-|14JLv.Adepte = 1
-|15JLv.Adepte = 1
-|16JLv.Adepte = 1
-|17JLv.Adepte = 1
-|18JLv.Adepte = 1
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -3,7 +3,7 @@
 |icon = [[Image:Rayon Etourdissant.png]]
 
 |cast = 0s
-|cool = 35s
+|cool = 40s
 |durn = 3s
 
 |tick = 

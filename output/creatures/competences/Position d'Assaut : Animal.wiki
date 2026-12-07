@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=48122 | EN=Alpha Mode | icon=icon_pick_act_beatstance_beast -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Position d'Assaut : Animal
 |libellé = Vous confère une Aura d'Assaut. Deux auras peuvent être cumulées lorsque la compétence est maîtrisée.
 |incantation = 1 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 5
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 1650
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 1650
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 2
 |Req1 = 
 |Req2 = 

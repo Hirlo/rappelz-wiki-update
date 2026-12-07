@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aide Divine<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et l'Attaque Magique en fonction du max HP.<br>Augmente l'Attaque Magique en fonction de l'Attaque.<br>Cette compétence ne s'applique pas aux effets augmentant les Max HP (comme les bienfaits).<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
-|fx1magn = 1.5%
+|fx1magn = 6.5%
 |fx1pLvl = +1.5%
 |fx1card = 
 
@@ -52,16 +52,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
-|1fx1 = 1.5%
-|2fx1 = 3%
-|3fx1 = 4.5%
-|4fx1 = 6%
-|5fx1 = 7.5%
-|6fx1 = 9%
-|7fx1 = 10.5%
-|8fx1 = 12%
-|9fx1 = 13.5%
-|10fx1 = 15%
+|1fx1 = 6.5%
+|2fx1 = 8%
+|3fx1 = 9.5%
+|4fx1 = 11%
+|5fx1 = 12.5%
+|6fx1 = 14%
+|7fx1 = 15.5%
+|8fx1 = 17%
+|9fx1 = 18.5%
+|10fx1 = 20%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv1

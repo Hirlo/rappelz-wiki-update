@@ -22,8 +22,8 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coup Coupe-vent<Berserker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque qui augmente la Menace et qui inflige des dégâts de Vent sur le temps.<br>L'effet s'ajoute aux ennmis à proximité de la cible<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Dégâts = [[Att.Phys]] ×
-|fx1magn = 104%
-|fx1pLvl = +24%
+|fx1magn = 230%
+|fx1pLvl = +30%
 |fx1card = 
 
 |fx2desc = Durée
@@ -74,16 +74,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Dégâts = [[Att.Phys]] ×
-|1fx1 = 104%
-|2fx1 = 128%
-|3fx1 = 152%
-|4fx1 = 176%
-|5fx1 = 200%
-|6fx1 = 224%
-|7fx1 = 248%
-|8fx1 = 272%
-|9fx1 = 296%
-|10fx1 = 320%
+|1fx1 = 230%
+|2fx1 = 260%
+|3fx1 = 290%
+|4fx1 = 320%
+|5fx1 = 350%
+|6fx1 = 380%
+|7fx1 = 410%
+|8fx1 = 440%
+|9fx1 = 470%
+|10fx1 = 500%
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Garde Défensive]] Lv1

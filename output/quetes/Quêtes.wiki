@@ -1,0 +1,18 @@
+Dans la version française de Rappelz, on trouve plusieurs quêtes (de différents niveaux) qui sont désignées avec le préfixe [Défi]. C'est une traduction très approximative du préfixe [Daily] de la version anglaise, qui indique en réalité que la quête peut être répétée, mais limitée à une fois par jour.
+
+==Guides de quêtes dédiés==
+{| class="article-table" style="width:100%; text-align:center;"
+|-
+| [[Image:quetes créatures uniques.png|180px|link=Quêtes Défi des Créatures Uniques]]<br>'''[[Quêtes Défi des Créatures Uniques]]'''
+| [[Image:IlePerdue.png|180px|link=Quêtes Défi de l'Ile Perdue]]<br>'''[[Quêtes Défi de l'Ile Perdue]]'''
+| [[Image:quetes des sous-sols.png|180px|link=Quêtes Défi des Sous-Sols]]<br>'''[[Quêtes Défi des Sous-Sols]]'''
+| [[Image:circus.png|180px|link=Quêtes Défi du Cirque de l'Arachnide Ardente]]<br>'''[[Quêtes Défi du Cirque de l'Arachnide Ardente]]'''
+|}
+* '''[[Quêtes Défi Diverses]]'''
+* '''[[Donjon Maître : une trentaine de quêtes pour passer la Classe Maître|Quêtes Classe Maître (Donjon Maître)]]'''
+* '''[[Quêtes/Hors série|Quêtes hors série (indépendantes)]]'''
+
+==Liste détaillée==
+{{#invoke:Quêtes|index}}
+
+[[Catégorie:Quêtes]]

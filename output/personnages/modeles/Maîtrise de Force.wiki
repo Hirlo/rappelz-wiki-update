@@ -22,8 +22,8 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Force<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Force du personnage.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente Force de
-|fx1magn = 1%
-|fx1pLvl = +1%
+|fx1magn = 4%
+|fx1pLvl = +4%
 |fx1card = 
 
 <!-- niveaux de compétence -->
@@ -40,10 +40,10 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente Force de
-|1fx1 = 1%
-|2fx1 = 2%
-|3fx1 = 3%
-|4fx1 = 4%
+|1fx1 = 4%
+|2fx1 = 8%
+|3fx1 = 12%
+|4fx1 = 16%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Lame Mystérieuse]] Lv1

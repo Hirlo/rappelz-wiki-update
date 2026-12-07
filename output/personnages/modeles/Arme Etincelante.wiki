@@ -111,7 +111,7 @@
 |10fx1 = 80
 
 <!-- prérequis par classe -->
-|preSkill.Sage = [[Armure Lumineuse]] Lv11
+|preSkill.Sage = [[Sauveur de lumière]] Lv11
 | 1JLv.Sage = 20
 | 2JLv.Sage = 20
 | 3JLv.Sage = 20
@@ -123,7 +123,7 @@
 | 9JLv.Sage = 40
 |10JLv.Sage = 40
 
-|preSkill.Prêtre = [[Armure Lumineuse]] Lv11
+|preSkill.Prêtre = [[Sauveur de lumière]] Lv11
 | 1JLv.Prêtre = 20
 | 2JLv.Prêtre = 20
 | 3JLv.Prêtre = 20

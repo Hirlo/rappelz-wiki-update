@@ -40,6 +40,11 @@
 |11lv = 11
 |12lv = 12
 |13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -55,6 +60,11 @@
 |11jp = 56940000
 |12jp = 56940000
 |13jp = 56940000
+|14jp = 56940000
+|15jp = 56940000
+|16jp = 56940000
+|17jp = 56940000
+|18jp = 56940000
 
 <!-- effets cumulés par niveau -->
 |0fx1 = decrease [[Recast]] by
@@ -86,7 +96,12 @@
 |10JLv.MagicienduChaos = 95
 |11JLv.MagicienduChaos = 100
 |12JLv.MagicienduChaos = 110
-|13JLv.MagicienduChaos = 120
+|13JLv.MagicienduChaos = 115
+|14JLv.MagicienduChaos = 117
+|15JLv.MagicienduChaos = 119
+|16JLv.MagicienduChaos = 121
+|17JLv.MagicienduChaos = 123
+|18JLv.MagicienduChaos = 125
 
 |preSkill.Nécromancien = 
 | 6JLv.Nécromancien = 55
@@ -96,7 +111,12 @@
 |10JLv.Nécromancien = 95
 |11JLv.Nécromancien = 100
 |12JLv.Nécromancien = 110
-|13JLv.Nécromancien = 120
+|13JLv.Nécromancien = 115
+|14JLv.Nécromancien = 117
+|15JLv.Nécromancien = 119
+|16JLv.Nécromancien = 121
+|17JLv.Nécromancien = 123
+|18JLv.Nécromancien = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

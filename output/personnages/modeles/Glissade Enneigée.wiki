@@ -3,7 +3,7 @@
 |icon = [[Image:Glissade Enneigée.png]]
 
 |cast = 1s
-|cool = 6min
+|cool = 15s
 |durn = 8s
 
 |tick = 

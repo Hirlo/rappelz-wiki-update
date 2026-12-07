@@ -3,7 +3,7 @@
 |icon = [[Image:Etincelle Glacée.png]]
 
 |cast = 0.5s
-|cool = 20s
+|cool = 40s
 |durn = 6s
 
 |tick = 

@@ -10,7 +10,7 @@
 |rnge = 
 |desc = Augmente grandement l'[[esquive]] pour une courte durée.
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = autobuff
 

@@ -3,7 +3,7 @@
 |icon = [[Image:Vivacité Sinistre.png]]
 
 |cast = 1.5s
-|cool = 1min
+|cool = 15s
 |durn = 30min
 
 |tick = 

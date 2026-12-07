@@ -1,0 +1,51 @@
+{|border="1" cellspacing="2" cellpadding="2" style="border-collapse:collapse;"
+|+ style="background: grey; color: blue; font-size: 150%" |{{#ifexist:Fichier:{{{Compétence}}}.png|[[Fichier:{{{Compétence}}}.png]]|{{#ifexist:Fichier:{{#replace:{{{Compétence}}}|:|_}}.png|[[Fichier:{{#replace:{{{Compétence}}}|:|_}}.png]]|[[Fichier:{{{Compétence}}}.jpg]]}}}} {{{Compétence}}}
+|-
+! scope="col" width= 50pt| {{{Entete1}}}
+! scope="col" width= 30pt| {{{Entete2}}}
+! scope="col" width= 150pt| {{{Entete3}}}
+! scope="col" width= 150pt| {{{Entete4}}}
+! scope="col" width= 150pt| {{{Entete5}}}
+|-
+{{Ln CF5c| 1 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req1|}}} }}
+{{Ln CF5c| 2 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req2|}}} }}
+{{Ln CF5c| 3 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req3|}}} }}
+{{Ln CF5c| 4 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req4|}}} }}
+{{Ln CF5c| 5 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req5|}}} }}
+{{Ln CF5c| 6 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req6|}}} }}
+{{Ln CF5c| 7 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req7|}}} }}
+{{Ln CF5c| 8 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req8|}}} }}
+{{Ln CF5c| 9 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req9|}}} }}
+{{Ln CF5c|10 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req10|}}} }}
+{{Ln CF5c|11 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req11|}}} }}
+{{Ln CF5c|12 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req12|}}} }}
+{{Ln CF5c|13 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req13|}}} }}
+{{Ln CF5c|14 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req14|}}} }}
+{{Ln CF5c|15 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req15|}}} }}
+{{Ln CF5c|16 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req16|}}} }}
+{{Ln CF5c|17 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req17|}}} }}
+{{Ln CF5c|18 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req18|}}} }}
+{{Ln CF5c|19 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req19|}}} }}
+{{Ln CF5c|20 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req20|}}} }}
+{{Ln CF5c|21 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req21|}}} }}
+{{Ln CF5c|22 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req22|}}} }}
+{{Ln CF5c|23 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req23|}}} }}
+{{Ln CF5c|24 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req24|}}} }}
+{{Ln CF5c|25 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req25|}}} }}
+{{Ln CF5c|26 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req26|}}} }}
+{{Ln CF5c|27 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req27|}}} }}
+{{Ln CF5c|28 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req28|}}} }}
+{{Ln CF5c|29 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req29|}}} }}
+{{Ln CF5c|30 | {{{CP|}}} | {{{SgnAv1|}}} | {{{Val1|}}} | {{{Inc1|}}} | {{{SgnAp1|}}} | {{{SgnAv2|}}} | {{{Val2|}}} | {{{Inc2|}}} | {{{SgnAp2|}}} | {{{Niv|}}} | {{{Req30|}}} }}
+|}
+
+{|border="0" colspan="4" style="color: blue; font-size: 120%" 
+|{{{libellé}}} 
+|}
+{{#if: {{{incantation}}} | Délai d'incantation : {{{incantation}}}<br /> }}
+{{#if: {{{réutilisation}}} | Délai de réutilisation: {{{réutilisation}}}<br /> }}
+{{#if: {{{durée}}} | Durée de l'effet : {{{durée}}}<br /> }}
+
+<noinclude>
+{{/doc}}
+[[Catégorie:Modèle|{{PAGENAME}}]]</noinclude>

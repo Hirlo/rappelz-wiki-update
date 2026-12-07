@@ -3,7 +3,7 @@
 |icon = [[Image:Briseur de Défense.png]]
 
 |cast = 0s
-|cool = 5s
+|cool = 8s
 |durn = 10s
 
 |tick = 

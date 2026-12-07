@@ -1,0 +1,3 @@
+<!-- CATALOGUE_DEBUT -->
+{{#invoke:Équipements|armures|Capes}}
+<!-- CATALOGUE_FIN -->

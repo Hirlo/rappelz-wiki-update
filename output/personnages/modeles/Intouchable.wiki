@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente les HP max. et la menace mais réduit l'Attaque et l'Attaque Magique.
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = toggle
 

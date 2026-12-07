@@ -2,17 +2,17 @@
 |name = Libération Divine
 |icon = [[Image:Libération Divine.png]]
 
-|cast = 1s
-|cool = 4min
-|durn = 5s
+|cast = 0s
+|cool = 20s
+|durn = 
 
 |tick = 
-|rnge = 30
+|rnge = 1
 |desc = Donne un bienfait temporaire à la cible et à vous-même
 
 |typeMagic = lumière
 |typeAttck = 
-|typeBenef = ciblé
+|typeBenef = toggle
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
 |MPmagn  = MP 1070

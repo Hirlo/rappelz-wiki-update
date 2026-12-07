@@ -1,0 +1,4 @@
+{{#invoke:Équipements|legendaires}}
+
+[[Catégorie:Armes]]
+[[Catégorie:Équipements]]

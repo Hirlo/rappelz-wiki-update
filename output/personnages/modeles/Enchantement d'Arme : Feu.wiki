@@ -19,7 +19,7 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Forme des flammes autour de l'utilisateur pour enchanter son arme et ajouter des dégâts supplémentaires à ses attaques de base. Ne se combine pas aux autres compétences d'Enchantement d'Arme.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Feu Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance du feu, élevant son esprit combatif pour augmenter sa Force et sa Pénétration des Dégâts Physiques, permet aux attaques du lanceur de sorts d'infliger à sa cible une flamme enchantée qui inflige des dégâts sur la durée et devient de plus en plus féroce lorsqu'elle s'empile jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
 |fx1magn = 4

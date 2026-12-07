@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = basic attacks may deliver [[poison]] DOT
 
-|typeMagic = 
+|typeMagic = terre
 |typeAttck = 
 |typeBenef = autobuff
 

@@ -61,6 +61,10 @@
 |32lv = 32
 |33lv = 33
 |34lv = 34
+|35lv = 35
+|36lv = 36
+|37lv = 37
+|38lv = 38
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -97,6 +101,10 @@
 |32jp = 913000
 |33jp = 961000
 |34jp = 1009000
+|35jp = 1057000
+|36jp = 1105000
+|37jp = 1153000
+|38jp = 1201000
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente le taux de blocage de
@@ -160,7 +168,11 @@
 |31JLv.Templier = 105
 |32JLv.Templier = 110
 |33JLv.Templier = 115
-|34JLv.Templier = 120
+|34JLv.Templier = 117
+|35JLv.Templier = 119
+|36JLv.Templier = 121
+|37JLv.Templier = 123
+|38JLv.Templier = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

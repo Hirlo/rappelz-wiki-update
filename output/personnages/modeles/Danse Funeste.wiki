@@ -3,7 +3,7 @@
 |icon = [[Image:Danse Funeste.png]]
 
 |cast = 0s
-|cool = 1min
+|cool = 30s
 |durn = 
 
 |tick = 

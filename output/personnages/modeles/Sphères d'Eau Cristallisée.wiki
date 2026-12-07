@@ -3,7 +3,7 @@
 |icon = [[Image:Sphères d'Eau Cristallisée.png]]
 
 |cast = 2s
-|cool = 45s
+|cool = 25s
 |durn = 5s
 
 |tick = 

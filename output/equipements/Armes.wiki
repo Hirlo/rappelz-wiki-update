@@ -1,0 +1,1271 @@
+Cette page recense les '''631 armes''' disponibles dans Rappelz, classées par rang, niveau requis et type d'arme.
+
+Voir aussi : [[Équipements]] | [[Armures]] | [[Accessoires]] | [[Sets d'équipements]] | [[Améliorations]]
+
+{| class="wikitable sortable" style="width:100%;"
+! Rang !! Niv. !! Type !! Nom !! Att.Phys !! Att.Mag !! Vit.Att !! Emplacements
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Arbalète || Arbalète || style="text-align:right;" | 34 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Arc long || Arc de Chasse || style="text-align:right;" | 67 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Épée à 2 mains || Balais de Bonhomme de Neige || style="text-align:right;" | 10 || style="text-align:right;" | 10 || style="text-align:right;" | — || style="text-align:center;" | 0
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton de Bois || style="text-align:right;" | 29 || style="text-align:right;" | 55 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Épée à 1 main || Couteau de Jungle || style="text-align:right;" | 31 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Épée à 1 main || Couteau de Jungle pour Débutant || style="text-align:right;" | 27 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Dague || Dague || style="text-align:right;" | 24 || style="text-align:right;" | 23 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Dague || Dague Emplie de l'Esprit de Sumeeshi || style="text-align:right;" | 24 || style="text-align:right;" | 23 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Épée à 1 main || Epée Longue || style="text-align:right;" | 31 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Épée à 2 mains || Epée de Pureté || style="text-align:right;" | 30 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains || style="text-align:right;" | 52 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Hache à 2 mains || Hache || style="text-align:right;" | 58 || style="text-align:right;" | 20 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à Lame Simple || style="text-align:right;" | 58 || style="text-align:right;" | 20 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Lance || Lance || style="text-align:right;" | 46 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Lance || Lance à Double Lame || style="text-align:right;" | 46 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Bâton à 2 mains || Long Bâton || style="text-align:right;" | 29 || style="text-align:right;" | 55 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Masse à 1 main || Marteau de Fer || style="text-align:right;" | 34 || style="text-align:right;" | 24 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Masse à 1 main || Masse d'Amateur || style="text-align:right;" | 30 || style="text-align:right;" | 24 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Masse à 2 mains || Masse de Pierre || style="text-align:right;" | 57 || style="text-align:right;" | 34 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Dague || Mes dagues || style="text-align:right;" | 3000 || style="text-align:right;" | 3000 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Hache à 1 main || Petite Hache || style="text-align:right;" | 35 || style="text-align:right;" | 15 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Hache à 1 main || Petite Hache d'Apprenti || style="text-align:right;" | 31 || style="text-align:right;" | 15 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Masse à 1 main || Petite Masse || style="text-align:right;" | 34 || style="text-align:right;" | 24 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Lance || Petite Sphère || style="text-align:right;" | 46 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Dague || Poignard || style="text-align:right;" | 24 || style="text-align:right;" | 23 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | 0 || Dague || Poignard de Débutant || style="text-align:right;" | 21 || style="text-align:right;" | 23 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Apprenti Forgeron || style="text-align:right;" | 84 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Os || style="text-align:right;" | 84 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Os Ancienne || style="text-align:right;" | 84 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arc long || Arc Boisé || style="text-align:right;" | 168 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arc long || Arc Boisé Ancien || style="text-align:right;" | 168 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arc long || Arc Composite || style="text-align:right;" | 168 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arc long || Arc Composite Ancien || style="text-align:right;" | 168 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Arc long || Arc d'Apprenti Forgeron || style="text-align:right;" | 168 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 1 main || Bâton || style="text-align:right;" | 46 || style="text-align:right;" | 96 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 1 main || Bâton Ancien || style="text-align:right;" | 46 || style="text-align:right;" | 96 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton de Vie || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton de Vie Ancien || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton à deux mains d'Apprenti Forgeron || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 1 main || Canne de Moine || style="text-align:right;" | 46 || style="text-align:right;" | 96 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 1 main || Canne de Moine Ancienne || style="text-align:right;" | 46 || style="text-align:right;" | 96 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne de Saule || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne de Saule Ancienne || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne du Repos || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne du Repos Ancienne || style="text-align:right;" | 73 || style="text-align:right;" | 138 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Dague d'Apprenti Forgeron || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Dague en Fer || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Dague en Fer Ancienne || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Allongée || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Allongée Ancienne || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée Ballon || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée Ballon Ancienne || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée Courbée || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée Courbée Ancienne || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Longue à deux mains || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Longue à deux mains Ancienne || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée de Chevalier || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée de Chevalier Ancienne || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée de Mercenaire || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée de Mercenaire Ancienne || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains d'Apprenti Forgeron || style="text-align:right;" | 130 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Epée à une main d'Apprenti Forgeron || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 1 main || Hache de Glace || style="text-align:right;" | 88 || style="text-align:right;" | 38 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 1 main || Hache de Glace Ancienne || style="text-align:right;" | 88 || style="text-align:right;" | 38 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Hache de Guerre || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Hache de Guerre Ancien || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à Lame Double || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à Lame Double Ancienne || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à deux mains d'Apprenti Forgeron || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 1 main || Hache à une main d'Apprenti Forgeron || style="text-align:right;" | 88 || style="text-align:right;" | 38 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Lame des Ténèbres || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Lame des Ténèbres Ancienne || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Lame du Faucon || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Dague || Lame du Faucon Ancienne || style="text-align:right;" | 60 || style="text-align:right;" | 57 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance Harpon || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance Harpon Ancienne || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance Longue || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance Longue Ancienne || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance Torsadée || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance Torsadée Ancienne || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Lance || Lance à deux mains d'Apprenti Forgeron || style="text-align:right;" | 115 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Marteau d'Action || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Marteau d'Action Ancien || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Marteau d'Escalade || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Marteau d'Escalade Ancien || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 2 mains || Masse Géante || style="text-align:right;" | 142 || style="text-align:right;" | 84 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 2 mains || Masse Géante Ancienne || style="text-align:right;" | 142 || style="text-align:right;" | 84 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Masse Imposante || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Masse Imposante Ancienne || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à deux mains d'Apprenti Forgeron || style="text-align:right;" | 142 || style="text-align:right;" | 84 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 1 main || Masse à une main d'Apprenti Forgeron || style="text-align:right;" | 86 || style="text-align:right;" | 61 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 2 mains || Méga Masse || style="text-align:right;" | 142 || style="text-align:right;" | 84 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Masse à 2 mains || Méga Masse Ancienne || style="text-align:right;" | 142 || style="text-align:right;" | 84 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Rapière || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Épée à 1 main || Rapière Ancienne || style="text-align:right;" | 77 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Rokeach || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Hache à 2 mains || Rokeach Ancien || style="text-align:right;" | 146 || style="text-align:right;" | 50 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre à une main d'Apprenti Forgeron || style="text-align:right;" | 46 || style="text-align:right;" | 96 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Ancien Arbitre || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 1 main || Ancienne Canne de Moine en Adamantine Ancienne || style="text-align:right;" | 92 || style="text-align:right;" | 192 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Ancienne Masse à Joyaux || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Apprenti Forgeron || style="text-align:right;" | 169 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arbalète || Arbalète des Vents || style="text-align:right;" | 169 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arbalète || Arbalète des Vents Ancienne || style="text-align:right;" | 169 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Arbitre || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc Double || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc Double Ancien || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc Emeraude || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc Rapide || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc Rapide Ancien || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc d'Apprenti Forgeron || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc de Ranger || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc de Ranger Ancien || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arc long || Arc Émeraude Ancien || style="text-align:right;" | 337 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton à deux mains d'Apprenti Forgeron || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne Longue || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 1 main || Canne Longue || style="text-align:right;" | 92 || style="text-align:right;" | 192 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne Longue Ancienne || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne d'Améthyste || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne d'Améthyste Ancienne || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne de Cristal || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne de Cristal Ancienne || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 1 main || Canne de Moine en Adamantine || style="text-align:right;" | 92 || style="text-align:right;" | 192 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Comète || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Comète Ancienne || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Dague || Couteau Ornemental d'Argent || style="text-align:right;" | 120 || style="text-align:right;" | 115 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Dague || Couteau Ornemental d'Argent Ancien || style="text-align:right;" | 120 || style="text-align:right;" | 115 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Cressento || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Cressento Ancien || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Dague || Dague d'Apprenti Forgeron || style="text-align:right;" | 120 || style="text-align:right;" | 115 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Destructrice Flamboyante || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Destructrice Flamboyante Ancienne || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Bâtarde || style="text-align:right;" | 261 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Bâtarde Ancienne || style="text-align:right;" | 261 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Géante || style="text-align:right;" | 261 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 2 mains || Epée Géante Ancienne || style="text-align:right;" | 261 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains d'Apprenti Forgeron || style="text-align:right;" | 261 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Epée à une main d'Apprenti Forgeron || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Eternité || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Eternité Ancienne || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Etoile du Matin || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Etoile du Matin Ancienne || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Flamberge || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Épée à 1 main || Flamberge Ancienne || style="text-align:right;" | 154 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arbalète || Grand Arc || style="text-align:right;" | 169 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Arbalète || Grand Arc Ancien || style="text-align:right;" | 169 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 1 main || Grand Bâton || style="text-align:right;" | 92 || style="text-align:right;" | 192 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 2 mains || Grand Bâton || style="text-align:right;" | 146 || style="text-align:right;" | 277 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 1 main || Grand Bâton Ancien || style="text-align:right;" | 92 || style="text-align:right;" | 192 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Enorme || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Enorme Ancienne || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Géante || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Géante Ancienne || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 1 main || Hache Sanglante || style="text-align:right;" | 177 || style="text-align:right;" | 77 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 1 main || Hache Sanglante Ancienne || style="text-align:right;" | 177 || style="text-align:right;" | 77 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à deux mains d'Apprenti Forgeron || style="text-align:right;" | 292 || style="text-align:right;" | 100 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Hache à 1 main || Hache à une main d'Apprenti Forgeron || style="text-align:right;" | 177 || style="text-align:right;" | 77 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Lance de Bluril || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Lance de Bluril Ancienne || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Lance de Chevalier || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Lance de Chevalier Ancienne || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Lance à deux mains d'Apprenti Forgeron || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Dague || Main des Ténèbres || style="text-align:right;" | 120 || style="text-align:right;" | 115 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Dague || Main des Ténèbres Ancienne || style="text-align:right;" | 120 || style="text-align:right;" | 115 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Masse Flamboyante || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Masse Flamboyante Ancienne || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à Joyaux || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à deux mains d'Apprenti Forgeron || style="text-align:right;" | 284 || style="text-align:right;" | 169 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Masse à une main d'Apprenti Forgeron || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Poussiéreuse || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Masse à 1 main || Poussiéreuse Ancienne || style="text-align:right;" | 172 || style="text-align:right;" | 123 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre à une main d'Apprenti Forgeron || style="text-align:right;" | 92 || style="text-align:right;" | 192 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Trident || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 0 || Lance || Trident Ancien || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Épée à 2 mains || Balmung || style="text-align:right;" | 313.2 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Arc long || Chef-d'œuvre de Rashumu || style="text-align:right;" | 404.4 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Masse à 1 main || Compacteur || style="text-align:right;" | 206.4 || style="text-align:right;" | 147.6 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Arbalète || Coupe-Tendon || style="text-align:right;" | 202.8 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Masse à 2 mains || Cœur de Kainen || style="text-align:right;" | 340.8 || style="text-align:right;" | 202.8 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Dague || Dague de Lath || style="text-align:right;" | 144 || style="text-align:right;" | 138 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Hache à 2 mains || Dramborleg || style="text-align:right;" | 350.4 || style="text-align:right;" | 120 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Hache à 1 main || Hache d'Agni || style="text-align:right;" | 212.4 || style="text-align:right;" | 92.4 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Lance || Olyndicus || style="text-align:right;" | 277.2 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Épée à 1 main || Orna || style="text-align:right;" | 184.8 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Bâton à 1 main || Sceptre de la Tour d'Ivoire || style="text-align:right;" | 110.4 || style="text-align:right;" | 230.4 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | 65 || Bâton à 2 mains || Secret de Lenka || style="text-align:right;" | 175.2 || style="text-align:right;" | 332.4 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Ancienne Claymore Ancienne || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 2 mains || Ancienne Grande Hache || style="text-align:right;" | 438 || style="text-align:right;" | 150 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Ancienne Scie || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Apprenti Forgeron || style="text-align:right;" | 254 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arbalète || Arbalète de Précision || style="text-align:right;" | 254 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arbalète || Arbalète de Précision Ancienne || style="text-align:right;" | 254 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arc long || Arc Géant Ancien || style="text-align:right;" | 505 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arc long || Arc d'Apprenti Forgeron || style="text-align:right;" | 505 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arc long || Arc de Péril || style="text-align:right;" | 505 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arbalète || Arcanon || style="text-align:right;" | 254 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arbalète || Arcanon Ancien || style="text-align:right;" | 254 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Aslan Ancienne || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Aydakatti || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Aydakatti Ancien || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton du Démon || style="text-align:right;" | 219 || style="text-align:right;" | 415 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton du Démon Ancien || style="text-align:right;" | 219 || style="text-align:right;" | 415 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton à deux mains d'Apprenti Forgeron || style="text-align:right;" | 219 || style="text-align:right;" | 415 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne Ronde || style="text-align:right;" | 219 || style="text-align:right;" | 415 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne Ronde Ancienne || style="text-align:right;" | 219 || style="text-align:right;" | 415 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arc long || Cataclysme || style="text-align:right;" | 505 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Arc long || Cataclysme Ancien || style="text-align:right;" | 505 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Claymore || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Dague d'Apprenti Forgeron || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Epée de la Victoire || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Epée de la Victoire Ancienne || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains d'Apprenti Forgeron || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Epée à une main d'Apprenti Forgeron || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 2 mains || Grande Hache || style="text-align:right;" | 438 || style="text-align:right;" | 150 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Grande Hache Dentelée || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Grande Hache Dentelée Ancienne || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Griffe de Lune || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Griffe de Lune Ancienne || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Gurz || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Gurz Ancien || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Quadri-Lame || style="text-align:right;" | 438 || style="text-align:right;" | 150 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Quadri-Lame Ancienne || style="text-align:right;" | 438 || style="text-align:right;" | 150 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Hache des Eclairs || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Hache des Eclairs Ancienne || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à deux mains d'Apprenti Forgeron || style="text-align:right;" | 438 || style="text-align:right;" | 150 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Hache à une main d'Apprenti Forgeron || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Hachette Sauvage || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Hache à 1 main || Hachette Sauvage Ancienne || style="text-align:right;" | 265 || style="text-align:right;" | 115 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Lame d'Anéantissement || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Lame d'Anéantissement Ancienne || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Lame d'Exécution || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Lame d'Exécution Ancienne || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Lance du Condor || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Lance du Raid de Luna || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Lance du Raid de Luna Ancienne || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Lance || Lance à deux mains d'Apprenti Forgeron || style="text-align:right;" | 346 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 2 mains || Marteau || style="text-align:right;" | 427 || style="text-align:right;" | 254 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 2 mains || Marteau Ancien || style="text-align:right;" | 427 || style="text-align:right;" | 254 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 2 mains || Masse Ecrasante || style="text-align:right;" | 427 || style="text-align:right;" | 254 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 2 mains || Masse Ecrasante Ancienne || style="text-align:right;" | 427 || style="text-align:right;" | 254 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à deux mains d'Apprenti Forgeron || style="text-align:right;" | 427 || style="text-align:right;" | 254 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Masse à une main d'Apprenti Forgeron || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Océane || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 2 mains || Océane Ancienne || style="text-align:right;" | 392 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Poignard de la Colère || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Poignard de la Colère Ancien || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Saphir || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Saphir Ancien || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Sceptre || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Masse à 1 main || Sceptre Ancien || style="text-align:right;" | 258 || style="text-align:right;" | 184 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre Météorique || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre Météorique Ancien || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre d'Ondine || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre d'Ondine Ancien || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre de Lune Sanguinaire || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre de Lune Sanguinaire Ancien || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre à une main d'Apprenti Forgeron || style="text-align:right;" | 138 || style="text-align:right;" | 288 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Scie || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Souffle de Mort || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Dague || Souffle de Mort Ancien || style="text-align:right;" | 180 || style="text-align:right;" | 173 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Traqueur Sanguinaire || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 0 || Épée à 1 main || Traqueur Sanguinaire Ancien || style="text-align:right;" | 231 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Arbalète || 3Rank??? ?? ?? ?? || style="text-align:right;" | 2377 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Bâton à 2 mains || 3Rank??? ?? ?? ?? || style="text-align:right;" | 582 || style="text-align:right;" | 2806.9 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Dague || 3Rank???? ?? ?? ?? || style="text-align:right;" | 1178.8 || style="text-align:right;" | 508.2 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Épée à 1 main || 3Rank????? ?? ?? || style="text-align:right;" | 1316.3 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Masse à 1 main || 4Rank??? ?? ?? ?? || style="text-align:right;" | 1389.8 || style="text-align:right;" | 540.5 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Bâton à 1 main || 4Rank??? ?? ?? ?? || style="text-align:right;" | 367 || style="text-align:right;" | 1445 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Hache à 1 main || 4Rank????? ?? ?? || style="text-align:right;" | 1406.6 || style="text-align:right;" | 337.2 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Hache à 2 mains || Boîte de Pierre d'Âme - Archer Rang 2 || style="text-align:right;" | 2656 || style="text-align:right;" | 438.9 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Lance || Boîte de Pierre d'Âme - Guerrier Rang 2 || style="text-align:right;" | 2568.5 || style="text-align:right;" | — || style="text-align:right;" | -35 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Masse à 2 mains || Boîte de Pierre d'Âme - Invocateur Rang 2 || style="text-align:right;" | 2639.2 || style="text-align:right;" | 742.6 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Arc long || Boîte de Pierre d'Âme - Magicien Rang 2 || style="text-align:right;" | 2849.2 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Arbalète || Purge du Devildom : Arbalète || style="text-align:right;" | 2377 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Arc long || Purge du Devildom : Arc || style="text-align:right;" | 2849.2 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Bâton à 1 main || Purge du Devildom : Baguette || style="text-align:right;" | 367 || style="text-align:right;" | 1445 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Bâton à 2 mains || Purge du Devildom : Bâton à Deux Mains || style="text-align:right;" | 582 || style="text-align:right;" | 2806.9 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Dague || Purge du Devildom : Dagues || style="text-align:right;" | 1178.8 || style="text-align:right;" | 508.2 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Épée à 1 main || Purge du Devildom : Epée Longue || style="text-align:right;" | 1316.3 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Épée à 2 mains || Purge du Devildom : Epée à Deux Mains || style="text-align:right;" | 2548.9 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Hache à 1 main || Purge du Devildom : Hache || style="text-align:right;" | 1406.6 || style="text-align:right;" | 337.2 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Hache à 2 mains || Purge du Devildom : Hache à Deux Mains || style="text-align:right;" | 2656 || style="text-align:right;" | 438.9 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Lance || Purge du Devildom : Lance || style="text-align:right;" | 2568.5 || style="text-align:right;" | — || style="text-align:right;" | -35 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Masse à 1 main || Purge du Devildom : Masse || style="text-align:right;" | 1389.8 || style="text-align:right;" | 540.5 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R4 || style="text-align:center;" | 160 || Masse à 2 mains || Purge du Devildom : Masse à Deux Mains || style="text-align:right;" | 2639.2 || style="text-align:right;" | 742.6 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Ancien Arc Critique || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Ancien Marteau Utilitaire || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arbalète || Arbalète Lourde || style="text-align:right;" | 338 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arbalète || Arbalète Lourde Ancienne || style="text-align:right;" | 338 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Apprenti Forgeron || style="text-align:right;" | 338 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arbalète || Arbalète de Centaure || style="text-align:right;" | 338 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arbalète || Arbalète de Centaure Ancienne || style="text-align:right;" | 338 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arbalète || Arbalète du Tireur d'Elite || style="text-align:right;" | 338 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Arc Critique || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Arc Infernal || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Arc Infernal Ancien || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Arc d'Apprenti Forgeron || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Arc du Jugement || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Arc long || Arc du Repenti || style="text-align:right;" | 674 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Baguette de Châtiment || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Baguette de Révélation || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Beowulf || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Beowulf || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Beowulf Ancien || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne de Sage || style="text-align:right;" | 292 || style="text-align:right;" | 554 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne de Sage Ancienne || style="text-align:right;" | 292 || style="text-align:right;" | 554 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 2 mains || Canne à deux mains d'Apprenti Forgeron || style="text-align:right;" | 292 || style="text-align:right;" | 554 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Chilanum || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Chilanum Ancien || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Contrat avec le Diable || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Contrat avec le Diable Ancien || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Dague Torsadée || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Dague Torsadée Ancienne || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Dague d'Apprenti Forgeron || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Devildom || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Décapiteuse || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 2 mains || Désir du Dragon Noir || style="text-align:right;" | 292 || style="text-align:right;" | 554 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 2 mains || Epée de Berserker || style="text-align:right;" | 523 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 2 mains || Epée de Berserker Ancienne || style="text-align:right;" | 523 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Epée de Maître || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Epée de Maître Ancienne || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains d'Apprenti Forgeron || style="text-align:right;" | 523 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Epée à une main d'Apprenti Forgeron || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Exécutrice || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Exécutrice Ancienne || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Fière Lance || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Folie Furieuse || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Funestes Jumelles || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Furie Furieuse || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Hache Cible-Tête || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Hache Foudroyante || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Hache Foudroyante Ancienne || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Mangeuse d'Âme || style="text-align:right;" | 585 || style="text-align:right;" | 200 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Première || style="text-align:right;" | 585 || style="text-align:right;" | 200 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 2 mains || Hache Première Ancienne || style="text-align:right;" | 585 || style="text-align:right;" | 200 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Hache Rafale || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Hache Rafale || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Hache Rafale Ancienne || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à deux mains d'Apprenti Forgeron || style="text-align:right;" | 585 || style="text-align:right;" | 200 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 1 main || Hache à une main d'Apprenti Forgeron || style="text-align:right;" | 354 || style="text-align:right;" | 154 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 2 mains || Haches Doubles Nocturne || style="text-align:right;" | 585 || style="text-align:right;" | 200 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Inferno || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Inferno Ancien || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lame Sanglante Ancienne || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lame Sanguinaire || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Dague || Lames Jumelles || style="text-align:right;" | 240 || style="text-align:right;" | 231 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lance Ecarlate || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lance Perforante || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lance Perforante Ancienne || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lance Pourpre Ancienne || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Lance || Lance à deux mains d'Apprenti Forgeron || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 2 mains || Liwoon || style="text-align:right;" | 523 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 2 mains || Liwoon Ancien || style="text-align:right;" | 523 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Marteau Utilitaire || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Marteau de Guerre Sombracier || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 1 main || Masse Sainte || style="text-align:right;" | 344 || style="text-align:right;" | 246 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 1 main || Masse Sainte Ancienne || style="text-align:right;" | 344 || style="text-align:right;" | 246 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Masse de Météorite || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à deux mains d'Apprenti Forgeron || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 1 main || Masse à une main d'Apprenti Forgeron || style="text-align:right;" | 344 || style="text-align:right;" | 246 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 2 mains || Matraque Tectonique Ancienne || style="text-align:right;" | 569 || style="text-align:right;" | 338 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Orbe Magique || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Orbe Magique Ancien || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre à une main d'Apprenti Forgeron || style="text-align:right;" | 184 || style="text-align:right;" | 385 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Masse à 1 main || Sombres Météores || style="text-align:right;" | 344 || style="text-align:right;" | 246 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 1 main || Sorcière || style="text-align:right;" | 308 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Hache à 2 mains || Tornade de l'Âme Ancienne || style="text-align:right;" | 585 || style="text-align:right;" | 200 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 0 || Épée à 2 mains || Vivelame Funeste || style="text-align:right;" | 523 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Arc long || Arc de la Faucheuse || style="text-align:right;" | 808.8 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Bâton à 2 mains || Bâton d'Arcane || style="text-align:right;" | 350.4 || style="text-align:right;" | 664.8 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Épée à 1 main || Calacholg || style="text-align:right;" | 369.6 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Lance || Gungnir || style="text-align:right;" | 554.4 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Hache à 1 main || Hache de Parasuram || style="text-align:right;" | 424.8 || style="text-align:right;" | 184.8 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Masse à 2 mains || Masse de Lucian || style="text-align:right;" | 682.8 || style="text-align:right;" | 405.6 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Hache à 2 mains || Pilier d'Horizon || style="text-align:right;" | 702 || style="text-align:right;" | 240 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Bâton à 1 main || Sceptre Bestial || style="text-align:right;" | 220.8 || style="text-align:right;" | 462 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Arbalète || Shuratoss || style="text-align:right;" | 405.6 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Masse à 1 main || Sonate du Vent || style="text-align:right;" | 412.8 || style="text-align:right;" | 295.2 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Épée à 2 mains || Vorpale || style="text-align:right;" | 627.6 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R5 || style="text-align:center;" | 110 || Dague || Vœu de Sang || style="text-align:right;" | 288 || style="text-align:right;" | 277.2 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Lance || Aile de Valkyrie || style="text-align:right;" | 577 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Lance || Aile de Valkyrie Ancienne || style="text-align:right;" | 577 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Apprenti Forgeron || style="text-align:right;" | 423 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arbalète || Arbalète du Tireur Embusqué || style="text-align:right;" | 423 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Arc d'Apprenti Forgeron || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Arc du Jugement || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Arc du Pardon || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Baguette de Redresseur de Torts || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Baguette de Révélation || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Bâton Vertueux || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Bâton Vertueux Ancien || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton à deux mains d'Apprenti Forgeron || style="text-align:right;" | 365 || style="text-align:right;" | 693 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arbalète || Châtiment || style="text-align:right;" | 423 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arbalète || Châtiment Ancien || style="text-align:right;" | 423 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Coup de Tonnerre || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Coup de Tonnerre Ancien || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 1 main || Croissant Obituaire || style="text-align:right;" | 431 || style="text-align:right;" | 308 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 1 main || Croissant Obituaire Ancien || style="text-align:right;" | 431 || style="text-align:right;" | 308 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Dague || Dague Protectrice || style="text-align:right;" | 300 || style="text-align:right;" | 288 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Dague || Dague Protectrice Ancienne || style="text-align:right;" | 300 || style="text-align:right;" | 288 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Dague || Dague d'Apprenti Forgeron || style="text-align:right;" | 300 || style="text-align:right;" | 288 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Décapiteuse || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Déité Forclose || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Déité Forclose Ancienne || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Epée de Gardien || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Epée de Gardien Ancienne || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains d'Apprenti Forgeron || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Epée à une main d'Apprenti Forgeron || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Lance || Fière Lance Impitoyable || style="text-align:right;" | 577 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Folie Furieuse || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 2 mains || Fracas || style="text-align:right;" | 731 || style="text-align:right;" | 250 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 2 mains || Fracas Ancien || style="text-align:right;" | 731 || style="text-align:right;" | 250 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Dague || Funestes Jumelles || style="text-align:right;" | 300 || style="text-align:right;" | 288 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Furie Déchaînée || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Furie Justifiée || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Hache Tranche-Tête || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 2 mains || Hache du Dragon Bleu || style="text-align:right;" | 731 || style="text-align:right;" | 250 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 2 mains || Hache du Dragon Bleu Ancienne || style="text-align:right;" | 731 || style="text-align:right;" | 250 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à deux mains d'Apprenti Forgeron || style="text-align:right;" | 731 || style="text-align:right;" | 250 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Hache à une main d'Apprenti Forgeron || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 2 mains || Haches Doubles Vivaces || style="text-align:right;" | 731 || style="text-align:right;" | 250 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Halmegaard || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arc long || Halmegaard Ancien || style="text-align:right;" | 843 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 2 mains || Invocation du Chaos || style="text-align:right;" | 365 || style="text-align:right;" | 693 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 2 mains || Invocation du Chaos Ancien || style="text-align:right;" | 365 || style="text-align:right;" | 693 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Kaladbog || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Kaladbog Ancien || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Lame de Sang || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Lame de Sang Ancienne || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Lame en Iridium || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Lame en Iridium Ancienne || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Lance || Lance à deux mains d'Apprenti Forgeron || style="text-align:right;" | 577 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 2 mains || Marteau de Guerre Lames-Sanglantes || style="text-align:right;" | 712 || style="text-align:right;" | 423 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 1 main || Masse de Gardien || style="text-align:right;" | 431 || style="text-align:right;" | 308 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 1 main || Masse de Gardien Ancienne || style="text-align:right;" | 431 || style="text-align:right;" | 308 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 2 mains || Masse des Héros || style="text-align:right;" | 712 || style="text-align:right;" | 423 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 2 mains || Masse des Héros Ancienne || style="text-align:right;" | 712 || style="text-align:right;" | 423 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à deux mains d'Apprenti Forgeron || style="text-align:right;" | 712 || style="text-align:right;" | 423 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 1 main || Masse à une main d'Apprenti Forgeron || style="text-align:right;" | 431 || style="text-align:right;" | 308 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 1 main || Météores Incandescents || style="text-align:right;" | 431 || style="text-align:right;" | 308 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Orbe Gaïa || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Orbe Gaïa Ancien || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Dague || Oryalch'on || style="text-align:right;" | 300 || style="text-align:right;" | 288 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Dague || Oryalch'on Ancien || style="text-align:right;" | 300 || style="text-align:right;" | 288 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Lance || Pourfendeur d'Âme || style="text-align:right;" | 577 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Lance || Pourfendeur d'Âme Ancien || style="text-align:right;" | 577 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Pragrach || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 1 main || Pragrach Ancien || style="text-align:right;" | 385 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Prestelame || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 2 mains || Présence Incube || style="text-align:right;" | 712 || style="text-align:right;" | 423 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Masse à 2 mains || Présence Incube Ancienne || style="text-align:right;" | 712 || style="text-align:right;" | 423 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Épée à 2 mains || Samahada || style="text-align:right;" | 654 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre à une main d'Apprenti Forgeron || style="text-align:right;" | 231 || style="text-align:right;" | 481 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 2 mains || Souffle Drakéine || style="text-align:right;" | 365 || style="text-align:right;" | 693 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 2 mains || Souffle Drakéine Ancien || style="text-align:right;" | 365 || style="text-align:right;" | 693 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arbalète || Souffle de Dragon || style="text-align:right;" | 423 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Arbalète || Souffle de Dragon Ancien || style="text-align:right;" | 423 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Bâton à 2 mains || Souhait du Dragon Noir || style="text-align:right;" | 365 || style="text-align:right;" | 693 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Tremblement de Terre || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R6 || style="text-align:center;" | 0 || Hache à 1 main || Tremblement de Terre Ancien || style="text-align:right;" | 442 || style="text-align:right;" | 192 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Arbalète || Arbalète d'Apprenti Forgeron || style="text-align:right;" | 559 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Arc long || Arc d'Apprenti Forgeron || style="text-align:right;" | 1114 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Bâton à 1 main || Baguette de Division || style="text-align:right;" | 319 || style="text-align:right;" | 666 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Bâton à 2 mains || Baguette du Chaos Antique || style="text-align:right;" | 505 || style="text-align:right;" | 950 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Arbalète || Baron Rouge || style="text-align:right;" | 585 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Bâton à 2 mains || Bâton à deux mains d'Apprenti Forgeron || style="text-align:right;" | 481 || style="text-align:right;" | 915 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Masse à 1 main || Cœur de Dragon || style="text-align:right;" | 598 || style="text-align:right;" | 426 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Dague || Dague Aiguisée || style="text-align:right;" | 415 || style="text-align:right;" | 400 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Dague || Dague d'Apprenti Forgeron || style="text-align:right;" | 396 || style="text-align:right;" | 381 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Arc long || Dent de Vision || style="text-align:right;" | 1169 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Lance || Dragon Sanguinaire || style="text-align:right;" | 801 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Hache à 1 main || Décapiteuse || style="text-align:right;" | 531 || style="text-align:right;" | 231 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Hache à 2 mains || Energie de Gaïa || style="text-align:right;" | 1001 || style="text-align:right;" | 346 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 2 mains || Epée à deux mains d'Apprenti Forgeron || style="text-align:right;" | 865 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 1 main || Epée à une main d'Apprenti Forgeron || style="text-align:right;" | 509 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Hache à 1 main || Esprit de Gaïa || style="text-align:right;" | 612 || style="text-align:right;" | 266 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 1 main || Folie Furieuse || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Dague || Funestes Jumelles || style="text-align:right;" | 360 || style="text-align:right;" | 346 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 1 main || Furie Déchaînée || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Masse à 2 mains || Grewpain Immortel || style="text-align:right;" | 987 || style="text-align:right;" | 585 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 1 main || Gryupang || style="text-align:right;" | 534 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Hache à 2 mains || Hache à deux mains d'Apprenti Forgeron || style="text-align:right;" | 966 || style="text-align:right;" | 330 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Hache à 1 main || Hache à une main d'Apprenti Forgeron || style="text-align:right;" | 584 || style="text-align:right;" | 254 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Lance || Lance à deux mains d'Apprenti Forgeron || style="text-align:right;" | 763 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Masse à 2 mains || Masse à deux mains d'Apprenti Forgeron || style="text-align:right;" | 940 || style="text-align:right;" | 559 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Masse à 1 main || Masse à une main d'Apprenti Forgeron || style="text-align:right;" | 569 || style="text-align:right;" | 406 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 2 mains || Roi Vertueux || style="text-align:right;" | 909 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Épée à 2 mains || Samahada || style="text-align:right;" | 785 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 0 || Bâton à 1 main || Sceptre à une main d'Apprenti Forgeron || style="text-align:right;" | 304 || style="text-align:right;" | 635 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Épée à 1 main || Briseur d'Emotion || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Épée à 1 main || Briseur d'Emotion Ancien || style="text-align:right;" | 462 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Hache à 2 mains || Briseur de Force || style="text-align:right;" | 877 || style="text-align:right;" | 300 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Hache à 2 mains || Briseur de Force Ancien || style="text-align:right;" | 877 || style="text-align:right;" | 300 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Épée à 2 mains || Claymore du Titan || style="text-align:right;" | 785 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Épée à 2 mains || Claymore du Titan Ancienne || style="text-align:right;" | 785 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Bâton à 1 main || Contrôleur d'Âmes || style="text-align:right;" | 277 || style="text-align:right;" | 577 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Bâton à 1 main || Contrôleur d'Âmes Ancien || style="text-align:right;" | 277 || style="text-align:right;" | 577 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Arc long || Corde Enchantée || style="text-align:right;" | 1011 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Arc long || Corde Enchantée Ancienne || style="text-align:right;" | 1011 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Lance || Epieu Diabolique || style="text-align:right;" | 693 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Lance || Epieu Diabolique Ancien || style="text-align:right;" | 693 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Hache à 1 main || Hache de Larme Infernale || style="text-align:right;" | 531 || style="text-align:right;" | 231 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Hache à 1 main || Hache de Larme Infernale Ancienne || style="text-align:right;" | 531 || style="text-align:right;" | 231 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Masse à 1 main || Masse du Dieu Dragon || style="text-align:right;" | 517 || style="text-align:right;" | 369 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Masse à 1 main || Masse du Dieu Dragon Ancienne || style="text-align:right;" | 517 || style="text-align:right;" | 369 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Masse à 2 mains || Mêlée Infernale || style="text-align:right;" | 854 || style="text-align:right;" | 508 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Masse à 2 mains || Mêlée Infernale Ancienne || style="text-align:right;" | 854 || style="text-align:right;" | 508 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Arbalète || Perforeur du Vide || style="text-align:right;" | 508 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Arbalète || Perforeur du Vide Ancien || style="text-align:right;" | 508 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Dague || Pouvoir Implacable || style="text-align:right;" | 360 || style="text-align:right;" | 346 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Dague || Pouvoir Implacable Ancien || style="text-align:right;" | 360 || style="text-align:right;" | 346 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Bâton à 2 mains || Volonté des Dieux || style="text-align:right;" | 438 || style="text-align:right;" | 831 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 130 || Bâton à 2 mains || Volonté des Dieux Ancienne || style="text-align:right;" | 438 || style="text-align:right;" | 831 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Épée à 2 mains || Azusa le Remue-Terre || style="text-align:right;" | 824 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Épée à 2 mains || Azusa le Remue-Terre Ancien || style="text-align:right;" | 824 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Bâton à 1 main || Brisement du Banni || style="text-align:right;" | 290 || style="text-align:right;" | 605 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Bâton à 1 main || Brisement du Banni Ancien || style="text-align:right;" | 290 || style="text-align:right;" | 605 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Arc long || Fil Infernal || style="text-align:right;" | 1061 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Arc long || Fil Infernal Ancien || style="text-align:right;" | 1061 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Masse à 1 main || Gardien Eternel || style="text-align:right;" | 542 || style="text-align:right;" | 387 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Masse à 1 main || Gardien Eternel Ancien || style="text-align:right;" | 542 || style="text-align:right;" | 387 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Arbalète || Livreur de Mort || style="text-align:right;" | 533 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Arbalète || Livreur de Mort Ancien || style="text-align:right;" | 533 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Hache à 1 main || Malice || style="text-align:right;" | 557 || style="text-align:right;" | 242 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Hache à 1 main || Malice Ancienne || style="text-align:right;" | 557 || style="text-align:right;" | 242 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Dague || Pourvoyeur d'Âmes || style="text-align:right;" | 378 || style="text-align:right;" | 363 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Dague || Pourvoyeur d'Âmes Ancien || style="text-align:right;" | 378 || style="text-align:right;" | 363 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Épée à 1 main || Puissance Intarissable || style="text-align:right;" | 485 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Épée à 1 main || Puissance Intarissable Ancienne || style="text-align:right;" | 485 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Hache à 2 mains || Remords Sanguinaire || style="text-align:right;" | 920 || style="text-align:right;" | 315 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Hache à 2 mains || Remords Sanguinaire Ancien || style="text-align:right;" | 920 || style="text-align:right;" | 315 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Hache à 2 mains || Remords Sanguinaires || style="text-align:right;" | 920 || style="text-align:right;" | 315 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Bâton à 2 mains || Sagesse d'Eternité || style="text-align:right;" | 459 || style="text-align:right;" | 872 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Bâton à 2 mains || Sagesse d'Eternité Ancienne || style="text-align:right;" | 459 || style="text-align:right;" | 872 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Masse à 2 mains || Souffle Mortel || style="text-align:right;" | 896 || style="text-align:right;" | 533 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Masse à 2 mains || Souffle Mortel Ancien || style="text-align:right;" | 896 || style="text-align:right;" | 533 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Lance || Supplicier Impitoyable || style="text-align:right;" | 727 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 135 || Lance || Supplicier Impitoyable Ancien || style="text-align:right;" | 727 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Arbalète || Brise Gangrené || style="text-align:right;" | 559 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Arbalète || Brise Gangrené Ancienne || style="text-align:right;" | 559 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Arbalète || Brise Gangrenée || style="text-align:right;" | 559 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Masse à 2 mains || Briseur de Vie || style="text-align:right;" | 940 || style="text-align:right;" | 559 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Masse à 2 mains || Briseur de Vie Ancien || style="text-align:right;" | 940 || style="text-align:right;" | 559 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Bâton à 1 main || Emblème du Vaillant || style="text-align:right;" | 304 || style="text-align:right;" | 635 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Bâton à 1 main || Emblème du Vaillant Ancien || style="text-align:right;" | 304 || style="text-align:right;" | 635 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Arc long || Harpe Angélique || style="text-align:right;" | 1114 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Arc long || Harpe Angélique Ancienne || style="text-align:right;" | 1114 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Épée à 2 mains || Jugement Céleste || style="text-align:right;" | 865 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Épée à 2 mains || Jugement Céleste Ancien || style="text-align:right;" | 865 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Hache à 1 main || Lame du Sans Remords || style="text-align:right;" | 584 || style="text-align:right;" | 254 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Hache à 1 main || Lame du Sans Remords Ancienne || style="text-align:right;" | 584 || style="text-align:right;" | 254 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Hache à 2 mains || Murmure du Désastre || style="text-align:right;" | 966 || style="text-align:right;" | 330 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Hache à 2 mains || Murmure du Désastre Ancien || style="text-align:right;" | 966 || style="text-align:right;" | 330 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Masse à 1 main || Rage Inflexible || style="text-align:right;" | 569 || style="text-align:right;" | 406 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Masse à 1 main || Rage Inflexible Ancienne || style="text-align:right;" | 569 || style="text-align:right;" | 406 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Bâton à 2 mains || Saine Sérénité || style="text-align:right;" | 481 || style="text-align:right;" | 915 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Bâton à 2 mains || Saine Sérénité Ancienne || style="text-align:right;" | 481 || style="text-align:right;" | 915 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Épée à 1 main || Sentence || style="text-align:right;" | 509 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Épée à 1 main || Sentence Ancienne || style="text-align:right;" | 509 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Dague || Soif de Sang || style="text-align:right;" | 396 || style="text-align:right;" | 381 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Dague || Soif de Sang Ancienne || style="text-align:right;" | 396 || style="text-align:right;" | 381 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Lance || Tourment Barbare || style="text-align:right;" | 763 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 140 || Lance || Tourment Barbare Ancien || style="text-align:right;" | 763 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Arbalète || Arbalète de Tell || style="text-align:right;" | 672.8 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Bâton à 2 mains || Bâton de la Genèse || style="text-align:right;" | 580.8 || style="text-align:right;" | 1092.5 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Dague || Dague d'Orion || style="text-align:right;" | 477.2 || style="text-align:right;" | 460 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Arc long || Ecorcheur de Dragon || style="text-align:right;" | 1344.3 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Épée à 2 mains || Excalibur || style="text-align:right;" | 1045.3 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Lance || Gae Bolga || style="text-align:right;" | 921.2 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Hache à 1 main || Hache de Marduka || style="text-align:right;" | 703.8 || style="text-align:right;" | 305.9 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Épée à 1 main || Lame Masamune || style="text-align:right;" | 614.1 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Masse à 2 mains || Marteau de Moesa || style="text-align:right;" | 1135.1 || style="text-align:right;" | 672.8 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Masse à 1 main || Mjöllnir || style="text-align:right;" | 687.7 || style="text-align:right;" | 489.9 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Hache à 2 mains || Monde d'Hecktor || style="text-align:right;" | 1151.2 || style="text-align:right;" | 397.9 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 155 || Bâton à 1 main || Sceptre de Celina || style="text-align:right;" | 366.9 || style="text-align:right;" | 765.9 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Arbalète || Arbalète de Ramia || style="text-align:right;" | 643 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Arbalète || Arbalète de Tourment || style="text-align:right;" | 559 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Arbalète || Arbalète vaillante || style="text-align:right;" | 643 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Arc long || Arc du Jugement || style="text-align:right;" | 1114 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Arc long || Arc long vaillant || style="text-align:right;" | 1285 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Bâton à 1 main || Baguette de Révélation || style="text-align:right;" | 304 || style="text-align:right;" | 635 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Masse à 2 mains || Bijou Incandescent || style="text-align:right;" | 1085 || style="text-align:right;" | 643 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Bâton à 2 mains || Bâton Magique Ouvert || style="text-align:right;" | 555 || style="text-align:right;" | 1045 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Bâton à 1 main || Bâton de Renaissance Tellurique || style="text-align:right;" | 350 || style="text-align:right;" | 732 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Bâton à 1 main || Bâton vaillant || style="text-align:right;" | 350 || style="text-align:right;" | 732 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Dague || Dague de la Brume Meurtrière || style="text-align:right;" | 456 || style="text-align:right;" | 440 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Épée à 1 main || Epée de Vie Eternelle || style="text-align:right;" | 587 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Épée à 2 mains || Epée du Capitaine Mercenaire || style="text-align:right;" | 999 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Masse à 1 main || Exécuteur || style="text-align:right;" | 657 || style="text-align:right;" | 468 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Lance || Fière Lance Royale || style="text-align:right;" | 763 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Épée à 1 main || Furie Justifiée || style="text-align:right;" | 509 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Hache à 2 mains || Hache vaillante || style="text-align:right;" | 1101 || style="text-align:right;" | 380 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Hache à 1 main || Hache à Tête Chercheuse || style="text-align:right;" | 584 || style="text-align:right;" | 254 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Hache à 2 mains || Haches Doubles du Bourreau || style="text-align:right;" | 966 || style="text-align:right;" | 330 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Hache à 1 main || Hachette vaillante || style="text-align:right;" | 673 || style="text-align:right;" | 292 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Lance || Hallebarde du Clown Dansant || style="text-align:right;" | 881 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Dague || Jumelles Scelle-Destin || style="text-align:right;" | 396 || style="text-align:right;" | 381 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Hache à 2 mains || Lame d'Arachnide || style="text-align:right;" | 1101 || style="text-align:right;" | 380 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Hache à 1 main || Larme Hurlante || style="text-align:right;" | 673 || style="text-align:right;" | 292 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Masse à 2 mains || Marteau de Guerre de la Sentence || style="text-align:right;" | 940 || style="text-align:right;" | 559 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Masse à 1 main || Marteau vaillant || style="text-align:right;" | 657 || style="text-align:right;" | 468 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Masse à 1 main || Météores Lumineux || style="text-align:right;" | 569 || style="text-align:right;" | 406 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Arc long || Pensées Obscures || style="text-align:right;" | 1285 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Épée à 2 mains || Prestelame || style="text-align:right;" | 865 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Bâton à 2 mains || Rêve du Dragon Noir || style="text-align:right;" | 481 || style="text-align:right;" | 915 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 160 || Épée à 1 main || Épée vaillante || style="text-align:right;" | 587 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Arbalète || Arbalète de Lycan || style="text-align:right;" | 877 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Arc long || Arc de Lartis || style="text-align:right;" | 1349.2 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Bâton à 2 mains || Bâton de Branium || style="text-align:right;" | 582.7 || style="text-align:right;" | 1206.9 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Bâton à 1 main || Bâton de Mark || style="text-align:right;" | 367.5 || style="text-align:right;" | 845.4 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Masse à 1 main || Bénédiction de Strooder || style="text-align:right;" | 689.8 || style="text-align:right;" | 540.5 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Dague || Dague Empoisonnée || style="text-align:right;" | 478.8 || style="text-align:right;" | 508.2 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Épée à 2 mains || Epée de Bellatrix || style="text-align:right;" | 1048.9 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Bâton à 1 main || Epée de Cristal || style="text-align:right;" | 223 || style="text-align:right;" | 180 || style="text-align:right;" | 10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Épée à 1 main || Gladius || style="text-align:right;" | 616.3 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Hache à 1 main || Hache Diabolique || style="text-align:right;" | 706.6 || style="text-align:right;" | 337.2 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Hache à 2 mains || Hors-la-loi de Rhegium || style="text-align:right;" | 1156 || style="text-align:right;" | 438.9 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Lance || Lance de Behemoth || style="text-align:right;" | 1068.5 || style="text-align:right;" | — || style="text-align:right;" | -35 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 170 || Masse à 2 mains || Marteau d'Hermes || style="text-align:right;" | 1139.2 || style="text-align:right;" | 742.6 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Arbalète || Arbalète blanc pur || style="text-align:right;" | 920.8 || style="text-align:right;" | — || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Arc long || Arc long blanc pur || style="text-align:right;" | 1416.6 || style="text-align:right;" | — || style="text-align:right;" | -55 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Bâton à 1 main || Baguette à une main blanc pur || style="text-align:right;" | 385.8 || style="text-align:right;" | 887.6 || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Bâton à 2 mains || Bâton à deux mains blanc pur || style="text-align:right;" | 611.8 || style="text-align:right;" | 1267.2 || style="text-align:right;" | -20 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Dague || Dague blanche pure || style="text-align:right;" | 502.7 || style="text-align:right;" | 533.6 || style="text-align:right;" | 5 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Hache à 2 mains || Hache à deux mains blanc pur || style="text-align:right;" | 1213.8 || style="text-align:right;" | 460.8 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Hache à 1 main || Hache à une main blanc pur || style="text-align:right;" | 741.9 || style="text-align:right;" | 354 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Lance || Lance blanche pure || style="text-align:right;" | 1121.9 || style="text-align:right;" | — || style="text-align:right;" | -35 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Masse à 2 mains || Masse à deux mains blanc pur || style="text-align:right;" | 1196.1 || style="text-align:right;" | 779.7 || style="text-align:right;" | -30 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Masse à 1 main || Massue à une main blanc pur || style="text-align:right;" | 724.2 || style="text-align:right;" | 567.5 || style="text-align:right;" | -10 || style="text-align:center;" | 2
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Épée à 2 mains || Épée longue à deux main blanc pur || style="text-align:right;" | 1101.3 || style="text-align:right;" | — || style="text-align:right;" | -25 || style="text-align:center;" | 4
+|-
+| style="text-align:center;" | R7 || style="text-align:center;" | 210 || Épée à 1 main || Épée longue à une main blanc pur || style="text-align:right;" | 647.1 || style="text-align:right;" | — || style="text-align:right;" | -5 || style="text-align:center;" | 2
+|}
+
+[[Catégorie:Équipements]]

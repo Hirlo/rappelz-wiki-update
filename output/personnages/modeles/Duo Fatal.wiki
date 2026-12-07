@@ -19,19 +19,22 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Duo Fatal<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'augmenter la Force de Critique pendant une courte durée lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 16 fois.<BR> -->
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Duo Fatal<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'augmenter la Force de Critique pendant une courte durée lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br> -->
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- prérequis par classe -->
 |preSkill.Héros = 
 | 1JLv.Héros = 0
 | 2JLv.Héros = 0
+| 3JLv.Héros = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

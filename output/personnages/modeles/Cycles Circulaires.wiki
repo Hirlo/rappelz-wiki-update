@@ -3,7 +3,7 @@
 |icon = [[Image:Cycles Circulaires.png]]
 
 |cast = 0.5s
-|cool = 8.5s
+|cool = 10s
 |durn = 
 
 |tick = 

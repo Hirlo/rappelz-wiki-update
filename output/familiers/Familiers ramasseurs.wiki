@@ -1,0 +1,233 @@
+Les '''familiers ramasseurs''' (ou compagnons ramasseurs) ramassent automatiquement le butin (Rupys et objets) autour du personnage et peuvent octroyer divers bonus passifs. Cette page recense les '''112 familiers ramasseurs''' du jeu.
+
+Voir aussi : [[Stadage]] | [[Table d'expérience des familiers]] | [[Les Cartes de Boss]]
+
+{| class="wikitable sortable" style="width:100%;"
+! style="width:6%;" | Icône !! style="width:28%;" | Nom !! style="width:66%;" | Description / Effet
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_cubknight_webzen.png|frameless|34px]] || '''.''' || .
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_cubknight.png|frameless|34px]] || '''Apprenti Chevalier''' || Un endroit pour sceller votre créature.<br>Vous pouvez y invoquer ou rappeler votre créature ici.<br>Vous pouvez consulter la liste des compétences de la créature en cliquant sur « Créature » dans la fenêtre du bas.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rainbowpumpkin.png|frameless|34px]] || '''Arc-en-Citrouille''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Arc-en-Citrouille, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_arcadia.png|frameless|34px]] || '''Arcadia''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Arcadia, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 10 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_angel_lv2.png|frameless|34px]] || '''Archange''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_angel_lv2_ultimate01.png|frameless|34px]] || '''Archange stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_deathtyrant_lv1_ultimate01.png|frameless|34px]] || '''Armure Vivante stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_skeleton_lv1_ultimate01.png|frameless|34px]] || '''Bagarreur stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_demon_angrysnowman.png|frameless|34px]] || '''Bonhomme de Neige Infernal''' || Invoque un animal de compagnie qui vous suivra dans toutes vos aventures.<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_abhuva.png|frameless|34px]] || '''Boss : Abhuva''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_butkadah.png|frameless|34px]] || '''Boss : Butkadah''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_house.png|frameless|34px]] || '''Boss : Bâtisse, le Transporteur''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_primalscream.png|frameless|34px]] || '''Boss : Cri Primal''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_krustallinos.png|frameless|34px]] || '''Boss : Crustalino''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_mardukaboss.png|frameless|34px]] || '''Boss : Draka''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_ultimatebear.png|frameless|34px]] || '''Boss : Enny Rose, la Possédée''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_betrayal.png|frameless|34px]] || '''Boss : Furion''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_whitedragon.png|frameless|34px]] || '''Boss : Grewpain''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_liquilus.png|frameless|34px]] || '''Boss : Likirus''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_irin.png|frameless|34px]] || '''Boss : Oforia''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_bluepaperhorrorman.png|frameless|34px]] || '''Boss : Poupée Vaudou''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_redpaperhorrorman.png|frameless|34px]] || '''Boss : Poupée de Sang''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_osiris.png|frameless|34px]] || '''Boss : Raa, Maître des Lieux''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_soulseeker.png|frameless|34px]] || '''Boss : Soulseeker''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_takin.png|frameless|34px]] || '''Boss : Takin''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_tamahakan.png|frameless|34px]] || '''Boss : Tamahakan''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_taranida.png|frameless|34px]] || '''Boss : Taranida''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_crazybug.png|frameless|34px]] || '''Boss : Toktokkie''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_irin.png|frameless|34px]] || '''Chaperon Vert''' || Permet d'invoquer ou de rappeler une créature.<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Les informations de la créature peuvent être consultées en cliquant sur le bouton "Créature" se trouvant en bas à gauche.<br>Durée : 3 jours
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_equulus_01.png|frameless|34px]] || '''Cheval Blanc à Crinière Noire''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Poids maximum : 2000
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_equulus_02.png|frameless|34px]] || '''Cheval Noir à Crinière Blanche''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Poids maximum : 2000
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rainbowpumpkin.png|frameless|34px]] || '''Citrouille Fluorescente''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_redpumpkin.png|frameless|34px]] || '''Citrouille Périmée''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_redpumpkin.png|frameless|34px]] || '''Citrouille Rouge''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque une Citrouille rouge, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_deplebbit.png|frameless|34px]] || '''Cookie''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Cookie, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_helmetcrab.png|frameless|34px]] || '''Crabe Armuré''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Crabe Armuré, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 10 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_carbuncle_lv2.png|frameless|34px]] || '''Crunch Chanceux''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_carbuncle_lv2_ultimate01.png|frameless|34px]] || '''Crunch Chanceux stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_loveheart.png|frameless|34px]] || '''Cupicœur''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Cupicoeur, un compagnon qui vous suivra dans toutes vos aventures pendant 7 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 5 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rezzledezzle.png|frameless|34px]] || '''Dazzle''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Dazzle, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_deplebbit.png|frameless|34px]] || '''Defulbit''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Lapin Lunaire, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 7 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_turkey.png|frameless|34px]] || '''Dinde''' || Compagnon Ramasseur - Evènement<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures.<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_jinni_lv3.png|frameless|34px]] || '''Djinn''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_jinni_lv3_ultimate01.png|frameless|34px]] || '''Djinn stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_whitedragon_lv1.png|frameless|34px]] || '''Dragonnet Blanc''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_whitedragon_lv1_ultimate01.png|frameless|34px]] || '''Dragonnet Blanc stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rabbit.png|frameless|34px]] || '''Ecureuil Féerique''' || Compagnon Ramasseur<br>Invoque un Ecureuil Féerique, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 1 journée !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_evilgirl.png|frameless|34px]] || '''Enny Rose, la Possédée''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_lowpriestzombie.png|frameless|34px]] || '''Evêque Zombifié''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_deathgladiator.png|frameless|34px]] || '''Gladiateur de la Mort''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_goldirak.png|frameless|34px]] || '''Goldirag''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Lapin Lunaire, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 7 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_mystic_jinni_lv3.png|frameless|34px]] || '''Génie Mystique''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_mystic_jinni_lv3_ultimate01.png|frameless|34px]] || '''Génie Mystique stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_cocupine.png|frameless|34px]] || '''Harinezumi''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Harinezumi, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_mehehe.png|frameless|34px]] || '''Hitsuji''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Hitsuji, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_hawkman_lv3.png|frameless|34px]] || '''Horus''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_hawkman_lv3_ultimate01.png|frameless|34px]] || '''Horus stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_imp.png|frameless|34px]] || '''Imp''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_joker_lv1.png|frameless|34px]] || '''Joker''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_mafla.png|frameless|34px]] || '''Kingyo''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kingyo, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_bins.png|frameless|34px]] || '''Kukevis''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kukuri d'Abattoir, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_blus.png|frameless|34px]] || '''Kukrace''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kukuri Vert, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_kukuri.png|frameless|34px]] || '''Kukuri''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kukuri, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_hughog.png|frameless|34px]] || '''Kukuroc''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kukuri Gris, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_funnypeg.png|frameless|34px]] || '''Kukwhite''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kukuri Violet, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_sbear.png|frameless|34px]] || '''Kuma no ko''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Kuma no ko, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_goldirak.png|frameless|34px]] || '''Lapin Doré''' || Guilde des Marchands<br>Permet d'invoquer ou de rappeler une créature.<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Les informations de la créature peuvent être consultées en cliquant sur le bouton "Créature" se trouvant en bas à gauche.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_moonrabbit.png|frameless|34px]] || '''Lapin Lunaire''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Lapin Lunaire, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_goldirak.png|frameless|34px]] || '''Lapin Lunaire Doré''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Cookie, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_lilith.png|frameless|34px]] || '''Lilith''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_wolf_lv1.png|frameless|34px]] || '''Loup Bleu''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_wolf_lv1_ultimate01.png|frameless|34px]] || '''Loup Bleu stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_zombiecrew.png|frameless|34px]] || '''Matelot Zombifié''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_mehehe.png|frameless|34px]] || '''Meeh''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Meeh, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_mephisto.png|frameless|34px]] || '''Mephisto''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_mafla.png|frameless|34px]] || '''Mervah''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Mervah, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_bloodthirstyslaughterer.png|frameless|34px]] || '''Meurtrier Sanguinaire''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_demon_diablotin.png|frameless|34px]] || '''Mini Dracula''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_snowbear.png|frameless|34px]] || '''Ours Blanc Flamboyant''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_snowbear.png|frameless|34px]] || '''Ours Blanc Perfide''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_panda.png|frameless|34px]] || '''Petit Panda''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Petit Panda, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_sbear.png|frameless|34px]] || '''Pingo''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Pingo, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_cerberus.png|frameless|34px]] || '''Potion de Cerbère''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_highpriestzombie.png|frameless|34px]] || '''Prêtre Zombifié''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rai.png|frameless|34px]] || '''Rai''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Rai, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_ratgoblin.png|frameless|34px]] || '''Rat-Gobelin''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_devilreviac.png|frameless|34px]] || '''Reviac Maléfique''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_salamander_lv1.png|frameless|34px]] || '''Salamandre''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_salamander_lv1_ultimate01.png|frameless|34px]] || '''Salamandre stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_sandy.png|frameless|34px]] || '''Sandy''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Sandy, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_snowrabbit.png|frameless|34px]] || '''Skis Lapin des Neiges''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_snowleopard.png|frameless|34px]] || '''Snowskate Léopard''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.<br>Il augmentera également votre capacité à transporter du poids de 2000.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_skellfighter.png|frameless|34px]] || '''Squelettique''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rai.png|frameless|34px]] || '''Tako''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Tako, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_tamias.png|frameless|34px]] || '''Tamias''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque une Tamias des Sables, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_sandy.png|frameless|34px]] || '''Tamias Dénicheuse''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque une Tamias Dénicheuse, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_puppletami.png|frameless|34px]] || '''Tamias Rose''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque une Tamias Rose, un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rezzledezzle.png|frameless|34px]] || '''Tamias de Feu''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque une Tamias de Feu , un compagnon qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres si vous cliquez sur l'icône "Compagnon" en bas à gauche de votre écran et que vous activez sa compétence par un clic droit de votre souris.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_puppletami.png|frameless|34px]] || '''Tammy''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Tammy, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_frog.png|frameless|34px]] || '''Tapioca''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Tapioca, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_frog.png|frameless|34px]] || '''Tapioka''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Tapioka, un animal de compagnie qui vous suivra dans toutes vos aventures !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_tarantula.png|frameless|34px]] || '''Tarantula''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_zombietempleknight.png|frameless|34px]] || '''Templier Zombifié''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_tortus_lv1.png|frameless|34px]] || '''Tortue''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.<br>Ce compagnon peut être converti en son homologue stadé à l'aide d'une pierre de stadage de compagnons.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_creature_tortus_lv1_ultimate01.png|frameless|34px]] || '''Tortue stadé''' || Collecte d'objets 15m<br>Augmentation du poids max. de 2000<br>Vous pouvez voir la liste des compétences de votre compagnon dans la fenêtre "Compagnon" à gauche ci-dessous.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_deathtyrant.png|frameless|34px]] || '''Tyran de la Mort''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_vulcanus.png|frameless|34px]] || '''Vulcanos''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_cocupine.png|frameless|34px]] || '''Zébulon''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Zébulon, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 28 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 15 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_rabbit.png|frameless|34px]] || '''Écureuil Féerique''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Écureuil Féerique, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 15 jours !<br>Ce familier ramassera les objets environnants sur un diamètre de 10 mètres.
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_inbigcage.png|frameless|34px]] || '''Écureuil Féerique (30 jours)''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Écureuil Féerique, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 30 jours !
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_inbigcage.png|frameless|34px]] || '''Écureuil Féerique (7 jours)''' || Compagnon Ramasseur - Guilde des Marchands<br>Invoque un Écureuil Féerique, un animal de compagnie qui vous suivra dans toutes vos aventures pendant 7 jours !
+|-
+| style="text-align:center;" | [[Fichier:Icone_pet_icon_pet_eyeofpunishment.png|frameless|34px]] || '''Œil du Jugement''' || Ceci est l'espace de Familiers, vous pouvez donc appeler ou ramener votre familier à sa place.<br>Collecter l'Objet 15m<br>Max. Augmentation du poids de 2000<br>Vous pouvez voir la liste des compétences du Familier dans la fenêtre "Familier" à gauche ci-dessous
+|}
+
+[[Catégorie:Créatures]]

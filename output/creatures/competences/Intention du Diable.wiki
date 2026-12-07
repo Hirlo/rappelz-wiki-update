@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=45128 | EN=Horrifying Visage | icon=icon_partDevil_act_sataninstinct -->
+<!-- Client FR 2021-04-05 | skill_id=45128 | EN=Horrifying Visage | icon=icon_partdevil_act_sataninstinct -->
 {{Compétence Familier 5col
 |Compétence = Intention du Diable
 |libellé = Accomplit l'Intention du Diable et effraie vos ennemis.

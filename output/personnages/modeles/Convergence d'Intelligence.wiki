@@ -29,20 +29,24 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente Intelligence de
 |1fx1 = 25%
 |2fx1 = 35%
+|3fx1 = 45%
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = 
 | 1JLv.Démoniste = 0
 | 2JLv.Démoniste = 0
+| 3JLv.Démoniste = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=45132 | EN=Blood Fury | icon=icon_partDevil_act_bloodcost -->
+<!-- Client FR 2021-04-05 | skill_id=45132 | EN=Blood Fury | icon=icon_partdevil_act_bloodcost -->
 {{Compétence Familier 5col
 |Compétence = Don de Sang
 |libellé = Plonge le maître dans un état de furie.

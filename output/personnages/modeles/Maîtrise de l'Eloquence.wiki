@@ -43,6 +43,11 @@
 |14lv = 14
 |15lv = 15
 |16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+|21lv = 21
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -61,6 +66,11 @@
 |14jp = 56940000
 |15jp = 56940000
 |16jp = 56940000
+|17jp = 56940000
+|18jp = 56940000
+|19jp = 56940000
+|20jp = 56940000
+|21jp = 56940000
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente la vitesse d'incantation de
@@ -102,7 +112,12 @@
 |13JLv.MagicienduChaos = 90
 |14JLv.MagicienduChaos = 100
 |15JLv.MagicienduChaos = 110
-|16JLv.MagicienduChaos = 120
+|16JLv.MagicienduChaos = 115
+|17JLv.MagicienduChaos = 117
+|18JLv.MagicienduChaos = 119
+|19JLv.MagicienduChaos = 121
+|20JLv.MagicienduChaos = 123
+|21JLv.MagicienduChaos = 125
 
 |preSkill.Nécromancien = 
 | 6JLv.Nécromancien = 0
@@ -115,9 +130,14 @@
 |13JLv.Nécromancien = 90
 |14JLv.Nécromancien = 100
 |15JLv.Nécromancien = 110
-|16JLv.Nécromancien = 120
+|16JLv.Nécromancien = 115
+|17JLv.Nécromancien = 117
+|18JLv.Nécromancien = 119
+|19JLv.Nécromancien = 121
+|20JLv.Nécromancien = 123
+|21JLv.Nécromancien = 125
 
-|preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1
+|preSkill.Démoniste = 
 | 6JLv.Démoniste = 0
 | 7JLv.Démoniste = 0
 | 8JLv.Démoniste = 0
@@ -128,7 +148,12 @@
 |13JLv.Démoniste = 90
 |14JLv.Démoniste = 100
 |15JLv.Démoniste = 110
-|16JLv.Démoniste = 120
+|16JLv.Démoniste = 115
+|17JLv.Démoniste = 117
+|18JLv.Démoniste = 119
+|19JLv.Démoniste = 121
+|20JLv.Démoniste = 123
+|21JLv.Démoniste = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -71,6 +71,10 @@
 |22lv = 22
 |23lv = 23
 |24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -97,6 +101,10 @@
 |22jp = 1561000
 |23jp = 1667000
 |24jp = 1773000
+|25jp = 1879000
+|26jp = 1985000
+|27jp = 2091000
+|28jp = 2197000
 
 <!-- effets cumulés par niveau -->
 |0fx1 = sword Vitesse d'attaque
@@ -184,7 +192,11 @@
 |21JLv.Exécuteur = 105
 |22JLv.Exécuteur = 110
 |23JLv.Exécuteur = 115
-|24JLv.Exécuteur = 120
+|24JLv.Exécuteur = 117
+|25JLv.Exécuteur = 119
+|26JLv.Exécuteur = 121
+|27JLv.Exécuteur = 123
+|28JLv.Exécuteur = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -56,6 +56,20 @@
 |22lv = 22
 |23lv = 23
 |24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
+|29lv = 29
+|30lv = 30
+|31lv = 31
+|32lv = 32
+|33lv = 33
+|34lv = 34
+|35lv = 35
+|36lv = 36
+|37lv = 37
+|38lv = 38
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -82,6 +96,20 @@
 |22jp = 433000
 |23jp = 481000
 |24jp = 529000
+|25jp = 577000
+|26jp = 625000
+|27jp = 673000
+|28jp = 721000
+|29jp = 769000
+|30jp = 817000
+|31jp = 865000
+|32jp = 913000
+|33jp = 961000
+|34jp = 1009000
+|35jp = 1057000
+|36jp = 1105000
+|37jp = 1153000
+|38jp = 1201000
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente [[Stats & Ability#Max.HP|Max.HP]] de
@@ -233,18 +261,28 @@
 | 5JLv.Invocateur = 40
 
 |preSkill.Assassin = 
-|11JLv.Assassin = 5
-|12JLv.Assassin = 10
-|13JLv.Assassin = 20
-|14JLv.Assassin = 30
-|15JLv.Assassin = 40
+|11JLv.Assassin = 1
+|12JLv.Assassin = 1
+|13JLv.Assassin = 10
+|14JLv.Assassin = 10
+|15JLv.Assassin = 20
+|16JLv.Assassin = 20
+|17JLv.Assassin = 30
+|18JLv.Assassin = 30
+|19JLv.Assassin = 40
+|20JLv.Assassin = 40
 
 |preSkill.Traqueur = 
-|11JLv.Traqueur = 5
-|12JLv.Traqueur = 10
-|13JLv.Traqueur = 20
-|14JLv.Traqueur = 30
-|15JLv.Traqueur = 40
+|11JLv.Traqueur = 1
+|12JLv.Traqueur = 1
+|13JLv.Traqueur = 10
+|14JLv.Traqueur = 10
+|15JLv.Traqueur = 20
+|16JLv.Traqueur = 20
+|17JLv.Traqueur = 30
+|18JLv.Traqueur = 30
+|19JLv.Traqueur = 40
+|20JLv.Traqueur = 40
 
 |preSkill.Cabaliste = 
 | 6JLv.Cabaliste = 1
@@ -252,6 +290,46 @@
 | 8JLv.Cabaliste = 20
 | 9JLv.Cabaliste = 30
 |10JLv.Cabaliste = 40
+
+|preSkill.Templier = [[Maîtrise de l'Armure]] Lv20
+|21JLv.Templier = 55
+|22JLv.Templier = 60
+|23JLv.Templier = 65
+|24JLv.Templier = 70
+|25JLv.Templier = 75
+|26JLv.Templier = 80
+|27JLv.Templier = 85
+|28JLv.Templier = 90
+|29JLv.Templier = 95
+|30JLv.Templier = 100
+|31JLv.Templier = 105
+|32JLv.Templier = 110
+|33JLv.Templier = 115
+|34JLv.Templier = 117
+|35JLv.Templier = 119
+|36JLv.Templier = 121
+|37JLv.Templier = 123
+|38JLv.Templier = 125
+
+|preSkill.Héros = [[Maîtrise de l'Armure]] Lv20
+|21JLv.Héros = 55
+|22JLv.Héros = 60
+|23JLv.Héros = 65
+|24JLv.Héros = 70
+|25JLv.Héros = 75
+|26JLv.Héros = 80
+|27JLv.Héros = 85
+|28JLv.Héros = 90
+|29JLv.Héros = 95
+|30JLv.Héros = 100
+|31JLv.Héros = 105
+|32JLv.Héros = 110
+|33JLv.Héros = 115
+|34JLv.Héros = 117
+|35JLv.Héros = 119
+|36JLv.Héros = 121
+|37JLv.Héros = 123
+|38JLv.Héros = 125
 
 |preSkill.Erudit = [[Maîtrise de l'Armure]] Lv10
 |11JLv.Erudit = 55
@@ -267,7 +345,11 @@
 |21JLv.Erudit = 105
 |22JLv.Erudit = 110
 |23JLv.Erudit = 115
-|24JLv.Erudit = 120
+|24JLv.Erudit = 117
+|25JLv.Erudit = 119
+|26JLv.Erudit = 121
+|27JLv.Erudit = 123
+|28JLv.Erudit = 125
 
 |preSkill.Oracle = [[Maîtrise de l'Armure]] Lv10
 |11JLv.Oracle = 55
@@ -283,7 +365,111 @@
 |21JLv.Oracle = 105
 |22JLv.Oracle = 110
 |23JLv.Oracle = 115
-|24JLv.Oracle = 120
+|24JLv.Oracle = 117
+|25JLv.Oracle = 119
+|26JLv.Oracle = 121
+|27JLv.Oracle = 123
+|28JLv.Oracle = 125
+
+|preSkill.Bestiaire = [[Maîtrise de l'Armure]] Lv10
+|11JLv.Bestiaire = 55
+|12JLv.Bestiaire = 60
+|13JLv.Bestiaire = 65
+|14JLv.Bestiaire = 70
+|15JLv.Bestiaire = 75
+|16JLv.Bestiaire = 80
+|17JLv.Bestiaire = 85
+|18JLv.Bestiaire = 90
+|19JLv.Bestiaire = 95
+|20JLv.Bestiaire = 100
+|21JLv.Bestiaire = 105
+|22JLv.Bestiaire = 110
+|23JLv.Bestiaire = 115
+|24JLv.Bestiaire = 117
+|25JLv.Bestiaire = 119
+|26JLv.Bestiaire = 121
+|27JLv.Bestiaire = 123
+|28JLv.Bestiaire = 125
+
+|preSkill.Exécuteur = [[Maîtrise de l'Armure]] Lv20
+|21JLv.Exécuteur = 55
+|22JLv.Exécuteur = 60
+|23JLv.Exécuteur = 65
+|24JLv.Exécuteur = 70
+|25JLv.Exécuteur = 75
+|26JLv.Exécuteur = 80
+|27JLv.Exécuteur = 85
+|28JLv.Exécuteur = 90
+|29JLv.Exécuteur = 95
+|30JLv.Exécuteur = 100
+|31JLv.Exécuteur = 105
+|32JLv.Exécuteur = 110
+|33JLv.Exécuteur = 115
+|34JLv.Exécuteur = 117
+|35JLv.Exécuteur = 119
+|36JLv.Exécuteur = 121
+|37JLv.Exécuteur = 123
+|38JLv.Exécuteur = 125
+
+|preSkill.Prédateur = [[Maîtrise de l'Armure]] Lv20
+|21JLv.Prédateur = 55
+|22JLv.Prédateur = 60
+|23JLv.Prédateur = 65
+|24JLv.Prédateur = 70
+|25JLv.Prédateur = 75
+|26JLv.Prédateur = 80
+|27JLv.Prédateur = 85
+|28JLv.Prédateur = 90
+|29JLv.Prédateur = 95
+|30JLv.Prédateur = 100
+|31JLv.Prédateur = 105
+|32JLv.Prédateur = 110
+|33JLv.Prédateur = 115
+|34JLv.Prédateur = 117
+|35JLv.Prédateur = 119
+|36JLv.Prédateur = 121
+|37JLv.Prédateur = 123
+|38JLv.Prédateur = 125
+
+|preSkill.Démoniste = [[Maîtrise de l'Armure]] Lv10
+|11JLv.Démoniste = 55
+|12JLv.Démoniste = 60
+|13JLv.Démoniste = 65
+|14JLv.Démoniste = 70
+|15JLv.Démoniste = 75
+|16JLv.Démoniste = 80
+|17JLv.Démoniste = 85
+|18JLv.Démoniste = 90
+|19JLv.Démoniste = 95
+|20JLv.Démoniste = 100
+|21JLv.Démoniste = 105
+|22JLv.Démoniste = 110
+|23JLv.Démoniste = 115
+|24JLv.Démoniste = 117
+|25JLv.Démoniste = 119
+|26JLv.Démoniste = 121
+|27JLv.Démoniste = 123
+|28JLv.Démoniste = 125
+
+|preSkill.Métamorphe = [[Maîtrise de l'Armure]] Lv10
+|11JLv.Métamorphe = 55
+|12JLv.Métamorphe = 60
+|13JLv.Métamorphe = 65
+|14JLv.Métamorphe = 70
+|15JLv.Métamorphe = 75
+|16JLv.Métamorphe = 80
+|17JLv.Métamorphe = 85
+|18JLv.Métamorphe = 90
+|19JLv.Métamorphe = 95
+|20JLv.Métamorphe = 100
+|21JLv.Métamorphe = 105
+|22JLv.Métamorphe = 110
+|23JLv.Métamorphe = 115
+|24JLv.Métamorphe = 117
+|25JLv.Métamorphe = 119
+|26JLv.Métamorphe = 121
+|27JLv.Métamorphe = 123
+|28JLv.Métamorphe = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -1,6 +1,7 @@
-# Game database binaries (.rdb)
+# Game database binaries (.rdb, .ref) & extracted assets
 *.rdb
-extracted/rdb/
+*.ref
+extracted/
 
 # Images & game icons
 *.png

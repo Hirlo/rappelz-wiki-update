@@ -29,14 +29,17 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- coût en MP par utilisation -->
 | 1mp = 995
 | 2mp = 1040
+| 3mp = 1085
 
 <!-- effets cumulés par niveau -->
 |0fx2 = Temps de recharge
@@ -45,6 +48,7 @@
 |preSkill.Erudit = 
 | 1JLv.Erudit = 0
 | 2JLv.Erudit = 0
+| 3JLv.Erudit = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

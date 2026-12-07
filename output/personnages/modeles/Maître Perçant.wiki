@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente l'Attaque et l'Attaque Magique ainsi que la Pénétration des Dégâts Physiques et Magiques.
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = toggle
 

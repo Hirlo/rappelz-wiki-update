@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 20s
-|durn = 
+|durn = 10s
 
 |tick = 
 |rnge = 20
@@ -19,7 +19,7 @@
 |MPpLvl  = MP +51
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Feu Eternel Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un pilier de feu sur la cible, infligeant également des dégâts à ceux qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Feu Éternel Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Sort d'attaque de feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Endommage la cible et les ennemis à proximité et continue de les endommager sur la durée à l'aide d'un énorme pilier de feu.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Dégâts de base
 |fx1magn = 243

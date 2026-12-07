@@ -3,7 +3,7 @@
 |icon = [[Image:Flèches d'Ondine.png]]
 
 |cast = 0s
-|cool = 10s
+|cool = 15s
 |durn = 14s
 
 |tick = 

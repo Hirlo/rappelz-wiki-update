@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=48139 | EN=Knightly Absolution : Sanctified Body | icon=icon_deathtyrant_act_tyrantauthority1 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Croyances Suprêmes du Chevalier : Bienfait Corporel Renforcé
 |libellé = Vous confère un bienfait ainsi qu'à votre créature.A l'exception des compétences passives et de certaines compétences, toutes les compétences physiques des classes de créatures sont augmentées de deux niveaux.Ne peut être cumulé avec d'autres bienfaits.
 |incantation = 2 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 1
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 895
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 895
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 2
 |Req1 = 
 |Req2 = 

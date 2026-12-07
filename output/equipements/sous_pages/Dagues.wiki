@@ -1,0 +1,3 @@
+<!-- CATALOGUE_DEBUT -->
+{{#invoke:Équipements|armes|Dagues}}
+<!-- CATALOGUE_FIN -->

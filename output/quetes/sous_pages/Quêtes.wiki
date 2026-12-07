@@ -1,0 +1,1140 @@
+<!-- CATALOGUE_DEBUT -->
+== Quêtes complémentaires (566) ==
+Les quêtes suivantes complètent la liste ci-dessus (classées par niveau requis).
+
+{| class="wikitable sortable" style="width:100%;"
+! style="width:6%;" | Niv. !! style="width:16%;" | PNJ !! style="width:22%;" | Quête !! style="width:36%;" | Objectif / Résumé !! style="width:20%;" | Récompenses
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || — || '''Exploration de Donjon Contre la Montre : Mines Oubliées''' || Enquête dans les Mines Oubliées, Taranida est la clé ! || 133 918 XP<br>33 479 JP<br>110 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || — || '''Exploration de Donjon Contre la Montre : Temple du Clair de Lune''' || Enquête dans le Temple du Clair de Lune, à la recherche d'Abhuva ! || 22 453 XP<br>5 613 JP<br>70 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || — || '''Exploration de Donjon Contre la Montre : Vallée de Cristal''' || Enquête dans la Vallée de Cristal, trouvez Likirus. || 524 447 XP<br>131 111 JP<br>150 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || du Donjon || '''Nettoyage de Donjon Contre la Montre : Antre des Dragons''' || Venez à bout de Furion et devenez un nouveau héros ! || 28 830 639 XP<br>7 207 659 JP<br>290 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || Donjon || '''Nettoyage de Donjon Contre la Montre : El Kassia''' || Tuez Raa dans El Kassia afin de venger tous les explorateurs ! || 11 353 951 XP<br>2 838 487 JP<br>250 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || du Donjon || '''Nettoyage de Donjon Contre la Montre : Mines Oubliées''' || Tuer Taranida, la Destructrice des Mines Oubliées. || 1 265 820 XP<br>316 455 JP<br>140 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || du Donjon || '''Nettoyage de Donjon Contre la Montre : Sanctuaire de Palmir''' || Terrasser Takin dans le Sanctuaire de Palmir ! || 8 233 351 XP<br>2 058 337 JP<br>220 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || du Donjon || '''Nettoyage de Donjon Contre la Montre : Temple du Clair de Lune''' || Anéantir Abhuva, le Gardien des Ruines || 597 996 XP<br>149 499 JP<br>100 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || du Donjon || '''Nettoyage de Donjon Contre la Montre : Vallée de Cristal''' || Venir à bout de Likirus dans la Vallée de Cristal. || 3 519 968 XP<br>879 992 JP<br>180 000 Rupys<br>5 × Boîte de Compétence
+|-
+| data-sort-value="0" style="text-align:center;" | 1 || Ruth || '''[Défi] Exploration de l'Ile des Dieux Déchus''' || Obtenez le Billet d'Embarquement auprès de Ruth. || Billet d'Embarquement
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Gildas || '''Amélioration Niv.3''' || Améliorez votre arme et votre armure au Niveau 3, retournez ensuite voir Gildas. || 431 XP<br>107 JP<br>5 500 Rupys
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Cité des Ruines #1''' || — || Traces de bénédiction - Cité des Ruines #1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Cité des Ruines #2''' || — || Trace de bénédiction - Cité des Ruines #2
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Cité des Ruines #3''' || — || Traces de bénédiction - Cité des Ruines #3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Cité des Ruines #4''' || — || Traces de bénédiction - Cité des Ruines #4
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Cité des Ruines #5''' || — || Traces de bénédiction - Cité des Ruines #5
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Cité des Ruines n°6''' || — || Traces de bénédiction - Cité des Ruines n°6
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Horizon #2''' || — || Trace de bénédiction - Horizon #2
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Horizon 1''' || — || Trace de bénédiction - Horizon #1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Katan #1''' || — || Trace de bénédiction - Katan #1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Katan #2''' || — || Trace de bénédiction - Katan #2
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Laksy #1''' || Confère une chance d'Augmenter la Régénération de MP. || Trace de bénédiction - Laksy #1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Laksy #2''' || — || Trace de bénédiction - Laksy #2
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Rondo #2''' || — || Trace de bénédiction - Rondo #2
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Rondo n°1''' || — || Trace de bénédiction - Rondo #1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Rondo n°3''' || — || Trace de bénédiction - Rondo #3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Rondo n°4''' || — || Trace de bénédiction - Rondo n°4
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Rondo n°5''' || — || Trace de bénédiction - Rondo n°5
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Rondo n°6''' || — || Trace de bénédiction - Rondo n°6
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Bénédiction des Dieux - Île des Apprentis #1''' || — || Trace de bénédiction - Île des Apprentis #1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Kachua || '''Collecte de Matériaux d'Armure''' || Ramassez 6 Cuirs Robustes et 6 Plumes Rigides, que vous trouverez en chassant des Coqs, des Coqs Agiles et des Coqs Vigoureux au nord de la Ville des Apprentis et retournez voir Kachua. || 333 XP<br>83 JP<br>4 500 Rupys<br>30 × Fragment de Force Rang 1
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Contre-Attaque : Détruisez le Gang d'Halloween''' || Détruisez le Gang d'Halloween créant le chaos dans le Monde Magique d'Halloween ! Niveau 31 minimum ! || 300 Rupys<br>2 × Boîte du Festival d'Halloween 2
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Alizea || '''Evènement de Noël - Venez en aide à l'Ensorceleuse Alizea !''' || Ces affreux Bonhommes de Neige se sont emparés du Repaire des Ours et des cadeaux qui s'y trouvent ! Faites le ménage et aidez Alizea à regagner sa caverne ! || 300 Rupys<br>2 × Bon de Noël
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Festival d'Halloween''' || Tuez les monstres citrouille ! || 300 Rupys<br>Boîte du Festival d'Halloween
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Je veux faire du snowboard !''' || Cette snowboardeuse a acheté tout l'équipement pour participer à la compétition. / Mais elle ne parvient pas à se rendre sur l'Ile Perdue pour s'entraîner. / Apportez-lui des Flocons de Neige pour qu'elle puisse se prépa || 300 Rupys<br>Boîte Mystère Extrême
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Soeur de Santa Cool || '''La trahison de Rudolphe''' || Abattez Rudolphe le Traître pour recevoir votre cadeau de Noël. || 100 Rupys
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || de Santa Cool || '''Le Marché de Noël''' || Tuez les monstres pour recevoir votre cadeau ! || 100 Rupys
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Préparations d'Halloween''' || Récupérez le matériel du festival sur les monstres citrouille et rapportez-le à la sorcière d'Halloween ! || 100 Rupys<br>Boîte du Festival d'Halloween
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Quête Contre Temps_30 minutes''' || Chassez 1 Fauve || 44 XP<br>11 JP<br>6 400 Rupys<br>Fragment de Force Rang 3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Quête Contre Temps_5 minutes''' || Chassez 1 Fauve || 44 XP<br>11 JP<br>6 400 Rupys<br>Fragment de Force Rang 3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Quête Contre la Montre - 1 Minute 30 Secondes''' || Chassez 1 Fauve || 44 XP<br>11 JP<br>6 400 Rupys<br>Fragment de Force Rang 3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Quête Contre la Montre - 2 Minutes''' || Chassez 1 Fauve || 44 XP<br>11 JP<br>6 400 Rupys<br>Fragment de Force Rang 3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Quête Contre la Montre - 3 Minutes''' || Chassez 1 Fauve || 44 XP<br>11 JP<br>6 400 Rupys<br>Fragment de Force Rang 3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Quête sans limite de temps''' || Chassez 1 Fauve || 44 XP<br>11 JP<br>6 400 Rupys<br>Fragment de Force Rang 3
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Gildas || '''Requête de l'Armurier''' || Parlez à Kachua l'armurier et faites ce qu'il vous demandera. || 88 XP<br>22 JP<br>3 600 Rupys
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''Une histoire de Jus''' || Chassez des monstres pour obtenir du Jus, du Sirop et du Raid Boul. || 100 Rupys
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Khan || '''[TP]Bénédiction des Dieux - Cité des Ruines''' || Rencontrez le Prêtre Errant, prince de la Cité des Ruines, pour voir les missions restantes. || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Largal, Sirkka, Holtan || '''[TP]Bénédiction des Dieux - Grande Ville''' || Rencontrez le Commandant Khan de Rondo pour voir les missions restantes. || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Immaculé || '''[TP]Bénédiction des Dieux - Ville Natale''' || Retrouvez Largal de Laksy, Sirkka de Katan et Holtan d'Horizon pour les missions restantes. || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || Fille || '''[Événement] Trouvez le pack de glace !''' || Éliminez les monstres et collectez les packs de glace pour les apporter à la fille de la glace. || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''[Événement] Tuer les monstres d'Halloween #1''' || Tuer les monstres au Monde Magique d'Halloween || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''[Événement] Tuer les monstres d'Halloween #2''' || Tuer les monstres au Monde Magique d'Halloween || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''[Événement] Tuer les monstres d'Halloween #3''' || Tuer les monstres au Monde Magique d'Halloween || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''[Événement] Tuer les monstres d'Halloween #4''' || Tuer les monstres dans Le Cimetière des Nécromanciens || —
+|-
+| data-sort-value="1" style="text-align:center;" | 1 || — || '''[Événement] Tuer les monstres d'Halloween #5''' || Tuez les monstres dans Le Cimetière des Nécromanciens || —
+|-
+| data-sort-value="2" style="text-align:center;" | 2 || Schrire || '''1 Lak reçu''' || Collectez 1 Lak et retournez voir Schrire, la Marchande de Laks de la Ville des Apprentis. Vous pouvez obtenir des Laks en chassant des monstres avec votre Pierre du Chaos équipée. || 159 XP<br>39 JP<br>3 600 Rupys<br>50 × Fragment de Lune
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Gildas || '''Allez voir l'Entraîneur Avancé''' || Parlez à Lancelot l'Entraineur Avancé sur l'Ile des Apprentis. || 390 XP<br>97 JP<br>7 800 Rupys
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Gildas || '''Allez voir un Guide d'Aventure''' || Allez voir le Guide d'Aventure Créa. || 172 XP<br>43 JP<br>5 500 Rupys
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Créa || '''Apprendre Invocation de Créature''' || Apprenez les compétences Contrôle de Créature et Invocation de Créature puis retournez voir le Guide d'Aventure Créa. || 32 XP<br>8 JP<br>2 100 Rupys
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Rudmiyu || '''Apprendre l'Apprivoisement''' || Retournez voir Rudmiyu l'Invocateur après avoir appris Contrôle de Créature Niv.1, Invocation de Créature Niv.1 et Apprivoisement Niv.1. || 192 XP<br>48 JP<br>6 600 Rupys<br>Tutoriel : Apprivoisement de Créature
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Créa || '''Changement de classe Prêt''' || Retournez voir Gildas dès que vous êtes prêt pour votre changement de classe. || 172 XP<br>43 JP<br>5 500 Rupys
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Tristan || '''Eliminer un Anatema''' || Après être venu à bout d'un Anatema des Montagnes au nord-ouest du Bosquet Ginko qui se trouve au nord de la Côte du Sable Brûlant, retournez voir Tristan. || 550 XP<br>137 JP<br>6 600 Rupys
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Schrire || '''Obtenir des Pierre de Chaos''' || Rendez-vous dans la région sud de la Ville des Apprentis. Ramassez 5 Pierres de Chaos en chassant des Fulmars et des Tortues, puis retournez voir le Marchand de Laks Schrire. || 132 XP<br>33 JP<br>3 600 Rupys<br>Pierre du Chaos
+|-
+| data-sort-value="6" style="text-align:center;" | 6 || Tristan || '''Retournez voir Deneb''' || Retournez à la Ville des Apprentis et allez voir Deneb. || 275 XP<br>68 JP<br>6 600 Rupys
+|-
+| data-sort-value="10" style="text-align:center;" | 10 || Gildas || '''Aller voir un invocateur.''' || Rendez-vous dans un des villages et rencontrez l'Invocateur. || 172 XP<br>43 JP<br>5 500 Rupys
+|-
+| data-sort-value="10" style="text-align:center;" | 10 || Immaculé || '''Bénédiction des Dieux - Île des Apprentis''' || Veuillez accomplir la mission. || —
+|-
+| data-sort-value="10" style="text-align:center;" | 10 || Chat Errant || '''Omelette''' || Tuez le Lapin Keupon en Chef et faites une omelette avec ses œufs !Nightmare — (version:8.3) || 300 Rupys<br>Boîte Mystère de Pâques ~ Œufs et Costume
+|-
+| data-sort-value="10" style="text-align:center;" | 10 || Mephist || '''Premier Pas Glorieux''' || Eliminez les monstres près de la porte nord de Katan et retournez voir Mephist. || 1 386 XP<br>346 JP<br>12 800 Rupys
+|-
+| data-sort-value="11" style="text-align:center;" | 11 || Lancelot || '''Entraînement d'Aventurier Stage 2''' || Chassez des tortues dans le Bosquet Ginko et retournez voir Lancelot. || 275 XP<br>68 JP<br>6 600 Rupys<br>Gants de Cuir Sauvage
+|-
+| data-sort-value="11" style="text-align:center;" | 11 || Ewan || '''Requête d'Ewan''' || Éliminez (r1>0 and r3>0)"" de (r1>0 and r3>0)", "(r1>0 and r3>0 and r5>0)" " de (r1>0 and r3>0 and r5>0)" et de ". || 1 117 XP<br>279 JP<br>12 000 Rupys
+|-
+| data-sort-value="11" style="text-align:center;" | 11 || Ingrid || '''Requête d'Ingrid''' || Éliminez (r1>0 and r3>0)"" de (r1>0 and r3>0)", "(r1>0 and r3>0 and r5>0)" " de (r1>0 and r3>0 and r5>0)" et de ". || 16 629 XP<br>4 157 JP<br>24 000 Rupys
+|-
+| data-sort-value="11" style="text-align:center;" | 11 || Rohas || '''Requête de Rohas''' || Éliminez (r1>0 and r3>0)"" de (r1>0 and r3>0)", "(r1>0 and r3>0 and r5>0)" " de (r1>0 and r3>0 and r5>0)" et de ". || 1 117 XP<br>279 JP<br>12 000 Rupys
+|-
+| data-sort-value="11" style="text-align:center;" | 11 || Syah || '''Requête de Syah''' || Demande d'élimination de à , à , et à . || 16 629 XP<br>4 157 JP<br>24 000 Rupys
+|-
+| data-sort-value="11" style="text-align:center;" | 11 || Gardien des Œufs Bleus, Gardien des Œufs Verts, Gardien des Œufs Blancs || '''Terrier de Lapin''' || Tuez les lapins pour récupérer leurs œufs en chocolat ! || 300 Rupys<br>Mystérieux Œuf de Pâques
+|-
+| data-sort-value="12" style="text-align:center;" | 12 || Lancelot || '''Entraînement d'Aventurier Stage 3''' || Ramassez 5 Ferveurs Juvénile et retournez voir Lancelot. || 275 XP<br>68 JP<br>6 600 Rupys<br>Chaussures de Cuir Sauvage
+|-
+| data-sort-value="14" style="text-align:center;" | 14 || Mephist || '''Nettoyage de Cour''' || Eliminez des Rat-Gobelins et des Squelettique près de la porte Est de Katan et retournez voir Mephist. || 3 985 XP<br>996 JP<br>16 000 Rupys
+|-
+| data-sort-value="15" style="text-align:center;" | 15 || Père Noël || '''Cadeau du Père Noël''' || Ramenez les morceaux de jouet au Père Noël || Paquet du Père Noël
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Lippen || '''Construction de la Route''' || Chassez des Orc Junior Grossier, des Petite Boule de Poils et des Boule de Poils Petit Pied dans la région sud du Point d'Ancrage de Laksy et retournez voir Lippen le marchand d'armes de Laksy. || 1 386 XP<br>346 JP<br>12 800 Rupys<br>5 × Potion Rouge Niv.1
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Elmin || '''Duvet Protecteur''' || Chassez des Volailles Azures au Nord d'Horizon et ramassez du Duvet Azur, puis retournez voir Elmin la Marchande. || 1 386 XP<br>346 JP<br>12 800 Rupys<br>Potion de Vivacité Niv. 1
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Lunerteon || '''Désodorisant #1''' || Chassez des Rat-Gobelin Lancier, des Rat-Gobelin Longue Lance et des Rat-Gobelin Bagarreur à la porte est de Katan et retournez voir Lunerteon le marchand de Katan. || 1 386 XP<br>346 JP<br>12 800 Rupys
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Lunerteon || '''Désodorisant #2''' || Chassez des Rat-Gobelin Puant, des Rat-Gobelin Malpropre et des Rat-Gobelin Malsain dans la région nord-est de Katan et retournez voir Lunerteon le marchand de Katan. || 2 620 XP<br>655 JP<br>15 200 Rupys<br>5 × Potion Rouge Niv.1
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Wayne || '''Guerre personnelle #1''' || Chassez des Sagittaires dans la région nord du Point d'Ancrage de Laksy ramasser des Sceau du Sagittaire puis retournez voir Wayne le Banquier de Laksy. || 1 386 XP<br>346 JP<br>12 800 Rupys
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Wayne || '''Guerre personnelle #2''' || Chassez des Kentas Solitaires, des Kentas Sauvages et des Kentas Féroces dans la région ouest du Point d'Ancrage de Laksy et retournez voir Wayne le Banquier de Laksy. || 5 758 XP<br>1 439 JP<br>17 600 Rupys<br>Energie 500
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Oveli || '''Le Test de Ken #1''' || Chassez des Gallus à la porte est d'Horizon et retournez voir l'éminent Responsable des Guildes Oveli à Horizon. || 1 386 XP<br>346 JP<br>12 800 Rupys<br>Potion d'Incantation Niv. 1
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Oveli || '''Le Test de Ken #2''' || Chassez un Siffleur Bleu dans la région de la Ferme des Yaks et retournez voir Oveli, le Responsable des Guildes d'Horizon. || 2 119 XP<br>529 JP<br>14 400 Rupys
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Oveli || '''Le Test de Ken #3''' || Chassez des Tortues de Pierre à la porte Ouest d'Horizon et retournez voir Oveli, le Responsable des Guildes à Horizon. || 2 620 XP<br>655 JP<br>15 200 Rupys<br>Potion de Célérité Niv. 1
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Oveli || '''Le Test de Ken #4''' || Chassez des Coréanus dans la région de la Mine de Sel, puis retournez voir Oveli, le Responsable des Guildes d'Horizon. || 4 855 XP<br>1 213 JP<br>16 800 Rupys
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Oveli || '''Le Test de Ken #5''' || Chassez des Gallus dans la région Sud-Est d'Horizon et retournez voir Oveli, le Responsable des Guildes à Horizon. || 7 996 XP<br>1 999 JP<br>19 200 Rupys<br>Energie 1000
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Darby || '''Récolte de champignons de voûte''' || Après avoir ramassé des champignons de voûte dans la région nord de la Ferme de Yak, retournez voir Darby le marchand d'Horizon. || 1 386 XP<br>346 JP<br>12 800 Rupys<br>8 × Potion Rouge Niv.2
+|-
+| data-sort-value="16" style="text-align:center;" | 16 || Ken || '''Son nom est Tortuzilla''' || Éliminez Tortuzilla qui erre juste au Sud du Chasseur Ken, puis retournez lui raconter vos exploits. || 24 849 XP<br>6 212 JP<br>26 400 Rupys<br>Bague de Puissance
+|-
+| data-sort-value="17" style="text-align:center;" | 17 || Andariel || '''Récolter des Meule de Foin''' || Après avoir ramassé des Meules de Foin près du Bois de Souches, retournez voir Andariel l'Invocateur de Laksy. || 1 720 XP<br>430 JP<br>13 600 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Hannah || '''Collectez des Gemmes Mystérieuses de Kenta Féroce''' || Collectez 3 Gemmes Mystérieuses. || 4 470 XP<br>1 117 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Adolph || '''Collectez des Gourdins Solides''' || Collectez 7 Gourdins Solides sur Orcs Juniors Féroces. || 4 470 XP<br>1 117 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Adolph || '''Collectez des Gourdins Souples''' || Collectez 5 Gourdins Souples sur les Orcs Juniors Agiles. || 4 470 XP<br>1 117 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Adolph || '''Collectez des Lances de Kenta Sauvage''' || Collectez 5 Lances sur les Kentas Sauvages. || 4 470 XP<br>1 117 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Adolph || '''Eliminez des Boules de Poils Vicieuses''' || Eliminez 10 Boules de Poils Vicieuses. || 4 470 XP<br>1 117 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Hannah || '''Entraînement - Etape 1''' || Eliminez 10 Orcs Juniors Foreurs, 7 Orcs Juniors Marteaux-Cornus et 5 Orcs Juniors Tyrans. || 5 587 XP<br>1 396 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Hannah || '''Entraînement - Etape 2''' || Eliminez 10 Boules de Poils Avale-Feu. || 5 587 XP<br>1 396 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Hannah || '''Entraînement - Etape 3''' || Eliminez 1 Siffleur Bleu. || 5 587 XP<br>1 396 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Spon || '''Obtenez des Pièces de Ceinture d'Acier''' || Collectez 6 Pièces de Ceinture d'Acier sur les Sagittaires. || 4 470 XP<br>1 117 JP<br>40 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Spon || '''Obtenez une Corde de Cuir''' || Collectez 5 Cordes de Cuir sur les Orcs. || 3 352 XP<br>838 JP<br>16 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || — || '''Rencontre avec le Savant Adolph. Terminé''' || Allez voir le Savant Adolph au Village Deva. Terminé. || 1 117 XP<br>279 JP<br>1 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Hannah || '''Rencontrez le Confectionneur Spon''' || Allez voir le Confectionneur Spon au Village Deva. || —
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Spon || '''Rencontrez le Doyen Deva Hannah - Etape 1''' || Retournez voir le Doyen Deva Hannah. || —
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Adolph || '''Rencontrez le Doyen Deva Hannah - Etape 2''' || Retournez voir le Doyen Deva Hannah. || —
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Hannah || '''Rencontrez le Savant Adolph''' || Allez voir le Savant Adolph au Village Deva. || —
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || — || '''Retourner voir Hannah - Etape 1 terminée''' || Retournez voir le Doyen Deva Hannah. Terminé. || 1 117 XP<br>279 JP<br>1 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || — || '''Retourner voir Hannah - Etape 2 terminée''' || Retournez voir le Doyen Deva Hannah. Terminé. || 1 117 XP<br>279 JP<br>1 000 Rupys
+|-
+| data-sort-value="18" style="text-align:center;" | 18 || Spon || '''Trouvez du Matériel de Doublage''' || Collectez 7 Fourrures Soyeuses sur les Yétis. || 3 352 XP<br>838 JP<br>16 000 Rupys
+|-
+| data-sort-value="19" style="text-align:center;" | 19 || Lippen || '''Bois de Souches Renfort''' || Chassez des Boule de Poils dans la région nord du Bois de Souches et retournez voir Lippen le marchand d'armes de Laksy. || 2 620 XP<br>655 JP<br>15 200 Rupys<br>5 × Potion Bleue Niv.1
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || Mimilim || '''Boîte au Trésor de Coréanus''' || Récoltez le trésor des Coréanus à la Mine de Sel, puis retournez voir Mimilim la Banquière. || 3 985 XP<br>996 JP<br>16 000 Rupys
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || Prêtre Avare || '''Détruire l'Avarice de Pluton''' || Dieu maléfique et cupide, Pluton a laissé derrière lui un jeu pour encourager les plus bas penchants humains. || 300 Rupys<br>5 × Ecu d'Avarice de Pluton
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || Prêtre Célèbre || '''Détruire la Célébrité de Pluton''' || Dieu maléfique et cupide, Pluton a laissé derrière lui un jeu pour encourager les plus bas penchants humains. || 300 Rupys<br>5 × Ecu de Célébrité de Pluton
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || Prêtre Défait || '''Détruire la Défaillance de Pluton''' || Dieu maléfique et cupide, Pluton a laissé derrière lui un jeu pour encourager les plus bas penchants humains. || 300 Rupys<br>5 × Ecu de Défaillance de Pluton
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || Prêtre Fourbe || '''Détruire la Fourberie de Pluton''' || Dieu maléfique et cupide, Pluton a laissé derrière lui un jeu pour encourager les plus bas penchants humains. || 300 Rupys<br>5 × Ecu de Fourberie de Pluton
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || — || '''Rassembler les Matériaux''' || Ramenez 5 Terreaux et 10 Galets à Namur. || 2 000 Rupys<br>Pot de Fleur #1
+|-
+| data-sort-value="20" style="text-align:center;" | 20 || — || '''Trouver de l'Eau''' || Ramenez 10 Gourdes d'Eau à Namur. || 2 000 Rupys<br>Gourde d'Eau Bénite
+|-
+| data-sort-value="23" style="text-align:center;" | 23 || Sage || '''Cicatrice de Fer''' || Eliminez Cicatrice de Fer dans la région des Falaises de Sable et retournez voir le guide Sage. || 24 445 XP<br>6 111 JP<br>24 000 Rupys<br>Energie 1000
+|-
+| data-sort-value="23" style="text-align:center;" | 23 || Schrire || '''Peaux de Lynx''' || Chassez des Lynx dans la région de l'Autel de l'Esprit des Morts à l'ouest d'Horizon et collectez 14 Peaux de Lynx, puis retournez voir la Guide d'Aventure Schrire à Horizon. || 11 163 XP<br>2 790 JP<br>21 600 Rupys<br>5 × Potion Rouge Niv.2
+|-
+| data-sort-value="23" style="text-align:center;" | 23 || Destino || '''Recherche d'os''' || Ramassez des os en chassant des Berserkers Osseux, des Soldats Osseux et des Tyrans Osseux dans la région Sud-ouest de Katan et retournez voir Destino l'armurier de Katan. || 6 810 XP<br>1 702 JP<br>18 400 Rupys
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || — || '''Engagement pour Armurier''' || Recevez le contrat de Brandon, Armurier de Rondo. || 1 792 XP<br>448 JP<br>20 000 Rupys
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || — || '''Engagement pour Epicier''' || Recevez le contrat de Leeho, épicier d'Horizon. || 1 792 XP<br>448 JP<br>20 000 Rupys
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || — || '''Engagement pour Forgeron''' || Recevez le contrat de Tiriel, forgeron de Laksy. || 1 792 XP<br>448 JP<br>20 000 Rupys
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || — || '''Engagement pour Marchand''' || Recevez le contrat de Lunerteon, marchand de Katan || 1 792 XP<br>448 JP<br>20 000 Rupys
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || Mille-Fille || '''Livraison d'Os Incinérés''' || Livrer les os Incinérés à Jena la Charmeuse au Site du Bûcher. || 6 528 XP<br>1 632 JP<br>20 000 Rupys
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || Crow || '''Reprendre le Bois de Souches''' || Chassez des Kentas Juniors dans la région du Bois de Souches, puis retournez voir Crow une fois la mission accomplie. || 9 370 XP<br>2 342 JP<br>20 000 Rupys<br>10 × Potion Rouge Niv.1
+|-
+| data-sort-value="25" style="text-align:center;" | 25 || Darby || '''Volatiles Sauvages''' || Chassez des Gallus dans la région Sud d'Horizon et retournez voir le marchand Darby à Horizon. || 9 370 XP<br>2 342 JP<br>20 000 Rupys
+|-
+| data-sort-value="28" style="text-align:center;" | 28 || Libby || '''Carapaces''' || Chassez des Tortues Terrestres et récoltez des Carapaces de Tortues aux Falaises de Sable au Sud d'Horizon et retournez voir l'Armurier Libby à Horizon. || 12 768 XP<br>3 192 JP<br>22 400 Rupys
+|-
+| data-sort-value="28" style="text-align:center;" | 28 || Soren || '''Mystérieux Lac Messi #1''' || Chassez des Constricteurs dans la région ouest du Lac Messi et retournez voir Soren le Marchand d'arme de Katan. || 11 337 XP<br>2 834 JP<br>22 400 Rupys
+|-
+| data-sort-value="28" style="text-align:center;" | 28 || Soren || '''Mystérieux Lac Messi #2''' || Chassez des Constricteurs d'Anatema, des Constricteurs des Ténèbres et des Constricteurs de Convulsion dans la région est du Lac Messi et retournez voir Soren le marchand d'arme de Katan. || 11 337 XP<br>2 834 JP<br>22 400 Rupys<br>Energie 500
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Boîte d'Honnêteté''' || Débarrassez-vous de Vulcanos et récupérez la Boîte d'Honnêteté [Cœur de Vulcanos]. || 944 004 XP<br>236 001 JP<br>150 000 Rupys
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Clef de Vulcanos''' || Pour ouvrir la boîte contenant le dernier morceau du Journal de Vulcanos, vous devez obtenir toutes les pièces de la clef cassée : Corps de la Clef Magique, Tête de la Clef Magique et Bijou de la Clef Magique. || 759 492 XP<br>189 873 JP<br>140 000 Rupys<br>Larme Ardente
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Enquêtez sur le nouveau portail''' || Trouvez l'entrée du donjon mystère que le Haut Conseil de Gaïa recherche. || 74 131 XP<br>18 532 JP<br>80 000 Rupys<br>Larme Ardente
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Exploration de Donjon''' || Chassez et éliminez les monstres dans ce donjon mystère pour obtenir l'Artefact des Anciens. || 179 398 XP<br>44 849 JP<br>100 000 Rupys<br>Larme Ardente
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Héritage Antique''' || Chassez les monstres dans le donjon et retrouvez les 3 morceaux du Journal de Vulcanos. || 384 268 XP<br>96 067 JP<br>120 000 Rupys<br>Larme Ardente
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''L'Arbre Maudit''' || Tuez les monstres qui apparaissent dans les Cavernes Ardentes et collectez 20 Morceaux d'Arbre Maudit. || 241 052 XP<br>60 263 JP<br>110 000 Rupys<br>Economiseur d'Energie (non-échangeable)
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''L'Arbre Maudit 2''' || Tuez les monstres qui apparaissent dans les Cavernes Ardentes et collectez 20 Morceaux d'Arbre Maudit. || 384 268 XP<br>96 067 JP<br>120 000 Rupys<br>2 × Acier Désoxydé
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Préparer l'Avenir''' || Parlez à Mirune, le Maître Marchand de Rondo, et délivrez-lui le journal. || 1 067 472 XP<br>266 868 JP<br>156 000 Rupys<br>3 × Economiseur d'Energie (non-échangeable)
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Secrets de Naissance''' || Tuez les monstres qui apparaissent dans les Cavernes Ardentes et collectez 20 Œufs de Monstres. || 179 398 XP<br>44 849 JP<br>100 000 Rupys<br>Economiseur d'Energie (non-échangeable)
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Secrets de Naissance 2''' || Tuez les monstres qui apparaissent dans les Cavernes Ardentes et collectez 20 Œufs de Monstres. || 241 052 XP<br>60 263 JP<br>110 000 Rupys<br>2 × Acier Désoxydé
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Source de Vie''' || Eliminez Vulcanos dans les Cavernes Ardentes et collectez : 1 Cristal Lumineux Antique, 1 Cristal de l'Ombre Antique et 1 Pierre Elémentaire Antique. || 944 004 XP<br>236 001 JP<br>150 000 Rupys<br>2 × Economiseur d'Energie (non-échangeable)
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Source de Vie 2''' || Eliminez Vulcanos dans les Cavernes Ardentes et collectez : 1 Cristal Lumineux Antique, 1 Cristal de l'Ombre Antique et 1 Pierre Elémentaire Antique. || 1 416 979 XP<br>354 244 JP<br>160 000 Rupys<br>5 × Acier Désoxydé
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Traces Antiques''' || Tuez les monstres qui apparaissent dans les Cavernes Ardentes et collectez 20 Dalles Antiques. || 384 268 XP<br>96 067 JP<br>120 000 Rupys<br>Economiseur d'Energie (non-échangeable)
+|-
+| data-sort-value="30" style="text-align:center;" | 30 || Franz, Alponso, Pirque || '''Traces Antiques 2''' || Tuez les monstres qui apparaissent dans les Cavernes Ardentes et collectez 20 Dalles Antiques. || 759 492 XP<br>189 873 JP<br>140 000 Rupys<br>2 × Acier Désoxydé
+|-
+| data-sort-value="32" style="text-align:center;" | 32 || Largal || '''Vestige de malédiction''' || Chassez des Sorcières Ailées dans le Bois des Moissons et retournez voir le Grand Prêtre Largal. || 22 415 XP<br>5 603 JP<br>25 600 Rupys<br>5 × Potion Rouge Niv.2
+|-
+| data-sort-value="35" style="text-align:center;" | 35 || Jen || '''Charmeuse ~ Site du Bûcher''' || Allez parler à Jena la Charmeuse au Site du Bûcher situé au nord de Katan. || 3 772 XP<br>943 JP<br>28 000 Rupys
+|-
+| data-sort-value="35" style="text-align:center;" | 35 || Bernard || '''Demander du renfort''' || Livrez la lettre de Bernard à Largal, l'aspirant fraîchement promu officier de Laksy. || 19 399 XP<br>4 849 JP<br>28 000 Rupys<br>Energie 1000
+|-
+| data-sort-value="35" style="text-align:center;" | 35 || — || '''Exploration de Donjon : Temple du Clair de Lune''' || Enquête dans le Temple du Clair de Lune, à la recherche d'Abhuva ! || 11 226 XP<br>2 806 JP<br>70 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="35" style="text-align:center;" | 35 || Elmin || '''Joyau perdu''' || Récupérez des Topazes Brillants de Scrotha à la Première Porte des Mines de Valmore et retournez voir la marchande Elmin d'Horizon. || 26 944 XP<br>6 736 JP<br>28 000 Rupys
+|-
+| data-sort-value="35" style="text-align:center;" | 35 || Elmin || '''Livrer la Boîte à Outils''' || Livrer la Boîte à Outils à Sypherd. || 26 944 XP<br>6 736 JP<br>28 000 Rupys
+|-
+| data-sort-value="35" style="text-align:center;" | 35 || Elmin || '''Transport de Boîte à Outils''' || Après avoir ramassé les Boîtes à Outils dans la région des Mines de Valmore, retournez voir Elmin. || 30 716 XP<br>7 679 JP<br>28 000 Rupys
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Jena || '''Gratitude du Presbytère''' || Parlez à Jen le messager du presbytère de Katan. || 67 346 XP<br>16 836 JP<br>34 400 Rupys<br>Energie 1000
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Lunerteon || '''Pierre Magique''' || Après avoir chassé plusieurs Statues dans le Temple du Clair de Lune et avoir trouvé des Pierres Magiques, retournez voir Lunerteon le Marchand de Katan. || 56 277 XP<br>14 069 JP<br>36 000 Rupys
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Justice || '''Plumes de Faucons Déchus''' || Après avoir chassé des Faucons Déchus dans le Temple du Clair de Lune et avoir trouvé des Plumes de Faucons Déchus, retournez voir Justice, l'Armurier de Laksy. || 51 742 XP<br>12 935 JP<br>35 200 Rupys
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Jena || '''Purification des Reliques du Clair-de-Lune Aride #1''' || Après avoir tué Dirtorian dans le Temple du Clair de Lune, retournez voir Jena la Charmeuse au Site du Bûcher. || 40 547 XP<br>10 136 JP<br>32 800 Rupys
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Jena || '''Purification des Reliques du Clair-de-Lune Aride #2''' || Après avoir tué Dlay Warts dans le Temple du Clair de Lune, retournez voir Jena la Charmeuse au Site du Bûcher. || 57 461 XP<br>14 365 JP<br>34 400 Rupys<br>Energie 500
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Ryuen || '''Siège du Temple du Clair de Lune 1''' || Après avoir tué Tranquilla dans le Temple du Clair de Lune, retournez voir Ryuen dans le Cimetière Public de Wolha. || 23 359 XP<br>5 839 JP<br>29 600 Rupys
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Ryuen || '''Siège du Temple du Clair de Lune 2''' || Après avoir tué Keroro dans le Temple du Clair de Lune, retournez voir Ryuen dans le Cimetière Public de Wolha. || 25 713 XP<br>6 428 JP<br>30 400 Rupys
+|-
+| data-sort-value="37" style="text-align:center;" | 37 || Ryuen || '''Soutien de Jena la Charmeuse''' || Parlez à Jena la Charmeuse au Site du Bûcher. || 14 826 XP<br>3 706 JP<br>32 000 Rupys
+|-
+| data-sort-value="38" style="text-align:center;" | 38 || Libby || '''Plume de Dodo''' || Amassez des Plumes de Dodo dans la Forêt de Bambous et retournez voir Libby l'Armurier d'Horizon. || 36 137 XP<br>9 034 JP<br>30 400 Rupys
+|-
+| data-sort-value="40" style="text-align:center;" | 40 || du Donjon || '''Nettoyage de Donjon : Temple du Clair de Lune''' || Anéantir Abhuva, le Gardien des Ruines || 498 330 XP<br>124 582 JP<br>100 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="40" style="text-align:center;" | 40 || du Donjon || '''[Répétable] Nettoyage de Donjon : Temple du Clair de Lune''' || Poursuivez en allant tuer Abhuva dans le Temple du Claire de Lune. || 498 330 XP<br>124 582 JP<br>100 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="43" style="text-align:center;" | 43 || Sypherd || '''Encore des obstacles embêtants''' || Chassez des Basilisks à Crinière et retournez voir Sypherd le charpentier. || 57 461 XP<br>14 365 JP<br>34 400 Rupys
+|-
+| data-sort-value="44" style="text-align:center;" | 44 || Ramil || '''Journée des Morts''' || Livrez le document au Patrouilleur du Désert de Ceriu. || 52 386 XP<br>13 096 JP<br>32 000 Rupys
+|-
+| data-sort-value="46" style="text-align:center;" | 46 || Eran || '''Forêt maléfique''' || Chassez des Anges dans le Bois des Fées et retournez voir le Garde Forestier Eran. || 98 071 XP<br>24 517 JP<br>40 000 Rupys<br>Energie 500
+|-
+| data-sort-value="46" style="text-align:center;" | 46 || Eran || '''Purification d'eau bénite''' || Annihilez Nerupa qui contamine l'eau bénite du Bois des Fées et retournez voir le Garde Forestier Eran. || 227 306 XP<br>56 826 JP<br>46 400 Rupys<br>2 × Energie 1000
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || , de la Ferme Rouge || '''Folie Furieuse''' || Parlez au Responsable des Guildes Léviathan à Katan || 179 398 XP<br>44 849 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || , de la Ferme Rouge || '''L'histoire : Chasse à la Sorcière''' || Partez à la rencontre d'Elenoir, la sentinelle du Désert afin d'en savoir plus sur votre passé. || 179 398 XP<br>44 849 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || , de la Ferme Rouge || '''L'histoire : Fanatique''' || Partez à la rencontre de Siahpe, le premier des Elohims. || 179 398 XP<br>44 849 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || , de la Ferme Rouge || '''L'histoire : Prélude Sanguinaire''' || Partez à la rencontre de Jena la Charmeuse qui vous en dira plus sur votre passé. || 179 398 XP<br>44 849 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Oveli || '''Les Fanatiques : Horizon''' || Supprimez la menace des Fanatiques autour d'Horizon. || 1 265 820 XP<br>316 455 JP<br>140 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Léviathan || '''Les Fanatiques : Katan''' || Supprimez la menace des Fanatiques autour de Katan. || 1 265 820 XP<br>316 455 JP<br>140 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Ces || '''Les Fanatiques : Laksy''' || Supprimez la menace des Fanatiques autour de Laksy. || 1 265 820 XP<br>316 455 JP<br>140 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Resha || '''Les Fanatiques : Rondo''' || Supprimez la menace des Fanatiques autour de Rondo. || 1 265 820 XP<br>316 455 JP<br>140 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Megho || '''[Défi] Appel d'urgence''' || Allez parler à Jena la Charmeuse au Site du Bûcher situé au nord de Katan. || 71 759 XP<br>17 939 JP<br>100 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Jena || '''[Défi] Au rapport !''' || Allez parler au Chef de la Garde Isla à Katan. || 71 759 XP<br>17 939 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Kayle || '''[Défi] Bague de Fiançailles''' || Récupérez le Cristal Rose sur les monstres à la Route des Cerisiers en Fleurs || 97 656 XP<br>24 414 JP<br>40 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Isla || '''[Défi] Base secrète ?''' || Partez à la recherche de la hutte cachée à l'Ouest de Katan. || 71 759 XP<br>17 939 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || du Régiment d'Investigation || '''[Défi] Esprit craintif''' || Tuez le Boucher. || 358 797 XP<br>89 699 JP<br>100 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Isla || '''[Défi] Heure de colle''' || Partez à la rencontre des traqueurs de monstres en direction du Cimetière du Deuil. || 71 759 XP<br>17 939 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || Jena || '''[Défi] Les têtes vont tomber !''' || Récoltez des indices en inspectant les tombes du Cimetière du Deuil. || 71 759 XP<br>17 939 JP<br>100 000 Rupys
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || , de la Ferme Rouge || '''[Défi] Nourrir le jeune loup''' || Chassez des volailles près de la Ferme Rouge pour obtenir des Blancs de Poulet pour le jeune Loup. || 97 656 XP<br>24 414 JP<br>40 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="50" style="text-align:center;" | 50 || — || '''[Défi] Réparation des clôtures''' || Obtenez du bois pour réparer la clôture et livrez-le au marchand Sam. || 97 656 XP<br>24 414 JP<br>40 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="51" style="text-align:center;" | 51 || Jen || '''Allez faire un rapport au directeur de l'union des mineurs''' || Parlez à Garder le directeur de l'union des mineurs d'Horizon. || 59 234 XP<br>14 808 JP<br>52 000 Rupys
+|-
+| data-sort-value="51" style="text-align:center;" | 51 || Hieon || '''Lion des mines''' || Chassez des Mineurs, des Ruineurs de Souhaits, des Skippy, des Deercide, et des Dos Glissants dans les Mines Oubliées, puis retournez voir Hieon le Banquier. || 109 277 XP<br>27 319 JP<br>44 000 Rupys
+|-
+| data-sort-value="54" style="text-align:center;" | 54 || Laugle || '''Enquête écologique ~ 1''' || Chassez des Grossiers Arowanas, des Arowanas Juniors et des Petits Arowanas dans les ruines du Désert de Ceriu et retournez voir l'aventurier première classe Laugle au Désert Ceriu. || 98 499 XP<br>24 624 JP<br>46 400 Rupys
+|-
+| data-sort-value="55" style="text-align:center;" | 55 || — || '''Exploration de Donjon : Mines Oubliées''' || Enquête dans les Mines Oubliées, Taranida est la clé ! || 66 959 XP<br>16 739 JP<br>110 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="55" style="text-align:center;" | 55 || Papayow || '''La sécurité avant tout''' || Chassez 15 Hommes des Neiges au sud-est du Lac du Silence et retournez voir Papayow au Grand Bazar. || 93 207 XP<br>23 301 JP<br>44 000 Rupys<br>90 × Soupe Epicée
+|-
+| data-sort-value="58" style="text-align:center;" | 58 || Marvin || '''Tour de Garde de Marduka''' || Chassez des Démonyos dans la région de la Tour de Garde de Marduka et retournez voir Marvin le Guide d'Aventure de Rondo. || 150 516 XP<br>37 629 JP<br>49 600 Rupys
+|-
+| data-sort-value="60" style="text-align:center;" | 60 || du Donjon || '''Nettoyage de Donjon : Mines Oubliées''' || Tuer Taranida, la Destructrice des Mines Oubliées. || 1 054 850 XP<br>263 712 JP<br>140 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="60" style="text-align:center;" | 60 || du Donjon || '''[Répétable] Nettoyage de Donjon : Mines Oubliées''' || Poursuivez en allant tuer Taranida dans les Mines Oubliées. || 1 054 850 XP<br>263 712 JP<br>140 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="61" style="text-align:center;" | 61 || Laugle || '''Enquête écologique ~ 2''' || Chassez des Guerriers Fou Archisis, des Archisis Vengeurs et des Archisis Destructeurs rôdant au nord-ouest des Temples du Clair de Lune, puis retournez voir l'aventurier première classe Laugle au Désert Ceriu. || 174 412 XP<br>43 603 JP<br>52 000 Rupys
+|-
+| data-sort-value="65" style="text-align:center;" | 65 || du Donjon || '''Donjon Caché : Vallée de Cristal''' || Trouvez et tuez le Gardien errant dans le Donjon de La Vallée de Cristal afin d'ouvrir le / portail qui mène au Donjon Caché.ep7 || 157 669 XP<br>39 417 JP<br>136 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="65" style="text-align:center;" | 65 || — || '''Exploration de Donjon : Vallée de Cristal''' || Enquête dans la Vallée de Cristal, trouvez Likirus. || 262 223 XP<br>65 555 JP<br>150 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="66" style="text-align:center;" | 66 || Harold || '''Le présent d'Harold''' || Retournez voir l'agent Cay à l'entrée de la Montagne de Cristal. || 209 552 XP<br>52 388 JP<br>67 200 Rupys<br>Vieux Journal Intime #1
+|-
+| data-sort-value="66" style="text-align:center;" | 66 || Ailrena || '''Plainte du Maître Marchand''' || Parlez à Mirune le Maître Marchand de Rondo. || 99 583 XP<br>24 895 JP<br>57 600 Rupys
+|-
+| data-sort-value="68" style="text-align:center;" | 68 || Laugle || '''Enquête écologique ~ 3''' || Chassez des Fées Brûlantes, des Fées Embrasées et des Fées Ignescentes au nord de l'Oasis de la Cicatrice et retournez voir l'aventurier première classe Laugle au Désert Ceriu. || 304 281 XP<br>76 070 JP<br>57 600 Rupys
+|-
+| data-sort-value="70" style="text-align:center;" | 70 || du Donjon || '''Nettoyage de Donjon : Vallée de Cristal''' || Venir à bout de Likirus dans la Vallée de Cristal. || 2 815 974 XP<br>703 993 JP<br>180 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="70" style="text-align:center;" | 70 || Seisia || '''[Défi] Collectionneur de merveilles - 1''' || Tuez des Fées Embrasées dans le Désert Ceriu pour récupérer des Pierres Resplendissantes, puis faites votre rapport à Seisia. || 375 156 XP<br>93 789 JP<br>56 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="70" style="text-align:center;" | 70 || Seisia || '''[Défi] Collectionneur de merveilles - 2''' || Tuez des Tortyus Obscures Enormes pour récupérer des Carapace de Tortue Géante, puis faites votre rapport à Seisia. || 375 156 XP<br>93 789 JP<br>56 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="70" style="text-align:center;" | 70 || Laugle || '''[Défi] Le désert est si beau''' || Tuez des Bébés Craken près de l'oasis, puis faites votre rapport à l'aventurier première classe Laugle. || 375 156 XP<br>93 789 JP<br>56 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="70" style="text-align:center;" | 70 || Blab || '''[Défi] Traces de Vie''' || Tuez des Tortyus Obscures Séniles près de l'oasis pour retrouver les Traces de Vie, puis faites votre rapport à l'archéologiste Blav. || 375 156 XP<br>93 789 JP<br>56 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="70" style="text-align:center;" | 70 || du Donjon || '''[Répétable] Nettoyage de Donjon : Vallée de Cristal''' || Poursuivez en allant tuer Likirus dans la Vallée de Cristal. || 2 815 974 XP<br>703 993 JP<br>180 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="78" style="text-align:center;" | 78 || Genie || '''Commandant Eliminateur Fanatique de l'Elite''' || Eliminez le Commandant Eliminateur Fanatique de l'Elite dans la région du Plateau de Palmir, puis retournez voir Genie le téléporteur de Rondo. || 628 657 XP<br>157 164 JP<br>67 200 Rupys<br>2 × Energie 1000
+|-
+| data-sort-value="80" style="text-align:center;" | 80 || du Donjon || '''Donjon Caché : Palmir''' || Trouvez et tuez le Gardien errant dans le Donjon du Plateau de Palmir afin d'ouvrir le / portail qui mène au Donjon Caché.ep7 || 442 419 XP<br>110 604 JP<br>166 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="80" style="text-align:center;" | 80 || Blab || '''[Défi] Désert chapardeur''' || Récoltez les Œufs de Salamandre dans leur nid au sud-est du Désert de Ceriu. || 566 791 XP<br>141 697 JP<br>160 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="80" style="text-align:center;" | 80 || Blab || '''[Défi] Exploration du Labyrinthe Maudit''' || Rapportez des preuves de l'existence du monstre à tête de vache du site archéologique se trouvant dans la partie ouest du Désert de Ceriu. || 2 833 959 XP<br>708 489 JP<br>160 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="80" style="text-align:center;" | 80 || Blab || '''[Défi] Légende aride''' || Ecoutez l'histoire de Blab. || 566 791 XP<br>141 697 JP<br>160 000 Rupys
+|-
+| data-sort-value="80" style="text-align:center;" | 80 || Papuga || '''[Défi] Parfum Médicinal''' || Récupérez le Remède auprès de Thorg. || 640 000 XP<br>160 000 JP<br>64 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="80" style="text-align:center;" | 80 || Miele || '''[Défi] Sauvetage spirituel''' || Capturez les âmes perdues du Plateau de Palmir || 640 000 XP<br>160 000 JP<br>64 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="85" style="text-align:center;" | 85 || Cay || '''[Défi] L'entrée de la Vallée de Cristal''' || Pénétrez dans la Vallée de Cristal || 815 635 XP<br>203 908 JP<br>68 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="91" style="text-align:center;" | 91 || Ours du Clair de Lune || '''Œuf pourri''' || Tuez les lapins et récupérez des œufs pourris !Nightmare || 100 Rupys<br>Mystérieux Œuf de Pâques
+|-
+| data-sort-value="95" style="text-align:center;" | 95 || du Donjon || '''Nettoyage de Donjon : Sanctuaire de Palmir''' || Terrasser Takin dans le Sanctuaire de Palmir ! || 6 175 013 XP<br>1 543 753 JP<br>220 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="95" style="text-align:center;" | 95 || du Donjon || '''[Répétable] Nettoyage de Donjon : Sanctuaire de Palmir''' || Poursuivez en allant tuer Takin dans le Sanctuaire du Plateau de Palmir. || 6 175 013 XP<br>1 543 753 JP<br>220 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Miele || '''[Défi] Collectionneur de boîtes''' || Reprenez possession des provisions de l'Avant-garde capturées par les Troupes de la Sorcière sur le Plateau de Palmir. || 1 316 877 XP<br>329 219 JP<br>200 000 Rupys
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Johns || '''[Défi] Extension de la rampe''' || Tuez des Ouvriers de Marduka, puis faites votre rapport au Chasseur d'Elite Johns. || 1 562 500 XP<br>390 625 JP<br>80 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Cay || '''[Défi] Hurlement''' || Tuez les monstres hurlant de la Vallée de Cristal || 1 562 500 XP<br>390 625 JP<br>80 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Gale || '''[Défi] Lettre de mission''' || Tuez des Anciens Décrépis, puis faites votre rapport au Chasseur d'Elite Gale. || 1 562 500 XP<br>390 625 JP<br>80 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Johns || '''[Défi] Lettre importante''' || Tuez des Dévoreurs d'Acier pour obtenir pour obtenir une Lettre Importante, puis faites votre rapport au Chasseur d'Elite Gale près de la chute d'eau. || 1 562 500 XP<br>390 625 JP<br>80 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Miele || '''[Défi] Lettre suspecte''' || Une sorcière est en possession d'une information vitale. Partez à sa recherche. || 1 316 877 XP<br>329 219 JP<br>200 000 Rupys
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Lahomu || '''[Défi] Ma bien-aimée''' || Aller voir Kudun, le Capitaine de la Garde de Rondo et racontez-lui cette histoire. || 6 584 386 XP<br>1 646 096 JP<br>200 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Kudun || '''[Défi] Ma sœur ne peut pas être si forte !''' || Rencontrez le Capitaine de l'Avant-garde Miele au Plateau de Palmir. || 1 316 877 XP<br>329 219 JP<br>200 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Schurana || '''[Défi] Matériaux d'armure''' || Tuez des Hama Dryades Empoisonnées pour obtenir des Ecailles Resplendissantes Empoisonnées, puis faites votre rapport à l'armurier Schurana. || 1 562 500 XP<br>390 625 JP<br>80 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Miele || '''[Défi] Seul au monde''' || Je ne connais pas les dessous de cette histoire, mais il faut venir à bout de Baphomet. || 1 316 877 XP<br>329 219 JP<br>200 000 Rupys
+|-
+| data-sort-value="100" style="text-align:center;" | 100 || Membre des Troupes de la Sorcière || '''[Défi] Sinistres Levacks Déchus''' || J'ai eu vent d'une histoire sur les Sinistres Levacks Déchus par un membre des Troupes de la Sorcière. / Répétez-la au Capitaine de l'Avant-garde Miele. || 1 316 877 XP<br>329 219 JP<br>200 000 Rupys
+|-
+| data-sort-value="105" style="text-align:center;" | 105 || Donjon || '''Nettoyage de Donjon : El Kassia''' || Tuez Raa dans El Kassia afin de venger tous les explorateurs ! || 7 569 301 XP<br>1 892 325 JP<br>250 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="106" style="text-align:center;" | 106 || Pingouin Errant || '''Balayez la corruption''' || Tuez les lapins keupons et démoniaques qui tentent d'anéantir le monde de Pâques ! (Niveau 106 minimum) || 300 Rupys<br>Mystérieux Œuf de Pâques
+|-
+| data-sort-value="106" style="text-align:center;" | 106 || Citrouille Agée || '''Débarrassez-vous des lapins''' || Tuez le Lapin en Chef ! (Niveau 106 minimum) || 300 Rupys<br>Mystérieux Œuf de Pâques
+|-
+| data-sort-value="110" style="text-align:center;" | 110 || Donjon || '''Donjon Caché : El Kassia''' || Trouvez et tuez le Gardien errant dans El Kassia afin d'ouvrir le portail qui mène au / Donjon Caché.ep7 || 2 249 261 XP<br>562 315 JP<br>226 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="110" style="text-align:center;" | 110 || Gale || '''Mission : Al-Ibkha, le Génie Tempête''' || Tuez Al-Ibkha, le Génie Tempête. || 4 116 675 XP<br>1 029 168 JP<br>88 000 Rupys
+|-
+| data-sort-value="110" style="text-align:center;" | 110 || Benny || '''[Défi] Empêcher le pouvoir de se répandre''' || Tuez les Drypins à proximité des Mardukas || 2 287 656 XP<br>571 914 JP<br>88 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="115" style="text-align:center;" | 115 || du Donjon || '''Nettoyage de Donjon : Antre des Dragons''' || Venez à bout de Furion et devenez un nouveau héros ! || 19 220 426 XP<br>4 805 106 JP<br>290 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Molly || '''Enquête sur les Rochers Anciens''' || Examinez les rochers et ramenez des échantillons. || 10 166 412 XP<br>2 541 603 JP<br>240 000 Rupys<br>10 × Parchemin Apaisant
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Britna || '''Examiner le corps de Dwen''' || que — Examinez le corps de Dwen. || 7 569 301 XP<br>1 892 325 JP<br>250 000 Rupys<br>3 × Boîte de Scouts
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Britna || '''Le Meurtre''' || que — Analysez la Dague avec le Marchand d'Armes Hewiss de Rondo. || 7 569 301 XP<br>1 892 325 JP<br>250 000 Rupys
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Hewiss || '''Le Meurtre #2''' || que — Retournez voir Britna pour lui annoncer que ce poignard appartenait à la victime. || 7 569 301 XP<br>1 892 325 JP<br>250 000 Rupys<br>Sac du Murmure d'Âme : Basique
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Molly || '''Livraison du rapport''' || que — Apportez le rapport à Britna. || 7 569 301 XP<br>1 892 325 JP<br>250 000 Rupys<br>25 × Parchemin Revitalisant
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Ake || '''Livraison pour la Forêt Obscure''' || Livrez le paquet à Benny au Poste de Garde de la Forêt Obscure. || 3 388 804 XP<br>847 201 JP<br>240 000 Rupys
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Johns || '''Mission : Bâtisseur, le Transporteur''' || Abattre Bâtisseur || 6 777 608 XP<br>1 694 402 JP<br>96 000 Rupys
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || — || '''Rapporter les biens de Dwen''' || que — Rapportez les biens de Dwen à Molly. || 3 388 804 XP<br>847 201 JP<br>240 000 Rupys
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Benny || '''Rencontrer l'Exploratrice''' || Transmettez le message de Benny à l'Exploratrice. || 6 777 608 XP<br>1 694 402 JP<br>240 000 Rupys
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Britna || '''Un pas de plus vers la vérité''' || que — Rendez-vous au Poste de Garde de la Forêt Obscure. || 11 581 096 XP<br>2 895 274 JP<br>270 000 Rupys<br>Sac de 500 Fragments de Lune
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Britna || '''Un pas de plus vers la vérité #2''' || que — Trouvez l'identité de Benny en utilisant le détecteur. || 11 581 096 XP<br>2 895 274 JP<br>270 000 Rupys<br>3 × Sac de 500 Fragments de Lune
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Benny || '''Un pas de plus vers la vérité #3''' || Combattez les monstres invoqués par Dwen ! Montrez leur que la justice règne ! || 115 810 964 XP<br>28 952 741 JP<br>270 000 Rupys<br>3 × Sac de 1000 Fragments de Lune
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Benny || '''Un pas de plus vers la vérité #4''' || Faites votre rapport à Britna ! || 11 581 096 XP<br>2 895 274 JP<br>270 000 Rupys<br>6 × Sac de 1000 Fragments de Lune
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Britna || '''Un pas de plus vers la vérité #5''' || Le Capitaine Kudun souhaite vous remercier en personne. Allez le voir. || 57 905 482 XP<br>14 476 370 JP<br>270 000 Rupys<br>12 × Sac de 1000 Fragments de Lune
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Silpineu || '''[Défi] Garde forestier''' || Parlez à l'Esprit de la Forêt Mahibub à la lisière de la Forêt Obscure. || 2 439 938 XP<br>609 984 JP<br>240 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Mina || '''[Défi] Je vous ferai signe''' || Tuez les Mardukas à proximité de la Ville en Ruine || 3 240 000 XP<br>810 000 JP<br>96 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="120" style="text-align:center;" | 120 || Ro || '''[Défi] Puissance sylvestre''' || Trouvez et tuez Mécanymphe qui s'est réfugiée dans les profondeurs de la Forêt Obscure. || 12 199 694 XP<br>3 049 923 JP<br>240 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Balloon || '''Parce que tu dois bien le valoir ... ou pas...''' || Récoltez les plantes nécessaires à la réalisation de sa potion pour l'éxécrable Balloon. || 19 584 439 XP<br>4 896 109 JP<br>280 000 Rupys
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || — || '''Prendre un Remontant''' || Collectez 10 Racines d'Arbre d'Âme || 11 097 848 XP<br>2 774 462 JP<br>280 000 Rupys
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Nakibu || '''Privilège de Nabiku''' || Chassez des Loups et ramenez leurs griffes à Nakibu. || 13 056 292 XP<br>3 264 073 JP<br>280 000 Rupys
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Ketec || '''Prouvez votre valeur''' || Allez chasser pour Ketec. Prouvez-lui que vous n'êtes pas une demi-portion. || 13 056 292 XP<br>3 264 073 JP<br>280 000 Rupys
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Miriel || '''Revenir parmi nous''' || Allez annoncer à Silpineu qu'il peut désormais retourner vivre dans la forêt, parmi les siens. || 19 584 439 XP<br>4 896 109 JP<br>280 000 Rupys
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Nakibu || '''Seconde Clé du Sceau''' || Tuez Toktokkie dans l'Antre de la Griffe-Noire pour son Saphir. || 26 112 585 XP<br>6 528 146 JP<br>280 000 Rupys
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Molly || '''[Défi] Aider l'Exploration''' || Eliminez les Monstres près d'El Kassia. || 4 462 656 XP<br>1 115 664 JP<br>104 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Shika || '''[Défi] Bête cornue''' || Tuez des Petits Fenrir aux Griffes Glacées pour obtenir des Cornes Tranchantes, puis faites votre rapport au chercheur Shika. || 1 152 002 XP<br>288 000 JP<br>104 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Laschen || '''[Défi] Collectionneur d'armes''' || Tuez le Chef de Marduka pour obtenir le Poing de Marduka, puis faites votre rapport au marchand d'armes Laschen. || 1 152 002 XP<br>288 000 JP<br>104 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="130" style="text-align:center;" | 130 || Rohas || '''[Défi] Médecine Cérébrale''' || Récupérez le Remède Secret auprès de l'Enfant de Raa aux Yeux Dorés || 4 462 656 XP<br>1 115 664 JP<br>104 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || Lucian || '''Apporter sa part à Hecktor''' || Livrer la récompense au Héros Hecktor || 1 951 951 XP<br>487 987 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || Lucian || '''Apprécié à sa juste valeur''' || Obtenir votre récompense après vous être occupé de la Sorcière. || 1 951 951 XP<br>487 987 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Biographie d'Hecktor''' || Montez les escaliers et apprenez un maximum d'informations en étudiant la Biographie d'Hecktor. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || , le Héros || '''Brûlée au Bûcher''' || Interrogez Hecktor à propos du jour où la Sorcière a été brûlée au bûcher. || 38 485 226 XP<br>9 621 306 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || Recarotron || '''Conclusion de l'Enquête sur la Sorcière''' || Arrachez les informations concernant la Sorcière. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Coup de la Justice''' || Sa véritable forme va bientôt apparaitre. Débarassez-nous en au nom de Gaïa ! Pour le bien de tous ! || 102 627 271 XP<br>25 656 817 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || , le Héros || '''D'où viennent ces voix ? suis-je en train de perdre la raison ?''' || Parlez avec Hecktor au sujet des complaintes que vous avez entendues. || 1 951 951 XP<br>487 987 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Dans le ventre du Monstre''' || Eventrez le Collecteur. || 9 400 530 XP<br>2 350 132 JP<br>280 000 Rupys<br>Carte d'Enny Rose, la Possédée
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || Pukeure || '''Début de l'Enquête sur la Sorcière''' || Joignez-vous à la conversation des deux prêtres. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Découvrir la vérité''' || Faites toute la lumière sur cette affaire en rassemblant tous les fragments du Souvenir, qui ont l'apparence d'un pilier de lumière. || 30 788 181 XP<br>7 697 045 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Enny refuse obstinément.''' || Ces petites Possédées refusent de vous parler et semblent vous bloquer l'accès au Portail. Frayez-vous un chemin, par n'importe quel moyen ... || 76 970 453 XP<br>19 242 613 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Enquêter sur les environs''' || Eliminez les adorateurs qui gardent ces lieux. Profitez-en pour explorer la bordure. / Trouvez un Ancien Prêtre disposé à répondre à vos questions. || 7 050 398 XP<br>1 762 599 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Exploration, le cœur de la Réanimation des Morts''' || Détruisez le cœur de Lucian, le Chef d'Orchestre du Chant Funeste. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Expérimentation de la Sorcière''' || La Sorcière Absolue qui a été terrassée sur l'Autel de l'Esprit des Morts était un monstre ignoble. / Il est de votre devoir de vous en occuper. (Sud) || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Face à face''' || Traversez le portail et rencontrez la Sorcière. Rendez vous au district 3. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || , le Héros || '''Faites le Ménage''' || Concentrez-vous sur le problème des survivants. Occupez-vous des Fanatiques à l'Aire de Magie Expérimentale || 3 659 908 XP<br>914 977 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Incorruptible''' || Faites toute la lumière sur cette affaire en rassemblant tous les fragments du Souvenir, qui ont l'apparence d'un pilier de lumière. || 30 788 181 XP<br>7 697 045 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Inspecter les Dossiers posés sur la table.''' || Regardez attentivement ses Dossiers. Cherchez-y un Vieux Document et un Document. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || , le Héros || '''Juste Croisade''' || Vous parlez à Hecktor de la récompense, mais celui-ci élude la question et vous en pose une en retour. || 1 951 951 XP<br>487 987 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Lac d'Epines''' || Rendez vous au Lac d'Epines où vous trouverez plus d'informations sur l'endroit où se terre la Sorcière. Le Lac au centre est celui qu'on appelle le Lac d'Epines. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || , le Héros || '''Le Cristal du Juste''' || Ecoutez l'histoire du Cristal || 1 951 951 XP<br>487 987 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Maléfice de Lucian''' || Un Maléfice de Lucian a jailli du cadavre de l'expérience, il faut que je m'en occupe ! || 51 313 635 XP<br>12 828 408 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Ouvrir la porte de l'autre monde''' || Déplacez-vous sur l'Autel de la Lumière en suivant le Chant. / Ouvrez la porte de l'autre monde en renversant le flux de magie ! / Suivez le Chant qui vous guidera vers 5 emplacements différents. || 14 100 796 XP<br>3 525 199 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Panique''' || La Sorcière était une sainte. / Je ne peux y croire. Nous devons trouver la vraie Sorcière le plus vite possible. (Est) || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Personne Honnête''' || Faites toute la lumière sur cette affaire en rassemblant tous les fragments du Souvenir, qui ont l'apparence d'un pilier de lumière. || 30 788 181 XP<br>7 697 045 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Premier Témoin Occulaire''' || Trouvez une personne qui a vu la Sorcière en ces lieux. || 7 050 398 XP<br>1 762 599 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Première Salle de Recherches Historique''' || Trouvez d'autres éléments en relation avec la Sorcière dans la Première Salle de Recherches Historique. (Nord) || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || Recarotron || '''Progression de l'Enquête sur la Sorcière''' || Soumettez l'Ancien Prêtre. || 7 050 398 XP<br>1 762 599 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Pénetrez dans l'autre dimension.''' || Prenez votre courage à deux mains et explorez l'autre dimension. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Pénétrez dans La Salle de Réanimation des Morts''' || Il faut que vous contre-carriez Lucian, soyez prets à l'affronter car il utilise de nombreux sorts interdits. Empruntez le portail pour le district 4 et rendez vous à la Salle de Résurrection des Morts. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Reconstituer l'Artefact de Guidage''' || Le temps nous est compté. Trouvez cette information par tous les moyens. Ma première intuition est que l'aiguille a été récupérée par l'un des monstres alentours. N'attendez plus un instant et partez en quête de cette ai || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Retournez voir Hecktor''' || Racontez à Hecktor ce qu'il s'est passé au Donjon d'Espoir. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Rétablir la Vérité''' || Débarrassez-vous de l'Ersatz de Sorcière à l'Aire de Magie Expérimentale. (Ouest) || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''SEUL(E) CONTRE TOUS''' || Tuez les Prêtres insurgés. || 23 501 326 XP<br>5 875 331 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Second Témoin Occulaire''' || Trouvez l'origine des complaintes. / Rendez vous à la Salle Confinée de Magie Ancestrale. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Souffrance de Lucian''' || Affaiblissez la pussance militaire de Lucian en exterminant un maximum de ses soldats. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Souvenir Glorieux''' || Obtenez davantage d'informations sur la Sorcière en vous procurant le Souvenir Glorieux. / Une des machines sur le mur contient le Souvenir Glorieux. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Sur les traces de la vérité''' || Faites toute la lumière sur cette affaire en rassemblant tous les fragments du Souvenir, qui ont l'apparence d'un pilier de lumière. || 30 788 181 XP<br>7 697 045 JP<br>300 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Traversez le portail menant à la seconde zone''' || Suivez Enny Rose la Possédée à travers le portail vers la seconde zone. Elle seule saura vous guider vers la Sorcière. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Troisième Témoin Occulaire''' || Fouillez les décombres et trouvez l'origine de la voix. || 3 760 212 XP<br>940 053 JP<br>280 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || , le Héros || '''Témoigner de l'émerveillement''' || Faire un rapport au Pape Lucian au sujet des troupes de la Sorcière. || 1 951 951 XP<br>487 987 JP<br>240 000 Rupys
+|-
+| data-sort-value="138" style="text-align:center;" | 138 || — || '''Vertueux''' || Faites toute la lumière sur cette affaire en rassemblant tous les fragments du Souvenir, qui ont l'apparence d'un pilier de lumière. || 30 788 181 XP<br>7 697 045 JP<br>300 000 Rupys
+|-
+| data-sort-value="140" style="text-align:center;" | 140 || du Donjon || '''Donjon Caché : Antre de la Griffe-Norie''' || Trouvez et tuez le Gardien errant dans l'Antre de la Griffe-Noire afin d'ouvrir le portail / qui mène au Donjon Caché.ep7 || 9 610 213 XP<br>2 402 553 JP<br>290 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="140" style="text-align:center;" | 140 || du Donjon || '''Donjon Caché : Antre des Dragons''' || Trouvez et tuez le Gardien errant dans l'Antre des Dragons afin d'ouvrir le portail / qui mène au Donjon Caché.ep7 || 6 528 146 XP<br>1 632 036 JP<br>280 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="140" style="text-align:center;" | 140 || du Donjon || '''Donjon Caché : Repaire des Brise-Dune''' || Trouvez et tuez le Gardien errant dans le Repaire des Brise-Dune afin d'ouvril le portail / qui mène au Donjon Caché.ep7 || 17 940 870 XP<br>4 485 217 JP<br>296 000 Rupys<br>Boîte de Compétence
+|-
+| data-sort-value="140" style="text-align:center;" | 140 || Tire || '''Mission : Nowpieleon, la Chantevent''' || Abattre Nowpieleon || 13 056 292 XP<br>3 264 073 JP<br>112 000 Rupys
+|-
+| data-sort-value="145" style="text-align:center;" | 145 || Cody || '''Nettoyez le Donjon Cubric !''' || Obtenez une médaille en tuant Butkadah ! || Médaille Butkadah
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Henry || '''Une Fantastique Compétence''' || Parlez au Forgeron Henry à Rondo. || Booster - Attaque Sautée
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || , le Héros || '''[Classe Maître] Charge du Débutant''' || Parlez à Hecktor pour vaincre Lucian. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 1''' || Trouvez qui a scellé la Magie Antique ! || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 10''' || Activez la totalité des piliers générés dans le temps imparti. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 2''' || Tuez le monstre ayant une forte Vitalité et défense. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 3''' || Tuez le monstre ayant une forte Vitalité et défense. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 4''' || Tuez la Sorcière. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 5''' || Tuez les monstres de type Craken. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 6''' || Tuez ces lions. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 7''' || Activez la totalité des piliers générés dans le temps imparti. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 8''' || Activez le pilier magique béni. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Chasseur 9''' || Tuez la cible au milieu des Mardukas. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Guerrier 1''' || Tuez Abhuva. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Guerrier 2''' || Activez le pilier magique béni. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Guerrier 3''' || Tuez la cible au milieu des Mardukas. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Guerrier 4''' || Tuez la Sorcière. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Guerrier 5''' || Tuez les Gardiens. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Guerrier 6''' || Obtenez la bonne réponse. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Invocateur 1''' || Tuez Raa, Maître des Lieux. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Invocateur 2''' || Tuez les Gardiens. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Invocateur 3''' || Tuez la Sorcière. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Invocateur 4''' || Tuez la cible au milieu des Mardukas. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Invocateur 5''' || Activez le pilier magique. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Invocateur 6''' || Tuez la Sorcière. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || — || '''[Classe Maître] Epreuve Invocateur 7''' || Tuez Rick et Rukaric. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP<br>Boîte du Cube
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 1''' || Activez le Cube Antique. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 2''' || Activez la totalité des piliers générés dans le temps imparti. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 3''' || Tuez Furion. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 4''' || Trouvez le vrai monstre. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 5''' || Tuez le monstre ayant une forte Vitalité et défense. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 6''' || Tuez les zombies. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Epreuve Magicien 7''' || Activez la totalité des piliers générés dans le temps imparti. / Vous pouvez activer cette épreuve en utilisant un Cristal Antique et en vous plaçant sur le signe Maître au centre de la zone. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] La Voie du Magicien''' || Obtenez tous les points de Magie Antique. || 116 256 840 XP<br>29 064 210 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] La voie de l'Invocateur''' || Obtenez tous les points de Magie Antique. || 116 256 840 XP<br>29 064 210 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] La voie du Chasseur''' || Obtenez tous les points de Magie Antique. || 116 256 840 XP<br>29 064 210 JP<br>Ceinture de Maître
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] La voie du Guerrier''' || Obtenez tous les points de Magie Antique. || 116 256 840 XP<br>29 064 210 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Le Protecteur''' || C'est la dernière épreuve pour obtenir le pouvoir de Maître. Faites le ménage ! || 135 632 980 XP<br>33 908 245 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Nouveau Pouvoir''' || Obtenez le pouvoir de Maître pour rencontrer Enny Rose, la Possédée dans la salle du trésor. || 754 037 XP<br>188 509 JP<br>Lydian Empereur
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || , le Héros || '''[Classe Maître] Rendez-vous au Donjon Maître''' || Allez au Donjon Maître pour obtenir le pouvoir de Maître. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Prêtre Antique || '''[Classe Maître] Un air de déjà vu''' || Ecoutez attentivement les conseils d'Hecktor. || 754 037 XP<br>188 509 JP
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Roméo || '''[Cubric] Butkadah''' || Tuez Butkadah. || 5 131 363 XP<br>1 282 840 JP<br>300 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Mulguru || '''[Cubric] Demande d'aide''' || Il s'agit d'un message de SOS provenant du mystérieux cube vivant. Allez-vous y répondre ? / Rendez-vous au Donjon Cubric à l'aide du portail à proximité ! || 1 383 870 XP<br>345 967 JP<br>290 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Roméo || '''[Cubric] La fin''' || Mettez fin à la guerre entre ces deux puissances. / Reportez la nouvelle de la résurrection de Butkadah aux Cubes Vivants afin de sauver Roméo et Juliette. || 1 383 870 XP<br>345 967 JP<br>290 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Juliette || '''[Cubric] Purifiez Butkadah.''' || Purifiez Butkadah. || 25 656 817 XP<br>6 414 204 JP<br>300 000 Rupys<br>Ailes Spectrales
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Ribeudi || '''[Cubric] Sagesse Antique #1''' || Echappez-vous en toute sécurité. / Tuez les monstres du Donjon Cubric ! || 10 262 727 XP<br>2 565 681 JP<br>300 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || — || '''[Cubric] Sagesse Antique #1-2''' || Echappez-vous en toute sécurité. || 10 262 727 XP<br>2 565 681 JP<br>300 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Ribeudi || '''[Cubric] Sagesse Antique #2''' || Echappez-vous en toute sécurité. / Tuez les monstres du Donjon Cubric ! || 10 262 727 XP<br>2 565 681 JP<br>300 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Ribeudi || '''[Cubric] Sauvetage de Juliette''' || Il est temps de sauver Juliette. / Enquêtez sur les Cubes Vivants Rouges. || 1 383 870 XP<br>345 967 JP<br>290 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Ribeudi || '''[Cubric] Sauvetage de Roméo''' || Sauvez Roméo / Enquêtez sur les Cubes Vivants Bleus. || 1 383 870 XP<br>345 967 JP<br>290 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Ribeudi || '''[Cubric] Tentative de fuite #1''' || Rencontrez Ribeudi en vous rendant au centre du donjon. || 1 383 870 XP<br>345 967 JP<br>290 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Rivdy || '''[Cubric] Tentative de fuite #2''' || Echappez-vous du donjon en ouvrant le portail. / Activez le portail se trouvant à proximité. || 1 383 870 XP<br>345 967 JP<br>290 000 Rupys
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || , le Héros || '''[PT] Elenoir, la sentinelle du Désert''' || Obtenez des informations d'Elenoir, la sentinelle du Désert sur le Roi de l'exploration. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || , le Héros || '''[PT] Elohim Siahpe''' || Obtenez des informations d'Elohim Siahpe sur le Roi des créatures. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || , le Héros || '''[PT] Jena la Charmeuse''' || Obtenez des informations de Jena la Charmeuse sur le Roi de l'acier. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Jena || '''[PT] Roi de l'Acier''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Elenoir || '''[PT] Roi de l'Exploration''' || Rassemblez tous les Esprits de la Nature éparpillés sur le continent de Gaïa. / Ils sont enfermés dans les Pierres de Mana rouges, bleues et vertes que vous trouverez aux quatres coins du monde. Plus la Pierre est grande || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #1-1''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #1-2''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #1-3''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #1-4''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #1-5''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #2''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #3''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="148" style="text-align:center;" | 148 || Siahpe || '''[PT] Roi des Créatures #4''' || Vous obtiendrez un Point de Talent à la fin de la chaîne de quêtes. || —
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Gabriel, Asmond, Irioso || '''Enquête : Mines de Valmore''' || Parlez à Kraig à l'entrée des Mines de Valmore. || 52 266 985 XP<br>13 066 746 JP<br>320 000 Rupys
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Gabriel, Asmond, Irioso || '''Enquête : Sanctuaire de Palmir''' || Parlez à Jinsu à l'entrée du Sanctuaire de Palmir. || 52 266 985 XP<br>13 066 746 JP<br>320 000 Rupys
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Gabriel, Asmond, Irioso || '''Enquête : Temple du Clair de Lune''' || Parlez à Jack à l'entrée du sous-sol du Temple du Clair de Lune. || 52 266 985 XP<br>13 066 746 JP<br>320 000 Rupys
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Gabriel, Asmond, Irioso || '''Enquête : Vallée de Cristal''' || Parlez à Side à l'entrée du sous-sol de la Vallée de Cristal. || 52 266 985 XP<br>13 066 746 JP<br>320 000 Rupys
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jinsu || '''Raid de donjon (1) : Draco''' || Tuez Draco et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Side || '''Raid de donjon (1) : Dragon Squelettique''' || Tuez le Dragon Squelettique et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jack || '''Raid de donjon (1) : Médusa''' || Tuez Médusa et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kraig || '''Raid de donjon (1) : Veuve Noire''' || Tuez la Veuve Noire et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jinsu || '''Raid de donjon (2) : Draco''' || Tuez Draco et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 313 601 910 XP<br>78 400 477 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Side || '''Raid de donjon (2) : Dragon Squelettique''' || Tuez le Dragon Squelettique et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 313 601 910 XP<br>78 400 477 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jack || '''Raid de donjon (2) : Médusa''' || Tuez Médusa et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 313 601 910 XP<br>78 400 477 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kraig || '''Raid de donjon (2) : Veuve Noire''' || Tuez la Veuve Noire et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 313 601 910 XP<br>78 400 477 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jinsu || '''Raid de donjon (3) : Draco''' || Tuez Draco et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 418 135 881 XP<br>104 533 970 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Side || '''Raid de donjon (3) : Dragon Squelettique''' || Tuez le Dragon Squelettique et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 418 135 881 XP<br>104 533 970 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jack || '''Raid de donjon (3) : Médusa''' || Tuez Médusa et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 418 135 881 XP<br>104 533 970 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kraig || '''Raid de donjon (3) : Veuve Noire''' || Tuez la Veuve Noire et détruisez l'Œil du Diable le plus rapidement possible dans le donjon (1). || 418 135 881 XP<br>104 533 970 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Mirune || '''Requête de la Société de Luciad''' || Rencontrez Ruth de la Société de Luciad à la Ville en Ruine. || 1 425 378 XP<br>356 344 JP
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Ruth || '''Vaincre l'ancien Dieu''' || Gagnez des pistes en battant des Dieux Légendaires. || 142 537 877 XP<br>35 634 469 JP
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Shell || '''[Défi] Abominable succès ?''' || Trouvez et détruisez Pick à la Côte de Cristal. || 7 697 045 XP<br>1 924 261 JP<br>300 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Ruelley || '''[Défi] Attention au rhume !''' || Tuez des Loups Bleus Glacés pour obtenir des Douces Peaux de Loup, puis faites votre rapport au Secouriste Ruelley. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Heather || '''[Défi] Collectionneur de cristaux''' || Apportez les cristaux de la Mine de Cristal au Superviseur Heather dans la région sud de la Vallée de Cristal. || 2 565 681 XP<br>641 420 JP<br>300 000 Rupys<br>Boîte Mystère - Cube de Force Béni
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Benen || '''[Défi] Comment utiliser la patte ?''' || Tuez des Ours Blancs Ura des Neiges pour obtenir des Pattes d'Ours Gelées, puis faites votre rapport au soldat Benen. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kinzique || '''[Défi] Contre-attaque de l'expédition''' || Tuez des Combattants Orcs-Sangliers des Neiges dans la Vallée du Grand Blizzard. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kane || '''[Défi] Deuil''' || Tuez les morts pour apaiser leur âme. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || — || '''[Défi] Enquête sur la Faille : Contre la Montre''' || Traversez la Faille et tuez les Boss de l'Espace Déformé. || 63 518 905 XP<br>15 879 726 JP<br>128 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kinzique || '''[Défi] Escorte de caravane''' || Tuez des Sentinelles Marduka des Neiges dans la Vallée du Grand Blizzard. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Balloon || '''[Défi] Herbes médicinales''' || Tuez des Licornes Vénusiennes Nobles pour obtenir de quoi remplacer les Herbes Médicinales, puis faites votre rapport à Balloon l'Homéopathe. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Shell || '''[Défi] Intrigue à la Vallée de Cristal''' || Inspecter la région nord de la Vallée de Cristal pour trouver des indices sur la disparition de la machine de la mine. || 2 565 681 XP<br>641 420 JP<br>300 000 Rupys
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Pierrot || '''[Défi] La Roue Tourne !''' || Venez en aide à Pierrot. || 128 000 Rupys<br>Boîte de Papiers
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Lasca || '''[Défi] Masque de Yéti''' || Tuez des Yétis Géants pour obtenir leurs Masques, puis faites votre rapport au Commandant Alousniep. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Pie || '''[Défi] Nettoyage de donjon : Cirque - 1''' || Entrez dans le Cirque - 1 et tuez les boss || 169 383 748 XP<br>42 345 937 JP<br>128 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Pie || '''[Défi] Nettoyage de donjon : Cirque - 2''' || Entrez dans le Cirque - 2 et tuez les boss || 193 581 426 XP<br>48 395 356 JP<br>128 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jinsu || '''[Défi] Nettoyage de donjon : Draco''' || Exterminez les monstres protégeant l'Œil du Diable. || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Side || '''[Défi] Nettoyage de donjon : Dragon Squelettique''' || Exterminez les monstres protégeant l'Œil du Diable. || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jack || '''[Défi] Nettoyage de donjon : Médusa''' || Exterminez les monstres protégeant l'Œil du Diable. || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kraig || '''[Défi] Nettoyage de donjon : Veuve Noire''' || Exterminez les monstres protégeant l'Œil du Diable. || 209 067 940 XP<br>52 266 985 JP<br>320 000 Rupys<br>Parchemin Magique Ancestral
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Balloon || '''[Défi] Plantes rares''' || Tuez des Petites Licornes Martiennes dans le Bois aux Mille Mirages. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Balloon || '''[Défi] Poudre de Fée''' || Tuez 5 Ecoferis pour obtenir de la Poudre de Fée. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Kinzique || '''[Défi] Provisions volées''' || Tuez des Guerriers Orcs-Sangliers des Neiges dans la Vallée du Grand Blizzard pour obtenir les Provisions Volées. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Ruelley || '''[Défi] Remède contre les engelures''' || Tuez des Ours Blancs Epineux pour obtenir leur Sang et Vésicule Biliaire, puis faites votre rapport au Secouriste Ruelley. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Shika || '''[Défi] Rumeurs de Licorne''' || Tuez des Licornes dans leur forêt pour obtenir leur corne, puis faites votre rapport au chercheur Shika. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Benen || '''[Défi] Soldat corrompu''' || Tuez des Loups Bleus pour obtenir des Peaux de Loups Bleus, puis faites votre rapport au soldat Benen. || 15 820 312 XP<br>3 955 078 JP<br>120 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Franz, Alponso, Pirque || '''[Défi] Source de Vie 2''' || Eliminez Vulcanos dans les Cavernes Ardentes et collectez : 1 Cristal Lumineux Antique, 1 Cristal de l'Ombre Antique et 1 Pierre Elémentaire Antique. || 128 284 089 XP<br>32 071 022 JP<br>300 000 Rupys<br>5 × Acier Désoxydé
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || — || '''[Evénement] L'Ile des Dieux Déchus''' || Collectez des Insignes des Dieux Déchus sur l'Ile des Dieux Déchus et rapportez-les à Ruth. || Parchemin d'Amélioration de Costume : Basique
+|-
+| data-sort-value="150" style="text-align:center;" | 150 || Jack, Kraig, Side || '''[Répétable] Nettoyer la base souterraine''' || Eliminez les Adeptes de la Sorcière se trouvant dans le donjon (répétable) || 121 956 298 XP<br>30 489 074 JP<br>320 000 Rupys<br>Boîte Cassée Ancestrale
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Hecktor || '''Anciennes Ruines''' || Tuez le faux Hecktor aux Anciennes Ruines et rapportez le rapport au véritable Hecktor à la Ville en Ruine. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Hecktor || '''Enquête Militaire''' || Récupérez la Trace Restante aux étages 3 et 4 du Cirque et rapportez-la à Hecktor à la Ville en Ruine. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Kisha || '''Enquête sur le Village''' || Tuez le Meurtrier Affamé à proximité du Village de Mare. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Xabi || '''L'Enfant de la Sorcière''' || Parlez à l'enfant de la Sorcière Xabi à la Ville en Ruine. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Hecktor || '''La Vérité sur la Sorcière''' || Parlez à l'armurier Brandon à Rondo. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Kisha || '''Livraison Postale''' || Apportez la lettre à Hecktor à la Ville en Ruine. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Xabi || '''Marque de Garde Militaire''' || Parlez à l'enfant de la Sorcière Xabi à la Ville en Ruine. || 503 834 249 XP<br>125 958 562 JP<br>Marque de Garde Militaire
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Brandon || '''Production de Poupées''' || Tuez Lilith à l'étage 3 du Cirque et récupérez le Brillant Morceau de Tissu. || 503 834 249 XP<br>125 958 562 JP<br>Poupée à Croquer
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Hecktor || '''Requête d'Hecktor''' || Parlez à la charmeuse Kisha au Village de Mare. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Pie || '''[Défi] Nettoyage de donjon : Cirque - 3''' || Entrez dans le Cirque - 3 et tuez les boss || 884 943 660 XP<br>221 235 915 JP<br>128 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Pie || '''[Défi] Nettoyage de donjon : Cirque - 4''' || Entrez dans le Cirque - 4 et tuez les boss || 1 011 364 181 XP<br>252 841 045 JP<br>128 000 Rupys<br>Monnaie de Marduka
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Ailrena || '''[PT] Une Mystérieuse Requête''' || Tuez les boss ressuscités du donjon Cubric, du sous-sol étage 4, de l'étage 4 du Cirque et récupérez les runes. / Le boss ressuscité apparaîtra en activant l'Etrange Pilier. || —
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Harvey || '''[Quotidien] Purge des anciennes ruines''' || Chassez les araignées de cristal, les sorcières de cristal froid et les hommes des neiges de cristal dans les vestiges des Anciens et faites votre rapport à la Force de défense Harvey. || —
+|-
+| data-sort-value="160" style="text-align:center;" | 160 || Harvey || '''[Quotidien] Purge des anciennes ruines (2)''' || Chassez les araignées de cristal, les sorcières de cristal froid et les hommes des neiges de cristal dans les vestiges cachés des Anciens et faites un rapport à la Force de défense Harvey. || —
+|-
+| data-sort-value="170" style="text-align:center;" | 170 || Elken || '''Mission : Iilriose, l'Eimus''' || Abattre Iilriose || 570 778 674 XP<br>142 694 668 JP<br>121 600 Rupys
+|-
+| data-sort-value="170" style="text-align:center;" | 170 || Hecktor || '''[PT] Vérité Dévoilée''' || Parlez à Hecktor à la Ville en Ruine. || 503 834 249 XP<br>125 958 562 JP
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''Attaque de la Citadelle de Rondo''' || Terminez l'Attaque de la Citadelle de Rondo || 1 000 000 000 XP<br>250 000 000 JP
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''Kainen de l'Ile Perdue''' || Utilisez le portail du lac. Collectez des Cristaux des Ténèbres. / (S'obtient sur les monstres du niveau 1) || 503 834 250 XP<br>125 958 562 JP<br>10 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Kane || '''Requête de Kane''' || Rencontrez Nuz au lac. || 503 834 250 XP<br>125 958 562 JP
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nakibu || '''Yushiva de l'Ile Secrète''' || Délivrez les informations sur l'Ile au capitaine Kane || 503 834 250 XP<br>125 958 562 JP
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''[Contre la Montre] Attaque de la Citadelle de Rondo 1''' || Terminez l'Attaque de la Citadelle de Rondo en 55 minutes. || 2 000 000 000 XP<br>500 000 000 JP<br>5 × Médaille de Luciad
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''[Contre la Montre] Attaque de la Citadelle de Rondo 2''' || Terminez l'Attaque de la Citadelle de Rondo en 50 minutes. || 2 000 000 000 XP<br>500 000 000 JP<br>15 × Médaille de Luciad
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''[Contre la Montre] Attaque de la Citadelle de Rondo 3''' || Terminez l'Attaque de la Citadelle de Rondo en 45 minutes. || 2 000 000 000 XP<br>500 000 000 JP<br>30 × Médaille de Luciad
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''[Contre la Montre] Attaque de la Citadelle de Rondo 4''' || Terminez l'Attaque de la Citadelle de Rondo en 40 minutes. || 2 000 000 000 XP<br>500 000 000 JP<br>30 × Médaille de Luciad
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''[Contre la Montre] Attaque de la Citadelle de Rondo 5''' || Terminez l'Attaque de la Citadelle de Rondo en 35 minutes. || 2 000 000 000 XP<br>500 000 000 JP<br>30 × Médaille de Luciad
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''[Défi][Groupe] Requête de Nuz''' || Tuez le boss de la salle 9 du niveau 1 || 125 958 562 JP<br>25 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''[Défi][Groupe] Requête de Nuz 2''' || Tuez le boss du niveau 20 || 125 958 562 JP<br>25 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''[Défi][Groupe] Requête de Nuz 3''' || Tuez le boss du niveau 30 || 125 958 562 JP<br>50 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''[Groupe] Enquêter sur la Faille des Ténèbres 1''' || Tuez le boss de la salle 9 du niveau 1 || 503 834 250 XP<br>125 958 562 JP<br>5 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''[Groupe] Enquêter sur la Faille des Ténèbres 2''' || Tuez le boss de la salle 9 du niveau 2 || 503 834 250 XP<br>125 958 562 JP<br>5 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Nuz || '''[Groupe] Enquêter sur la Faille des Ténèbres 3''' || Tuez le boss du niveau 30 || 503 834 250 XP<br>125 958 562 JP<br>10 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="175" style="text-align:center;" | 175 || Ruth || '''[Hebdo] Siège de la Citadelle de Rondo''' || Terminez l'Attaque de la Citadelle de Rondo || 1 000 000 000 XP<br>250 000 000 JP
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Défi][Groupe] Extinction du Reviac Maléfique''' || Enquêtez sur les confins du Devildom pour vous assurer que le Reviac Maléfique n'a pas été ressuscité. || 125 958 562 JP<br>100 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Défi][Groupe] Requête de Nuz 4''' || Eliminez les démons du Devildom. || 125 958 562 JP<br>75 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Défi][Groupe] Requête de Nuz 5''' || Explorez les confins du Devildom. || 125 958 562 JP<br>75 × Cristal des Ténèbres Raffiné
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Groupe] Extinction du Reviac Maléfique''' || Eliminez le Reviac Maléfique pour rassurer Nuz. || 503 834 250 XP<br>125 958 562 JP<br>Trésor du Devildom
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Groupe] Les Confins du Devildom 1''' || Eliminez les démons du Devildom. || 503 834 250 XP<br>125 958 562 JP<br>Trésor de l'Ile Perdue
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Groupe] Les Confins du Devildom 2''' || Enquêtez sur les confins du Devildom. || 503 834 250 XP<br>125 958 562 JP<br>Trésor de l'Ile Perdue
+|-
+| data-sort-value="180" style="text-align:center;" | 180 || Nuz || '''[Hebdomadaire] Demande urgente de Nuz''' || Chassez le golem de Reviac et Devil Reviac à la fin de Devildom et faites un rapport à Old Man Nuz. || Orbe Maléfique
+|-
+| data-sort-value="190" style="text-align:center;" | 190 || Citebe || '''La Contrattaque''' || Allez-voir Wantmytip, aux Anciennes Ruines de Laksy / Sagaroth, l'Officier près de la rivière d'Horizon / la Prêtresse Hirlorwin à l'Ouest de Katan / Enfin, allez-voir le Grand Prêtre Largal à Laksy || 1 123 751 320 XP<br>280 937 830 JP<br>10 × Médaille de Luciad
+|-
+| data-sort-value="190" style="text-align:center;" | 190 || Citebe || '''Le Rituel des Crânes Antiques''' || Collectez les Crânes de Dragon Antique et donnez-les à Citebe pour accomplir le rituel || 1 123 751 320 XP<br>280 937 830 JP<br>10 × Médaille de Luciad
+|-
+| data-sort-value="190" style="text-align:center;" | 190 || Sirkka || '''Malédiction du Futur''' || Allez-voir la Magieienne Citebe, à la Guilde des Assassins. || 1 123 751 320 XP<br>280 937 830 JP<br>10 × Médaille de Luciad
+|-
+| data-sort-value="190" style="text-align:center;" | 190 || Largal || '''Mauvais Présage''' || Trouvez le Prêtre Sirkka à Katan pour obtenir plus d'informations. || 1 123 751 320 XP<br>280 937 830 JP<br>10 × Médaille de Luciad
+|-
+| data-sort-value="190" style="text-align:center;" | 190 || Adeliana || '''[Défi] Insectes dans le ciel''' || Chassez les fourmis fantômes, les fourmis gardiennes, les fourmis princesses et la lave mignonne dans la forteresse céleste et faites un rapport à Adeliana, l'éclaireur de la forteresse céleste, près des portails. || 500 × Perle Céleste
+|-
+| data-sort-value="190" style="text-align:center;" | 190 || Adeliana || '''[Hebdomadaire] Purge de la Forteresse céleste''' || Chassez les fourmis fantômes, les fourmis gardiennes et les fourmis princesses dans la Forteresse céleste et faites votre rapport à Adeliana, l'éclaireuse de la Forteresse céleste. || —
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Prin || '''Arme puissante''' || Trouve l'archevêque de la lumière Lucian au Quartier Général des Templiers || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Lucian || '''Armes sacrées des Eclairés''' || Trouve Hector, le héros des chasseurs de sorcières, à l'Autel de l'Esprit des Morts. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Sirkka || '''Armes saintes du crépuscule''' || Trouve Hector, le héros des chasseurs de sorcières, à l'Autel de l'Esprit des Morts. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Adeliana || '''Bienvenue à la Forteresse Céleste''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Oyu || '''Entrez dans le labyrinthe !''' || Entre par la porte de droite. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Oyu || '''Hé, toi !''' || Entre par la porte de gauche. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Lucian || '''Même une lettre de recommandation''' || Trouve le templier Oyu au Quartier Général des Templiers. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Lucian || '''Port secret du corps religieux''' || Trouve le prêtre Shirka à Katan || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || , le Héros || '''Quand tu as fini''' || Trouve l'archevêque de lumière Lucian au Quartier Général des Templiers. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Ruth || '''Raison oubliée''' || Trouve le prêtre errant Prin à la Ville en Ruines. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || , le Héros || '''Tu peux le rendre''' || Trouve l'archevêque de la lumière Lucian au Quartier Général des Templiers. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #1''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Adeliana || '''[Défi] Les durs à cuire''' || Chassez le Naypin, le Coccinelle Maron, le Coccinelle Sournoise et la Tortue à la hache dans la Forteresse céleste et faites un rapport à Adeliana, l'éclaireur de la forteresse céleste, près des portails. || 750 × Perle Céleste
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Adeliana || '''[Hebdomadaire] Purge de la forteresse céleste (2)''' || Chassez les naypins, les scarabées spirituels et les scarabées bruns dans la forteresse céleste et rapportez vos observations à l'éclaireur de la forteresse céleste, Adeliana. || —
+|-
+| data-sort-value="200" style="text-align:center;" | 200 || Oyu || '''[TP]Roi du Quiz''' || Obtiens toutes les bonnes réponses et gagne le point TP. || 280 937 830 JP
+|-
+| data-sort-value="201" style="text-align:center;" | 201 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #2''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="202" style="text-align:center;" | 202 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #3''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="203" style="text-align:center;" | 203 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #4''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="204" style="text-align:center;" | 204 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #5''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="205" style="text-align:center;" | 205 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #6''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="206" style="text-align:center;" | 206 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #7''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="207" style="text-align:center;" | 207 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #8''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="208" style="text-align:center;" | 208 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #9''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="209" style="text-align:center;" | 209 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #10''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="210" style="text-align:center;" | 210 || Adeliana || '''Tuez le chasseur de trolls aux yeux rouges #11''' || Chassez le chasseur de trolls aux yeux rouges dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="210" style="text-align:center;" | 210 || Adeliana || '''[Défi] Faire tomber la menace''' || Chassez le buffle bleu et le buffle rouge dans la forteresse céleste et faites un rapport à Adeliana, l'éclaireur de la forteresse céleste, près des portails. || 1000 × Perle Céleste
+|-
+| data-sort-value="210" style="text-align:center;" | 210 || Adeliana || '''[Hebdomadaire] Purge de la forteresse céleste (3)''' || Chassez les tortues hache, les buffles bleus et les buffles rouges dans la forteresse céleste et faites votre rapport à l'éclaireur de la forteresse céleste, Adeliana. || 2500 × Perle Céleste
+|-
+| data-sort-value="210" style="text-align:center;" | 210 || Oyu || '''[Hebdomadaire] S'échapper du labyrinthe''' || Ouvrez la vieille boîte en bois à la fin du labyrinthe. || 40 × Énergie pure de Luciad
+|-
+| data-sort-value="210" style="text-align:center;" | 210 || Oyu || '''[Quotidien] Combattre les Gardiens''' || Ouvrez la vieille boîte en bois à la fin du labyrinthe. || 5 × Énergie pure de Luciad
+|-
+| data-sort-value="211" style="text-align:center;" | 211 || Adeliana || '''Adaptation à la Forteresse Céleste''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="211" style="text-align:center;" | 211 || Adeliana || '''Tuez le chasseur de trolls cruel #1''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="212" style="text-align:center;" | 212 || Adeliana || '''Tuez le chasseur de trolls cruel #2''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="213" style="text-align:center;" | 213 || Adeliana || '''Tuez le chasseur de trolls cruel #3''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="214" style="text-align:center;" | 214 || Adeliana || '''Tuez le chasseur de trolls cruel #4''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="215" style="text-align:center;" | 215 || Mirune || '''Carbuncle Séculaire''' || Gagnez des Coffres au Trésor en battant les Légendaires Koalas dans la Grotte de Feu. || 1 629 198 429 XP<br>1 181 836 533 JP
+|-
+| data-sort-value="215" style="text-align:center;" | 215 || Adeliana || '''Tuez le chasseur de trolls cruel #5''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="216" style="text-align:center;" | 216 || Adeliana || '''Tuez le chasseur de trolls cruel #6''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="217" style="text-align:center;" | 217 || Adeliana || '''Tuez le chasseur de trolls cruel #7''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="218" style="text-align:center;" | 218 || Adeliana || '''Tuez le chasseur de trolls cruel #8''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="219" style="text-align:center;" | 219 || Adeliana || '''Tuez le chasseur de trolls cruel #9''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Sirkka || '''Armes saintes du crépuscule 2''' || Remettez l'arme blanche au prêtre Shirka. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Amir || '''C'est le moment où il est seul.''' || Débarrassez-vous du Chef de la liste de la famille Timru. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Pluie || '''Contacter Myriel''' || Va chercher l'escadron de la mort Myriel || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Maan || '''Demande d'assassinat''' || Allez trouver le Commandant Rain || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Lien || '''Demande mystérieuse''' || Allez trouver le Général de Kalstain Maan. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Pluie || '''Drago pénètre 1''' || Rencontrez Pelga, qui infiltre la route des Drago. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Felga || '''Drago pénètre 2''' || Trouvez Amir, qui surveille la cible. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Lien || '''Guide de la Vallée des Flammes''' || Trouvez Amir à l'entrée de la Vallée des Flammes. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Amir || '''Héros du monde souterrain''' || Retournez à Kalstain et faites votre rapport au chef Lien. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Sirkka || '''Lettre de présentation de Shirka''' || Allez au Sous-Monde, au sud de Katan, et remettez une lettre de présentation au chef de Kalstain Lien. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Amir || '''Monstre de la Vallée des Flammes''' || Battez le phénix chaotique dans la Vallée des Flammes. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Dustin || '''Pourquoi devrait-il mourir ?''' || Trouvez Amir, qui surveille la cible. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Myriel || '''Qu'est-ce que je fais maintenant ?''' || Trouvez l'escadron de la mort Dustin. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Amir || '''Quand es-tu venu ici ?''' || Allez trouver le chef du canon Drago || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Pluie || '''Renverser le cours des choses''' || Débarrassez-vous des soldats de Timru et des CNO et allez trouver le Commandant Rain. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Pluie || '''Renverser le cours des choses 2''' || Débarrassez-vous du soldat Drago et du NOC et allez trouver le Commandant Rain. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Canon || '''Situation de la famille Drago''' || Retournez à Kalstain et faites votre rapport au chef Lien. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Lien || '''Tuer à nouveau ?''' || Allez trouver le Commandant de campagne Rain. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Adeliana || '''Tuez le chasseur de trolls cruel #10''' || Chassez le chasseur de trolls cruel dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Lien || '''[Hebdomadaire] Eteindre la race chaotique''' || Chassez les Chaotic Race, les Chaotic Nom et les Chaotic Crawlers dans Twilight Underworld et rapportez-vous au chef de Kalstain Lien près de l'entrée. || 16 × Cristal Crépusculaire
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Lien || '''[Hebdomadaire] Se débarrasser des Soldats Drago''' || Chassez les soldats Drago, les CNO Drago et les officiers Drago dans Twilight Underworld et faites votre rapport au chef de Kalstain Lien près de l'entrée. || 16 × Cristal Crépusculaire
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Lien || '''[Hebdomadaire] Se débarrasser des Soldats de Timru''' || Chassez les soldats Timru, les CNO Timru et les officiers Timru dans Twilight Underworld et faites votre rapport au chef de Kalstain Lien près de l'entrée. || 16 × Cristal Crépusculaire
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Adeliana || '''[Quotidien] Éliminer la menace (2)''' || Chassez les buffles bleus et rouges dans la forteresse du ciel et faites un rapport à l'éclaireur de la forteresse du ciel Adeliana. || 1500 × Perle Céleste
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Amir || '''[Quotidiennement] Demande de l'Escadron de la mort Amir''' || Chassez les Chaotic Race, les Chaotic Nom et les Chaotic Crawlers dans Twilight Underworld et faites votre rapport à l'agent Amir. || 50 × Cristal Chaotique
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Maan || '''[Quotidiennement] Demande de l'officier général Maan (1)''' || Chasse les soldats de Timru, les CNO de Timru et les officiers de Timru dans Twilight Underworld et fais ton rapport à l'officier général de Kalstain Maan. || 50 × Cristal de Timru
+|-
+| data-sort-value="220" style="text-align:center;" | 220 || Maan || '''[Quotidiennement] Demande de l'officier général Maan (2)''' || Chassez les soldats Drago, les CNO Drago et les officiers Drago dans le Monde du crépuscule et faites votre rapport à l'officier général de Kalstain Maan. || 50 × Cristal de Drago
+|-
+| data-sort-value="221" style="text-align:center;" | 221 || Adeliana || '''Tuez le squelette du diable #1''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="221" style="text-align:center;" | 221 || Adeliana || '''À la conquête de la forteresse céleste #1''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="222" style="text-align:center;" | 222 || Adeliana || '''Tuez le squelette du diable #2''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="223" style="text-align:center;" | 223 || Adeliana || '''Tuez le squelette du diable #3''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="224" style="text-align:center;" | 224 || Adeliana || '''Tuez le squelette du diable #4''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="225" style="text-align:center;" | 225 || Adeliana || '''Tuez le squelette du diable #5''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="226" style="text-align:center;" | 226 || Adeliana || '''Tuez le squelette du diable #6''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="226" style="text-align:center;" | 226 || Adeliana || '''À la conquête de la forteresse céleste #2''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="227" style="text-align:center;" | 227 || Adeliana || '''Tuez le squelette du diable #7''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Ces || '''Bonnes nouvelles''' || Parlez au capitaine de la garde Kudun à Rondo || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Ailrena || '''Demande d'aide''' || Parlez à l'agent de guilde Resha à Rondo || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Kudun || '''Expédition à Alkatraz''' || Remettez la lettre au sorcier Kael à la tour de guet de Marduka. || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Kudun || '''La tension des gardiens''' || Parlez au capitaine de la garde Kudun || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Resha || '''Recrutement de mercenaires (1)''' || Parlez à l'officier de guilde Oveli à Horizon || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Oveli || '''Recrutement de mercenaires (2)''' || Parlez à l'agent de la guilde Leviathan à Katan || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Léviathan || '''Recrutement de mercenaires (3)''' || Parlez à l'agent de la guilde Ces à Laksy || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Adeliana || '''Tuez le squelette du diable #8''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="228" style="text-align:center;" | 228 || Kudun || '''Une menace pour le royaume de Gaia''' || Parlez au maire Ailrena à Rondo || 280 937 830 JP
+|-
+| data-sort-value="229" style="text-align:center;" | 229 || Adeliana || '''Tuez le squelette du diable #9''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (1)''' || Tuer le boucher Vulcain (Stade 1) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (2)''' || Tuer le boucher Vulcain (Stade 2) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (3)''' || Tuer le boucher Vulcain (Stade 3) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (4)''' || Tuer le boucher Vulcain (Stade 4) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (5)''' || Tuer le boucher Vulcain (Stade 5) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (6)''' || Tuer le boucher Vulcain (Stade 6) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (7)''' || Tuer le boucher Vulcain (Stade 7) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La demande des gardiens (8)''' || Tuer le boucher Vulcain (Stade 8) || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''La main droite de Vulcain''' || Tuer l'ombre de la faucheuse, Necron || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''Le destin de Vulcain''' || Tuer le boucher Vulcain || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''Libérer la voie (1)''' || Tuer la bête sanguinaire, Karmos || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''Libérer la voie (2)''' || Tuer l'alchimiste des ténèbres, Saragon || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Adeliana || '''Tuez le squelette du diable #10''' || Chassez lle squelette du diable dans la forteresse céleste et faites un rapport à l'éclaireur Adeliana près du portail. || 280 937 830 JP
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''[Hebdomadaire] Défendre le royaume''' || Tuer le boucher Vulcain || 5 × Lingot de Mithril
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''[Hebdomadaire] Défendre le royaume [2]''' || Tuer le boucher Vulcain || 5 × Lingot de Mithril
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''[Hebdomadaire] Défendre le royaume [3]''' || Tuer le boucher Vulcain || 5 × Lingot de Mithril
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''[Quotidien] Aider les gardiens''' || Tuer le boucher Vulcain || Lingot de Mithril
+|-
+| data-sort-value="230" style="text-align:center;" | 230 || Kael || '''[Quotidien] Aider les gardiens [2]''' || Tuer le boucher Vulcain || Lingot de Mithril
+|-
+| data-sort-value="300" style="text-align:center;" | 300 || , le Héros || '''Ergon Cratos''' || Rassemblez 3 Parties de l'Armure du Porteur d'Espoir. || 20 525 454 XP<br>5 131 363 JP<br>300 000 Rupys
+|-
+| data-sort-value="300" style="text-align:center;" | 300 || , le Héros || '''La dernière épreuve [sélectionnez 1]''' || Surmontez le dernier test d'Hecktor. || 135 632 980 XP<br>33 908 245 JP
+|-
+| data-sort-value="300" style="text-align:center;" | 300 || , le Héros || '''La dernière épreuve [sélectionnez 2]''' || Donnez une carte vide de créature Légendaire. || 135 632 980 XP<br>33 908 245 JP
+|}
+<!-- CATALOGUE_FIN -->

@@ -3,11 +3,11 @@
 |icon = [[Image:Flash Divin.png]]
 
 |cast = 1s
-|cool = 10s
-|durn = 1.5s
+|cool = 17s
+|durn = 2s
 
 |tick = 
-|rnge = 16
+|rnge = 
 |desc = Gives target [[blind]] effect.
 
 |typeMagic = 

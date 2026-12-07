@@ -1,10 +1,10 @@
 # Manifeste — Compétences Personnages générées
 
 - **42 arbres de classes** : `output/personnages/arbres/`
-- **609 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
-  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **349**
-  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **56**
-  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **96**
+- **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
+  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **346**
+  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **58**
+  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **102**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
 |---:|---|---|---|---|---|
@@ -29,7 +29,6 @@
 | 3402 | Arme Lumineuse | Minor Shining Weapon | existant_maj | wiki_us_2026-05-09 | `Arme Lumineuse.wiki` |
 | 63429 | Arme de Vent | Wind Weapon | existant_maj | wiki_us_2026-05-09 | `Arme de Vent.wiki` |
 | 1005 | Armure Divine | Divine Armor | existant_maj | rdb_inferred | `Armure Divine.wiki` |
-| 63408 | Armure Lumineuse | Minor Shining Armor | existant_maj | wiki_us_2026-05-09 | `Armure Lumineuse.wiki` |
 | 63433 | Armure Scintillante | Shining Armor | existant_maj | wiki_us_2026-05-09 | `Armure Scintillante.wiki` |
 | 41209 | Armure de Glace | Frozen Armor | existant_maj | rdb_only | `Armure de Glace.wiki` |
 | 1832 | Assagissement de Créature | Creature MP Expansion | existant_maj | wiki_us_2026-05-08 | `Assagissement de Créature.wiki` |
@@ -227,7 +226,7 @@
 | 61010 | Expert des Doubles Armes | Dual Blade Expert | existant_maj | wiki_us_2026-05-30 | `Expert des Doubles Armes.wiki` |
 | 1181 | Expert des Doubles Epées | Dual Sword Expert | existant_maj | wiki_us_2026-05-09 | `Expert des Doubles Epées.wiki` |
 | 31208 | Expertise du Traqueur | Veteran Senses | existant_maj | rdb_inferred | `Expertise du Traqueur.wiki` |
-| 3151 | Explosion Pétrifiante | Explosion of Petrifaction | existant_maj | wiki_us_2026-05-09 | `Explosion Pétrifiante.wiki` |
+| 3151 | Explosion Pétrifiante | Explosion of Petrification | existant_maj | wiki_fr | `Explosion Pétrifiante.wiki` |
 | 63016 | Explosion Volcanique | Huge Volcanic Eruption | existant_maj | wiki_us_2026-05-09 | `Explosion Volcanique.wiki` |
 | 3156 | Explosion de Feu | Fire Blast | existant_maj | wiki_us_2026-05-09 | `Explosion de Feu.wiki` |
 | 63010 | Explosion de Lumière | Judgment Buster | existant_maj | wiki_us_2026-05-09 | `Explosion de Lumière.wiki` |
@@ -327,6 +326,7 @@
 | 31126 | Impact de Surate | After Image | existant_maj | rdb_only | `Impact de Surate.wiki` |
 | 31202 | Imprévisible | Shadow Orb | existant_maj | rdb_inferred | `Imprévisible.wiki` |
 | 31203 | Imprévisible Renforcé | Unpredictable | existant_maj | rdb_only | `Imprévisible Renforcé.wiki` |
+| 21223 | Incantation Accélérée | Accelerated Casting | nouveau | rdb_only | `Incantation Accélérée.wiki` |
 | 31110 | Incision des Ténèbres | Phase Blades | existant_maj | rdb_inferred | `Incision des Ténèbres.wiki` |
 | 50301 | Instinct Naturel | Gaian Strength | existant_maj | wiki_fr | `Instinct Naturel.wiki` |
 | 31201 | Instinct Sauvage | Wild Instinct | existant_maj | rdb_inferred | `Instinct Sauvage.wiki` |
@@ -339,7 +339,7 @@
 | 31323 | Inversion du Temps | Time Lapse | existant_maj | rdb_only | `Inversion du Temps.wiki` |
 | 1881 | Invocation Double | Dual Summoning | existant_maj | wiki_us_2026-05-09 | `Invocation Double.wiki` |
 | 4001 | Invocation de Créature | Summon Creature | existant_maj | wiki_us_2026-05-09 | `Invocation de Créature.wiki` |
-| 41310 | Jugement Dernier | Flamemonger | existant_maj | rdb_inferred | `Jugement Dernier.wiki` |
+| 41310 | Jugement Dernier | Flamemonger | existant_maj | rdb_only | `Jugement Dernier.wiki` |
 | 2068 | Jugement Divin | Judgment of Heaven | existant_maj | wiki_us_2026-05-09 | `Jugement Divin.wiki` |
 | 63011 | Jugement de la Déesse | Judgment of the Goddess | existant_maj | wiki_us_2026-05-09 | `Jugement de la Déesse.wiki` |
 | 21111 | Lame Mystérieuse | Devout Fury | existant_maj | rdb_inferred | `Lame Mystérieuse.wiki` |
@@ -361,7 +361,7 @@
 | 21412 | Lumière Débordante Renforcée | Premonition | existant_maj | wiki_fr | `Lumière Débordante Renforcée.wiki` |
 | 41415 | Magicien du Souffle | Merciless | existant_maj | rdb_inferred | `Magicien du Souffle.wiki` |
 | 21517 | Magie Corporelle | Mortal Coil | existant_maj | rdb_inferred | `Magie Corporelle.wiki` |
-| 41317 | Magie Naturelle de Combat | Versatility | existant_maj | rdb_inferred | `Magie Naturelle de Combat.wiki` |
+| 41317 | Magie Naturelle de Combat | Versatility | existant_maj | rdb_only | `Magie Naturelle de Combat.wiki` |
 | 31422 | Magie Noire | Shadoweaving | existant_maj | rdb_inferred | `Magie Noire.wiki` |
 | 41411 | Magie Perforante | Impaling Power | existant_maj | rdb_inferred | `Magie Perforante.wiki` |
 | 41412 | Magie Perforante Renforcée | Expert Combatant | existant_maj | rdb_only | `Magie Perforante Renforcée.wiki` |
@@ -393,6 +393,8 @@
 | 61002 | Maîtrise d'Arme du Mercenaire | Fighter Weapon Mastery | existant_maj | wiki_us_2026-09-24 | `Maîtrise d'Arme du Mercenaire.wiki` |
 | 61013 | Maîtrise d'Arme du Mystique | Kahuna's Combat Skill | existant_maj | wiki_us_2026-05-09 | `Maîtrise d'Arme du Mystique.wiki` |
 | 21525 | Maîtrise de Bénédiction | Trait Mastery | existant_maj | rdb_inferred | `Maîtrise de Bénédiction.wiki` |
+| 49015 | Maîtrise de Compétence Passive Aléatoire 1 | Master Random Passive Skill 1 | nouveau | rdb_only | `Maîtrise de Compétence Passive Aléatoire 1.wiki` |
+| 49000 | Maîtrise de Compétence Passive Aléatoire 2 | Master Random Passive Skill 2 | nouveau | rdb_only | `Maîtrise de Compétence Passive Aléatoire 2.wiki` |
 | 21109 | Maîtrise de Défense | Sacred Aegis | existant_maj | rdb_only | `Maîtrise de Défense.wiki` |
 | 21126 | Maîtrise de Force | Stalwart | existant_maj | rdb_inferred | `Maîtrise de Force.wiki` |
 | 61017 | Maîtrise de Longue Portée Accélérée | Archery Training | existant_maj | wiki_us_2026-05-08 | `Maîtrise de Longue Portée Accélérée.wiki` |
@@ -405,8 +407,6 @@
 | 61016 | Maîtrise de la Hache à deux mains | Two-Handed Axe Training | existant_maj | wiki_us_2026-05-09 | `Maîtrise de la Hache à deux mains.wiki` |
 | 61014 | Maîtrise de la Longue Portée | Archery practice | existant_maj | wiki_us_2026-05-08 | `Maîtrise de la Longue Portée.wiki` |
 | 61015 | Maîtrise des Doubles Haches | Dual axe training | existant_maj | wiki_us_2026-05-09 | `Maîtrise des Doubles Haches.wiki` |
-| 21117 | Maîtrise des Epées | Sword Mastery | existant_maj | rdb_inferred | `Maîtrise des Epées.wiki` |
-| 21119 | Maîtrise des Haches | Axe Mastery | existant_maj | rdb_inferred | `Maîtrise des Haches.wiki` |
 | 21118 | Maîtrise des Masses | Mace Mastery | existant_maj | rdb_inferred | `Maîtrise des Masses.wiki` |
 | 1082 | Maîtrise des Spiracles | Energy Mastery | existant_maj | rdb_only | `Maîtrise des Spiracles.wiki` |
 | 1211 | Maîtrise du Bouclier | Shield Mastery | existant_maj | wiki_us_2026-05-09 | `Maîtrise du Bouclier.wiki` |
@@ -469,7 +469,7 @@
 | 31108 | Pénitence | Pact With Darkness | existant_maj | rdb_inferred | `Pénitence.wiki` |
 | 31423 | Pénétration Mentale | Intuition | existant_maj | rdb_inferred | `Pénétration Mentale.wiki` |
 | 31424 | Pénétration Mentale Renforcée | Envision | existant_maj | rdb_only | `Pénétration Mentale Renforcée.wiki` |
-| 3751 | Pétrification Désespérée | Deadly Petrifaction | existant_maj | wiki_us_2026-05-08 | `Pétrification Désespérée.wiki` |
+| 3751 | Pétrification Désespérée | Deadly Petrification | existant_maj | wiki_fr | `Pétrification Désespérée.wiki` |
 | 3181 | Racines de Mère Nature | Root of Mother Nature | existant_maj | wiki_us_2026-05-09 | `Racines de Mère Nature.wiki` |
 | 21304 | Rafale d'Energie | Mighty Energy Beat | existant_maj | wiki_us_2026-05-09 | `Rafale d'Energie.wiki` |
 | 2055 | Rafale de Spiracles | Spiracle Cannon | existant_maj | wiki_us_2026-05-09 | `Rafale de Spiracles.wiki` |
@@ -512,6 +512,7 @@
 | 31320 | Sagesse de la Salamandre | Grim Attrition | existant_maj | rdb_inferred | `Sagesse de la Salamandre.wiki` |
 | 4207 | Sanctuaire Céleste | Celestial Sanctuary | existant_maj | wiki_us_2026-05-08 | `Sanctuaire Céleste.wiki` |
 | 64804 | Sang d'Outre-tombe | Blood of the Underworld | existant_maj | wiki_us_2026-05-08 | `Sang d'Outre-tombe.wiki` |
+| 63408 | Sauveur de lumière | Light Saver | nouveau | rdb_inferred | `Sauveur de lumière.wiki` |
 | 63602 | Sceau Abyssal | Dark Water Seal | existant_maj | wiki_us_2026-05-08 | `Sceau Abyssal.wiki` |
 | 3622 | Sceau de Gaïa | Seal of Gaia | existant_maj | wiki_us_2026-05-09 | `Sceau de Gaïa.wiki` |
 | 4901 | Sceau de Halisha | Seal of Halisha | existant_maj | wiki_us_2026-05-09 | `Sceau de Halisha.wiki` |
@@ -534,7 +535,7 @@
 | 21203 | Souffle Mortel Putride Renforcé | No Mercy | existant_maj | rdb_only | `Souffle Mortel Putride Renforcé.wiki` |
 | 41402 | Souffle d'Angoisse | Enchanted Slash | existant_maj | rdb_inferred | `Souffle d'Angoisse.wiki` |
 | 41403 | Souffle d'Angoisse Renforcé | Swift Enchanter | existant_maj | rdb_only | `Souffle d'Angoisse Renforcé.wiki` |
-| 41332 | Souffle d'Energie | Breath of Life | existant_maj | rdb_inferred | `Souffle d'Energie.wiki` |
+| 41332 | Souffle d'Energie | Breath of Life | existant_maj | rdb_only | `Souffle d'Energie.wiki` |
 | 41102 | Souffle de Gaïa | Earth Shatter | existant_maj | rdb_inferred | `Souffle de Gaïa.wiki` |
 | 41103 | Souffle de Gaïa Renforcé | Short Temper | existant_maj | rdb_only | `Souffle de Gaïa Renforcé.wiki` |
 | 63431 | Soutien Magique | Magic Support | existant_maj | wiki_us_2026-05-09 | `Soutien Magique.wiki` |

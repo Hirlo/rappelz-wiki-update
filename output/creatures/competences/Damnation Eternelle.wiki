@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=45130 | EN=Curse of Impurity | icon=icon_partDevil_act_purecurse -->
+<!-- Client FR 2021-04-05 | skill_id=45130 | EN=Curse of Impurity | icon=icon_partdevil_act_purecurse -->
 {{Compétence Familier 5col
 |Compétence = Damnation Eternelle
 |libellé = La cible maudite subit davantage de dégâts.

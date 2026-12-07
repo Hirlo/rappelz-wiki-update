@@ -1,0 +1,136 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Sauveur de lumière
+|icon = [[Image:Sauveur de lumière.png]]
+
+|cast = 1.5s
+|cool = 1min
+|durn = 30min
+
+|tick = 
+|rnge = 1
+|desc = Diminuer la quantité de menace générée.
+
+|typeMagic = lumière
+|typeAttck = 
+|typeBenef = autobuff
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = MP 25
+|MPpLvl  = MP +10
+|MPcard  = MP -2
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sauveur de lumière Niv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Magie auto-bienfait lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminuer la quantité de menace générée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +3min
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
+|12lv = 12
+|13lv = 13
+|14lv = 14
+|15lv = 15
+|16lv = 16
+|17lv = 17
+|18lv = 18
+|19lv = 19
+|20lv = 20
+
+<!-- coût en JP par niveau -->
+| 1jp = 180
+| 2jp = 600
+| 3jp = 1240
+| 4jp = 2700
+| 5jp = 4500
+| 6jp = 7850
+| 7jp = 10900
+| 8jp = 14200
+| 9jp = 21600
+|10jp = 26800
+|11jp = 39000
+|12jp = 46200
+|13jp = 54000
+|14jp = 76100
+|15jp = 87400
+|16jp = 121000
+|17jp = 137000
+|18jp = 154000
+|19jp = 216000
+|20jp = 253000
+
+<!-- coût en MP par utilisation -->
+| 1mp = 25
+| 2mp = 35
+| 3mp = 45
+| 4mp = 55
+| 5mp = 65
+| 6mp = 75
+| 7mp = 85
+| 8mp = 95
+| 9mp = 105
+|10mp = 115
+|11mp = 125
+|12mp = 135
+|13mp = 145
+|14mp = 155
+|15mp = 165
+|16mp = 175
+|17mp = 185
+|18mp = 195
+|19mp = 205
+|20mp = 215
+
+<!-- prérequis par classe -->
+|preSkill.Clerc = [[Arme Lumineuse]] Lv1
+| 1JLv.Clerc = 20
+| 2JLv.Clerc = 20
+| 3JLv.Clerc = 20
+| 4JLv.Clerc = 20
+| 5JLv.Clerc = 20
+| 6JLv.Clerc = 20
+| 7JLv.Clerc = 30
+| 8JLv.Clerc = 30
+| 9JLv.Clerc = 40
+|10JLv.Clerc = 40
+
+|preSkill.Sage = [[Arme Lumineuse]] Lv11
+|11JLv.Sage = 10
+|12JLv.Sage = 10
+|13JLv.Sage = 10
+|14JLv.Sage = 10
+|15JLv.Sage = 20
+|16JLv.Sage = 20
+|17JLv.Sage = 30
+|18JLv.Sage = 30
+|19JLv.Sage = 40
+|20JLv.Sage = 40
+
+|preSkill.Prêtre = [[Arme Lumineuse]] Lv11
+|11JLv.Prêtre = 10
+|12JLv.Prêtre = 10
+|13JLv.Prêtre = 10
+|14JLv.Prêtre = 10
+|15JLv.Prêtre = 20
+|16JLv.Prêtre = 20
+|17JLv.Prêtre = 30
+|18JLv.Prêtre = 30
+|19JLv.Prêtre = 40
+|20JLv.Prêtre = 40
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

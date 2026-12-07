@@ -34,19 +34,23 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = 
 | 1JLv.Archidruide = 0
 | 2JLv.Archidruide = 0
+| 3JLv.Archidruide = 116
 
 |preSkill.Kahuna = 
 | 1JLv.Kahuna = 0
 | 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

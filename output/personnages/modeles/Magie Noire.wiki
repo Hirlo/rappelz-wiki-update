@@ -29,24 +29,29 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- coût en MP par utilisation -->
 | 1mp = 40
 | 2mp = 50
+| 3mp = 60
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
 |1fx1 = 1 MP
 |2fx1 = 2 MP
+|3fx1 = 3 MP
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = 
 | 1JLv.Nécromancien = 0
 | 2JLv.Nécromancien = 0
+| 3JLv.Nécromancien = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

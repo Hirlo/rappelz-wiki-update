@@ -1,6 +1,10 @@
 {{Arbre de compétence
 | NAME       = Elémentaliste
 | IMAGENAME  = elémentaliste.png
+| JOB0       = Adepte
+| JOB1       = Mage
+| JOB2       = Elémentaliste
+| JOB3       = none
 | JOB CHANGE = 2
 | SKILL11    = Maîtrise d'Arme du Mage
 | SKILL21    = Défense Psychologique

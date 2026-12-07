@@ -29,20 +29,24 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente Vitesse d'attaque de
 |1fx1 = 5%
 |2fx1 = 10%
+|3fx1 = 15%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = 
 | 1JLv.Templier = 0
 | 2JLv.Templier = 0
+| 3JLv.Templier = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

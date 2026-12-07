@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=7904 | EN=Encouragement: Str/Int | icon=icon_skill_active_0278 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Stimulation: Force, Intelligence
 |libellé = Augmente la force et l'intelligence de l'utilisateur et des membres de son groupe situés à proximité. Cette compétence est affectée par les objets et les compétences.
 |incantation = 1 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 10
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 98
 |Inc1 = 21
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 98
+|Inc2 = 21
+|SgnAp2 = 
 |CP = 1
 |Req1 = 
 |Req2 = 

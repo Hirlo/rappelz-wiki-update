@@ -27,6 +27,9 @@
 | 4lv = 4
 | 5lv = 5
 | 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
 
 <!-- coût en JP par niveau -->
 | 1jp = 120000000
@@ -35,6 +38,9 @@
 | 4jp = 1580000000
 | 5jp = 2080000000
 | 6jp = 2147483647
+| 7jp = 2147483647
+| 8jp = 0
+| 9jp = 0
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Souffle d'Angoisse]] Lv1
@@ -44,6 +50,9 @@
 | 4JLv.Kahuna = 100
 | 5JLv.Kahuna = 103
 | 6JLv.Kahuna = 106
+| 7JLv.Kahuna = 109
+| 8JLv.Kahuna = 115
+| 9JLv.Kahuna = 118
 
 }}<noinclude>
 {{Compétence/présentation}}

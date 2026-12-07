@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=45131 | EN=One Winged Embrace | icon=icon_partDevil_act_hug -->
+<!-- Client FR 2021-04-05 | skill_id=45131 | EN=One Winged Embrace | icon=icon_partdevil_act_hug -->
 {{Compétence Familier 5col
 |Compétence = Réconfort du Maître
 |libellé = Annule tous les dégâts infligés au maître de la créature.

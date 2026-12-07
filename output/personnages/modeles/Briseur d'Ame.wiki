@@ -52,6 +52,12 @@
 | 3lv = 3
 | 4lv = 4
 | 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
+|11lv = 11
 
 <!-- coût en JP par niveau -->
 | 1jp = 43400
@@ -59,6 +65,12 @@
 | 3jp = 97100
 | 4jp = 152000
 | 5jp = 241000
+| 6jp = 243000
+| 7jp = 709000
+| 8jp = 2068000
+| 9jp = 6035000
+|10jp = 17613000
+|11jp = 51402000
 
 <!-- coût en MP par utilisation -->
 | 1mp = 120
@@ -66,6 +78,12 @@
 | 3mp = 160
 | 4mp = 180
 | 5mp = 200
+| 6mp = 220
+| 7mp = 240
+| 8mp = 260
+| 9mp = 280
+|10mp = 300
+|11mp = 320
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Dégâts fixes
@@ -100,6 +118,14 @@
 | 3JLv.Paladin = 30
 | 4JLv.Paladin = 30
 | 5JLv.Paladin = 40
+
+|preSkill.Templier = [[Lame Mystérieuse]] Lv1
+| 6JLv.Templier = 0
+| 7JLv.Templier = 0
+| 8JLv.Templier = 0
+| 9JLv.Templier = 0
+|10JLv.Templier = 0
+|11JLv.Templier = 0
 
 }}<noinclude>
 {{Compétence/présentation}}

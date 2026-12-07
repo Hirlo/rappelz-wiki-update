@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=7112 | EN=Creation: Death Gladiator Potion | icon=icon_skill_passive_0078 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Création : Potion de Gladiateur de la Mort
 |libellé = Créé une potion augmentant la Force, l'Attaque et l'Esquive pendant 1 heure. Nécessite un Flacon Vide. Disparaît au bout de 24 heures. Cette compétence est affectée par les objet et autres compétences.
 |incantation = 5 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 2
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 2000
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 2000
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 1
 |Req1 = 
 |Req2 = 

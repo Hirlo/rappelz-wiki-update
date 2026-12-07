@@ -1,0 +1,3 @@
+{{#invoke:Quêtes|serie|Joyau perdu}}
+
+[[Catégorie:Quêtes]]

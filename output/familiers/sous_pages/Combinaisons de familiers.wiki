@@ -1,0 +1,18 @@
+<!-- CATALOGUE_DEBUT -->
+== Bonus par stade (S0 à S5) ==
+{| class="wikitable sortable" style="width:100%;"
+! Stade !! Bonus de stats !! Durabilité de carte !! Emplacements d'artefact/équipement !! Points de compétence (JP) bonus
+|-
+| style="text-align:center;" | '''Stade 0 (S0)''' || style="text-align:center;" | 0% || style="text-align:center;" | — || style="text-align:center;" | 2 || style="text-align:center;" | 0
+|-
+| style="text-align:center;" | '''Stade 1 (S1)''' || style="text-align:center;" | +3% || style="text-align:center;" | 18 || style="text-align:center;" | 3 || style="text-align:center;" | +8
+|-
+| style="text-align:center;" | '''Stade 2 (S2)''' || style="text-align:center;" | +6% || style="text-align:center;" | 16 || style="text-align:center;" | 3 || style="text-align:center;" | +16
+|-
+| style="text-align:center;" | '''Stade 3 (S3)''' || style="text-align:center;" | +10% || style="text-align:center;" | 14 || style="text-align:center;" | 4 || style="text-align:center;" | +24
+|-
+| style="text-align:center;" | '''Stade 4 (S4)''' || style="text-align:center;" | +14% || style="text-align:center;" | 12 || style="text-align:center;" | 5 || style="text-align:center;" | +32
+|-
+| style="text-align:center;" | '''Stade 5 (S5)''' || style="text-align:center;" | +20% || style="text-align:center;" | 10 || style="text-align:center;" | 6 || style="text-align:center;" | +40
+|}
+<!-- CATALOGUE_FIN -->

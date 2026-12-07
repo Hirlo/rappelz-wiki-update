@@ -7,11 +7,14 @@ preserving existing effect columns (Val1/Inc1/SgnAp1) from Wiki FR when present.
 
 import json
 import re
+import struct
 import unicodedata
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-OUT_DIR = Path(__file__).resolve().parent.parent / "output/creatures/competences"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data"
+RDB_DIR = BASE_DIR / "extracted/rdb"
+OUT_DIR = BASE_DIR / "output/creatures/competences"
 TAG_RE = re.compile(r"<[^>]+>")
 
 
@@ -124,6 +127,20 @@ def main():
                     prev = m["evo_by_lv"].get(lv)
                     if prev is None or evo < prev:
                         m["evo_by_lv"][lv] = evo
+
+    # Also include all spiritual-pet random skills from db_summonrandomskill.rdb
+    rand_path = RDB_DIR / "db_summonrandomskill.rdb"
+    if rand_path.exists():
+        rb = rand_path.read_bytes()
+        rcnt = struct.unpack_from("<I", rb, 128)[0]
+        for i in range(rcnt):
+            vals = struct.unpack_from("<17i", rb, 132 + i * 68)
+            scnt = vals[1]
+            for sid in vals[2:2 + min(scnt, 15)]:
+                if sid > 0 and sid in skill_by_id and sid not in creature_skill_meta:
+                    nm = skill_by_id[sid].get("name_fr", "")
+                    default_max = 15 if nm.startswith("Unité") else (5 if re.match(r"^Carte\s*:", nm, re.I) else 10)
+                    creature_skill_meta[sid] = {"max_lv": default_max, "evo_by_lv": {}, "trees": set()}
 
     by_name: dict[str, tuple[dict, dict]] = {}
     for sid, meta in sorted(creature_skill_meta.items()):

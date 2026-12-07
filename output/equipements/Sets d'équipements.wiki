@@ -1,0 +1,145 @@
+Cette page recense les '''54 sets d'équipements''' de Rappelz et leurs bonus de panoplie.
+
+Voir aussi : [[Équipements]] | [[Armes]] | [[Armures]]
+
+{| class="wikitable sortable" style="width:100%;"
+! Set !! Pièces !! Bonus de panoplie !! Équipements du set
+|-
+| '''Ensemble du Dragon Blanc - Arme/Armure''' || style="text-align:center;" | 2 pièces || HP Max +10% || Ancien Habit du Dragon Blanc, Ancien Haubert du Dragon Blanc, Ancienne Cuirasse du Dragon Blanc, Ancienne Tunique du Dragon Blanc, Anciennes Bottes d'Invocation du Dragon Blanc, Anciennes Bottes de Chasse du Dragon Blanc, Anciennes Bottes de Guerre du Dragon Blanc, Anciennes Bottes de Magie du Dragon Blanc, Anciens Gants d'Invocation du Dragon Blanc, Anciens Gants de Chasse du Dragon Blanc…
+|-
+| '''Ensemble du Dragon Blanc - Arme/Armure''' || style="text-align:center;" | 2 pièces || MP Max +10% || Ancien Habit du Dragon Blanc, Ancien Haubert du Dragon Blanc, Ancienne Cuirasse du Dragon Blanc, Ancienne Tunique du Dragon Blanc, Anciennes Bottes d'Invocation du Dragon Blanc, Anciennes Bottes de Chasse du Dragon Blanc, Anciennes Bottes de Guerre du Dragon Blanc, Anciennes Bottes de Magie du Dragon Blanc, Anciens Gants d'Invocation du Dragon Blanc, Anciens Gants de Chasse du Dragon Blanc…
+|-
+| '''Ensemble du Dragon Blanc - Arme/Armure''' || style="text-align:center;" | 3 pièces || Toutes stats de base +10 || Ancien Habit du Dragon Blanc, Ancien Haubert du Dragon Blanc, Ancienne Cuirasse du Dragon Blanc, Ancienne Tunique du Dragon Blanc, Anciennes Bottes d'Invocation du Dragon Blanc, Anciennes Bottes de Chasse du Dragon Blanc, Anciennes Bottes de Guerre du Dragon Blanc, Anciennes Bottes de Magie du Dragon Blanc, Anciens Gants d'Invocation du Dragon Blanc, Anciens Gants de Chasse du Dragon Blanc…
+|-
+| '''Ensemble du Dragon Blanc - Arme/Armure''' || style="text-align:center;" | 5 pièces || — || Ancien Habit du Dragon Blanc, Ancien Haubert du Dragon Blanc, Ancienne Cuirasse du Dragon Blanc, Ancienne Tunique du Dragon Blanc, Anciennes Bottes d'Invocation du Dragon Blanc, Anciennes Bottes de Chasse du Dragon Blanc, Anciennes Bottes de Guerre du Dragon Blanc, Anciennes Bottes de Magie du Dragon Blanc, Anciens Gants d'Invocation du Dragon Blanc, Anciens Gants de Chasse du Dragon Blanc…
+|-
+| '''Ensemble de la Griffe-Noire - Arme/Armure''' || style="text-align:center;" | 2 pièces || HP Max +10% || Ancien Habit de la Griffe-Noire, Ancien Haubert de la Griffe-Noire, Ancienne Cuirasse de la Griffe-Noire, Ancienne Tunique de la Griffe-Noire, Anciennes Bottes d'Invocation de la Griffe-Noire, Anciennes Bottes de Chasse de la Griffe-Noire, Anciennes Bottes de Guerre de la Griffe-Noire, Anciennes Bottes de Magie de la Griffe-Noire, Anciens Gants d'Invocation de la Griffe-Noire, Anciens Gants de Chasse de la Griffe-Noire…
+|-
+| '''Ensemble de la Griffe-Noire - Arme/Armure''' || style="text-align:center;" | 2 pièces || MP Max +10% || Ancien Habit de la Griffe-Noire, Ancien Haubert de la Griffe-Noire, Ancienne Cuirasse de la Griffe-Noire, Ancienne Tunique de la Griffe-Noire, Anciennes Bottes d'Invocation de la Griffe-Noire, Anciennes Bottes de Chasse de la Griffe-Noire, Anciennes Bottes de Guerre de la Griffe-Noire, Anciennes Bottes de Magie de la Griffe-Noire, Anciens Gants d'Invocation de la Griffe-Noire, Anciens Gants de Chasse de la Griffe-Noire…
+|-
+| '''Ensemble de la Griffe-Noire - Arme/Armure''' || style="text-align:center;" | 3 pièces || Toutes stats de base +20 || Ancien Habit de la Griffe-Noire, Ancien Haubert de la Griffe-Noire, Ancienne Cuirasse de la Griffe-Noire, Ancienne Tunique de la Griffe-Noire, Anciennes Bottes d'Invocation de la Griffe-Noire, Anciennes Bottes de Chasse de la Griffe-Noire, Anciennes Bottes de Guerre de la Griffe-Noire, Anciennes Bottes de Magie de la Griffe-Noire, Anciens Gants d'Invocation de la Griffe-Noire, Anciens Gants de Chasse de la Griffe-Noire…
+|-
+| '''Ensemble de la Griffe-Noire - Arme/Armure''' || style="text-align:center;" | 5 pièces || — || Ancien Habit de la Griffe-Noire, Ancien Haubert de la Griffe-Noire, Ancienne Cuirasse de la Griffe-Noire, Ancienne Tunique de la Griffe-Noire, Anciennes Bottes d'Invocation de la Griffe-Noire, Anciennes Bottes de Chasse de la Griffe-Noire, Anciennes Bottes de Guerre de la Griffe-Noire, Anciennes Bottes de Magie de la Griffe-Noire, Anciens Gants d'Invocation de la Griffe-Noire, Anciens Gants de Chasse de la Griffe-Noire…
+|-
+| '''Ensemble de Brise-Dune - Arme/Armure''' || style="text-align:center;" | 2 pièces || HP Max +10% || Ancien Habit de Brise-Dune, Ancien Haubert de Brise-Dune, Ancienne Cuirasse de Brise-Dune, Ancienne Tunique de Brise-Dune, Anciennes Bottes d'Invocation de Brise-Dune, Anciennes Bottes de Chasse de Brise-Dune, Anciennes Bottes de Guerre de Brise-Dune, Anciennes Bottes de Magie de Brise-Dune, Anciens Gants d'Invocation de Brise-Dune, Anciens Gants de Chasse de Brise-Dune…
+|-
+| '''Ensemble de Brise-Dune - Arme/Armure''' || style="text-align:center;" | 2 pièces || MP Max +10% || Ancien Habit de Brise-Dune, Ancien Haubert de Brise-Dune, Ancienne Cuirasse de Brise-Dune, Ancienne Tunique de Brise-Dune, Anciennes Bottes d'Invocation de Brise-Dune, Anciennes Bottes de Chasse de Brise-Dune, Anciennes Bottes de Guerre de Brise-Dune, Anciennes Bottes de Magie de Brise-Dune, Anciens Gants d'Invocation de Brise-Dune, Anciens Gants de Chasse de Brise-Dune…
+|-
+| '''Ensemble de Brise-Dune - Arme/Armure''' || style="text-align:center;" | 3 pièces || Toutes stats de base +30 || Ancien Habit de Brise-Dune, Ancien Haubert de Brise-Dune, Ancienne Cuirasse de Brise-Dune, Ancienne Tunique de Brise-Dune, Anciennes Bottes d'Invocation de Brise-Dune, Anciennes Bottes de Chasse de Brise-Dune, Anciennes Bottes de Guerre de Brise-Dune, Anciennes Bottes de Magie de Brise-Dune, Anciens Gants d'Invocation de Brise-Dune, Anciens Gants de Chasse de Brise-Dune…
+|-
+| '''Ensemble de Brise-Dune - Arme/Armure''' || style="text-align:center;" | 5 pièces || — || Ancien Habit de Brise-Dune, Ancien Haubert de Brise-Dune, Ancienne Cuirasse de Brise-Dune, Ancienne Tunique de Brise-Dune, Anciennes Bottes d'Invocation de Brise-Dune, Anciennes Bottes de Chasse de Brise-Dune, Anciennes Bottes de Guerre de Brise-Dune, Anciennes Bottes de Magie de Brise-Dune, Anciens Gants d'Invocation de Brise-Dune, Anciens Gants de Chasse de Brise-Dune…
+|-
+| '''Ailes de Chérubin''' || style="text-align:center;" | 4 pièces || HP Max +2000, MP Max +1000, Force / Vitalité / Agilité / Dextérité / Intelligence / Sagesse / Chance / Vit.Dépl +30 || —
+|-
+| '''Ailes de Séraphin''' || style="text-align:center;" | 4 pièces || HP Max +1800, MP Max +800, Force / Vitalité / Agilité / Dextérité / Intelligence / Sagesse / Chance / Vit.Dépl +25 || —
+|-
+| '''Ailes d'Ange''' || style="text-align:center;" | 4 pièces || HP Max +1600, MP Max +600, Force / Vitalité / Agilité / Dextérité / Intelligence / Sagesse / Chance / Vit.Dépl +20 || —
+|-
+| '''Phénix Sombre''' || style="text-align:center;" | 3 pièces || Force / Vitalité / Déf.Phys +10% || Bottes du Croisé Porte-Espoir, Croisé Porte-Espoir, Gants du Croisé Porte-Espoir
+|-
+| '''Sylphid Noble''' || style="text-align:center;" | 3 pièces || Vitalité / Agilité / Dextérité / Déf.Phys / Vit.Att +10% || Bottes du Justicier Porte-Espoir, Gants du Justicier Porte-Espoir, Justicier Porte-Espoir
+|-
+| '''Ergon Cratos''' || style="text-align:center;" | 3 pièces || Intelligence / Sagesse / Déf.Mag / Préc.Mag / Rés.Mag / MP Max +10% || Bottes de l'Oracle Porte-Espoir, Ensorcelleur Porte-Espoir, Gants de l'Oracle Porte-Espoir
+|-
+| '''Magistère Lumineux''' || style="text-align:center;" | 3 pièces || Chance / Déf.Phys / Vit.Dépl / Précision / Taux Crit. +10% || Bottes du Maître Porte-Espoir, Gants du Maître Porte-Espoir, Maître Porte-Espoir
+|-
+| '''Ensemble de Guerrier Maître''' || style="text-align:center;" | 4 pièces || Force / Vitalité / Att.Phys / Taux Crit. +10%, HP Max +1500 || Armure de Maître d'Hecktor, Bottes de Maître d'Hecktor, Casque de Maître d'Hecktor, Casque de Maître d'Hecktor Défensif [Arcane], Casque de Maître d'Hecktor Défensif [Blocage], Casque de Maître d'Hecktor Défensif [Chasseur], Casque de Maître d'Hecktor Défensif [Energie], Casque de Maître d'Hecktor Défensif [Providence], Casque de Maître d'Hecktor Défensif [Pénétration], Casque de Maître d'Hecktor Défensif [Tranchant]…
+|-
+| '''Ensemble de Chasseur Maître''' || style="text-align:center;" | 4 pièces || Agilité / Dextérité / Vit.Att / Précision +10%, HP Max +1500 || Armure de Maître du Chasseur, Bottes de Maître du Chasseur, Casque de Maître du Chasseur, Casque de Maître du Chasseur Défensif [Arcane], Casque de Maître du Chasseur Défensif [Blocage], Casque de Maître du Chasseur Défensif [Chasseur], Casque de Maître du Chasseur Défensif [Energie], Casque de Maître du Chasseur Défensif [Providence], Casque de Maître du Chasseur Défensif [Pénétration], Casque de Maître du Chasseur Défensif [Tranchant]…
+|-
+| '''Ensemble de Magicien Maître''' || style="text-align:center;" | 4 pièces || Intelligence / Sagesse / Déf.Mag / Préc.Mag / Rés.Mag +10%, MP Max +1000 || Armure de Maître d'Echion, Bottes de Maître d'Echion, Bottes de Maître du Chasseur, Casque de Maître d'Echion, Casque de Maître d'Echion Défensif [Arcane], Casque de Maître d'Echion Défensif [Blocage], Casque de Maître d'Echion Défensif [Chasseur], Casque de Maître d'Echion Défensif [Energie], Casque de Maître d'Echion Défensif [Providence], Casque de Maître d'Echion Défensif [Pénétration]…
+|-
+| '''Ensemble d'Invocateur Maître''' || style="text-align:center;" | 4 pièces || Dextérité / Sagesse / Déf.Mag / Vit.Incant / Rés.Mag +10%, MP Max +1000 || Armure de Maître de Moesa, Bottes de Maître de Moesa, Casque de Maître de Moesa, Casque de Maître de Moesa Défensif [Arcane], Casque de Maître de Moesa Défensif [Blocage], Casque de Maître de Moesa Défensif [Chasseur], Casque de Maître de Moesa Défensif [Energie], Casque de Maître de Moesa Défensif [Providence], Casque de Maître de Moesa Défensif [Pénétration], Casque de Maître de Moesa Défensif [Tranchant]…
+|-
+| '''Ensemble de l'impassible Arnessa''' || style="text-align:center;" | 3 pièces || Vitalité +200, Force +-150, HP Max +15%, MP Max +-50% || Chaos d'Arnessa, Dormeuses d'Arnessa, Inspiration d'Arnessa
+|-
+| '''Ensemble du sanguinaire Endieron''' || style="text-align:center;" | 3 pièces || Force / Att.Phys +10%, Ignore Déf.Phys +45% || Anneau d'Endieron, Ceinture d'Endieron, Chandeliers d'Endieron
+|-
+| '''Ensemble du geôlier Sylarion''' || style="text-align:center;" | 3 pièces || Vitalité +-100, Agilité / Dextérité +12% || Ceinture de Sylarion, Clous de Sylarion, Ecrou de Sylarion
+|-
+| '''Ensemble de l’étincelant Selaim''' || style="text-align:center;" | 3 pièces || — || Ceinture de Selaim, Cercle de Selaim, Etoiles de Selaim
+|-
+| '''Ensemble du prophète Seiren''' || style="text-align:center;" | 3 pièces || Sagesse / MP Max +25% || Complainte de Seiren, Seiren l'Obscur, Tourment de Seiren
+|-
+| '''Ensemble du voyageur Armon''' || style="text-align:center;" | 3 pièces || Intelligence / Att.Mag +6%, Ignore Déf.Mag +45% || Anneau d'Armon, Ceinture d'Armon, Créoles d'Armon
+|-
+| '''Ensemble du Gardien de la Terre''' || style="text-align:center;" | 3 pièces || Régén.MP +150%, Vitalité / Sagesse +15%, MP Max +-50% || Ceinture de la Terre, Circulation de la Terre, Corne de la Terre
+|-
+| '''Ensemble de l'harmonieuse Lamia''' || style="text-align:center;" | 3 pièces || Force / Intelligence +10% || Caresse de Lamia, Ceinture de Lamia, Larmes de Lamia
+|-
+| '''Ensemble du héros Raksasi''' || style="text-align:center;" | 3 pièces || For/Vit/Agi/Dex/Int/Sag +40, HP Max / MP Max +8% || Ange de Raksasi, Ceinture de Raksasi, Esprit de Raksasi
+|-
+| '''Ensemble du héros Rudra''' || style="text-align:center;" | 3 pièces || — || Anneau de Rudra, Ceinture de Rudra, Fragment de Rudra
+|-
+| '''Armure Millénaire''' || style="text-align:center;" | 4 pièces || — || Armure de Lima d'Invocateur Maître, Armure de Lima de Chasseur Maître, Armure de Lima de Guerrier Maître, Armure de Lima de Mage Maître, Bottes de la Veuve Noire de Maître, Casque de Médusa de Maître, Gants de Draco de Maître
+|-
+| '''Armure Millénaire''' || style="text-align:center;" | 4 pièces || Déf.Mag / HP Max +10%, Taux Crit. +7, Force Crit. +14 || Armure de Lima d'Invocateur Maître, Armure de Lima de Chasseur Maître, Armure de Lima de Guerrier Maître, Armure de Lima de Mage Maître, Bottes de la Veuve Noire de Maître, Casque Amélioré de Médusa, Casque de Médusa de Maître, Gants de Draco de Maître
+|-
+| '''Set du Gouverneur Mach''' || style="text-align:center;" | 3 pièces || Force / Vitalité / Agilité / Intelligence / Att.Phys +15% || Armure Améliorée de Mach, Armure du Gouverneur Mach, Bottes Améliorées de Mach, Bottes du Gouverneur Mach, Gants Améliorés de Mach, Gants du Gouverneur Mach
+|-
+| '''Set du Gouverneur Daman''' || style="text-align:center;" | 3 pièces || Force / Vitalité / Agilité / Intelligence / Att.Phys +15% || Armure Améliorée de Daman, Armure du Gouverneur Daman, Bottes Améliorées de Daman, Bottes du Gouverneur Daman, Gants Améliorés de Daman, Gants du Gouverneur Daman
+|-
+| '''Set du Gouverneur Nemon''' || style="text-align:center;" | 3 pièces || Force / Vitalité / Agilité / Intelligence / Att.Mag +15% || Armure Améliorée de Nemon, Armure du Gouverneur Nemon, Bottes Améliorées de Nemon, Bottes du Gouverneur Nemon, Gants Améliorés de Nemon, Gants du Gouverneur Nemon
+|-
+| '''Set du Gouverneur Skadi''' || style="text-align:center;" | 3 pièces || Force / Vitalité / Agilité / Intelligence / Att.Phys / Att.Mag +15% || Bottes Améliorées de Skadi, Bottes du Gouverneur Skadi, Gants Améliorés de Skadi, Gants du Gouverneur Skadi, Veste Améliorée de Skadi, Veste du Gouverneur Skadi
+|-
+| '''Set de Devildom''' || style="text-align:center;" | 4 pièces || For/Vit/Agi/Dex/Int/Sag +15%, Att.Phys / Att.Mag +15%, HP Max / MP Max +5% || Armure d'Inferno, Armure de Fluminis, Armure de Nusylite, Armure de Reviac, Armure de la Purge du Devildom : Archidruide, Armure de la Purge du Devildom : Berserker, Armure de la Purge du Devildom : Bestiaire, Armure de la Purge du Devildom : Démoniste, Armure de la Purge du Devildom : Erudit, Armure de la Purge du Devildom : Exécuteur…
+|-
+| '''Set d'Accessoires de Yushiva - Boucles d'oreilles/Collier''' || style="text-align:center;" | 2 pièces || For/Vit/Agi/Dex/Int/Sag +30, Taux Crit. +10 || Boucles d'Oreilles Rouges de Yushiva, Ceinture de Yushiva, Ceinture de Yushiva : Ange, Ceinture de Yushiva : Antique, Ceinture de Yushiva : Bête, Ceinture de Yushiva : Dragon, Ceinture de Yushiva : Démon, Ceinture de Yushiva : Humanoïde, Ceinture de Yushiva : Insecte, Ceinture de Yushiva : Mecha…
+|-
+| '''Set d'Accessoires de Yushiva - Boucles d'oreilles/Collier''' || style="text-align:center;" | 3 pièces || For/Vit/Agi/Dex/Int/Sag +70, Déf.Phys / Déf.Mag +5000, Taux Crit. +10 || Boucles d'Oreilles Rouges de Yushiva, Ceinture de Yushiva, Ceinture de Yushiva : Ange, Ceinture de Yushiva : Antique, Ceinture de Yushiva : Bête, Ceinture de Yushiva : Dragon, Ceinture de Yushiva : Démon, Ceinture de Yushiva : Humanoïde, Ceinture de Yushiva : Insecte, Ceinture de Yushiva : Mecha…
+|-
+| '''Set de lave''' || style="text-align:center;" | 6 pièces || Force Crit. +10, HP Max +15% || Ailes de défence en lave, Ailes de lave avancées, Ailes magiques de lave, Ailes physiques de lave, Arbalète en lave, Arc long en lave, Armure en lave, Baguette à deux mains en lave, Baguette à une main en lave, Bottes en lave…
+|-
+| '''Set de lave''' || style="text-align:center;" | 2 pièces || — || Cape de lave, Foxy's Cloak, Masque de lave
+|-
+| '''Ensemble d'accessoires Célestes - Boucles d'oreilles/Pierre du chaos céleste''' || style="text-align:center;" | 3 pièces || For/Vit/Agi/Dex/Int/Sag +100, Force Crit. +5, Taux Crit. +30, Déf.Phys / Déf.Mag +5000 || Bague Céleste, Bague Céleste de la Sorcière, Bague Céleste du Courage, Bague Céleste du Diable, Boucles d'Oreilles Célestes, Boucles d'Oreilles Célestes de la Sorcière, Boucles d'Oreilles Célestes du Courage, Boucles d'Oreilles Célestes du Diable, Collier Céleste, Collier Céleste de la Sorcière…
+|-
+| '''Ensemble d'accessoires Célestes - Boucles d'oreilles/Pierre du chaos céleste''' || style="text-align:center;" | 5 pièces || For/Vit/Agi/Dex/Int/Sag +20, Force Crit. +6, Taux Crit. +10, Att.Phys / Att.Mag +100 || Bague Céleste, Bague Céleste de la Sorcière, Bague Céleste du Courage, Bague Céleste du Diable, Boucles d'Oreilles Célestes, Boucles d'Oreilles Célestes de la Sorcière, Boucles d'Oreilles Célestes du Courage, Boucles d'Oreilles Célestes du Diable, Collier Céleste, Collier Céleste de la Sorcière…
+|-
+| '''Ensemble d'accessoires Célestes - Boucles d'oreilles/Pierre du chaos céleste''' || style="text-align:center;" | 6 pièces || For/Vit/Agi/Dex/Int/Sag +30, Force Crit. +9, Déf.Phys / Déf.Mag +5000, Att.Phys / Att.Mag +200 || Bague Céleste, Bague Céleste de la Sorcière, Bague Céleste du Courage, Bague Céleste du Diable, Boucles d'Oreilles Célestes, Boucles d'Oreilles Célestes de la Sorcière, Boucles d'Oreilles Célestes du Courage, Boucles d'Oreilles Célestes du Diable, Collier Céleste, Collier Céleste de la Sorcière…
+|-
+| '''Ensemble du Sous-Monde Crépusculaire''' || style="text-align:center;" | 4 pièces || For/Vit/Agi/Dex/Int/Sag +20%, Att.Phys / Att.Mag +20%, HP Max / MP Max +10% || Armure du Crépuscule, Bottes du Crépuscule, Casque du Crépuscule, Costume du Crépuscule, Gants du Crépuscule, Habit du Crépuscule, Manteau du Crépuscule
+|-
+| '''Ensemble d'accessoires d'Alcatraz - Boucles d'oreilles/Pierre du chaos en mithril''' || style="text-align:center;" | 3 pièces || For/Vit/Agi/Dex/Int/Sag +150, Force Crit. +8, Taux Crit. +35, Déf.Phys / Déf.Mag +7500 || Anneau d'ombre amélioré en mithril, Anneau d'ombre en mithril, Boucles d'oreilles de la soif de sang améliorées en mithril, Boucles d'oreilles de la soif de sang en mithril, Collier de corruption amélioré en mithril, Collier de corruption en mithril, Pierre du chaos en mithril
+|-
+| '''Ensemble d'accessoires d'Alcatraz - Boucles d'oreilles/Pierre du chaos en mithril''' || style="text-align:center;" | 5 pièces || For/Vit/Agi/Dex/Int/Sag +30, Force Crit. +9, Taux Crit. +15, Att.Phys / Att.Mag +250 || Anneau d'ombre amélioré en mithril, Anneau d'ombre en mithril, Boucles d'oreilles de la soif de sang améliorées en mithril, Boucles d'oreilles de la soif de sang en mithril, Collier de corruption amélioré en mithril, Collier de corruption en mithril, Pierre du chaos en mithril
+|-
+| '''Ensemble d'accessoires d'Alcatraz - Boucles d'oreilles/Pierre du chaos en mithril''' || style="text-align:center;" | 6 pièces || For/Vit/Agi/Dex/Int/Sag +70, Force Crit. +13, Déf.Phys / Déf.Mag +7500, Att.Phys / Att.Mag +500 || Anneau d'ombre amélioré en mithril, Anneau d'ombre en mithril, Boucles d'oreilles de la soif de sang améliorées en mithril, Boucles d'oreilles de la soif de sang en mithril, Collier de corruption amélioré en mithril, Collier de corruption en mithril, Pierre du chaos en mithril
+|-
+| '''Kit du supporter : Attaque''' || style="text-align:center;" | 3 pièces || Att.Phys / Att.Mag / Vit.Att / Vit.Incant / Précision / Préc.Mag / Taux Crit. +5% || Baskets de la Coupe Rappelz : Attaque (14 jours), Baskets de la Coupe Rappelz : Attaque (28 jours), Baskets de la Coupe Rappelz : Attaque (3 jours), Baskets de la Coupe Rappelz : Attaque (7 jours), Casquette de la Coupe Rappelz : Attaque (14 jours), Casquette de la Coupe Rappelz : Attaque (28 jours), Casquette de la Coupe Rappelz : Attaque (3 jours), Casquette de la Coupe Rappelz : Attaque (7 jours), Costume de la Coupe Rappelz : Attaque (14 jours), Costume de la Coupe Rappelz : Attaque (28 jours)…
+|-
+| '''Kit du supporter : Défense''' || style="text-align:center;" | 3 pièces || Déf.Phys / Déf.Mag / Vit.Dépl / Blocage% / Déf.Blocage / Esquive / Rés.Mag / HP Max / MP Max / Régén.HP / Régén.MP / Régén.HP% / Régén.MP% +5% || Baskets de la Coupe Rappelz : Défense (14 jours), Baskets de la Coupe Rappelz : Défense (28 jours), Baskets de la Coupe Rappelz : Défense (3 jours), Baskets de la Coupe Rappelz : Défense (7 jours), Casquette de la Coupe Rappelz : Défense (14 jours), Casquette de la Coupe Rappelz : Défense (28 jours), Casquette de la Coupe Rappelz : Défense (3 jours), Casquette de la Coupe Rappelz : Défense (7 jours), Costume de la Coupe Rappelz : Défense (14 jours), Costume de la Coupe Rappelz : Défense (28 jours)…
+|-
+| '''Set de Hansel et Gretel''' || style="text-align:center;" | 4 pièces || Att.Phys / Att.Mag +1%, Déf.Phys / Déf.Mag +1%, HP Max / MP Max +1% || Chaussures de Hansel et Gretel, Coiffe de Hansel et Gretel, Costume de Hansel et Gretel, Gants de Hansel et Gretel
+|-
+| '''Set de Noël 2015''' || style="text-align:center;" | 4 pièces || Att.Phys / Att.Mag / Vit.Att / Vit.Incant / Précision / Préc.Mag +5%, Taux Crit. +5 || Bottes de Noël, Chapeau de Noël, Costume de Noël, Gants de Noël
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur de Bêtes, Masque de Pucky : Bête
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur d'Humanoïdes, Masque de Pucky : Humanoïde
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur d'Esprits, Masque de Pucky : Esprit
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur d'Anges, Masque de Pucky : Ange
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur de Démons, Masque de Pucky : Démon
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur de Mechas, Masque de Pucky : Mecha
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur de Dragons, Masque de Pucky : Dragon
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur de Morts-Vivants, Masque de Pucky : Mort-Vivant
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur d'Humains, Masque de Pucky : Humain
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur d'Antiques, Masque de Pucky : Antique
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur Universel, Masque de Pucky : Universel
+|-
+| '''Option du set''' || style="text-align:center;" | 2 pièces || Force Crit. +5 || Cape de Tueur Maître, Masque de Pucky : Maître
+|-
+| '''Sylphido''' || style="text-align:center;" | 2 pièces || Toutes stats de base +100 || —
+|}
+
+[[Catégorie:Équipements]]

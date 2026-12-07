@@ -45,6 +45,10 @@
 |22lv = 22
 |23lv = 23
 |24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -71,6 +75,10 @@
 |22jp = 1561000
 |23jp = 1667000
 |24jp = 1773000
+|25jp = 1879000
+|26jp = 1985000
+|27jp = 2091000
+|28jp = 2197000
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Flèches Perçantes]] Lv1
@@ -101,7 +109,11 @@
 |21JLv.Prédateur = 105
 |22JLv.Prédateur = 110
 |23JLv.Prédateur = 115
-|24JLv.Prédateur = 120
+|24JLv.Prédateur = 117
+|25JLv.Prédateur = 119
+|26JLv.Prédateur = 121
+|27JLv.Prédateur = 123
+|28JLv.Prédateur = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

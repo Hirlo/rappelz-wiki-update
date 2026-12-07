@@ -3,7 +3,7 @@
 |icon = [[Image:Miracle.png]]
 
 |cast = 1.5s
-|cool = 30min
+|cool = 2min
 |durn = 
 
 |tick = 

@@ -1,0 +1,230 @@
+
+Lorsque vous tuez un monstre de type Boss dans Rappelz, que ce soit un boss de donjon ou en extérieur (boss dit "de Champ"), il peut vous donner une carte spéciale, appelée carte de Boss. Cette carte peut être équipée à la ceinture (voir le paragraphe sur les [[ceintures]]) et vous offrir des bonus de statistiques et certains effets qui peuvent se déclencher, pour une courte durée, lorsque vous êtes attaqué, ou que vous attaquez un monstre.
+
+Voici la liste des cartes de boss disponibles depuis l'épic 7.4, et leurs effets, classées par ordre de niveau du Boss concerné.
+
+Avec l'Epic 9.5, les cartes de boss peuvent aussi être réunies en collections (indépendamment de celles équipées en ceinture). On constitue ces collections auprès du PNJ Trafiquant. Une seule collection par type de boss est autorisée. Les collections produisent leurs effets dès qu'elles sont dans l'inventaire (un nouvel onglet a été ajouté pour les visualiser).
+
+<imagemap>
+  Image:Collection.png
+  rect 1   1   35  35  [[#Viridyos|]]
+  rect 1   35  35  70  [[#Likirus|]]
+  rect 1   70  35  105 [[#Tialra|]]
+  rect 1   105 35  140 [[#Médusa|]]
+  rect 1   140 35  175 [[#Golem|]]
+  rect 35  1   70  35  [[#Julius|]]
+  rect 35  35  70  70  [[#Soulseeker|]]
+  rect 35  70  70  105 [[#Iilriose|]]
+  rect 35  105 70  140 [[#Veuve Noire|]]
+  rect 35  140 70  175 [[#Meurtrier|]]
+  rect 70  1   105 35  [[#Sorcière Absolue|]]
+  rect 70  35  105 70  [[#Takin|]]
+  rect 70  70  105 105 [[#Furion|]]
+  rect 70  105 105 140 [[#Draco|]]
+  rect 70  140 105 175 [[#Yushiva|]]
+  rect 105 1   140 35  [[#Alizea|]]
+  rect 105 35  140 70  [[#Al-Ibkha|]]
+  rect 105 70  140 105 [[#Toktokkie|]]
+  rect 105 105 140 140 [[#Dragon|]]
+  rect 140 1   175 35  [[#Oforia|]]
+  rect 140 35  175 70  [[#Bâtisse|]]
+  rect 140 70  175 105 [[#Tamahakan|]]
+  rect 140 105 175 140 [[#Mephisto|]]
+  rect 175 1   210 35  [[#Abhuva|]]
+  rect 175 35  210 70  [[#Amarylis|]]
+  rect 175 70  210 105 [[#Draka|]]
+  rect 175 105 210 140 [[#Lilith|]]
+  rect 210 1   245 35  [[#Cri Primal|]]
+  rect 210 35  245 70  [[#Nowpieleon|]]
+  rect 210 70  245 105 [[#Eva|]]
+  rect 210 105 245 140 [[#Esprit|]]
+  rect 245 1   280 35  [[#Taranida|]]
+  rect 245 35  280 70  [[#Raa|]]
+  rect 245 70  280 105 [[#Grewpain|]]
+  rect 245 105 280 140 [[#Courage|]]
+  rect 280 1   305 35  [[#Crustalino|]]
+  rect 280 35  305 70  [[#Anatatos|]]
+  rect 280 70  305 105 [[#Butkadah|]]
+  rect 280 105 305 140 [[#Savoir|]]
+  desc none
+</imagemap>​​
+
+
+
+{| class="article-table"
+|+Bonus cumulés des cartes Collection
+|-
+|Attaque
+|<nowiki>+2560</nowiki>
+|Attaque Magique
+|<nowiki>+2660</nowiki>
+|-
+|Défense
+|<nowiki>+2530</nowiki>
+|Défense Magique
+|<nowiki>+1380</nowiki>
+|-
+|Précision
+|<nowiki>+40</nowiki>
+|Précision Magique
+|<nowiki>+30</nowiki>
+|-
+|Rapidité d'attaque
+|<nowiki>+8</nowiki>
+|Vitesse d'Incantation
+|<nowiki>+5</nowiki>
+|-
+|HP Max.
+|<nowiki>+11650</nowiki>
+|MP Max.
+|<nowiki>+5100</nowiki>
+|-
+|Taux Critique
+|<nowiki>+9</nowiki>
+|Force Critique
+|<nowiki>+70</nowiki>
+|-
+|Esquive
+|<nowiki>+30</nowiki>
+|Apprivoisement
+|<nowiki>+1</nowiki>
+|-
+|Blocage
+|<nowiki>+500</nowiki>
+|
+|
+|-
+|Poids Max.
+|<nowiki>+800</nowiki>
+|
+|
+|}
+
+== Liste des cartes de Boss (61) ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:15%;" | Carte !! style="width:6%;" | Niv. !! style="width:44%;" | Effets !! style="width:8%;" | Qté coll. !! style="width:27%;" | Effet de la collection
+|-
+| style="text-align:center;" | {{ancre|Viridyos|}}[[Fichier:Icone_carte_boss_viridyos.png|frameless|48px]]<br>'''Viridyos''' || data-sort-value="1" style="text-align:center;" | 1 || Force +30<br>Confère une chance d'appliquer du poison pendant 15 secondes sur la cible que vous attaquez. || style="text-align:center;" | 10 || Attaque +30
+|-
+| style="text-align:center;" | {{ancre|Julius|}}[[Fichier:Icone_carte_boss_pretre_julius_ormu.png|frameless|48px]]<br>'''Prêtre Julius Ormu''' || data-sort-value="1" style="text-align:center;" | 1 || Sagesse +30<br>Confère une chance d'appliquer l'effet "silence" (incantation impossible) pendant 7 secondes sur la cible que vous attaquez. || style="text-align:center;" | 10 || Vitesse d'Incantation +2<br>NB : La carte se loot sur le monstre nommé "Grand Prêtre Julius Ormu", il n'existe pas de monstre "Raymond le Svelte".
+|-
+| style="text-align:center;" | {{ancre|Alizea|}}[[Fichier:Icone_carte_boss_alizea.png|frameless|48px]]<br>'''Alizéa''' || data-sort-value="1" style="text-align:center;" | 1 || Chance +20<br>Confère une chance d'obtenir l'effet "Trèfle de Bonne Fortune" (augmentation du taux de drop en cas de mort du monstre) pendant 15 secondes quand vous attaquez. || style="text-align:center;" | 10 || Taux Critique +2
+|-
+| style="text-align:center;" | [[Fichier:Icone_carte_boss_vulcanos.png|frameless|48px]]<br>'''Vulcanos''' || data-sort-value="1" style="text-align:center;" | 1 || Force et Intelligence '''diminuées''' de 7<br>Confère une chance d'obtenir l'effet de "Discipline" pendant 15 sec. en attaquant. (XP du familier + 15%) || style="text-align:center;" | 7 || Apprivoisement +1
+|-
+| style="text-align:center;" | {{ancre|Oforia|}}[[Fichier:Icone_carte_boss_oforia.png|frameless|48px]]<br>'''Oforia''' || data-sort-value="1" style="text-align:center;" | 1 || Vitalité +30<br>Confère une chance d'appliquer l'effet "Souffle Sulfureux" (dommage dans le temps) sur la cible pendant 10 secondes quand vous attaquez. || style="text-align:center;" | 10 || Défense +30
+|-
+| style="text-align:center;" | {{ancre|Abhuva|}}[[Fichier:Icone_carte_boss_abhuva.png|frameless|48px]]<br>'''Abhuva''' || data-sort-value="1" style="text-align:center;" | 1 || Agilité et Dextérité +15<br>Confère une chance de terroriser vos ennemis pendant 5 secondes lorsque vous êtes attaqué. || style="text-align:center;" | 10 || Esquive +5
+|-
+| style="text-align:center;" | {{ancre|Cri Primal|}}[[Fichier:Icone_carte_boss_cri_primal.png|frameless|48px]]<br>'''Cri Primal''' || data-sort-value="1" style="text-align:center;" | 1 || Intelligence +30<br>Confère une chance d'assommer les ennemis qui vous attaquent pendant 3 secondes. || style="text-align:center;" | 10 || Attaque Magique +50
+|-
+| style="text-align:center;" | {{ancre|Taranida|}}[[Fichier:Icone_carte_boss_taranida.png|frameless|48px]]<br>'''Taranida''' || data-sort-value="50" style="text-align:center;" | 50 || Force et Agilité +30<br>Confère une chance d'appliquer l'effet "Immobiliser" pendant 5 secondes lorsque vous attaquez. || style="text-align:center;" | 10 || Attaque +50
+|-
+| style="text-align:center;" | {{ancre|Crustalino|}}[[Fichier:Icone_carte_boss_crustalino.png|frameless|48px]]<br>'''Crustalino''' || data-sort-value="50" style="text-align:center;" | 50 || Force Critique +20 et Agilité +40. || style="text-align:center;" | 10 || Rapidité d'Attaque +3
+|-
+| style="text-align:center;" | {{ancre|Likirus|}}[[Fichier:Icone_carte_boss_likirus.png|frameless|48px]]<br>'''Likirus''' || data-sort-value="50" style="text-align:center;" | 50 || Intelligence +40<br>Augmente les compétences suivantes d'1 niveau : Soins, Eclair Foudroyant, Force du Feu Sacré. || style="text-align:center;" | 10 || Attaque Magique +80
+|-
+| style="text-align:center;" | {{ancre|Sorcière Absolue|}}[[Fichier:Icone_carte_boss_sorciere_absolue.png|frameless|48px]]<br>'''Sorcière Absolue''' || data-sort-value="50" style="text-align:center;" | 50 || Sagesse +40 Max MP +15% || style="text-align:center;" | 10 || Défense Magique +30
+|-
+| style="text-align:center;" | {{ancre|Soulseeker|}}[[Fichier:Icone_carte_boss_soulseeker.png|frameless|48px]]<br>'''Soulseeker''' || data-sort-value="50" style="text-align:center;" | 50 || Dextérité +40<br>Confère une chance d'obtenir l'effet "Hâte soudaine" (vitesse +50) pendant 10 secondes lorsque vous attaquez. || style="text-align:center;" | 10 || Précision +5
+|-
+| style="text-align:center;" | {{ancre|Takin|}}[[Fichier:Icone_carte_boss_takin.png|frameless|48px]]<br>'''Takin''' || data-sort-value="50" style="text-align:center;" | 50 || Force +40<br>Confère une chance d'obtenir l'effet "Eruption sauvage" (vitesse d'attaque +44, défense -120) pendant 7 secondes lorsque vous attaquez. || style="text-align:center;" | 10 || Poids Max. +100
+|-
+| style="text-align:center;" | {{ancre|Al-Ibkha|}}[[Fichier:Icone_carte_boss_al_ihbka.png|frameless|48px]]<br>'''Al-Ihbka''' || data-sort-value="50" style="text-align:center;" | 50 || Intelligence et Dextérité +30<br>Confère une chance d'obtenir l'effet "Magie Soudaine" (temps d'incantation annulé) pendant 5 secondes lorsque vous attaquez. || style="text-align:center;" | 10 || Précision Magique +5
+|-
+| style="text-align:center;" | {{ancre|Bâtisse|}}[[Fichier:Icone_carte_boss_batisse.png|frameless|48px]]<br>'''Bâtisse''' || data-sort-value="50" style="text-align:center;" | 50 || Vitalité +40<br>Augmente les compétences suivantes : Esquive Ultime +2 niveaux, Concentration Mentale +2 niveaux, Premiers Soins +2 niveaux. || style="text-align:center;" | 10 || HP Max. +150
+|-
+| style="text-align:center;" | {{ancre|Amarylis|}}[[Fichier:Icone_carte_boss_amarylis.png|frameless|48px]]<br>'''Amarylis''' || data-sort-value="100" style="text-align:center;" | 100 || Force et Dexterité +50<br>Augmente les compétences suivantes : Eclat Divin +1 niveau, Concentration +1 niveau, Maîtrise de Longue Portée Accélérée +2 niveaux, Maîtrise des Doubles Haches +2 niveaux, Maîtrise de la Hache à deux mains +2 niveaux. || style="text-align:center;" | 7 || Attaque +80<br>Précision +5
+|-
+| style="text-align:center;" | {{ancre|Nowpieleon|}}[[Fichier:Icone_carte_boss_nowpieleon.png|frameless|48px]]<br>'''Nowpieleon''' || data-sort-value="100" style="text-align:center;" | 100 || Dextérité +70<br>Confère une chance d'obtenir l'effet "Sang-froid" (précision +130 critique +9% vitesse -25) pendant 15 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Précision +10
+|-
+| style="text-align:center;" | {{ancre|Raa|}}[[Fichier:Icone_carte_boss_raa.png|frameless|48px]]<br>'''Raa''' || data-sort-value="100" style="text-align:center;" | 100 || Force +70<br>Confère une chance d'obtenir l'effet "Soif de Sang" ("vol" de points de vie à la cible que vous attaquez) pendant 15 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Attaque +100
+|-
+| style="text-align:center;" | {{ancre|Anatatos|}}[[Fichier:Icone_carte_boss_anatatos.png|frameless|48px]]<br>'''Anatatos''' || data-sort-value="100" style="text-align:center;" | 100 || Intelligence et Sagesse +50<br>Confère une chance d'appliquer l'effet Pétrification pendant 5 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Attaque Magique +80<br>Précision Magique +5
+|-
+| style="text-align:center;" | {{ancre|Furion|}}[[Fichier:Icone_carte_boss_furion.png|frameless|48px]]<br>'''Furion''' || data-sort-value="100" style="text-align:center;" | 100 || Vitalité et Sagesse + 50<br>Augmente les compétences : Invocation de l'âme et Double Invocation d'un niveau. || style="text-align:center;" | 7 || HP Max. +200<br>MP Max. +100
+|-
+| style="text-align:center;" | {{ancre|Tialra|}}[[Fichier:Icone_carte_boss_tialra.png|frameless|48px]]<br>'''Tialra''' || data-sort-value="100" style="text-align:center;" | 100 || Sagesse +70<br>Confère une chance d'obtenir une Restauration de hp pendant 15 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Défense Magique +100
+|-
+| style="text-align:center;" | {{ancre|Draka|}}[[Fichier:Icone_carte_boss_draka.png|frameless|48px]]<br>'''Draka''' || data-sort-value="100" style="text-align:center;" | 100 || Agilité +70 et Max HP +15% || style="text-align:center;" | 7 || Rapidité d'Attaque +3<br>HP Max. + 100
+|-
+| style="text-align:center;" | {{ancre|Iilriose|}}[[Fichier:Icone_carte_boss_lilriose.png|frameless|48px]]<br>'''Lilriose''' || data-sort-value="100" style="text-align:center;" | 100 || Force et Vitalité +50<br>Confère une chance d'obtenir l'effet "Bouclier Réflecteur" (renvoie 30% des dégâts) pendant 15 secondes lorsque vous êtes attaqué. || style="text-align:center;" | 7 || HP Max. + 200<br>Poids Max. +200
+|-
+| style="text-align:center;" | {{ancre|Toktokkie|}}[[Fichier:Icone_carte_boss_toktokkie.png|frameless|48px]]<br>'''Toktokkie''' || data-sort-value="100" style="text-align:center;" | 100 || Agilité et Intelligence +50<br>Confère une chance d'appliquer l'effet "Insémination de Colonie d'Insecte" (Défense et Défense magique -30%) sur la cible pendant 10 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Attaque Magique +100<br>Vitesse d'Incantation +3
+|-
+| style="text-align:center;" | {{ancre|Eva|}}[[Fichier:Icone_carte_boss_reine_eva.png|frameless|48px]]<br>'''Reine Eva''' || data-sort-value="100" style="text-align:center;" | 100 || Agilité et Dextérité +50<br>Confère une chance d'obtenir l'effet "Misère de Foi" (vol de MP sur la cible) pendant 15 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Esquive +10<br>Précision +5
+|-
+| style="text-align:center;" | {{ancre|Grewpain|}}[[Fichier:Icone_carte_boss_grewpain.png|frameless|48px]]<br>'''Grewpain''' || data-sort-value="100" style="text-align:center;" | 100 || Intelligence +90<br>Confère une chance d'obtenir l'effet "Bienfait de Protection" (Réduction des dégats de 50%) pendant 2 secondes lorsque vous êtes attaqué || style="text-align:center;" | 7 || Attaque Magique +200
+|-
+| style="text-align:center;" | {{ancre|Butkadah|}}[[Fichier:Icone_carte_boss_butkadah.png|frameless|48px]]<br>'''Butkadah''' || data-sort-value="100" style="text-align:center;" | 100 || Dextérité/Sagesse +80<br>Augmente la compétence suivante : Grâce de Gaïa +2<br>Confère une chance d'infliger l'effet Fléau au monstre attaquant pendant 15 secondes. (Déf. phys. & mag. -30%, Att. Phys. et Vitesse déplacement -15%) || style="text-align:center;" | 5 || Défense Magique +150<br>Précision Magique +5
+|-
+| style="text-align:center;" | {{ancre|Tamahakan|}}[[Fichier:Icone_carte_boss_tamahakan.png|frameless|48px]]<br>'''Tamahakan''' || data-sort-value="1" style="text-align:center;" | 1 || Vitalité +70<br>Confère une chance d'obtenir l'effet Grandeur (Attaque et Attaque Magique + 20%, Rapidité et Rapidité Magique +30% Max HP +20%) pendant 5 secondes lorsque vous attaquez. || style="text-align:center;" | 7 || Défense +100
+|-
+| style="text-align:center;" | {{ancre|Médusa|}}[[Fichier:Icone_carte_boss_medusa.png|frameless|48px]]<br>'''Médusa''' || data-sort-value="100" style="text-align:center;" | 100 || Défense +500<br>Blocage +500<br>+2 provocation skill || style="text-align:center;" | 5 || Blocage +200<br>Défense +150
+|-
+| style="text-align:center;" | {{ancre|Veuve Noire|}}[[Fichier:Icone_carte_boss_veuve_noire.png|frameless|48px]]<br>'''Veuve Noire''' || data-sort-value="100" style="text-align:center;" | 100 || Défense +500/Déf. M. +500<br>Une aura augmentant votre défense vous entoure. +100 def/+100 def.m || style="text-align:center;" | 5 || Défense +150<br>Défense Magique +150
+|-
+| style="text-align:center;" | {{ancre|Draco|}}[[Fichier:Icone_carte_boss_draco.png|frameless|48px]]<br>'''Draco''' || data-sort-value="100" style="text-align:center;" | 100 || Attaque +500<br>Atq. M. +500<br>Applique une aura +100 att<br>magique au groupe || style="text-align:center;" | 5 || Attaque +150<br>Attaque Magique +150
+|-
+| style="text-align:center;" | {{ancre|Dragon|}}[[Fichier:Icone_carte_boss_dragon_squelettique.png|frameless|48px]]<br>'''Dragon Squelettique''' || data-sort-value="100" style="text-align:center;" | 100 || Lorsque vous êtez attaqué, des MP sont perdus à la place des HP . || style="text-align:center;" | 5 || Défense Magique +150<br>MP Max. +300
+|-
+| style="text-align:center;" | {{ancre|Lilith|}}[[Fichier:Icone_carte_boss_lilith.png|frameless|48px]]<br>'''Lilith''' || data-sort-value="100" style="text-align:center;" | 100 || Attaque +600<br>Atq. M. +600<br>Applique l'effet provocation || style="text-align:center;" | 5 || Attaque +200<br>Attaque Magique +200
+|-
+| style="text-align:center;" | {{ancre|Mephisto|}}[[Fichier:Icone_carte_boss_mephisto.png|frameless|48px]]<br>'''Méphisto''' || data-sort-value="100" style="text-align:center;" | 100 || Force critique +50<br>Taux critique +10 . || style="text-align:center;" | 5 || Taux Critique +2<br>Force Critique +10
+|-
+| style="text-align:center;" | {{ancre|Esprit|}}[[Fichier:Icone_carte_boss_esprit_dementiel.png|frameless|48px]]<br>'''Esprit Démentiel''' || data-sort-value="100" style="text-align:center;" | 100 || Défense +800<br>Vitalité +30<br>Chance de recevoir Restauration Démoniaque à chaque Attaque. || style="text-align:center;" | 5 || Défense +150<br>HP Max. + 500
+|-
+| style="text-align:center;" | {{ancre|Courage|}}[[Fichier:Icone_carte_boss_courage_du_grand_maitre_hecktor.png|frameless|48px]]<br>'''Courage du Grand Maître Hecktor''' || data-sort-value="150" style="text-align:center;" | 150 || Contrôle de Créature +1<br>Atq. +15%<br>3% des dégâts des attaques normales seront convertis en HP (1% de chance) || style="text-align:center;" | 3 || Attaque +500<br>HP Max. + 500<br>Précision +15
+|-
+| style="text-align:center;" | {{ancre|Savoir|}}[[Fichier:Icone_carte_boss_savoir_du_grand_maitre_hecktor.png|frameless|48px]]<br>'''Savoir du Grand Maître Hecktor''' || data-sort-value="150" style="text-align:center;" | 150 || Contrôle de Créature +1<br>Atq. m. +15%<br>Réduit la consommation de mana de 30% pour toutes les compétences. || style="text-align:center;" | 3 || Attaque Magique +500<br>MP Max. +300<br>Précision Magique +15
+|-
+| style="text-align:center;" | {{ancre|Golem|}}[[Fichier:Icone_carte_boss_golem_de_cristal.png|frameless|48px]]<br>'''Golem de Cristal''' || data-sort-value="150" style="text-align:center;" | 150 || Déf. +1500<br>Ignore Déf. +500<br>HP Max +10% || style="text-align:center;" | 3 || Défense +500<br>Défense Magique +200<br>HP Max. + 1 500
+|-
+| style="text-align:center;" | {{ancre|Meurtrier|}}[[Fichier:Icone_carte_boss_meurtrier_sanguinaire.png|frameless|48px]]<br>'''Meurtrier Sanguinaire''' || data-sort-value="150" style="text-align:center;" | 150 || Déf. m. +1500<br>Ignore Déf. m +500<br>MP Max +10% || style="text-align:center;" | 3 || Défense Magique +500<br>Défense +200<br>MP Max. +1 000
+|-
+| style="text-align:center;" | {{ancre|Yushiva|}}[[Fichier:Icone_carte_boss_yushiva.png|frameless|48px]]<br>'''Yushiva''' || data-sort-value="150" style="text-align:center;" | 150 || HP Max. +100%<br>MP Max. +100%<br>Attaque -50%<br>Attaque Magique -50% || style="text-align:center;" | 3 || HP Max. +5 000, MP Max. +3 000, Poids Max. +500
+|-
+| style="text-align:center;" | {{ancre|Ent|}}[[Fichier:Icone_carte_boss_ent.png|frameless|48px]]<br>'''Ent''' || data-sort-value="175" style="text-align:center;" | 175 || Attaque +500<br>Précision +30 || style="text-align:center;" | 5 || Attaque +150<br>Rap. Atq. +2
+|-
+| style="text-align:center;" | {{ancre|CruelTula|}}[[Fichier:Icone_carte_boss_cruel_tula.png|frameless|48px]]<br>'''Cruel Tula''' || data-sort-value="175" style="text-align:center;" | 175 || Sagesse de Créature +3<br>Régénération de Créature +5 || style="text-align:center;" | 5 || HP Régén +200<br>MP Régén +200
+|-
+| style="text-align:center;" | {{ancre|Lion|}}[[Fichier:Icone_carte_boss_lion.png|frameless|48px]]<br>'''Lion''' || data-sort-value="175" style="text-align:center;" | 175 || Renforcement de Créature +5<br>Assagissement de Créature +5 || style="text-align:center;" | 5 || HP Max +100<br>MP Max +100
+|-
+| style="text-align:center;" | {{ancre|Barga|}}[[Fichier:Icone_carte_boss_barga.png|frameless|48px]]<br>'''Barga''' || data-sort-value="175" style="text-align:center;" | 175 || Esquive<br>Esquive magique +20% || style="text-align:center;" | 5 || Esquive<br>Esquive magique +15
+|-
+| style="text-align:center;" | {{ancre|Craken|}}[[Fichier:Icone_carte_boss_craken.png|frameless|48px]]<br>'''Craken''' || data-sort-value="175" style="text-align:center;" | 175 || Déf +750<br>Vitalité +50 || style="text-align:center;" | 5 || Déf +150<br>HP Max +50
+|-
+| style="text-align:center;" | {{ancre|ForêtMaléfique|}}[[Fichier:Icone_carte_boss_foret_malefique.png|frameless|48px]]<br>'''Forêt Maléfique''' || data-sort-value="175" style="text-align:center;" | 175 || Pénétration<br>Pénétration Magique +30% || style="text-align:center;" | 3 || Pénétration<br>Pénétration Magique +150
+|-
+| style="text-align:center;" | {{ancre|MeurtrierMaléfique|}}[[Fichier:Icone_carte_boss_meurtrier_malefique.png|frameless|48px]]<br>'''Meurtrier Maléfique''' || data-sort-value="175" style="text-align:center;" | 175 || Empreinte du Bestiaire +3<br>Stimulation de Créature +5 || style="text-align:center;" | 3 || Attaque<br>Attaque Magique +200
+|-
+| style="text-align:center;" | {{ancre|GargouilledePierre|}}[[Fichier:Icone_carte_boss_gargouille_de_pierre.png|frameless|48px]]<br>'''Gargouille de Pierre''' || data-sort-value="175" style="text-align:center;" | 175 || Empreinte du Dompteur +3<br>Stimulation de Créature +5 || style="text-align:center;" | 3 || Attaque<br>Attaque Magique +200
+|-
+| style="text-align:center;" | {{ancre|GolemdeMagma|}}[[Fichier:Icone_carte_boss_golem_de_magma.png|frameless|48px]]<br>'''Golem de Magma''' || data-sort-value="175" style="text-align:center;" | 175 || Empreinte de Gilgamesh +3<br>Stimulation de Créature +5 || style="text-align:center;" | 3 || HP<br>MP Max +300
+|-
+| style="text-align:center;" | {{ancre|HagenFurieux|}}[[Fichier:Icone_carte_boss_hagen_furieux.png|frameless|48px]]<br>'''Hagen Furieux''' || data-sort-value="175" style="text-align:center;" | 175 || Blocage +1500<br>Déf +1000<br>Déf. M. +1000 || style="text-align:center;" | 3 || Blocage +300<br>Déf +100<br>Déf. M. +100
+|-
+| style="text-align:center;" | {{ancre|ReviacMaléfique|}}[[Fichier:Icone_carte_boss_reviac_malefique.png|frameless|48px]]<br>'''Reviac Maléfique''' || data-sort-value="175" style="text-align:center;" | 175 || Taux Critique -100<br>Force Critique +100 || style="text-align:center;" | 3 || Force Critique +30<br>Attaque +300<br>Attaque Magique +300
+|-
+| style="text-align:center;" | {{ancre|ChasseurTrollsRouge|}}[[Fichier:Icone_carte_boss_chasseur_de_trolls_aux_yeux_rouges.png|frameless|48px]]<br>'''Chasseur de trolls aux yeux rouges''' || data-sort-value="175" style="text-align:center;" | 175 || Défense +25%<br>Max HP +25%<br>Vitalité +15%<br>Esquive -25%<br>Esquive N. -25% || style="text-align:center;" | ? || Max HP +2500<br>Défense +1000
+|-
+| style="text-align:center;" | {{ancre|ChasseurTrollsCruels|}}[[Fichier:Icone_carte_boss_chasseur_de_trolls_cruels.png|frameless|48px]]<br>'''Chasseur de trolls cruels''' || data-sort-value="175" style="text-align:center;" | 175 || Attaque +20%<br>Atq. M. +20%<br>Taux Crit. +5%<br>Force Critique +10%<br>Précision -25%<br>Précision M. -25% || style="text-align:center;" | ? || Force Critique +10%<br>Attaque +250<br>Atq. M. +250
+|-
+| style="text-align:center;" | {{ancre|SqueletteMaléfique|}}[[Fichier:Icone_carte_boss_squelette_malefique.png|frameless|48px]]<br>'''Squelette Maléfique''' || data-sort-value="175" style="text-align:center;" | 175 || Max HP -20%<br>Max MP -20%<br>Les dégats infligés à toutes les races sont augmentés de 30%<br>Diminution des soins de 30% || style="text-align:center;" | ? || Force Critique +20%<br>Attaque +350<br>Attaque M. +350<br>Taux Crit. +5%
+|-
+| style="text-align:center;" | {{ancre|PhénixChaotiqueGuerrier|}}[[Fichier:Icone_carte_boss_phenix_chaotique_guerrier.png|frameless|48px]]<br>'''Phénix Chaotique : Guerrier''' || data-sort-value="220" style="text-align:center;" | 220 || Vous otenez l'effet Phénix Chaotique : Guerrier<br>Possibilité d'absorber 1% des dégâts sous forme de PV avec les attaques physiques.<br>Arrêt de la régénération des PV.<br>Cette carte ne peut être équipée que par les les classes Guerrier et Chasseur ! || style="text-align:center;" | ? || Atq. Phy. 5%
+|-
+| style="text-align:center;" | {{ancre|PhénixChaotiqueMagicien|}}[[Fichier:Icone_carte_boss_phenix_chaotique_magicien.png|frameless|48px]]<br>'''Phénix Chaotique : Magicien''' || data-sort-value="220" style="text-align:center;" | 220 || Vous obtenez l'effet Phénix Chaotique : Magicien<br>20% du mana de tous les sorts est réduit.<br>Arrêt de la régénération des PV.<br>Cette carte ne peut être équipée que par les les classes Magicien ! || style="text-align:center;" | ? || Atq. Mag. 5%
+|-
+| style="text-align:center;" | {{ancre|PhénixChaotiqueInvocateur|}}[[Fichier:Icone_carte_boss_phenix_chaotique_invocateur.png|frameless|48px]]<br>'''Phénix Chaotique : Invocateur''' || data-sort-value="220" style="text-align:center;" | 220 || +5 Stimulation de Créature<br>+3 Expansion des PV/MP des créatures<br>Cette carte ne peut être équipée que par les les classes Invocateur ! || style="text-align:center;" | ? || 30 For/Int/Vit<br>20 For Crit
+|-
+| style="text-align:center;" | {{ancre|OmbredelaFaucheuseNecron|}}[[Fichier:Icone_carte_boss_ombre_de_la_faucheuse_necron.png|frameless|48px]]<br>'''Ombre de la Faucheuse, Necron''' || data-sort-value="220" style="text-align:center;" | 220 || Augmente l'Empreinte du Bestiaire, l'Empreinte du Dompteur, l'Empreinte de Démoniste de 5 niveaux<br>Augmente la Stimulation de Créature de 7 niveaux<br>Augmente le Renforcement de Créature et l'Assagissement de Créature de 5 niveaux<br>Réduit le Contrôle de Créature de 2 niveaux || style="text-align:center;" | ? || Force/Intelligence : +50
+|-
+| style="text-align:center;" | {{ancre|AlchimistenoirSaragon|}}[[Fichier:Icone_carte_boss_alchimiste_noir_saragon.png|frameless|48px]]<br>'''Alchimiste noir, Saragon''' || data-sort-value="220" style="text-align:center;" | 220 || Attaque Physique<br>Attaque Magique : +10%, Chance : +30, PV/MP : -50%<br>Vos attaques ont une chance d'augmenter votre taux de butin pendant une courte durée. || style="text-align:center;" | ? || Taux de Critique : +10%<br>Attaque Physique<br>Attaque Magique : +450
+|-
+| style="text-align:center;" | {{ancre|BêtesanguinaireKarmos|}}[[Fichier:Icone_carte_boss_bete_sanguinaire_karmos.png|frameless|48px]]<br>'''Bête sanguinaire, Karmos''' || data-sort-value="220" style="text-align:center;" | 220 || Vitalité : +10%, PV max : +20%, Force/Intelligence : -15%, Attaque Physique, Attaque Magique : -10%<br>Lors des attaques avec une certaine probabilité, l'effet de Restauration Démoniaque sera appliqué. || style="text-align:center;" | ? || Vitalité : +50<br>PV max : +2000
+|-
+| style="text-align:center;" | {{ancre|BoucherVulcain|}}[[Fichier:Icone_carte_boss_boucher_vulcain.png|frameless|48px]]<br>'''Boucher Vulcain''' || data-sort-value="220" style="text-align:center;" | 220 || Perforation Physique, Pénétration Magique : +20%, Force Critique : +110<br>Les dégâts entrants sont augmentés de 5% || style="text-align:center;" | ? || Pénétration Physique/Magique : +500<br>Force Critique : +30
+|}
+
+[[Catégorie:Équipements]]

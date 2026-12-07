@@ -3,7 +3,7 @@
 |icon = [[Image:Concentration.png]]
 
 |cast = 2s
-|cool = 10min
+|cool = 15s
 |durn = 30min
 
 |tick = 

@@ -3,7 +3,7 @@
 |icon = [[Image:Tir Provocateur.png]]
 
 |cast = 0.5s
-|cool = 1min
+|cool = 90s
 |durn = 20s
 
 |tick = 

@@ -3,8 +3,8 @@
 |icon = [[Image:Paradis Perturbé.png]]
 
 |cast = 2s
-|cool = 5min
-|durn = 3s
+|cool = 4min
+|durn = 5s
 
 |tick = 
 |rnge = 20

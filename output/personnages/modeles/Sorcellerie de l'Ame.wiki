@@ -4,7 +4,7 @@
 
 |cast = 5s
 |cool = 1h
-|durn = 30min
+|durn = 1h
 
 |tick = 
 |rnge = 1
@@ -12,14 +12,14 @@
 
 |typeMagic = eau
 |typeAttck = 
-|typeBenef = ciblé
+|typeBenef = autobuff
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
 |MPmagn  = MP 100
 |MPpLvl  = MP +100
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-11 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie de l'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet au personnage ciblé de ressusciter automatiquement en cas de mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-11 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Larmes de Gaïa Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite automatiquement le lanceur de sorts à sa mort, récupère les dépenses et rétablit les bienfaits.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Temps d'incantation
 |fx1magn = 5s

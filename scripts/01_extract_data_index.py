@@ -12,7 +12,8 @@ import sys
 import zipfile
 from pathlib import Path
 
-ZIP_PATH = Path("/data2/Rappelz/Rappelz_FR.zip")
+SOURCE_DIR = Path(os.environ.get("RAPPELZ_FR_DIR", "/data2/Rappelz/Rappelz_FR"))
+ZIP_PATH = Path(os.environ.get("RAPPELZ_FR_ZIP", "/data2/Rappelz/Rappelz_FR.zip"))
 OUT_DIR = Path(__file__).resolve().parent.parent / "extracted"
 RDB_DIR = OUT_DIR / "rdb"
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -147,76 +148,76 @@ def parse_data000(raw: bytes) -> list[dict]:
     return entries
 
 
+def decode_rdb_blob(raw_blob: bytes) -> tuple[bytes, str]:
+    """Detect whether an extracted .rdb blob is plain or XOR-encoded (including '21xx' date typos)."""
+    dec_blob = xor_decode(raw_blob)
+    is_plain = raw_blob[:2] in (b"20", b"19", b"21") and raw_blob[:8].isdigit()
+    is_xor = (dec_blob[:2] in (b"20", b"19", b"21") and dec_blob[:8].isdigit()) or raw_blob[8:16] == XOR_KEY[8:16]
+    if is_plain:
+        return raw_blob, "plain"
+    if is_xor:
+        return dec_blob, "xor"
+    return raw_blob, "raw_unknown"
+
+
 def main():
     RDB_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    with zipfile.ZipFile(ZIP_PATH, "r") as zf:
-        raw_index = zf.read("data.000")
-        entries = parse_data000(raw_index)
-        print(f"Total entries in data.000: {len(entries)}")
+    use_dir = (SOURCE_DIR / "data.000").exists()
+    print(f"Source: {SOURCE_DIR if use_dir else ZIP_PATH} ({'directory (fast seek)' if use_dir else 'zip'})")
 
-        # Find all .rdb files
-        rdb_entries = [e for e in entries if e["name"].lower().endswith(".rdb")]
-        print(f"Total .rdb files found: {len(rdb_entries)}")
-        for e in sorted(rdb_entries, key=lambda x: x["name"].lower()):
-            print(f"  {e['name']:45s}  {e['data_file']}  offset={e['offset']:10d}  size={e['size']:10d}")
+    raw_index = (SOURCE_DIR / "data.000").read_bytes() if use_dir else zipfile.ZipFile(ZIP_PATH, "r").read("data.000")
+    entries = parse_data000(raw_index)
+    print(f"Total entries in data.000: {len(entries)}")
 
-        # Save full index summary for .rdb and skill icons
-        skill_icons = [
-            e for e in entries
-            if ("skill" in e["name"].lower() or "icon" in e["name"].lower())
-            and e["name"].lower().endswith((".jpg", ".dds", ".png", ".tga"))
-        ]
-        print(f"Total icon/skill image files found: {len(skill_icons)}")
+    rdb_entries = [e for e in entries if e["name"].lower().endswith(".rdb")]
+    print(f"Total .rdb files found: {len(rdb_entries)}")
 
-        with open(DATA_DIR / "data000_rdb_index.json", "w", encoding="utf-8") as f:
-            json.dump(rdb_entries, f, indent=2, ensure_ascii=False)
+    with open(DATA_DIR / "data000_rdb_index.json", "w", encoding="utf-8") as f:
+        json.dump(rdb_entries, f, indent=2, ensure_ascii=False)
 
-        # Target RDBs to extract
-        target_keywords = [
-            "string", "skill", "state", "summon", "creature", "job", "pet", "monster", "item"
-        ]
-        to_extract = [
-            e for e in rdb_entries
-            if any(k in e["name"].lower() for k in target_keywords)
-        ]
+    target_keywords = [
+        "string", "skill", "state", "tenacity", "summon", "creature", "job", "pet", "monster", "item"
+    ]
+    to_extract = [
+        e for e in rdb_entries
+        if any(k in e["name"].lower() for k in target_keywords)
+    ]
 
-        # Group by data_file to avoid reopening large entries repeatedly
-        by_pack: dict[str, list[dict]] = {}
-        for e in to_extract:
-            by_pack.setdefault(e["data_file"], []).append(e)
+    by_pack: dict[str, list[dict]] = {}
+    for e in to_extract:
+        by_pack.setdefault(e["data_file"], []).append(e)
 
+    if use_dir:
         for pack_name, items in sorted(by_pack.items()):
-            print(f"\nExtracting {len(items)} .rdb files from {pack_name}...")
-            # Stream through zip member in offset order
-            items_sorted = sorted(items, key=lambda x: x["offset"])
-            with zf.open(pack_name, "r") as pf:
-                cur_pos = 0
-                for item in items_sorted:
-                    skip = item["offset"] - cur_pos
-                    if skip < 0:
-                        raise RuntimeError(f"Negative skip for {item['name']}")
-                    # Read and discard skipped bytes in chunks
-                    while skip > 0:
-                        chunk = pf.read(min(skip, 4 * 1024 * 1024))
-                        if not chunk:
-                            raise EOFError(f"Unexpected EOF in {pack_name}")
-                        skip -= len(chunk)
-                        cur_pos += len(chunk)
+            pack_path = SOURCE_DIR / pack_name
+            with open(pack_path, "rb") as pf:
+                for item in sorted(items, key=lambda x: x["offset"]):
+                    pf.seek(item["offset"])
                     raw_blob = pf.read(item["size"])
-                    cur_pos += len(raw_blob)
-                    # Check if XOR-encoded (RDB files in client usually start with a date like 202104xx after XOR or plain)
-                    dec_blob = xor_decode(raw_blob)
-                    # Detect whether plain or XOR'd by checking if bytes 0..7 look like YYYYMMDD
-                    is_plain = raw_blob[:2] in (b"20", b"19") and raw_blob[:8].isdigit()
-                    is_xor = dec_blob[:2] in (b"20", b"19") and dec_blob[:8].isdigit()
-                    out_bytes = raw_blob if is_plain else (dec_blob if is_xor else raw_blob)
-                    mode = "plain" if is_plain else ("xor" if is_xor else "raw_unknown")
-                    out_path = RDB_DIR / item["name"]
-                    out_path.write_bytes(out_bytes)
-                    header_preview = out_bytes[:16]
-                    print(f"  -> {item['name']:40s} ({len(out_bytes):9d} B, {mode}) hdr={header_preview!r}")
+                    out_bytes, mode = decode_rdb_blob(raw_blob)
+                    (RDB_DIR / item["name"]).write_bytes(out_bytes)
+                    print(f"  -> {item['name']:40s} ({len(out_bytes):9d} B, {mode}) hdr={out_bytes[:8]!r}")
+    else:
+        with zipfile.ZipFile(ZIP_PATH, "r") as zf:
+            for pack_name, items in sorted(by_pack.items()):
+                items_sorted = sorted(items, key=lambda x: x["offset"])
+                with zf.open(pack_name, "r") as pf:
+                    cur_pos = 0
+                    for item in items_sorted:
+                        skip = item["offset"] - cur_pos
+                        while skip > 0:
+                            chunk = pf.read(min(skip, 4 * 1024 * 1024))
+                            if not chunk:
+                                raise EOFError(f"Unexpected EOF in {pack_name}")
+                            skip -= len(chunk)
+                            cur_pos += len(chunk)
+                        raw_blob = pf.read(item["size"])
+                        cur_pos += len(raw_blob)
+                        out_bytes, mode = decode_rdb_blob(raw_blob)
+                        (RDB_DIR / item["name"]).write_bytes(out_bytes)
+                        print(f"  -> {item['name']:40s} ({len(out_bytes):9d} B, {mode}) hdr={out_bytes[:8]!r}")
 
 
 if __name__ == "__main__":

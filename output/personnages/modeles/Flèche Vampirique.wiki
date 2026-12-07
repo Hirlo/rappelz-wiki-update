@@ -4,13 +4,13 @@
 
 |cast = 2s
 |cool = 150s
-|durn = 8s
+|durn = 
 
 |tick = 
 |rnge = 
 |desc = Permet à vos flèches de transformer en MP une partie du sang versé par l'ennemi.Nécessite : Arbalète
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = autobuff
 

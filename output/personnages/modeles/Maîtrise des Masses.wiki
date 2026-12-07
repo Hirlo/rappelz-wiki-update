@@ -21,9 +21,9 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise des Masses<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque, l'Attaque Magique et le Taux Critique lorsqu'une masse est équipée.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = 735
-|fx1pLvl = +35
+|fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx1magn = 2%
+|fx1pLvl = +2%
 |fx1card = 
 
 <!-- niveaux de compétence -->
@@ -51,17 +51,17 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Phys]] de
-|1fx1 = 735
-|2fx1 = 770
-|3fx1 = 805
-|4fx1 = 840
-|5fx1 = 875
-|6fx1 = 910
-|7fx1 = 945
-|8fx1 = 980
-|9fx1 = 1015
-|10fx1 = 1050
+|0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+|7fx1 = 14%
+|8fx1 = 16%
+|9fx1 = 18%
+|10fx1 = 20%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Lame Mystérieuse]] Lv1

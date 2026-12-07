@@ -75,6 +75,8 @@
 |46lv = 46
 |47lv = 47
 |48lv = 48
+|49lv = 49
+|50lv = 50
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -125,6 +127,8 @@
 |46jp = 1585000
 |47jp = 1633000
 |48jp = 1681000
+|49jp = 1729000
+|50jp = 0
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente l'[[Att.Phys]] de
@@ -176,6 +180,8 @@
 |46fx1 = 240
 |47fx1 = 245
 |48fx1 = 250
+|49fx1 = 255
+|50fx1 = 260
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = 
@@ -228,9 +234,11 @@
 |43JLv.Prédateur = 110
 |44JLv.Prédateur = 110
 |45JLv.Prédateur = 115
-|46JLv.Prédateur = 115
-|47JLv.Prédateur = 120
-|48JLv.Prédateur = 120
+|46JLv.Prédateur = 117
+|47JLv.Prédateur = 119
+|48JLv.Prédateur = 121
+|49JLv.Prédateur = 123
+|50JLv.Prédateur = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=40721 | EN=Card Ability: P. Atk | icon=icon_skill_passive_0079 -->
+<!-- Client FR 2021-04-05 | skill_id=40723 | EN=Card Ability: P. Atk | icon=icon_skill_passive_0079 -->
 {{Compétence Familier 5col
 |Compétence = Ceinture d'Attaque
 |libellé = Augmente l'attaque lorsque la créature est équipée à la ceinture.
@@ -9,7 +9,7 @@
 |Entete3 = Coût en MP
 |Entete4 = Coût en MP
 |Entete5 = Requis
-|Niv = 6
+|Niv = 10
 |SgnAv1 = 
 |Val1 = 0
 |Inc1 = 0

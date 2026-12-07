@@ -3,7 +3,7 @@
 |icon = [[Image:Guerrier du Temps.png]]
 
 |cast = 0s
-|cool = 6min
+|cool = 12min
 |durn = 
 
 |tick = 
@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guerrier du Temps<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Remet a zéro le temps de Recharge de toutes les compétences.<br>La compétence Grâce de Gaïa n'est pas affectée par cet effet. <#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Temps de recharge
-|fx1magn = 6min
+|fx1magn = 12min
 |fx1pLvl = +0
 |fx1card = -3.0%
 

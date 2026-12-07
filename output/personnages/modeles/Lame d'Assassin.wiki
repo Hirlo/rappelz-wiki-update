@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Ajoute des dégâts supplémentaires aux attaques en fonction de l'Attaque Magique. Nécessite : Double Epées .
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = toggle
 

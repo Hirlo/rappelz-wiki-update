@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=48131 | EN=Overcharge | icon=icon_pick_act_masterstance_harmony -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Position de Maître : Harmonie
 |libellé = Confère une Aura de Maître.Peut être cumulée avec d'autres auras.
 |incantation = 1 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 10
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 2750
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 2750
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 2
 |Req1 = évo 2
 |Req2 = 

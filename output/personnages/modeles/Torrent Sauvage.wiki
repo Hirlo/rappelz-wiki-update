@@ -3,7 +3,7 @@
 |icon = [[Image:Torrent Sauvage.png]]
 
 |cast = 0s
-|cool = 2s
+|cool = 8s
 |durn = 11s
 
 |tick = 

@@ -19,7 +19,7 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-06-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie Naturelle Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque Magique de 5 à chaque niveau.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: wiki_us_2026-06-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie Naturelle<Kahuna> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'attaque magique.<BR> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente l'[[Att.Mag]] de
 |fx1magn = 15

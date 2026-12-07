@@ -3,7 +3,7 @@
 |icon = [[Image:Illumination Divine.png]]
 
 |cast = 2s
-|cool = 25s
+|cool = 45s
 |durn = 
 
 |tick = 

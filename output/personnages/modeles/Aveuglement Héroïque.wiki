@@ -3,7 +3,7 @@
 |icon = [[Image:Aveuglement Héroïque.png]]
 
 |cast = 0s
-|cool = 1min
+|cool = 30s
 |durn = 10s
 
 |tick = 

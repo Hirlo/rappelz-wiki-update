@@ -1,4 +1,4 @@
-<!-- Client FR 2021-04-05 | skill_id=45129 | EN=Sacrifice of Innocence | icon=icon_partDevil_act_puresacrifice -->
+<!-- Client FR 2021-04-05 | skill_id=45129 | EN=Sacrifice of Innocence | icon=icon_partdevil_act_puresacrifice -->
 {{Compétence Familier 5col
 |Compétence = Martyr
 |libellé = Le Maître récupère une grande partie des HP perdus en puisant dans ceux de la créature.

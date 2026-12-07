@@ -19,7 +19,7 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Eau Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Forme des forces d'eau autour de l'utilisateur pour enchanter son arme et ainsi transformer en MP une partie des dégâts infligés par ses attaques de base. Ne se combine pas aux autres compétences d'Enchantement d'Arme.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Eau Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance de l'eau, calmant son esprit pour augmenter son Intelligence et sa Pénétration des Dégâts Magiques tout en réduisant la menace générée par ses attaques. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
 |fx1magn = 4

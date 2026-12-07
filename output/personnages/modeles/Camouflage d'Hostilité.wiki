@@ -10,7 +10,7 @@
 |rnge = 
 |desc = Diminue le niveau de menace engendré par les attaques d'Arbalètes et d'Arcs.Nécessite : Arbalète ~ Arc
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = autobuff
 

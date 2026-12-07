@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=7795 | EN=Combined Strength: Red | icon=icon_skill_passive_7732 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Force Combinée : Rouge
 |libellé = Augmente les dégâts infligés aux cibles avec le debuff des Flammes Éthérées.Cette compétence est affectée par les objets et les compétences.
 |incantation = Passif
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 5
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 0
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 0
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 1
 |Req1 = 
 |Req2 = 

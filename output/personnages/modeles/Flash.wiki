@@ -3,7 +3,7 @@
 |icon = [[Image:Flash.png]]
 
 |cast = 1.5s
-|cool = 40s
+|cool = 20s
 |durn = 15s
 
 |tick = 

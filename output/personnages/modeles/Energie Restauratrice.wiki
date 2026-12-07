@@ -3,8 +3,8 @@
 |icon = [[Image:Energie Restauratrice.png]]
 
 |cast = 1.5s
-|cool = 5min
-|durn = 16s
+|cool = 1min
+|durn = 20s
 
 |tick = 
 |rnge = 30
@@ -19,7 +19,7 @@
 |MPpLvl  = MP +50
 |MPcard  = MP -47
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Restauratrice Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère les HP de la cible pour un certain temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Restauratrice Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Water Buff spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Récupère les PV de la cible et lui confère un buff qui continue à restaurer ses PV au fil du temps et augmente les PV récupérés grâce aux sorts de soin.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = target's [[HP]] increase = 30% * [[Att.Mag]] +
 |fx1magn = 550

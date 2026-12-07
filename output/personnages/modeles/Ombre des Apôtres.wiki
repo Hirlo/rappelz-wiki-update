@@ -19,19 +19,22 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ombre des Apôtres<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Pénétration des Dégâts Magiques et l'Ignorance de Défense Magique.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apôtre des Ténèbres<Void Mage(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous devenez un apôtre des ténèbres, ce qui augmente votre pénétration des sorts.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = 
 | 1JLv.MagicienduChaos = 0
 | 2JLv.MagicienduChaos = 0
+| 3JLv.MagicienduChaos = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

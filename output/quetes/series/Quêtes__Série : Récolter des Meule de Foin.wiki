@@ -1,0 +1,3 @@
+{{#invoke:Quêtes|serie|Récolter des Meule de Foin}}
+
+[[Catégorie:Quêtes]]

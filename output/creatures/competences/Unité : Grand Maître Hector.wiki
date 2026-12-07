@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=7845 | EN=Unity: Grandmaster Hector | icon=icon_skill_active_7845 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Unité : Grand Maître Hector
 |libellé = Augmente la force, l'intelligence, l'attaque physique et l'attaque magique du familier et du maître. Cette compétence est affectée par les objets et les compétences.
 |incantation = 1 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 20
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 46
 |Inc1 = 36
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 46
+|Inc2 = 36
+|SgnAp2 = 
 |CP = 1
 |Req1 = 
 |Req2 = 

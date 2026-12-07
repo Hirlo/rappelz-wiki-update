@@ -1,0 +1,3 @@
+{{#invoke:Quêtes|serie|Exploration de Donjon : Mines Oubliées}}
+
+[[Catégorie:Quêtes]]

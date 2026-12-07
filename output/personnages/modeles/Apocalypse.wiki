@@ -3,7 +3,7 @@
 |icon = [[Image:Apocalypse.png]]
 
 |cast = 0s
-|cool = 15s
+|cool = 30s
 |durn = 
 
 |tick = 

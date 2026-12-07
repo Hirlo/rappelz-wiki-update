@@ -1,0 +1,700 @@
+Cette page recense l'ensemble des '''341 titres''' du jeu avec leurs conditions d'obtention et bonus de statistiques.
+
+Voir aussi : [[Titres]]
+
+{| border="0" cellpadding="1" cellspacing="1" class="article-table sortable" style="width:100%;"
+! scope="col" | Titre
+! scope="col" | Condition d'acquisition
+! scope="col" | For
+! scope="col" | Vit
+! scope="col" | Agi
+! scope="col" | Dex
+! scope="col" | Int
+! scope="col" | Sag
+! scope="col" | Chance
+! scope="col" | Bonus
+|-
+| Vulcanologue || Vulcanos tué 1 fois || 2 ||  ||  || 3 || 1 || 1 ||  || 
+|-
+| Hermite || Vulcanos tué 1 000 fois ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Lunatique || Tuer Abhuva || 6 || -1 || 3 || 6 || 3 || 2 ||  || 
+|-
+| Promeneur || Tuer Taranida et Likirus || 2 || 6 || 4 || 3 || 3 || 3 ||  || 
+|-
+| Explorateur || Tuer Takin et Raa || 9 || -1 || -3 || 8 || 7 || 4 ||  || 
+|-
+| Archéologue || Tuer Furion, Toktokkie et Tamahakan || 9 || -7 || 7 || 9 || 5 || 1 ||  || 
+|-
+| Purificateur || Tuer Furion, Toktokkie et Tamahakan dans les donjons cachés || 12 || -12 || 7 || 12 || 2 || 5 ||  || 
+|-
+| Boulet || Siège de Donjon : Attaque échouée || -1 || 6 || 1 || 4 || -2 || 3 ||  || 
+|-
+| Stratège de l'échec || Siège de Donjon : Défense échouée || 6 || -6 || -1 || 6 || 3 || 5 ||  || 
+|-
+| Passe-Muraille || Siège de Donjon : Attaque réussie 1 fois ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Grande Muraille || Siège de Donjon : Défense réussie 1 fois ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Despote || Niveau 155 atteint || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|-
+| Wanted || PK Actif || 5 || -4 ||  || 6 || 4 || 5 ||  || 
+|-
+| Sauvage || PK Actif || 4 || 3 || 4 || 1 || -1 || 3 ||  || 
+|-
+| Sans foi ni loi || 1000 Points d'Immoralité atteints || 1 ||  ||  || 6 || 4 || 5 ||  || 
+|-
+| Bon Samaritain || Utiliser un des trois Bienfaits pour tous || 5 || 5 || 5 || 5 || 5 || 5 ||  || 
+|-
+| Scribe || Utiliser plus de 100 Pots de Miel ou Pains d'Épice || 8 || -1 || -5 || 4 || 5 || 1 ||  || 
+|-
+| Sommelier || Utiliser plus de 10 Potions de Vivacité, Potion de Célérité et Potion d'Incantation ||  || 1 || 2 || 5 || 3 || 5 ||  || 
+|-
+| Caviste || Utiliser plus de 100 fois les 3 types de Potions Améliorées || 2 || 1 || 4 || 7 || -4 || 5 ||  || 
+|-
+| Œnologue || Utiliser plus de 100 fois les 3 types de Potions Extrêmes || 5 || -5 || 5 || 9 || -2 || 4 ||  || 
+|-
+| Pilier de comptoir || Utiliser plus de 50 fois les 3 types de Potions Enchantées || 12 || -12 ||  || 12 || 6 || 6 ||  || 
+|-
+| Roi du camping || Obtenir une tente (Guilde des Marchands) ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Alderson || Tuer plus de 100 Cubes. || 6 || -4 || 1 || 6 || 1 || 2 ||  || 
+|-
+| Sheitan || Tuer plus de 100 Anges. || 2 || 6 || -1 ||  || 4 || 1 ||  || 
+|-
+| Apprenti || Obtenir 10 Aciers Inoxydables par combinaison ||  ||  ||  ||  ||  ||  || 2 || 
+|-
+| Forgeron || Obtenir 1000 Aciers Inoxydables par combinaison ||  ||  ||  ||  ||  ||  || 10 || 
+|-
+| Métallurgiste || Obtenir 10000 Aciers Inoxydables par combinaison ||  ||  ||  ||  ||  ||  || 15 || 
+|-
+| Néophyte || [Deva] Restauration Angélique Niv. 1, Harmonie de la Nature Niv. 1, Premiers Soins Niv. 1 apprises[Asura] Endurance de Surate Niv. 1, Vivacité Sinistre Niv. 1, Esquive Ultime Niv. 1 apprises[Gaïa] Instinct Naturel Niv. 1, Résilience Niv. 1, Roue du Destin Niv. 1 apprises || 2 || 2 || 2 ||  ||  || 1 ||  || 
+|-
+| Aspirant || [Deva] Restauration Angélique Niv. 3, Harmonie de la Nature Niv. 3, Premiers Soins Niv. 5 apprises[Asura] Endurance de Surate Niv. 3, Vivacité Sinistre Niv. 3, Esquive Ultime Niv. 5 apprises[Gaïa] Instinct Naturel Niv. 3, Résilience Niv. 3, Roue du Destin Niv. 3 apprises || 3 || 1 ||  ||  || 1 || 2 ||  || 
+|-
+| Combattant || [Deva] Restauration Angélique Niv. 5, Harmonie de la Nature Niv. 5, Premiers Soins Niv. 10 apprises[Asura] Endurance de Surate Niv. 5, Vivacité Sinistre Niv. 5, Esquive Ultime Niv. 8 apprises[Gaïa] Instinct Naturel Niv. 5, Résilience Niv. 5, Roue du Destin Niv. 5 apprises || 6 || 2 || 4 || -4 || 2 || 2 ||  || 
+|-
+| Expert || [Deva] Restauration Angélique Niv. 7, Harmonie de la Nature Niv. 7 apprises[Asura] Endurance de Surate Niv. 7, Vivacité Sinistre Niv. 7 apprises[Gaïa] Instinct Naturel Niv. 7, Résilience Niv. 7, Roue du Destin Niv. 7 apprises || 5 || 4 || 3 || -5 || 6 || 1 ||  || 
+|-
+| Vagabond || Quête complétée : Retournez voir Gildas || 1 || 2 || 3 || -1 || 1 || 1 ||  || 
+|-
+| Ghostbuster || Quête complétée : Bateau Fantôme Navis Lamia || 2 || -1 || 2 || 1 || 1 || 2 ||  || 
+|-
+| Fanatique || Quête complétée : Epreuve : Cœur Robuste ||  || 4 ||  ||  ||  || 4 ||  || 
+|-
+| Dompteur || Apprivoiser une panthère || -1 || 1 || 3 || 2 ||  || 2 ||  || 
+|-
+| Tortue Géniale || Apprivoiser une tortue || 1 || 1 || 2 ||  || 1 || 2 ||  || 
+|-
+| Poulet || Apprivoiser un volatile ||  || 2 || 2 || 2 || -1 || 2 ||  || 
+|-
+| Exorciste || Quête complétée : Chasse à la Sorcière || 5 || 5 || 5 || 5 || 5 || 5 ||  || 
+|-
+| L'Immortel || Quête complétée : Source de Vie 2 || 5 || 1 || 4 || -3 || 5 || -1 ||  || 
+|-
+| Chercheur de vérité || Quête complétée : Brûlée au Bûcher || 6 || 6 || 6 || 6 || 6 || 6 ||  || 
+|-
+| Dame du Lac || Quête complétée : Kainen || 1 ||  || 3 || 2 || 9 ||  ||  || 
+|-
+| Maître || Quête complétée : Nouveau Pouvoir || 7 || 7 || 7 || 7 || 7 || 7 ||  || 
+|-
+| Roi des Créatures || Quête complétée : Roi des Créatures || 8 || -5 ||  || 6 || 1 || 6 ||  || 
+|-
+| Roi de l'Acier || Quête complétée : Roi de l'Acier || 5 || 4 || 3 || -5 || 6 || 1 ||  || 
+|-
+| Roi de l'Exploration || Quête complétée : Roi de l'Exploration || -6 || 9 || 7 || 2 || 7 || 2 ||  || 
+|-
+| Jamais 2 sans 3 ! || Tentative d'apprivoisement de Créature Unique échouée 3 fois ||  ||  ||  ||  ||  ||  || 7 || 
+|-
+| Le Tyrannique || Apprivoisement de Tyran de la Mort complété || 9 || 1 || 2 || 4 || -5 || 4 ||  || 
+|-
+| Chasseur de Dragons || Apprivoisement de Dragon Blanc complété || 7 || -8 || 5 || 4 || 9 || 1 ||  || 
+|-
+| Malchanceux || Tentative d'apprivoisement de Créature Unique échouée 5 fois ||  ||  ||  ||  ||  ||  || 10 || 
+|-
+| Maudit || Tentative d'apprivoisement de Créature Unique échouée 10 fois ||  ||  ||  ||  ||  ||  || 13 || 
+|-
+| Généticien || Mettre une Créature Basique de stade 5 en formation || -7 || 9 || 6 || 12 || 2 || 4 ||  || 
+|-
+| Génétichien Infernal || Mettre un Cerbère de stade 1 en formation || 5 || -4 || 3 || 10 || 8 || 1 ||  || 
+|-
+| Génieticien || Mettre un Génie de stade 1 en formation || 12 || -12 || 7 || 12 || -1 || 5 ||  || 
+|-
+| Génieticien Mystique || Mettre un Génie Mystique de stade 1 en formation || 8 || 2 || 11 || -4 || 3 || 5 ||  || 
+|-
+| Généticien Cubique || Mettre un Cube de stade 1 en formation || 6 || 10 || 5 || -7 || 9 || 3 ||  || 
+|-
+| Chevaucheur sauvage || Monter un Lydian || -4 || 9 || 2 || -3 || 8 ||  ||  || 
+|-
+| Chevaucheur Cauchemardesque || Monter une Licorne Noire || 7 || 2 || 9 || -7 || -1 || 2 ||  || 
+|-
+| Chevaucheur sacré || Monter une Licorne Blanche || 1 || -2 || 5 || 6 || -2 || 4 ||  || 
+|-
+| Chevaucheur céleste || Monter un Dragon Blanc ||  || -1 || -2 || 9 || 6 || -1 ||  || 
+|-
+| Génétyran || Mettre un Tyran de la Mort de stade 1 en formation || 15 ||  || 15 ||  ||  ||  ||  || 
+|-
+| Généticien draconique || Mettre un Dragon Blanc de stade 1 en formation ||  || 15 ||  ||  || 15 ||  ||  || 
+|-
+| Furieux || Tuer Furion 10 fois en donjon caché || 3 || 8 || 4 || -4 || -2 || 3 ||  || 
+|-
+| Exterminateur || Tuer Toktokkie 10 fois en donjon caché || 12 || -8 || 3 || 10 || 4 || 4 ||  || 
+|-
+| Muad Dib || Tuer Tamahakan 10 fois en donjon caché || 15 || -11 || 10 || 15 || -4 || 10 ||  || 
+|-
+| Platonique || Tuer Butkadah || 15 || 9 || 12 || -15 || 12 ||  ||  || 
+|-
+| Courtier || Echanger plus de 5000 Laks au Marchand de Laks || 7 || 7 || 7 || 7 || 7 || 7 ||  || 
+|-
+| Avare || 100 millions dans la bourse de Rupys ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Grippe-sou || 10 milliards dans la bourse de Rupys ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Collectionneur || Equiper 4 créatures identiques à la ceinture || 9 || -9 || 2 || 9 || 2 ||  ||  || 
+|-
+| Ranger || Tuer un joueur ayant au moins 100 Points d'Immoralité ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Tueur || 100 Points d'Immoralité atteints ||  ||  ||  ||  ||  ||  ||  || 
+|-
+| Gnome || Apprivoisez un Orc || 2 || 1 || 1 || 2 ||  || 1 ||  || 
+|-
+| Abominable homme des neiges || Apprivoisement de Yéti complété || 3 ||  ||  || 1 || 1 || 2 ||  || 
+|-
+| Mort-Vivant || Apprivoisement de Squelette complété || -1 || 3 || 1 || 2 || 1 || 1 ||  || 
+|-
+| Séductrice || Apprivoisement de Fée Rouge complété || -1 || 3 || 1 || 1 || 2 || 1 ||  || 
+|-
+| Charmeuse || Apprivoisement de Fée Bleue complété || 2 || 1 ||  || 1 || 1 || 2 ||  || 
+|-
+| Corruptrice || Apprivoisement de Sirène complété || 2 || -2 || 1 || 3 || 1 || 1 ||  || 
+|-
+| Féroce || Apprivoisement de Loup complété || 3 || -2 || 1 || 3 || 1 || 1 ||  || 
+|-
+| Sushi Chef || Apprivoisement de Craken complété || -1 || 2 || 1 || 2 || 2 || 1 ||  || 
+|-
+| Féline || Apprivoisement de Lydian complété || 3 || -2 || 2 || 3 || -1 || 2 ||  || 
+|-
+| Fauconnier || Apprivoisement d'Homme-Faucon complété || 6 || 2 || 4 || -4 || 2 || 2 ||  || 
+|-
+| Cracheur de feu || Apprivoisement de Salamandre complété || 3 || -4 || 1 || 5 || 5 || 2 ||  || 
+|-
+| Harpiste || Apprivoisement de Harpie complété || 2 || 1 || -1 || 3 || 3 || 3 ||  || 
+|-
+| Ponarisateur || Apprivoisement de Licorne Blanche complété || 1 || 4 || 4 ||  || 2 || 1 ||  || 
+|-
+| Immonde || Apprivoisement de Licorne Noire complété || 3 ||  || 1 || 6 || 1 || 1 ||  || 
+|-
+| Archange || Apprivoisement d'Ange complété || 4 ||  || 1 || 5 || 2 || 2 ||  || 
+|-
+| L'Herculéen || Apprivoisement de Centaure complété || 9 || 1 || -2 || -1 || 7 || 2 ||  || 
+|-
+| Troll || Apprivoisement d'Eimus complété || -3 || 9 || 1 || -1 || 7 || 1 ||  || 
+|-
+| Charmeur || Apprivoisement de Tafari complété || -4 || 6 || 1 || 3 || 7 || 2 ||  || 
+|-
+| Gardien des enfers || Apprivoisement de Cerbère complété || 7 || -8 || 6 || 7 || 5 || 2 ||  || 
+|-
+| Sorcière || Apprivoisement de Génie complété || -5 || 9 || 3 || 2 || 5 || 5 ||  || 
+|-
+| Illusionniste || Apprivoisement de Génie Mystique complété ||  || 9 || -3 || 2 || 9 || 2 ||  || 
+|-
+| Mathématicien || Apprivoisement de Cube complété || -2 || 9 || 2 ||  || 5 || 4 ||  || 
+|-
+| Adore Rappelz || Récompense d'évènement || 5 || 2 || 4 || 9 || 8 || 5 ||  || 
+|-
+| Roi des Dompteurs || Récompense d'évènement || 2 || 3 || 1 || -2 || 1 ||  ||  || 
+|-
+| Maître des Créatures || Récompense d'évènement || 5 || -3 || -7 || 7 || 5 || 1 ||  || 
+|-
+| Seigneur de l'évolution || Récompense d'évènement || -1 || 10 || 7 || -2 || -7 || 7 ||  || 
+|-
+| Rappelz Lover || Récompense d'évènement || 6 || 1 || 4 || -5 || 6 || -1 ||  || 
+|-
+| Rappelzologue || Récompense d'évènement || -3 || 6 ||  || 2 || 4 || 2 ||  || 
+|-
+| Lunatique Rappelzien || Récompense d'évènement || 3 || 2 || -3 || 4 || 4 || 1 ||  || 
+|-
+| Prophète Rappelzien || Récompense d'évènement || 7 || -2 || -1 || 6 || 6 || 3 ||  || 
+|-
+| Evangéliste Rappelzien || Récompense d'évènement || 3 || 6 || -1 || 6 || -2 || 7 ||  || 
+|-
+| Guide Rappelzien || Récompense d'évènement || 2 || 4 || 3 || 6 ||  || 4 ||  || 
+|-
+| Incitateur Rappelzien || Récompense d'évènement || -3 || 3 || 1 || 9 || 2 || 5 ||  || 
+|-
+| Dieu des Paris || Epreuve de Pluton terminée || 5 || 5 || 5 || 5 || 5 || 5 ||  || 
+|-
+| Tourmenteur d'Abhuva || Abhuva (Boss du Temple du Clair de Lune) - Tué 50 fois || -4 || 9 || 6 || 4 ||  || 4 ||  || 
+|-
+| Tourmenteur de Taranida || Taranida (Boss des Mines Oubliées) - Tué 50 fois || 5 || 1 || 2 || 3 || 2 || 3 ||  || 
+|-
+| Tourmenteur de Likirus || Likirus (Normal) - Tué 50 fois || -1 || 9 || 9 || -4 || 1 || 5 ||  || 
+|-
+| Chasseur de Likirus || Likirus (Donjon Caché) - Tué 50 fois || 9 || -9 || 7 || 7 || 1 || 3 ||  || 
+|-
+| Tourmenteur de Takin || Takin (Normal) - Tué 50 fois || 9 || -6 || 9 ||  || 2 || 4 ||  || 
+|-
+| Chasseur de Takin || Takin (Donjon Caché) - Tué 50 fois || -6 || 9 || 9 || 4 || 1 || 2 ||  || 
+|-
+| Tourmenteur de Raa || Raa (Normal) - Tué 50 fois || 1 || 7 || 6 || -2 || 3 || 4 ||  || 
+|-
+| Chasseur de Raa || Raa (Donjon Caché) - Tué 50 fois || -4 || 9 || 4 ||  || 8 || 1 ||  || 
+|-
+| Tourmenteur de Furion || Furion (Normal) - Tué 50 fois || -5 || 9 || 2 || 9 || 3 ||  ||  || 
+|-
+| Chasseur de Furion || Furion (Donjon Caché) - Tué 50 fois || 5 || -2 || 1 || 7 || 7 || 1 ||  || 
+|-
+| Tourmenteur de Toktokkie || Toktokkie (Normal) - Tué 50 fois ||  || 9 || 2 || 3 || 3 || 2 ||  || 
+|-
+| Chasseur de Toktokkie || Toktokkie (Donjon Caché) - Tué 50 fois || 3 || -3 || 5 || 9 || -1 || 4 ||  || 
+|-
+| Tourmenteur de Tamahakan || Tamahakan (Normal) - Tué 50 fois || 9 || -5 || 8 || 2 || 1 || 4 ||  || 
+|-
+| Chasseur de Tamahakan || Tamahakan (Donjon Caché) - Tué 50 fois || -6 || 9 || 9 ||  || 6 || -1 ||  || 
+|-
+| Tourmenteur de Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 50 fois || -5 || 9 || 8 || 3 || -1 || 4 ||  || 
+|-
+| Pourfendeur d'Abhuva || Abhuva (Boss du Temple du Clair de Lune) - Tué 100 fois || 1 || 9 || 6 || -4 || 5 ||  ||  || 
+|-
+| Pourfendeur de Taranida || Taranida (Boss des Mines Oubliées) - Tué 100 fois || 4 || -4 || 5 || 9 || 2 || 1 ||  || 
+|-
+| Pourfendeur de Likirus || Likirus (Normal) - Tué 100 fois || 3 || -3 || 5 || 5 || 5 || 3 ||  || 
+|-
+| Traqueur de Likirus || Likirus (Donjon Caché) - Tué 100 fois || -4 || 8 || -1 || 8 || 3 || 3 ||  || 
+|-
+| Pourfendeur de Takin || Takin (Normal) - Tué 100 fois || 9 ||  ||  || 6 || -1 || 5 ||  || 
+|-
+| Traqueur de Takin || Takin (Donjon Caché) - Tué 100 fois || 2 || -1 || 6 || 9 || 1 || 2 ||  || 
+|-
+| Pourfendeur de Raa || Raa (Normal) - Tué 100 fois || 7 ||  || 7 ||  || 1 || 3 ||  || 
+|-
+| Traqueur de Raa || Raa (Donjon Caché) - Tué 100 fois || -5 || 9 || 4 ||  || 5 || 6 ||  || 
+|-
+| Pourfendeur de Furion || Furion (Normal) - Tué 100 fois || 9 || 3 || 6 || -9 || 4 || 6 ||  || 
+|-
+| Traqueur de Furion || Furion (Donjon Caché) - Tué 100 fois || -2 || 9 || -1 || 8 ||  || 5 ||  || 
+|-
+| Pourfendeur de Toktokkie || Toktokkie (Normal) - Tué 100 fois || -2 || 2 || 6 || 6 ||  || 7 ||  || 
+|-
+| Traqueur de Toktokkie || Toktokkie (Donjon Caché) - Tué 100 fois || 9 || -6 ||  || 9 || 1 || 4 ||  || 
+|-
+| Pourfendeur de Tamahakan || Tamahakan (Normal) - Tué 100 fois || -3 || 7 || 3 || 4 || 6 ||  ||  || 
+|-
+| Traqueur de Tamahakan || Tamahakan (Donjon Caché) - Tué 100 fois || 5 || 3 || 7 ||  || 2 || 1 ||  || 
+|-
+| Pourfendeur de Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 100 fois || 7 ||  || 6 || -1 || 5 ||  ||  || 
+|-
+| Equarrisseur de Takin || Takin (Normal) - Tué 300 fois || 1 || 6 || -2 || 6 || 7 || 1 ||  || 
+|-
+| Exterminateur de Takin || Takin (Donjon Caché) - Tué 300 fois || -1 ||  || 8 || 9 || -3 || 6 ||  || 
+|-
+| Equarrisseur de Raa || Raa (Normal) - Tué 300 fois || 3 || -3 || 6 || 9 || -2 || 6 ||  || 
+|-
+| Exterminateur de Raa || Raa (Donjon Caché) - Tué 300 fois || 5 || 5 || 2 || 4 || -4 || 5 ||  || 
+|-
+| Equarrisseur de Furion || Furion (Normal) - Tué 300 fois || 9 || -8 || 4 || 3 || 7 || 3 ||  || 
+|-
+| Exterminateur de Furion || Furion (Donjon Caché) - Tué 300 fois || 2 || 1 || 2 || 9 || -1 || 5 ||  || 
+|-
+| Equarrisseur de Toktokkie || Toktokkie (Normal) - Tué 300 fois || 1 || -2 || 5 || 4 || 9 || 2 ||  || 
+|-
+| Exterminateur de Toktokkie || Toktokkie (Donjon Caché) - Tué 300 fois || -3 || 9 || 1 || 8 || 1 || 2 ||  || 
+|-
+| Equarrisseur de Tamahakan || Tamahakan (Normal) - Tué 300 fois || 9 || 4 || -6 || 2 || 4 || 4 ||  || 
+|-
+| Exterminateur de Tamahakan || Tamahakan (Donjon Caché) - Tué 300 fois || 7 || 3 || -2 || 1 || 5 || 5 ||  || 
+|-
+| Equarrisseur de Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 300 fois || 9 || -9 || 6 || 9 || -3 || 5 ||  || 
+|-
+| Raa-teau || Raa (Normal) - Tué 500 fois || 6 || -4 || 4 || 3 || 3 || 7 ||  || 
+|-
+| Raa-batteur || Raa (Donjon Caché) - Tué 500 fois || -5 || 9 || 4 || 6 || 2 || 1 ||  || 
+|-
+| Désespoir de Furion || Furion (Normal) - Tué 500 fois ||  || 4 || 1 || 5 || 2 || 6 ||  || 
+|-
+| Némésis de Furion || Furion (Donjon Caché) - Tué 500 fois || 6 || -5 || 5 || 7 || 2 || 4 ||  || 
+|-
+| Désespoir de Toktokkie || Toktokkie (Normal) - Tué 500 fois || 2 || 9 || 2 || -2 || 3 || 5 ||  || 
+|-
+| Némésis de Toktokkie || Toktokkie (Donjon Caché) - Tué 500 fois || 9 || -2 || 7 || 1 || -1 || 5 ||  || 
+|-
+| Désespoir de Tamahakan || Tamahakan (Normal) - Tué 500 fois || 9 || -2 || -2 || 4 || 4 || 4 ||  || 
+|-
+| Chasseur de Tamahakan || Tamahakan (Donjon Caché) - Tué 500 fois || 9 || 3 || 3 || -7 || 8 || 1 ||  || 
+|-
+| Désespoir de Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 500 fois || -5 || 9 || -4 || 8 || 8 || 3 ||  || 
+|-
+| Balayeur de Furion || Furion (Normal) - Tué 1 000 fois ||  || 12 || -4 || 6 || 3 || 9 ||  || 
+|-
+| Fatalité de Furion || Furion (Donjon Caché) - Tué 1 000 fois || 7 || 2 || 12 ||  || -4 || 7 ||  || 
+|-
+| Balayeur de Toktokkie || Toktokkie (Normal) - Tué 1 000 fois || 8 || -7 || 10 || 7 ||  || 6 ||  || 
+|-
+| Fatalité de Toktokkie || Toktokkie (Donjon Caché) - Tué 1 000 fois || 12 || -12 || 1 || 12 || 6 || 3 ||  || 
+|-
+| Balayeur de Tamahakan || Tamahakan (Normal) - Tué 1 000 fois || 5 || -5 || 12 || 5 ||  || 7 ||  || 
+|-
+| Fatalité de Tamahakan || Tamahakan (Donjon Caché) - Tué 1 000 fois || 8 || 3 || -3 || 2 || 11 || 3 ||  || 
+|-
+| Balayeur de Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 1 000 fois || 8 || 10 || 12 || -12 || 3 || 5 ||  || 
+|-
+| Sans les mains - Furion || Furion (Normal) - Tué 5 000 fois || -8 || 10 || 8 || 6 ||  || 10 ||  || 
+|-
+| Les yeux fermés - Furion || Furion (Donjon Caché) - Tué 5 000 fois || 4 || 5 || 6 || 1 || 1 || 5 ||  || 
+|-
+| Sans les mains - Toktokkie || Toktokkie (Normal) - Tué 5 000 fois || -7 || 10 || 12 || 3 || 2 || 2 ||  || 
+|-
+| Les yeux fermés - Toktokkie || Toktokkie (Donjon Caché) - Tué 5 000 fois ||  || 12 || -3 || 4 || 4 || 5 ||  || 
+|-
+| Sans les mains - Tamahakan || Tamahakan (Normal) - Tué 5 000 fois || -2 || 12 || -8 || 10 || 9 || 3 ||  || 
+|-
+| Les yeux fermés - Tamahakan || Tamahakan (Donjon Caché) - Tué 5 000 fois || -7 || 12 || 12 ||  ||  || 9 ||  || 
+|-
+| Sans les mains - Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 5 000 fois || 4 || 10 || 1 || 2 || 2 || 5 ||  || 
+|-
+| Les yeux fermés - Butkadah || Butkadah (Boss du Donjon Cubric) - Tué 1 0000 fois || 15 || 15 || 15 || 15 || 15 || 15 ||  || 
+|-
+| Début de la construction || Vulcanos - Tué 3 000 fois || 10 || -4 || 4 || 12 || -4 || 8 ||  || 
+|-
+| S'ennuie || Vulcanos - Tué 5 000 fois || 12 || 2 || 4 || -4 || 9 || -1 ||  || 
+|-
+| Roi de l'ennui || Vulcanos - Tué 10 000 fois || -8 || 12 || 7 || 3 || 7 || 2 ||  || 
+|-
+| Lutte contre l'ennui || Vulcanos - Tué 20 000 fois || -5 || 11 || 8 || -2 || 10 || 4 ||  || 
+|-
+| Tente de résister au sommeil || Vulcanos - Tué 30 000 fois || 12 || -6 || 2 || 6 || 10 || 1 ||  || 
+|-
+| zZz || Vulcanos - Tué 40 000 fois || 9 || -11 || 4 || 12 || 8 || 3 ||  || 
+|-
+| Roi de la construction || Vulcanos - Tué 50 000 fois || 12 || 2 || -3 || 4 || 6 || 2 ||  || 
+|-
+| Acte I, Scène 1 Andante || Quête complétée : Raid de donjon (1) : Médusa || -1 || 2 || 2 || -1 || -1 || -1 ||  || 
+|-
+| Acte I, Scène 1 Moderato || Quête complétée : Raid de donjon (2) : Médusa || -1 || 7 || 5 || -1 || -2 || -2 ||  || 
+|-
+| Acte I, Scène 1 Allegro || Quête complétée : Raid de donjon (3) : Médusa || -2 || 11 || 9 || -1 || -3 || -2 ||  || 
+|-
+| Acte I, Scène 2 Andante || Quête complétée : Raid de donjon (1) : Veuve Noire || -1 || 8 || 6 || -1 || -3 || -2 ||  || 
+|-
+| Acte I, Scène 2 Moderato || Quête complétée : Raid de donjon (2) : Veuve Noire || -2 || 12 || 10 || -1 || -4 || -3 ||  || 
+|-
+| Acte I, Scène 2 Allegro || Quête complétée : Raid de donjon (3) : Veuve Noire || -2 || 16 || 13 || -2 || -5 || -3 ||  || 
+|-
+| Acte I, Scène 3 Andante || Quête complétée : Raid de donjon (1) : Dragon Squelettique || -2 || 14 || 11 || -1 || -4 || -3 ||  || 
+|-
+| Acte I, Scène 3 Moderato || Quête complétée : Raid de donjon (2) : Dragon Squelettique || -2 || 18 || 14 || -2 || -5 || -4 ||  || 
+|-
+| Acte I, Scène 3 Allegro || Quête complétée : Raid de donjon (3) : Dragon Squelettique || -3 || 22 || 18 || -2 || -6 || -4 ||  || 
+|-
+| Acte I, Scène 4 Andante || Quête complétée : Raid de donjon (1) : Draco || -3 || 19 || 16 || -2 || -5 || -4 ||  || 
+|-
+| Acte I, Scène 4 Moderato || Quête complétée : Raid de donjon (2) : Draco || -3 || 23 || 19 || -2 || -6 || -5 ||  || 
+|-
+| Acte I, Scène 4 Allegro || Quête complétée : Raid de donjon (3) : Draco || -3 || 28 || 23 || -2 || -7 || -5 ||  || 
+|-
+| Acte II, Scène 1 Andante || Quête complétée : Raid de donjon (1) : Médusa || 2 || 2 || -1 || -1 || -1 || -1 ||  || 
+|-
+| Acte II, Scène 1 Moderato || Quête complétée : Raid de donjon (2) : Médusa || 7 || 5 || -2 || -1 || -1 || -2 ||  || 
+|-
+| Acte II, Scène 1 Allegro || Quête complétée : Raid de donjon (3) : Médusa || 11 || 9 || -3 || -1 || -2 || -2 ||  || 
+|-
+| Acte II, Scène 2 Andante || Quête complétée : Raid de donjon (1) : Veuve Noire || 8 || 6 || -3 || -1 || -1 || -2 ||  || 
+|-
+| Acte II, Scène 2 Moderato || Quête complétée : Raid de donjon (2) : Veuve Noire || 12 || 10 || -4 || -1 || -2 || -3 ||  || 
+|-
+| Acte II, Scène 2 Allegro || Quête complétée : Raid de donjon (3) : Veuve Noire || 16 || 13 || -5 || -2 || -2 || -3 ||  || 
+|-
+| Acte II, Scène 3 Andante || Quête complétée : Raid de donjon (1) : Dragon Squelettique || 14 || 11 || -4 || -1 || -2 || -3 ||  || 
+|-
+| Acte II, Scène 3 Moderato || Quête complétée : Raid de donjon (2) : Dragon Squelettique || 18 || 14 || -5 || -2 || -2 || -4 ||  || 
+|-
+| Acte II, Scène 3 Allegro || Quête complétée : Raid de donjon (3) : Dragon Squelettique || 22 || 18 || -6 || -2 || -3 || -4 ||  || 
+|-
+| Acte II, Scène 4 Andante || Quête complétée : Raid de donjon (1) : Draco || 19 || 16 || -5 || -2 || -3 || -4 ||  || 
+|-
+| Acte II, Scène 4 Moderato || Quête complétée : Raid de donjon (2) : Draco || 23 || 19 || -6 || -2 || -3 || -5 ||  || 
+|-
+| Acte II, Scène 4 Allegro || Quête complétée : Raid de donjon (3) : Draco || 28 || 23 || -7 || -2 || -3 || -5 ||  || 
+|-
+| Acte III, Scène 1 Largo || Quête complétée : Raid de donjon (1) : Médusa || -1 || -1 || 2 || 2 || -1 || -1 ||  || 
+|-
+| Acte III, Scène 1 Adagio || Quête complétée : Raid de donjon (2) : Médusa || -1 || -2 || 7 || 5 || -2 || -1 ||  || 
+|-
+| Acte III, Scène 1 Grave || Quête complétée : Raid de donjon (3) : Médusa || -2 || -2 || 11 || 9 || -3 || -1 ||  || 
+|-
+| Acte III, Scène 2 Largo || Quête complétée : Raid de donjon (1) : Veuve Noire || -1 || -2 || 8 || 6 || -3 || -1 ||  || 
+|-
+| Acte III, Scène 2 Adagio || Quête complétée : Raid de donjon (2) : Veuve Noire || -2 || -3 || 12 || 10 || -4 || -1 ||  || 
+|-
+| Acte III, Scène 2 Grave || Quête complétée : Raid de donjon (3) : Veuve Noire || -2 || -3 || 16 || 13 || -5 || -2 ||  || 
+|-
+| Acte III, Scène 3 Largo || Quête complétée : Raid de donjon (1) : Dragon Squelettique || -2 || -3 || 14 || 11 || -4 || -1 ||  || 
+|-
+| Acte III, Scène 3 Adagio || Quête complétée : Raid de donjon (2) : Dragon Squelettique || -2 || -4 || 18 || 14 || -5 || -2 ||  || 
+|-
+| Acte III, Scène 3 Grave || Quête complétée : Raid de donjon (3) : Dragon Squelettique || -3 || -4 || 22 || 18 || -6 || -2 ||  || 
+|-
+| Acte III, Scène 4 Largo || Quête complétée : Raid de donjon (1) : Draco || -3 || -4 || 19 || 16 || -5 || -2 ||  || 
+|-
+| Acte III, Scène 4 Adagio || Quête complétée : Raid de donjon (2) : Draco || -3 || -5 || 23 || 19 || -6 || -2 ||  || 
+|-
+| Acte III, Scène 4 Grave || Quête complétée : Raid de donjon (3) : Draco || -3 || -5 || 28 || 23 || -7 || -2 ||  || 
+|-
+| Acte IV, Scène 1 Moderato || Quête complétée : Raid de donjon (1) : Médusa || -1 || -1 || -1 || -1 || 2 || 2 ||  || 
+|-
+| Acte IV, Scène 1 Vivace || Quête complétée : Raid de donjon (2) : Médusa || -1 || -2 || -2 || -1 || 7 || 5 ||  || 
+|-
+| Acte IV, Scène 1 Presto || Quête complétée : Raid de donjon (3) : Médusa || -2 || -2 || -3 || -1 || 11 || 9 ||  || 
+|-
+| Acte IV, Scène 2 Moderato || Quête complétée : Raid de donjon (1) : Veuve Noire || -1 || -2 || -3 || -1 || 8 || 6 ||  || 
+|-
+| Acte IV, Scène 2 Vivace || Quête complétée : Raid de donjon (2) : Veuve Noire || -2 || -3 || -4 || -1 || 12 || 10 ||  || 
+|-
+| Acte IV, Scène 2 Presto || Quête complétée : Raid de donjon (3) : Veuve Noire || -2 || -3 || -5 || -2 || 16 || 13 ||  || 
+|-
+| Acte IV, Scène 3 Moderato || Quête complétée : Raid de donjon (1) : Dragon Squelettique || -2 || -3 || -4 || -1 || 14 || 11 ||  || 
+|-
+| Acte IV, Scène 3 Vivace || Quête complétée : Raid de donjon (2) : Dragon Squelettique || -2 || -4 || -5 || -2 || 18 || 14 ||  || 
+|-
+| Acte IV, Scène 3 Presto || Quête complétée : Raid de donjon (3) : Dragon Squelettique || -3 || -4 || -6 || -2 || 22 || 18 ||  || 
+|-
+| Acte IV, Scène 4 Moderato || Quête complétée : Raid de donjon (1) : Draco || -3 || -4 || -5 || -2 || 19 || 16 ||  || 
+|-
+| Acte IV, Scène 4 Vivace || Quête complétée : Raid de donjon (2) : Draco || -3 || -5 || -6 || -2 || 23 || 19 ||  || 
+|-
+| Acte IV, Scène 4 Presto || Quête complétée : Raid de donjon (3) : Draco || -3 || -5 || -7 || -2 || 28 || 23 ||  || 
+|-
+| Début d'une nouvelle conspiration || Quêtes toutes complétées : Raid de donjon (3) || -5 || 9 || 5 ||  || 5 || 5 ||  || 
+|-
+| Développement d'une nouvelle conspiration || Quêtes toutes complétées : Raid de donjon (3) || -6 || 5 || 4 || 9 || 5 || 2 ||  || 
+|-
+| Apogée d'une nouvelle conspiration || Quêtes toutes complétées : Raid de donjon (3) || 12 || 2 || 12 || -8 || 3 || 1 ||  || 
+|-
+| Résultat d'une nouvelle conspiration || Quêtes toutes complétées : Raid de donjon (3) || 1 || 11 || 3 || 1 || 14 ||  ||  || 
+|-
+| Altruiste || Objet de combinaison de l'événement du Ramadan ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +2%
+|-
+| Ange de la Donation || Récompense d'évènement ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +5%
+|-
+| Roi de la Donation || Récompense d'évènement ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +4%
+|-
+| Expert de la Donation || Récompense d'évènement ||  ||  ||  ||  ||  ||  ||  || For/Vit/Agi/Dex/Int/Sag +3%
+|-
+| Pièce Mystérieuse || Vous avez obtenu des Pièces de Monnaie d'Asura pour la première fois. || 6 || 2 || 6 || 3 || 1 || 1 ||  || 
+|-
+| Lancer un pic || Échanger contre la boîte de Coiffe de Domestique || -8 || 7 || 8 || 12 || 1 || 7 ||  || 
+|-
+| Sprinter || Échanger contre la boîte de Chaussures de Domestique || 12 || 12 || 12 || -7 || -5 || 3 ||  || 
+|-
+| Main maniérée || Échanger contre la boîte de Gants de Domestique || 2 || -3 || 12 || 3 || 3 || 12 ||  || 
+|-
+| M'avez-vous appelé ? || Échanger contre la boîte de Costume de Domestique || -5 || 7 || -5 || 6 || 12 || 12 ||  || 
+|-
+| Dirigeant || Carte de Mephisto obtenue || 14 || 13 || 7 || -2 || -1 || 2 ||  || 
+|-
+| Adepte || Carte de Lilith obtenue || -4 || 5 || 15 || 15 || 2 || 1 ||  || 
+|-
+| Grrr || Carte d'Esprit Démentiel obtenue || -7 || -2 || -4 || 15 || 15 || 15 ||  || 
+|-
+| Vers la fin || Niv. 170 atteint || 11 || 11 || 11 || 11 || 11 || 11 ||  || 
+|-
+| Vers la légende || Niv. 180 atteint || 13 || 13 || 13 || 13 || 13 || 13 ||  || 
+|-
+| Héros d'Halloween || Récompense d'événement || 6 || 8 || 8 || 8 || 8 || 6 ||  || 
+|-
+| Début de l'Enchantement Final || Obtenir un arme ou armure +21 grâce à l'Enchantement Final || 4 || 6 || 6 || 3 || 3 || 3 ||  || 
+|-
+| Enchantement Final || Obtenir un arme ou armure +22 grâce à l'Enchantement Final || 7 || 6 || 5 || 4 || 7 || 6 ||  || 
+|-
+| Le Sens de l'Enchantement Final || Obtenir un arme ou armure +23 grâce à l'Enchantement Final || 6 || 8 || 9 || 6 || 9 || 7 ||  || 
+|-
+| Enchantement Final presque terminé || Obtenir un arme ou armure +24 grâce à l'Enchantement Final || 12 || 12 || 12 || 12 || 12 || 12 ||  || 
+|-
+| Le Maître de l'Enchantement Final || Obtenir un arme ou armure +25 grâce à l'Enchantement Final || 15 || 15 || 15 || 15 || 15 || 15 ||  || 
+|-
+| Aventurier de l'Espace Déformé || Quête complétée : [Défi] Enquête sur la Faille : Contre la Montre || 3 || 2 || 3 || 5 || 2 || 4 ||  || 
+|-
+| Sésame ! Ouvre-toi ! || Quête complétée : Vaincre l'Ange Gardien du Gardien de l'Espace Déformé 50 fois || 12 || -5 || -9 || 7 || 5 || 4 ||  || 
+|-
+| Le Sanguinaire || Quête complétée : Tuer Takin Sanguinaire 100 fois || 5 || 13 || 8 || -5 || 6 || -9 ||  || 
+|-
+| Chasseur de Fantômes || Quête complétée : Tuer l'Esprit Draconique 150 fois || -9 || 6 || 13 || 8 || -5 || 9 ||  || 
+|-
+| Un Rouge Sang || Quête complétée : Tuer Furion Sanglant 200 fois || 7 || -9 || -5 || 10 || 14 || 9 ||  || 
+|-
+| Goût Morbide || Quête complétée : Tuer Tyran de la Mort Sacré 250 fois || -5 || 11 || 9 || 10 || -9 || 14 ||  || 
+|-
+| Un Cœur Froid || Quête complétée : Tuer la Sorcière sans Cœur 350 fois || 12 || 9 || 13 || 8 || 11 || 8 ||  || 
+|-
+| Symboles de Pluton 2016 trouvés || Epreuve de Pluton terminée || 7 || 7 || 7 || 7 || 7 || 7 || 2 || 
+|-
+| Maître Légendaire || Niv. 190 atteint || 20 || 20 || 20 || 20 || 20 || 20 ||  || 
+|-
+| Maître Ultime || Niv. 200 atteint || 30 || 30 || 30 || 30 || 30 || 30 ||  || 
+|-
+| Le chercheur de Pluton || Veuillez trouver les Écus de Pluton. || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|-
+| Fanatique des Coupons || . || 20 || 20 || 20 || 20 || 20 || 20 ||  || Poids Max +2500
+|-
+| Fanatique d'Halloween || Collectez de nombreux bonbons grâce à l'évènement d'Halloween du portail. || 20 || 20 || 20 || 20 || 20 || 20 ||  || Poids Max +2500
+|-
+| Guerrier d'Elkion || Œil du Diable Bleu (Devildom Niv. 1) vaincu 500 fois || 6 || 19 || 16 || 14 ||  || 14 ||  || 
+|-
+| Vétéran d'Elkion || Œil du Diable Bleu (Devildom Niv. 1) vaincu 2 500 fois || 15 || 11 || 12 || 13 || 12 || 13 ||  || 
+|-
+| Lieutenant d'Elkion || Œil du Diable Rouge (Devildom Niv. 1) vaincu 500 fois || 9 || 19 || 19 || 6 || 11 || 15 ||  || 
+|-
+| Capitaine d'Elkion || Œil du Diable Rouge (Devildom Niv. 1) vaincu 2 500 fois || 19 || 1 || 17 || 17 || 11 || 13 ||  || 
+|-
+| Inversion de Malédiction || Ent (Devildom Niv. 1) vaincu 500 fois || 12 || 4 || 12 ||  || 12 || 14 ||  || 
+|-
+| Brise-malédiction || Ent (Devildom Niv. 1) vaincu 2 500 fois || 8 || 16 || 16 || 10 || 11 || 12 ||  || 
+|-
+| Tueur d'Abominations || Cruel Tula (Devildom Niv. 1) vaincu 500 fois || 11 || 17 || 16 || 8 || 13 || 14 ||  || 
+|-
+| Exécuteur d'Abominations || Cruel Tula (Devildom Niv. 1) vaincu 2 500 fois || 6 || 19 || 14 ||  || 18 || 11 ||  || 
+|-
+| Elite d'Elkion || Œil du Diable Bleu (Devildom Niv. 2) vaincu 1 000 fois || 5 || 19 || 12 || 19 || 13 ||  ||  || 
+|-
+| Héros d'Elkion || Œil du Diable Bleu (Devildom Niv. 2) vaincu 5 000 fois || 15 || 8 || 11 || 17 || 17 || 11 ||  || 
+|-
+| Commandant d'Elkion || Œil du Diable Rouge (Devildom Niv. 2) vaincu 1 000 fois ||  || 19 || 12 || 13 || 13 || 12 ||  || 
+|-
+| Général d'Elkion || Œil du Diable Rouge (Devildom Niv. 2) vaincu 5 000 fois || 13 || 7 || 15 || 19 || 9 || 14 ||  || 
+|-
+| Sang de Rayash || Lion (Devildom Niv. 2) vaincu 500 fois || 19 || 5 || 18 || 12 || 11 || 14 ||  || 
+|-
+| Soif de Sang de Rayash || Lion (Devildom Niv. 2) vaincu 2 500 fois || 4 || 19 || 19 ||  || 16 || 9 ||  || 
+|-
+| Régicide || Barga (Devildom Niv. 2) vaincu 500 fois || 5 || 19 || 18 || 13 || 9 || 14 ||  || 
+|-
+| C'est qui le patron maintenant ? || Barga (Devildom Niv. 2) vaincu 2 500 fois || 11 || 19 || 16 || 6 || 15 ||  ||  || 
+|-
+| Champion d'Elkion || Œil du Diable Bleu (Devildom Niv. 3) vaincu 1 000 fois || 14 || 6 || 15 || 19 || 12 || 11 ||  || 
+|-
+| Légende Vivante d'Elkion || Œil du Diable Bleu (Devildom Niv. 3) vaincu 5 000 fois || 13 || 7 || 15 || 15 || 15 || 13 ||  || 
+|-
+| Seigneur d'Elkion || Œil du Diable Rouge (Devildom Niv. 3) vaincu 1 000 fois || 6 || 18 || 9 || 18 || 13 || 13 ||  || 
+|-
+| Seigneur Légendaire d'Elkion || Œil du Diable Rouge (Devildom Niv. 3) vaincu 5 000 fois || 19 ||  ||  || 16 || 9 || 15 ||  || 
+|-
+| Chasseur de Céphalopodes || Craken (Devildom Niv. 3) vaincu 500 fois || 12 || 9 || 16 || 19 || 11 || 12 ||  || 
+|-
+| Du calamar quelqu'un ? || Craken (Devildom Niv. 3) vaincu 2 500 fois || 17 ||  || 17 ||  || 11 || 13 ||  || 
+|-
+| La Vierge Rouge || Yushiva (Devildom Niv. 3) vaincue 500 fois || 5 || 19 || 14 ||  || 15 || 16 ||  || 
+|-
+| La Vierge Rouge II || Yushiva (Devildom Niv. 3) vaincue 2 500 fois || 19 || 13 || 16 || 1 || 14 || 16 ||  || 
+|-
+| La sagesse vient avec l'âge || Ent Malfaisant (Devildom Niv. 4) vaincu 250 fois || 8 || 19 || 9 || 18 ||  || 15 ||  || 
+|-
+| L'âge d'or || Ent Malfaisant (Devildom Niv. 4) vaincu 2 500 fois || 8 || 12 || 16 || 16 ||  || 17 ||  || 
+|-
+| Coupeur de Bûches || Forêt Maléfique (Devildom Niv. 4) vaincue 500 fois || 19 || 4 ||  || 19 || 11 || 14 ||  || 
+|-
+| Nettoyeur de Souches || Forêt Maléfique (Devildom Niv. 4) vaincue 5 000 fois || 7 || 17 || 13 || 14 || 16 ||  ||  || 
+|-
+| Une Epouse en Or || Yushiva, l'Epouse en Or (Devildom Niv. 4) vaincue 250 fois || 15 || 13 || 17 ||  || 12 || 11 ||  || 
+|-
+| Une Epouse en Or II || Yushiva, l'Epouse en Or (Devildom Niv. 4) vaincue 2 500 fois || 17 ||  || 16 || 9 || 17 ||  ||  || 
+|-
+| Tueur d'Hispo || Cruel Tula Antique (Devildom Niv. 4) vaincu 250 fois || 11 || 16 || 8 || 16 || 17 || 11 ||  || 
+|-
+| Exécuteur d'Hispo || Cruel Tula Antique (Devildom Niv. 4) vaincu 2 500 fois || 9 ||  || 18 || 19 || 7 || 16 ||  || 
+|-
+| Tué qui ? || Meurtrier Maléfique (Devildom Niv. 4) vaincu 500 fois || 13 || 7 || 16 || 19 || 8 || 16 ||  || 
+|-
+| Tué toi ! || Meurtrier Maléfique (Devildom Niv. 4) vaincu 5 000 fois || 15 || 15 || 12 || 14 || 6 || 15 ||  || 
+|-
+| La Déesse de la Fertilité || Yushiva, la Déesse de la Fertilité (Devildom Niv. 4) vaincue 250 fois || 19 || 2 || 14 || 13 || 17 || 13 ||  || 
+|-
+| La Déesse de la Fertilité II || Yushiva, la Déesse de la Fertilité (Devildom Niv. 4) vaincue 2 500 fois || 12 || 11 || 12 || 19 || 9 || 15 ||  || 
+|-
+| Chasseur de Marduka || Lion Ancestral (Devildom Niv. 5) vaincu 250 fois || 11 || 8 || 15 || 14 || 19 || 12 ||  || 
+|-
+| Nemesis de Marduka || Lion Ancestral (Devildom Niv. 5) vaincu 2 500 fois || 7 || 19 || 11 || 18 || 11 || 17 ||  || 
+|-
+| Celui-ci ira très bien dans mon jardin. || Gargouille de Pierre (Devildom Niv. 5) vaincue 500 fois || 19 || 14 || 4 || 12 || 14 || 14 ||  || 
+|-
+| À vendre : Gargouille morte || Gargouille de Pierre (Devildom Niv. 5) vaincue 5 000 fois || 17 || 13 || 8 || 11 || 15 || 15 ||  || 
+|-
+| La Mère de la Nature || Yushiva, la Mère de la Nature (Devildom Niv. 5) vaincue 250 fois || 19 || 1 || 16 || 19 || 7 || 15 ||  || 
+|-
+| La Mère de la Nature II || Yushiva, la Mère de la Nature (Devildom Niv. 5) vaincue 2 500 fois || 16 || 6 || 14 || 13 || 13 || 17 ||  || 
+|-
+| Conquérant de Royaumes || Barga Antique (Devildom Niv. 5) vaincu 250 fois || 5 || 19 || 14 || 16 || 12 || 11 ||  || 
+|-
+| Tueur de Rois || Barga Antique (Devildom Niv. 5) vaincu 2 500 fois ||  || 14 || 11 || 15 || 12 || 16 ||  || 
+|-
+| Il faut chaud ici non ? || Golem de Magma (Devildom Niv. 5) vaincu 500 fois || 16 || 5 || 15 || 17 || 12 || 14 ||  || 
+|-
+| Pas aussi chaud que moi ! || Golem de Magma (Devildom Niv. 5) vaincu 5 000 fois || 12 || 19 || 12 || 8 || 13 || 15 ||  || 
+|-
+| La Sage Céleste || Yushiva, la Sage Céleste (Devildom Niv. 5) vaincue 250 fois || 19 || 8 || 17 || 11 || 9 || 15 ||  || 
+|-
+| La Sage Céleste II || Yushiva, la Sage Céleste (Devildom Niv. 5) vaincue 2 500 fois || 19 || 8 || 8 || 14 || 14 || 14 ||  || 
+|-
+| On est arrivé ? || Craken Antique (Devildom Niv. 6) vaincu 250 fois || 19 || 13 || 13 || 3 || 18 || 11 ||  || 
+|-
+| Et le grind continue || Craken Antique (Devildom Niv. 6) vaincu 2 500 fois || 5 || 19 || 6 || 17 || 17 || 13 ||  || 
+|-
+| Les boucliers ne vous aideront pas || Hagen Furieux (Devildom Niv. 6) vaincu 500 fois ||  || 22 || 6 || 16 || 13 || 19 ||  || 
+|-
+| Golem de qui ? Tss... || Hagen Furieux (Devildom Niv. 6) vaincu 5 000 fois || 17 || 12 || 22 ||  || 6 || 17 ||  || 
+|-
+| La Veuve Noire || Yushiva, la Veuve Noire (Devildom Niv. 6) vaincue 250 fois || 18 || 3 || 20 || 17 ||  || 16 ||  || 
+|-
+| La Veuve Noire II || Yushiva, la Veuve Noire (Devildom Niv. 6) vaincue 2 500 fois || 22 || -2 || 11 || 22 || 16 || 13 ||  || 
+|-
+| Quelle écharde ? || Ent Malfaisant Antique (Devildom Niv. 6) vaincu 500 fois || 15 || 5 || 22 || 15 ||  || 17 ||  || 
+|-
+| On envoie du bois ! || Ent Malfaisant Antique (Devildom Niv. 6) vaincu 5 000 fois || 18 || 13 || 7 || 12 || 21 || 13 ||  || 
+|-
+| Tueur de Beauté || Meurtrier Maléfique Antique (Devildom Niv. 6) vaincu 500 fois || 18 || 20 || 22 || -2 || 13 || 15 ||  || 
+|-
+| Ne suis-je pas de toute beauté ? || Meurtrier Maléfique Antique (Devildom Niv. 6) vaincu 5 000 fois || 10 || 20 || 18 || 16 ||  || 20 ||  || 
+|-
+| Froid comme une statue || Gargouille de Pierre Antique (Devildom Niv. 6) vaincue 500 fois || 14 || 15 || 16 || 11 || 11 || 15 ||  || 
+|-
+| Collectionneur de Statues || Gargouille de Pierre Antique (Devildom Niv. 6) vaincue 5 000 fois || 7 || 20 || 22 || 13 || 12 || 12 ||  || 
+|-
+| Ça brûle ! || Golem de Magma Antique (Devildom Niv. 6) vaincu 500 fois ||  || 22 || 7 || 14 || 14 || 15 ||  || 
+|-
+| Je suis en feu ! || Golem de Magma Antique (Devildom Niv. 6) vaincu 5 000 fois || 8 || 22 || 2 || 20 || 19 || 13 ||  || 
+|-
+| Briseur de Boucliers || Ombre d'Hagen Furieux (Devildom Niv. 6) vaincue 500 fois || 3 || 22 || 22 ||  ||  || 19 ||  || 
+|-
+| Vous appelez ça un champion ? || Ombre d'Hagen Furieux (Devildom Niv. 6) vaincue 5 000 fois || 14 || 20 || 11 || 12 || 12 || 15 ||  || 
+|-
+| Maître du Monde || Reviac Maléfique (Devildom Niv. 6) vaincu 5 000 fois || 15 || 15 || 15 || 15 || 15 || 15 ||  || 
+|-
+| Maître du Système Solaire || Reviac Maléfique (Devildom Niv. 6) vaincu 10 000 fois || 20 || 20 || 20 || 20 || 20 || 20 ||  || 
+|-
+| Maître de la Galaxie || Reviac Maléfique (Devildom Niv. 6) vaincu 20 000 fois || 25 || 25 || 25 || 25 || 25 || 25 ||  || 
+|-
+| Maître de l'Univers || Reviac Maléfique (Devildom Niv. 6) vaincu 40 000 fois || 35 || 35 || 35 || 35 || 35 || 35 ||  || 
+|-
+| Le Début du Voyage || Temps de jeu total : 1 jour || 2 || 2 || 2 || 2 || 2 || 2 ||  || 
+|-
+| Habitué du Serveur || Temps de jeu total : 30 jours || 4 || 4 || 4 || 4 || 4 || 4 ||  || 
+|-
+| Vétéran du Serveur || Temps de jeu total : 90 jours || 6 || 6 || 6 || 6 || 6 || 6 ||  || 
+|-
+| Pilier du Serveur || Temps de jeu total : 1 an || 8 || 8 || 8 || 8 || 8 || 8 ||  || 
+|-
+| Légende du Serveur || Temps de jeu total : 2 ans || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|-
+| Mythe du Serveur || Temps de jeu total : 3 ans || 12 || 12 || 12 || 12 || 12 || 12 ||  || 
+|-
+| Un PNJ Ambulant || Temps de jeu total : 5 ans || 14 || 14 || 14 || 14 || 14 || 14 ||  || 
+|-
+| Aïe ! Quel échec ! || Echouer 100 cartes épiques || 8 || 8 || 8 || 8 || 8 || 8 ||  || 
+|-
+| La mort est à votre service || Apprivoiser le Chevalier de la Mort || 18 || 18 || 18 || 18 || 18 || 18 ||  || 
+|-
+| Champion Epique || Faire évoluer une créature épique || 12 || 12 || 12 || 12 || 12 || 12 ||  || 
+|-
+| Trillionaire || Obtenir 1 trillions de Rupys || 10 || 10 || 10 || 10 || 10 || 10 ||  || 
+|}
+
+[[Catégorie:Personnage]]

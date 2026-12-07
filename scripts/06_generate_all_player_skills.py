@@ -410,6 +410,14 @@ def build_skill_tree_wikitext(job: dict, displays: dict, skill_by_id: dict, exis
     imagename = existing_params.get("IMAGENAME", f"{job['name_fr'].lower()}.png")
     job_change = existing_params.get("JOB CHANGE", str(job["job_depth"]))
 
+    # Fallback JOB0..JOB3 chains for classes that didn't have them on the original FR wiki
+    fallback_chains = {
+        "Adepte": ["Adepte", "none", "none", "none"],
+        "Mage": ["Adepte", "Mage", "none", "none"],
+        "Elémentaliste": ["Adepte", "Mage", "Elémentaliste", "none"],
+    }
+    fb = fallback_chains.get(job["name_fr"])
+
     lines = [
         "{{Arbre de compétence",
         f"| NAME       = {job['name_fr']}",
@@ -417,8 +425,8 @@ def build_skill_tree_wikitext(job: dict, displays: dict, skill_by_id: dict, exis
     ]
     for idx in range(4):
         jk = f"JOB{idx}"
-        if jk in existing_params and existing_params[jk]:
-            lines.append(f"| {jk}       = {existing_params[jk]}")
+        val = existing_params.get(jk) or (fb[idx] if fb else "none")
+        lines.append(f"| {jk}       = {val}")
     lines.append(f"| JOB CHANGE = {job_change}")
     for row_idx in range(1, 10):
         for col_idx in range(1, 6):

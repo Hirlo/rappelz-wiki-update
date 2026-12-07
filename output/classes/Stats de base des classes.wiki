@@ -1,0 +1,129 @@
+Cette page présente les '''statistiques de base''' (Force, Vitalité, Dextérité, Agilité, Intelligence, Sagesse, Chance) des '''42 classes''' de Rappelz.
+
+Voir aussi : [[Races et Classes]]
+
+== Comparatif des 15 Classes Maîtres ==
+{| class="wikitable sortable" style="width:100%; text-align:center;"
+! Classe !! Race !! Force !! Vitalité !! Dextérité !! Agilité !! Intelligence !! Sagesse !! Chance !! Total
+|-
+| style="text-align:left;" | [[Berserker]] || Gaïa || 70 || 63 || 54 || 52 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Sentinelle]] || Gaïa || 64 || 59 || 60 || 56 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Archidruide]] || Gaïa || 44 || 53 || 43 || 43 || 66 || 66 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Kahuna]] || Gaïa || 46 || 54 || 45 || 45 || 63 || 62 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Métamorphe]] || Gaïa || 59 || 57 || 54 || 51 || 47 || 47 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Templier]] || Déva || 62 || 70 || 49 || 46 || 44 || 44 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Héros]] || Déva || 65 || 63 || 52 || 47 || 44 || 44 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Erudit]] || Déva || 39 || 49 || 43 || 44 || 70 || 70 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Oracle]] || Déva || 39 || 52 || 44 || 44 || 68 || 68 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Bestiaire]] || Déva || 48 || 54 || 47 || 46 || 60 || 60 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Exécuteur]] || Asura || 55 || 54 || 64 || 66 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Prédateur]] || Asura || 51 || 54 || 68 || 66 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Magicien du Chaos]] || Asura || 43 || 49 || 43 || 43 || 70 || 67 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Nécromancien]] || Asura || 44 || 51 || 45 || 45 || 66 || 64 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Démoniste]] || Asura || 48 || 54 || 44 || 47 || 63 || 59 || 20 || '''335'''
+|}
+
+== Toutes les classes (42) ==
+{| class="wikitable sortable" style="width:100%; text-align:center;"
+! Classe !! Race !! Palier !! Force !! Vitalité !! Dextérité !! Agilité !! Intelligence !! Sagesse !! Chance !! Total
+|-
+| style="text-align:left;" | [[Vagabond]] || Gaïa || 0 — Débutant || 10 || 10 || 10 || 10 || 10 || 10 || 10 || '''70'''
+|-
+| style="text-align:left;" | [[Mercenaire]] || Gaïa || 1 — Primaire || 20 || 19 || 16 || 16 || 13 || 12 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Mystique]] || Gaïa || 1 — Primaire || 13 || 17 || 13 || 14 || 20 || 19 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Dresseur]] || Gaïa || 1 — Primaire || 17 || 18 || 16 || 16 || 15 || 14 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Gladiateur]] || Gaïa || 2 — Intermédiaire || 37 || 33 || 27 || 26 || 17 || 17 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Sagittaire]] || Gaïa || 2 — Intermédiaire || 32 || 30 || 32 || 29 || 17 || 17 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Druide]] || Gaïa || 2 — Intermédiaire || 21 || 26 || 20 || 20 || 35 || 35 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Chaman]] || Gaïa || 2 — Intermédiaire || 23 || 27 || 22 || 22 || 32 || 31 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Animiste]] || Gaïa || 2 — Intermédiaire || 30 || 29 || 27 || 25 || 23 || 23 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Berserker]] || Gaïa || 3 — Classe Maître || 70 || 63 || 54 || 52 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Sentinelle]] || Gaïa || 3 — Classe Maître || 64 || 59 || 60 || 56 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Archidruide]] || Gaïa || 3 — Classe Maître || 44 || 53 || 43 || 43 || 66 || 66 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Kahuna]] || Gaïa || 3 — Classe Maître || 46 || 54 || 45 || 45 || 63 || 62 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Métamorphe]] || Gaïa || 3 — Classe Maître || 59 || 57 || 54 || 51 || 47 || 47 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Disciple]] || Déva || 0 — Débutant || 10 || 10 || 10 || 10 || 10 || 10 || 10 || '''70'''
+|-
+| style="text-align:left;" | [[Chevalier]] || Déva || 1 — Primaire || 19 || 20 || 16 || 15 || 13 || 13 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Clerc]] || Déva || 1 — Primaire || 13 || 15 || 14 || 14 || 20 || 20 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Charmeur]] || Déva || 1 — Primaire || 16 || 16 || 15 || 15 || 17 || 17 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Paladin]] || Déva || 2 — Intermédiaire || 32 || 37 || 24 || 22 || 21 || 21 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Champion]] || Déva || 2 — Intermédiaire || 35 || 31 || 26 || 23 || 21 || 21 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Sage]] || Déva || 2 — Intermédiaire || 18 || 24 || 20 || 21 || 37 || 37 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Prêtre]] || Déva || 2 — Intermédiaire || 18 || 25 || 21 || 21 || 36 || 36 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Belluaire]] || Déva || 2 — Intermédiaire || 23 || 27 || 23 || 22 || 31 || 31 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Templier]] || Déva || 3 — Classe Maître || 62 || 70 || 49 || 46 || 44 || 44 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Héros]] || Déva || 3 — Classe Maître || 65 || 63 || 52 || 47 || 44 || 44 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Erudit]] || Déva || 3 — Classe Maître || 39 || 49 || 43 || 44 || 70 || 70 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Oracle]] || Déva || 3 — Classe Maître || 39 || 52 || 44 || 44 || 68 || 68 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Bestiaire]] || Déva || 3 — Classe Maître || 48 || 54 || 47 || 46 || 60 || 60 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Adepte]] || Asura || 0 — Débutant || 10 || 10 || 10 || 10 || 10 || 10 || 10 || '''70'''
+|-
+| style="text-align:left;" | [[Rôdeur]] || Asura || 1 — Primaire || 16 || 17 || 19 || 19 || 12 || 13 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Mage]] || Asura || 1 — Primaire || 14 || 16 || 13 || 13 || 20 || 20 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Invocateur]] || Asura || 1 — Primaire || 16 || 17 || 13 || 14 || 18 || 18 || 10 || '''106'''
+|-
+| style="text-align:left;" | [[Assassin]] || Asura || 2 — Intermédiaire || 28 || 27 || 33 || 35 || 17 || 17 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Traqueur]] || Asura || 2 — Intermédiaire || 25 || 27 || 36 || 35 || 17 || 17 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Elémentaliste]] || Asura || 2 — Intermédiaire || 20 || 24 || 20 || 20 || 37 || 36 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Sorcier]] || Asura || 2 — Intermédiaire || 21 || 25 || 22 || 22 || 34 || 33 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Cabaliste]] || Asura || 2 — Intermédiaire || 23 || 27 || 21 || 23 || 33 || 30 || 12 || '''169'''
+|-
+| style="text-align:left;" | [[Exécuteur]] || Asura || 3 — Classe Maître || 55 || 54 || 64 || 66 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Prédateur]] || Asura || 3 — Classe Maître || 51 || 54 || 68 || 66 || 38 || 38 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Magicien du Chaos]] || Asura || 3 — Classe Maître || 43 || 49 || 43 || 43 || 70 || 67 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Nécromancien]] || Asura || 3 — Classe Maître || 44 || 51 || 45 || 45 || 66 || 64 || 20 || '''335'''
+|-
+| style="text-align:left;" | [[Démoniste]] || Asura || 3 — Classe Maître || 48 || 54 || 44 || 47 || 63 || 59 || 20 || '''335'''
+|}
+
+[[Catégorie:Races et Classes]]

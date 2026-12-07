@@ -1,0 +1,3 @@
+{{#invoke:Quêtes|serie|Premier Pas Glorieux}}
+
+[[Catégorie:Quêtes]]

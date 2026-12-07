@@ -29,24 +29,29 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- coût en MP par utilisation -->
 | 1mp = 4060
 | 2mp = 4120
+| 3mp = 4180
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
 |1fx1 = 20 MP
 |2fx1 = 40 MP
+|3fx1 = 60 MP
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = 
 | 1JLv.Bestiaire = 0
 | 2JLv.Bestiaire = 0
+| 3JLv.Bestiaire = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

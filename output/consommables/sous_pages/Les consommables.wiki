@@ -1,0 +1,1113 @@
+<!-- CATALOGUE_DEBUT -->
+== Catalogue complet des consommables (544) ==
+Liste récapitulative des potions, élixirs, parchemins, économiseurs et nourritures disponibles en jeu.
+
+=== Potions & Élixirs (258) ===
+{| class="wikitable sortable" style="width:100%;"
+! Nom !! Effet / Description
+|-
+| '''CdB - Potion Bleue Niv.1''' || Consommable / Restaure instantanément 300 HP. Niveau requis : 1. / Réutilisable après 10 secondes.
+|-
+| '''CdB - Potion Bleue Niv.2''' || Consommable / Restaure instantanément 1 500 HP. Niveau requis : 1. / Réutilisable après 10 secondes.
+|-
+| '''CdB - Potion Rouge Niv.1''' || Consommable / Restaure instantanément 300 HP. Niveau requis : 1. / Réutilisable après 10 secondes.
+|-
+| '''CdB - Potion Rouge Niv.2''' || Consommable / Restaure instantanément 1 500 HP. Niveau requis : 1. / Réutilisable après 10 secondes.
+|-
+| '''CdB - Potion de Restauration Bleue Niv.1''' || Consommable - Arène / Restaure 300MP sur 25 secondes. / Réutilisable après 60 secondes.
+|-
+| '''CdB - Potion de Restauration Bleue Niv.2''' || Consommable - Arène / Restaure 1500MP sur 25 secondes. / Réutilisable après 60 secondes.
+|-
+| '''CdB - Potion de Restauration Rouge Niv.1''' || Consommable - Arène / Restaure 300HP sur 25 secondes. / Réutilisable après 60 secondes.
+|-
+| '''CdB - Potion de Restauration Rouge Niv.2''' || Consommable - Arène / Restaure 1500HP sur 25 secondes. / Réutilisable après 60 secondes.
+|-
+| '''Colisée : Potion Bleue Populaire''' || Consommable / Restaure instantanément 10 000 MP. Réutilisable après 5 secondes.
+|-
+| '''Colisée : Potion Rouge Populaire''' || Consommable / Restaure instantanément 20 000 HP. Réutilisable après 5 secondes.
+|-
+| '''Elixir d'Amour''' || Consommable - Evénement / Redonne un peu d'énergie et permet de chasser pendant 1 heure sans perte d'énergie. / \"L'amour est dans le pré !\"
+|-
+| '''Elixir d'Ecaille de Tortue''' || Consommable / Augmente la défense de 30% pendant 15 minutes. / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Elixir d'Âme Niv.1''' || Consommable / Restitution instantanée d'un certain % de MP. Produit par une créature Surévoluée à l'aide de ses compétences de création.
+|-
+| '''Elixir d'Âme Niv.2''' || Consommable / Restitution instantanée d'un certain % de MP. Produit par une créature Surévoluée à l'aide de ses compétences de création.
+|-
+| '''Elixir d'Âme Niv.3''' || Consommable / Restitution instantanée d'un certain % de MP. Produit par une créature Surévoluée à l'aide de ses compétences de création.
+|-
+| '''Elixir d'Œil de Lynx''' || Consommable / Augmente la précision de 30 pendant 15 minutes. / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Elixir de Force Niv.1''' || Consommable / Restitution instantanée d'un certain % de HP. Produit par une créature Surévoluée à l'aide de ses compétences de création.
+|-
+| '''Elixir de Force Niv.2''' || Consommable / Restitution instantanée d'un certain % de HP. Produit par une créature Surévoluée à l'aide de ses compétences de création.
+|-
+| '''Elixir de Force Niv.3''' || Consommable / Restitution instantanée d'un certain % de HP. Produit par une créature Surévoluée à l'aide de ses compétences de création.
+|-
+| '''Elixir de Lutin Bleu''' || Consommable / Elixir de Lutin Bleu restaurant instantanément 600 MP. / Réutilisable après 10 secondes
+|-
+| '''Elixir de Lutin Rouge''' || Consommable / Elixir de Lutin Rouge restaurant instantanément 800 HP. / Réutilisable après 10 secondes
+|-
+| '''Elixir de Sang de Singe''' || Consommable / Augmente l'esquive de 30 pendant 15 minutes. / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Elixir de Vie Estival''' || Consommable - Evénement / Restaure instantanément 700HP et 700MP. Peut être utilisé au niveau 1 ou supérieur / Réutilisable après 20 secondes. / "Bonnes vacances !"
+|-
+| '''Elixir du Guépard''' || Consommable / Augmente la Vitesse de Déplacement de 30% pendant 15 minutes. / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Fiole de Bonheur''' || Consommable - Guilde des Marchands / Augmente le taux de butin pendant 1 heure. / L'effet perdure après la mort. / Niveau maximum : 80
+|-
+| '''Fiole de Bonheur d'Evènement (30)''' || Consommable - Guilde des Marchands / Augmente le taux de butin pendant 1 heure. L'effet perdure après la mort.
+|-
+| '''Fiole de Bonheur d'Evènement (60)''' || Consommable - Guilde des Marchands / Augmente le taux de butin pendant 1 heure. L'effet perdure après la mort.
+|-
+| '''Potion Bleue Deva''' || Consommable - Guilde des Marchands / Restaure instantanément 5 000 MP. / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Enchantée Niv. 9''' || Restaure instantanément 6 000 MP. Niveau requis : 140 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Enchantée Niv.1''' || Consommable / Restaure instantanément 300 MP. Réutilisable après 10 secondes. / Niveau requis : 1
+|-
+| '''Potion Bleue Enchantée Niv.10''' || Consommable / Restaure instantanément 8000 MP. Réutilisable après 10 secondes. / Niveau requis : 140
+|-
+| '''Potion Bleue Enchantée Niv.2''' || Consommable / Restaure instantanément 800 MP. Réutilisable après 10 secondes. / Niveau requis : 20
+|-
+| '''Potion Bleue Enchantée Niv.3''' || Consommable / Restaure instantanément 1 300 MP. Réutilisable après 10 secondes. / Niveau requis : 40
+|-
+| '''Potion Bleue Enchantée Niv.4''' || Consommable / Restaure instantanément 1 800 MP. Réutilisable après 10 secondes. / Niveau requis : 60
+|-
+| '''Potion Bleue Enchantée Niv.5''' || Consommable / Restaure instantanément 2 400 MP. Réutilisable après 10 secondes. / Niveau requis : 80
+|-
+| '''Potion Bleue Enchantée Niv.6''' || Consommable / Restaure instantanément 3 000 MP. Réutilisable après 10 secondes. / Niveau requis : 100
+|-
+| '''Potion Bleue Enchantée Niv.7''' || Consommable / Restaure instantanément 3 600 MP. Réutilisable après 10 secondes. / Niveau requis : 120
+|-
+| '''Potion Bleue Enchantée Niv.8''' || Consommable / Restaure instantanément 4 200 MP. Réutilisable après 10 secondes. / Niveau requis : 140
+|-
+| '''Potion Bleue Enchantée de Deva''' || Consommable - Guilde des Marchands / Restaure instantanément 10 000 MP. / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Estivale''' || Consommable - Evénement / Restaure instantanément 850MP. Peut être utilisé au niveau 1 ou supérieur / Réutilisable après 20 secondes. / "Bonnes vacances !"
+|-
+| '''Potion Bleue Niv. 4''' || Consommable - Evénement / Restaure 400MP. Utilisable uniquement au niveau 60 et après. / Disponible 1 semaine / Rechargement:60sec.
+|-
+| '''Potion Bleue Niv.1''' || Restaure instantanément 150 MP. Niveau requis : 1 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.10''' || Restaure instantanément 4 000 MP. Niveau requis : 140 / Réutilisable après 5 secondes.
+|-
+| '''Potion Bleue Niv.2''' || Restaure instantanément 400 MP. Niveau requis : 20 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.3''' || Restaure instantanément 650 MP. Niveau requis : 40 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.4''' || Restaure instantanément 900 MP. Niveau requis : 60 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.5''' || Restaure instantanément 1 200 MP. Niveau requis : 80 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.6''' || Restaure instantanément 1 500 MP. Niveau requis : 100 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.7''' || Restaure instantanément 1 800 MP. Niveau requis : 120 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.8''' || Restaure instantanément 2 100 MP. Niveau requis : 140 / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue Niv.9''' || Restaure instantanément 3 000 MP. Niveau requis : 140 / Réutilisable après 5 secondes.
+|-
+| '''Potion Bleue de Créature''' || Consommable - Guilde des Marchands / Restaure instantanément 5 000 MP à toutes les créatures à proximité. / Réutilisable après 10 secondes.
+|-
+| '''Potion Bleue de Namur Niv. 1''' || Consommable - Evènement / Restaure instantanément 1200MP
+|-
+| '''Potion Bleue de Namur Niv. 2''' || Consommable - Evènement / Restaure instantanément 1500MP
+|-
+| '''Potion Bleue de Namur Niv. 3''' || Consommable - Evènement / Restaure instantanément 2100MP
+|-
+| '''Potion Bleue de Namur Niv. 4''' || Consommable - Evènement / Restaure instantanément 2550MP
+|-
+| '''Potion Bleue de Namur Niv. 5''' || Consommable - Evènement / Restaure instantanément 3000MP
+|-
+| '''Potion HP (10%)''' || Restaurer 10% des HP
+|-
+| '''Potion HP (100%)''' || Restaurer 100% des HP
+|-
+| '''Potion HP (2%)''' || Restaurer 2% des HP
+|-
+| '''Potion HP (25%)''' || Restaurer 25% des HP
+|-
+| '''Potion HP (50%)''' || Restaurer 50 % des HP
+|-
+| '''Potion MP (10%)''' || Restaurer 10% des MP
+|-
+| '''Potion MP (100%)''' || Restaurer 100% des MP
+|-
+| '''Potion MP (2%)''' || Restaurer 2% des MP
+|-
+| '''Potion MP (25%)''' || Restaurer 25% des MP
+|-
+| '''Potion MP (50%)''' || Restaurer 50% des MP
+|-
+| '''Potion Orange Niv.1''' || Restaure instantanément 80 HP. Niveau requis : 1 / Réutilisable après 10 secondes.
+|-
+| '''Potion Orange Niv.2''' || Restaure instantanément 160 HP. Niveau requis : 20 / Réutilisable après 10 secondes.
+|-
+| '''Potion Orange Niv.3''' || Restaure instantanément 270 HP. Niveau requis : 40 / Réutilisable après 10 secondes.
+|-
+| '''Potion Orange Niv.4''' || Restaure instantanément 400 HP. Niveau requis : 60 / Réutilisable après 10 secondes.
+|-
+| '''Potion Orange Niv.5''' || Restaure instantanément 500 HP. Niveau requis : 80 / Réutilisable après 10 secondes.
+|-
+| '''Potion Orange Niv.6''' || Restaure instantanément 700 HP. Niveau requis : 100 / Réutilisable après 10 secondes.
+|-
+| '''Potion Orange d'Apprenti''' || Consommable / Restaure instantanément 80 HP. / Réutilisable après 10 secondes. Niveau requis : 20 ou inférieur
+|-
+| '''Potion Profane''' || Consommable - Guilde des Marchands / Augmente vos chances de butin pendant une heure. L'effet persiste après la mort. / Obtenu lors de l'événement d'Halloween 2017 auprès de la Guilde des Nécromanciens.
+|-
+| '''Potion Revitalisante du Roi Ours''' || Consommable / Régénère 30% de vos HP/MP. / Temps de recharge : 60 secondes / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Potion Rouge Deva''' || Consommable - Guilde des Marchands / Restaure instantanément 5 000 HP. / Réutilisable après 10 secondes.
+|-
+| '''Potion Rouge Enchantée Niv. 9''' || Restaure instantanément 6 000 HP. Niveau requis : 140 / Réutilisable après 10 secondes.
+|-
+| '''Potion Rouge Enchantée Nv.1''' || Consommable / Restaure instantanément 300 HP. Réutilisable après 10 secondes. / Niveau requis : 1
+|-
+| '''Potion Rouge Enchantée Nv.10''' || Consommable / Restaure instantanément 8000 HP. Réutilisable après 10 secondes. / Niveau requis : 140
+|-
+| '''Potion Rouge Enchantée Nv2''' || Consommable / Restaure instantanément 800 HP. Réutilisable après 10 secondes. / Niveau requis : 20.
+|-
+| '''Potion Rouge Enchantée Nv3''' || Consommable / Restaure instantanément 1 300 HP. Réutilisable après 10 secondes. / Niveau requis : 40
+|-
+| '''Potion Rouge Enchantée Nv4''' || Consommable / Restaure instantanément 1 800 HP. Réutilisable après 10 secondes. / Niveau requis : 60
+|-
+| '''Potion Rouge Enchantée Nv5''' || Consommable / Restaure instantanément 2 400 HP. Réutilisable après 10 secondes. / Niveau requis : 80
+|-
+| '''Potion Rouge Enchantée Nv6''' || Consommable / Restaure instantanément 3 000 HP. Réutilisable après 10 secondes. / Niveau requis : 100
+|-
+| '''Potion Rouge Enchantée Nv7''' || Consommable / Restaure instantanément 3 600 HP. Réutilisable après 10 secondes. / Niveau requis : 120
+|-
+| '''Potion Rouge Enchantée Nv8''' || Consommable / Restaure instantanément 4 200 HP. Réutilisable après 10 secondes. / Niveau requis : 140
+|-
+| '''Potion Rouge Enchantée de Deva''' || Consommable - Guilde des Marchands / Restaure instantanément 10 000 HP. / Réutilisable après 10 secondes.
+|-
+| '''Potion Rouge Estivale''' || Consommable - Evénement / Restaure instantanément 850HP. Peut être utilisé au niveau 1 ou supérieur / Réutilisable après 20 secondes. / "Bonnes vacances !"
+|-
+| '''Potion Rouge Niv.1''' || Restaure instantanément 150 HP. Réutilisable après 10 secondes. / Niveau requis : 1
+|-
+| '''Potion Rouge Niv.10''' || Restaure instantanément 4 000 HP. Réutilisable après 5 secondes. / Niveau requis : 140.
+|-
+| '''Potion Rouge Niv.2''' || Restaure instantanément 400 HP. Réutilisable après 10 secondes. / Niveau requis : 20
+|-
+| '''Potion Rouge Niv.3''' || Restaure instantanément 650 HP. Réutilisable après 10 secondes. / Niveau requis : 40
+|-
+| '''Potion Rouge Niv.4''' || Restaure instantanément 900 HP. Réutilisable après 10 secondes. / Niveau requis : 60
+|-
+| '''Potion Rouge Niv.5''' || Restaure instantanément 1 200 HP. Réutilisable après 10 secondes. / Niveau requis : 80
+|-
+| '''Potion Rouge Niv.6''' || Restaure instantanément 1 500 HP. Réutilisable après 10 secondes. / Niveau requis : 100
+|-
+| '''Potion Rouge Niv.7''' || Restaure instantanément 1 800 HP. Réutilisable après 10 secondes. / Niveau requis : 120
+|-
+| '''Potion Rouge Niv.8''' || Restaure instantanément 2 100 HP. Réutilisable après 10 secondes. / Niveau requis : 140
+|-
+| '''Potion Rouge Niv.9''' || Restaure instantanément 3 000 HP. Réutilisable après 5 secondes. / Niveau requis : 140.
+|-
+| '''Potion Rouge d'Apprenti''' || Consommable / Restaure instantanément 80 HP. / Réutilisable après 10 secondes. Niveau requis : 20 ou inférieur
+|-
+| '''Potion Rouge de Créature''' || Consommable - Guilde des Marchands / Restaure instantanément 5 000 HP à toutes les créatures à proximité. / Réutilisable après 10 secondes.
+|-
+| '''Potion Rouge de Namur Niv. 1''' || Consommable - Evènement / Restaure instantanément 1200HP
+|-
+| '''Potion Rouge de Namur Niv. 2''' || Consommable - Evènement / Restaure instantanément 1500HP
+|-
+| '''Potion Rouge de Namur Niv. 3''' || Consommable - Evènement / Restaure instantanément 2100HP
+|-
+| '''Potion Rouge de Namur Niv. 4''' || Consommable - Evènement / Restaure instantanément 2550HP
+|-
+| '''Potion Rouge de Namur Niv. 5''' || Consommable - Evènement / Restaure instantanément 3000HP
+|-
+| '''Potion d'Ange''' || Consommable / Objet de Créature (Ange) / Augmente considérablement l'Attaque Magique et la Défense pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion d'Ange Niv. 2''' || Consommable / Objet de Créature / Augmente la Défense et l'Attaque Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion d'Apaisement''' || FF6600 — Consommable / Vous libère l'esprit, augmentant ainsi votre présence d'esprit. / Restaure instantanément 20% de votre Mana.
+|-
+| '''Potion d'Araignée Cauchemardesque''' || Objet de création de créature. / Force, Intelligence, Attaque, Atq. M. et MP Restau. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion d'Araignée Cauchemardesque Nv.2''' || Objet de création de créature. / Force, Intelligence, Attaque, Atq. M. et MP Restau. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion d'Attaque Magique Ultime''' || Consommable- Evénement / Une potion stimulante de l'Evénement Spécial d'Essai. / Augmente la force d'attaque de l'utilisateur de 5 niveaux, pendant 20 minutes.
+|-
+| '''Potion d'Attaque Ultime''' || Consommable- Evénement / Une potion stimulante de l'Evénement Spécial d'Essai. / Augmente la force d'attaque de l'utilisateur de 5 niveaux, pendant 20 minutes.
+|-
+| '''Potion d'Attaque d'Apprenti''' || Consommable - Guilde des Marchands / Augmente l'attaque de 15% pendant 10 minutes. / Niveau maximum : 15
+|-
+| '''Potion d'Eimus''' || Consommable / Objet de Créature / Augmente le Blocage%, le Blocage et l'Attaque pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion d'Eimus Niv. 2''' || Consommable / Objet de Créature / Augmente le Blocage, le Taux de Blocage et l'Attaque pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion d'Essence Magique''' || Augmenter M.Atk pendant 1 minrécompense pour la route des ours
+|-
+| '''Potion d'Evènement de Régénération d'HP(850)''' || Consommable / Restaure instantanément 850 HP. / Recharge : 10 secondes.
+|-
+| '''Potion d'Evènement de Régénération d'HP(900)''' || Consommable / Restaure instantanément 900 HP. / Recharge : 10 secondes.
+|-
+| '''Potion d'Evènement de Régénération de MP(850)''' || Consommable / Restaure instantanément 850 MP. / Recharge : 10 secondes.
+|-
+| '''Potion d'Evènement de Régénération de MP(900)''' || Consommable / Restaure instantanément 900 HP. / Recharge : 10 secondes.
+|-
+| '''Potion d'Homme Faucon''' || Consommable / Objet de Créature (Homme Faucon) / Augmente fortement l'Attaque et la Défense pendant 1 Heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion d'Homme-Faucon''' || Consommable / Objet de Créature / Augmente l'Attaque et la Défense pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion d'Homme-Faucon Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion d'Incantation Enchantée Niv. 4''' || Consommable / Augmente la Vitesse d'Incantation de 14% pendant 30 minutes.Lv1~Lv3 it has higher basic ability than basic potion —
+|-
+| '''Potion d'Incantation Niv. 1''' || Consommable / Augmente la Vitesse d'Incantation de 5% pendant 10 minutes.
+|-
+| '''Potion d'Incantation Niv. 2''' || Consommable / Augmente la Vitesse d'Incantation de 7% pendant 10 minutes.
+|-
+| '''Potion d'Incantation Niv. 3''' || Consommable / Augmente la Vitesse d'Incantation de 9% pendant 10 minutes.
+|-
+| '''Potion d'Incantation Niv. 4''' || Augmente la Vitesse d'Incantation au Niv. 4 pendant 30 minutes.
+|-
+| '''Potion d'Incantation Niv. 5''' || Augmente la Vitesse d'Incantation au Niv. 5 pendant 60 minutes.
+|-
+| '''Potion d'Incantation Niv. 6''' || Augmente la Vitesse d'Incantation au Niv. 6 pendant 60 minutes.
+|-
+| '''Potion d'Incantation du Colisée Niv. 5''' || Consommable / Augmente votre Vitesse d'Incantation au niveau 5 pendant 1 heure.
+|-
+| '''Potion d'Ondine Niv. 2''' || Consommable / Objet de Créature / Augmente la Défense et la Vitesse de Déplacement pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion d'Orc''' || Consommable / Objet de Créature (Orc) / Augmente l'attaque et la défense pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion d'Orc Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion d'érable d'agilité''' || Augmente la Vit. d'Atq. et la Vit. d'Inc. de 15 %.
+|-
+| '''Potion d'érable de base''' || Augmente la puissance critique de 50
+|-
+| '''Potion d'érable de guérison''' || Récupère 3 % des HP toutes les 2 secondes
+|-
+| '''Potion d'érable de stimulation''' || Augmente la Force, la Vitalité, l'Agilité, la Dextérité, l'Intelligence et la Sagesse de 15%.
+|-
+| '''Potion de Baphomet''' || Consommable / Objet de Créature / Augmente la régénération de MP et la Vitesse de Déplacement pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Baphomet Niv. 2''' || Consommable / Objet de Créature / Augmente la régénération de MP et la Vitesse de Déplacement pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Boucher Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et l'Attaque Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Carbuncle''' || Consommable / Objet de Créature (Carbuncle) / Augmente votre taux de critique de 5% pendant une heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Carbuncle Niv. 2''' || Consommable / Objet de Créature / Augmente le Taux de Critique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Centaure''' || Consommable / Objet de Créature (Centaure) / Augmente fortement l'Attaque pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Centaure Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Cerbère''' || Consommable / Objet de Créature (Cerbère) / Augmente considérablement l'Attaque et la Précision pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Cerbère Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la Précision pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Chantevent''' || Consommable / Objet de Créature / Augmente votre vitesse d'attaque pendant 1 heure. L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Concentration''' || Consommable / Augmente la Vitesse d'Incantation de 50% pendant 30 secondes. / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Potion de Craken''' || Consommable / Objet de Créature / Augmente le Blocage, l'Attaque et la régénération de MP pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Craken Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la régénération de MP pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Cube''' || Consommable / Objet de Créature / Augmente la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Cube Niv. 2''' || Consommable / Objet de Créature / Augmente la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Célérité Enchantée Niv. 4''' || Consommable / Augmente la Vitesse de Déplacement de 27 pendant 30 minutes.Lv1~Lv3 it has higher basic ability than basic potion —
+|-
+| '''Potion de Célérité Niv. 1''' || Consommable / Augmente la Vitesse de Déplacement de 5 pendant 10 minutes.
+|-
+| '''Potion de Célérité Niv. 2''' || Consommable / Augmente la Vitesse de Déplacement de 15 pendant 10 minutes.
+|-
+| '''Potion de Célérité Niv. 3''' || Consommable / Augmente la Vitesse de Déplacement de 20 pendant 10 minutes.
+|-
+| '''Potion de Célérité Niv. 4''' || Augmente la Vitesse de Déplacement au Niv. 4 pendant 30 minutes.
+|-
+| '''Potion de Célérité Niv. 5''' || Augmente la Vitesse de Déplacement au Niv. 5 pendant 60 minutes.
+|-
+| '''Potion de Célérité Niv. 6''' || Augmente la Vitesse de Déplacement au Niv. 6 pendant 60 minutes.
+|-
+| '''Potion de Célérité d'Apprenti''' || Consommable - Guilde des Marchands / Augmente la Vitesse de Déplacement de 15 pendant 10 minutes. / Niveau maximum : 15
+|-
+| '''Potion de Célérité du Colisée Niv. 5''' || Consommable / Augmente votre Vitesse de Déplacement au niveau 5 pendant 1 heure.
+|-
+| '''Potion de Dragon Blanc''' || Consommable / Objet de Créature (Dragon Blanc) / Augmente considérablement l'Attaque Magique et la Défense pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Dragon Blanc Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la Défense Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Défense Ultime''' || Consommable- Evénement / Une potion stimulante de l'Evénement Spécial d'Essai. / Augmente la force d'attaque de l'utilisateur de 5 niveaux, pendant 20 minutes.
+|-
+| '''Potion de Défense d'Apprenti''' || Consommable - Guilde des Marchands / Augmente la Défense de 15% pendant 10 minutes. / Niveau maximum : 15
+|-
+| '''Potion de Fée Bleue''' || Consommable / Objet de Créature (Fée Bleue) / Augmente fortement la Restauration de MP pendant 1 Heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Fée Bleue Niv. 2''' || Consommable / Objet de Créature / Augmente la régénération de MP pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée Rouge''' || Consommable / Objet de Créature (Fée Rouge) / Augmente fortement l'Attaque Magique pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Fée Rouge Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée des Forêts''' || Objet de création de créature. / Agilité, esquive et Rap. Atq. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée des Forêts Nv.2''' || Objet de création de créature. / Agilité, esquive et Rap. Atq. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée des Vents''' || Objet de création de créature. / Agilité, Intelligence, Attaque et attaque M. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée des Vents Nv.2''' || Objet de création de créature. / Agilité, Intelligence, Attaque et attaque M. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée Éthérée''' || Objet de création de créature. / Intelligence, Sagesse, Atq. M. et MP Restau. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Fée Éthérée Nv.2''' || Objet de création de créature. / Intelligence, Sagesse, Atq. M. et MP Restau. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Golem de Cristal''' || Objet de création de créature. / Dextérité, vitalité et Défense augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Golem de Cristal Nv.2''' || Objet de création de créature. / Dextérité, vitalité et Défense augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Génie''' || Consommable / Objet de Créature / Augmente l'Attaque et la Défense Physique pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Génie Mystique''' || Consommable / Objet de Créature / Augmente l'Attaque Magique et la Défense Magique pendant1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Génie Mystique Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque Magique et la Défense Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Génie Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de HP Modifiée''' || Objet - Guilde des Marchands / Restaure 500 HP instantanément. / Réutilisable après 1 sec.
+|-
+| '''Potion de HP de Pâques''' || Consommable - Evénement / Potion de HP de Pâques / Régénère 30% de vos HP instantanément. / \"Joyeuses Pâques !\"
+|-
+| '''Potion de Harpie Niv. 2''' || Consommable / Objet de Créature / Augmente la Rapidité d'Attaque pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Hâte''' || Consommable / Augmente la vitesse d'attaque de 50% pendant 30 secondes. / Utilisable uniquement dans le Repaire des Ours.
+|-
+| '''Potion de Kainen''' || Consommable / Objet de Créature (Kainen) / Augmente fortement l'Attaque Magique et la Vitesse d'Incantation pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Kainen Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque Magique et la Vitesse d'Incantation pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Licorne Blanche''' || Consommable / Objet de Créature / Augmente le Max MP pendant1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Licorne Blanche Niv. 2''' || Consommable / Objet de Créature / Augmente les MP Max. pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Licorne Noire''' || Consommable / Objet de Créature / Augmente le Max HP pendant1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Licorne Noire Niv. 2''' || Consommable / Objet de Créature / Augmente les HP Max. pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Loup''' || Consommable / Objet de Créature (Loup) / Augmente considérablement l'Esquive pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Loup Niv. 2''' || Consommable / Objet de Créature / Augmente l'Esquive pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Lydian''' || Objet de Créature (Lydian) / Augmente l'ignorance de la défense physique et magique pour une heure.
+|-
+| '''Potion de Lydian Niv. 2''' || Consommable / Objet de Créature / Augmente l'Ignorance de Défense et l'Ignorance de Défense Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de MP de Pâques''' || Consommable - Evénement / Potion de HP de Pâques / Régénère 30% de vos MP instantanément. / \"Joyeuses Pâques !\"
+|-
+| '''Potion de Meurtrier Sanguinaire''' || Objet de création de créature. / Force, Vitalité, Attaque augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Meurtrier Sanguinaire Nv.2''' || Objet de création de créature. / Force et Vitalité augmenté pendant 1 heure (temps de recharge des actions avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Minotaure Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque, la Défense et la Vitesse de Déplacement pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Mécanymphe''' || Consommable / Objet de Créature / Augmente la Défense et la Vitesse de Déplacement pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Panthère''' || Consommable / Objet de Créature (Panthère) / Augmente l'attaque pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Panthère Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Pick''' || Consommable / Objet de Créature / Augmente la Défense, l'Attaque Magique et la Vitesse de Déplacement pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Pick Niv. 2''' || Consommable / Objet de Créature / Augmente la Défense, la Défense Magique et la Vitesse de Déplacement pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Prestige''' || FF6600 — Consommable / Augmente les Points de Prestige reçus dans le Colisée.
+|-
+| '''Potion de Prestige du Champion''' || FF6600 — Consommable / Augmente grandement les Points de Prestige reçus.
+|-
+| '''Potion de Prestige du Massacreur''' || FF6600 — Consommable / Augmente les Points de Prestige reçus à chaque cible abattue.
+|-
+| '''Potion de Prestige du Perdant''' || FF6600 — Consommable / Augmente les Points de Prestige reçus en cas de défaite.
+|-
+| '''Potion de Prestige du Survivant''' || FF6600 — Consommable / Augmente les Points de Prestige reçus lorsque le nombre de morts est faible.
+|-
+| '''Potion de Prestige du Vainqueur''' || FF6600 — Consommable / Augmente les Points de Prestige reçus en cas de victoire.
+|-
+| '''Potion de Puissance d'Ours''' || Augmenter P.Atk pendant 1 minrécompense pour la route des ours
+|-
+| '''Potion de Re-Spécialisation (7 jours)''' || Réinitialise toutes les compétences apprises et rend CP et TP. Aucune Compétence aléatoire n'est réinitialisée.
+|-
+| '''Potion de Re-Spécialisation (non-échangeable)''' || Réinitialise toutes les compétences apprises et rend CP et TP. Aucune Compétence aléatoire n'est réinitialisée.
+|-
+| '''Potion de Re-Spécialistation de Créature''' || Objet - Guilde des Marchands / Réinitialise toutes les compétences acquises par la créature en lui réattribuant l'ensemble de ses CP.P — Utilisable sur les créatures uniquement.
+|-
+| '''Potion de Re-spécialisation''' || Réinitialise toutes les compétences apprises et rend CP et TP. Aucune Compétence aléatoire n'est réinitialisée.
+|-
+| '''Potion de Re-spécialisation de Créature''' || Objet - Guilde des Marchands / Réinitialise toutes les compétences acquises par la créature en lui réattribuant l'ensemble de ses CP.P — Utilisable sur les créatures uniquement.
+|-
+| '''Potion de Re-spécialisation de Créature (Appropriation de l'Ame)''' || Objet - Guilde des Marchands / Réinitialise l'ensemble des CP de la créature afin de lui attribuer un nouveau set de compétences aléatoire.P — Utilisable sur les créatures apprivoisées avec une Carte d'Appropriation de l
+|-
+| '''Potion de Restauration de HP''' || Consommable / Restaure instantanément 3 000 HP. / Recharge : 10 secondes.
+|-
+| '''Potion de Restauration de MP''' || Consommable / Restaure instantanément 1 500 HP. / Recharge : 10 secondes.
+|-
+| '''Potion de Salamandre''' || Consommable / Objet de Créature (Salamandre) / Augmente fortement l'Attaque Magique pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Salamandre Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et l'Attaque Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Sirène''' || Consommable / Objet de Créature (Sirène) / Augmente fortement l'Attaque Magique et la Précision Magique pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Sirène Niv. 2''' || Consommable / Objet de Créature / Augmente la Précision et l'Attaque Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Squelette''' || Consommable / Objet de Créature (Squelette) / Augmente fortement la Rapidité d'Attaque pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Squelette Niv. 2''' || Consommable / Objet de Créature / Augmente la Rapidité d'Attaque pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Sélection de Compétence de Créature''' || Objet - Guilde des Marchands / Seules les compétences aléatoires de niveau 0 de la créature seront réinitialisées. / Pour une nouvelle créature apprivoisée à l'aide d'une Carte d'Appropriation de l'Ame : / - Sélectionnez
+|-
+| '''Potion de Tafari''' || Consommable / Objet de Créature / Augmente l'Attaque Magique pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Tafari Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque Magique pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Tortue''' || Consommable / Objet de Créature (Tortue) / Augmente la Défense pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de Tortue Niv. 2''' || Consommable / Objet de Créature / Augmente la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Tyran de la Mort''' || Consommable / Augmente l'Attaque et la Rapidité pendant une heure (Partage le même temps de recharge que la création de potion). / Réutilisable après 60 secondes.
+|-
+| '''Potion de Tyran de la Mort Niv. 2''' || Consommable / Objet de Créature / Augmente l'Attaque et la Rapidité d'Attaque pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Vie Ultime''' || Consommable- Evénement / Une potion stimulante de l'Evénement Spécial d'Essai. / Augmente la force d'attaque de l'utilisateur de 5 niveaux, pendant 20 minutes.
+|-
+| '''Potion de Vivacité Enchantée Niv. 4''' || Consommable / Augmente la Rapidité d'Attaque de 14% pendant 30 minutes.Lv1~Lv3 it has higher basic ability than basic potion —
+|-
+| '''Potion de Vivacité Niv. 1''' || Consommable / Augmente la Rapidité d'Attaque de 5% pendant 10 minutes.
+|-
+| '''Potion de Vivacité Niv. 2''' || Consommable / Augmente la Rapidité d'Attaque de 7% pendant 10 minutes.
+|-
+| '''Potion de Vivacité Niv. 3''' || Consommable / Augmente la Rapidité d'Attaque de 9% pendant 10 minutes.
+|-
+| '''Potion de Vivacité Niv. 4''' || Augmente la Rapidité d'Attaque au Niv. 4 pendant 30 minutes.
+|-
+| '''Potion de Vivacité Niv. 5''' || Augmente la Rapidité d'Attaque au Niv. 5 pendant 60 minutes.
+|-
+| '''Potion de Vivacité Niv. 6''' || Augmente la Rapidité d'Attaque au Niv. 6 pendant 60 minutes.
+|-
+| '''Potion de Vivacité Ultime''' || Consommable- Evénement / Une potion stimulante de l'Evénement Spécial d'Essai. / Augmente la force d'attaque de l'utilisateur de 5 niveaux, pendant 20 minutes.
+|-
+| '''Potion de Vivacité d'Apprenti''' || Consommable / Augmente la Rapidité d'Attaque de 7% pendant 10 minutes. / Niveau maximum : 15
+|-
+| '''Potion de Vivacité du Colisée Niv. 5''' || Consommable / Augmente votre Rapidité d'Attaque au niveau 5 pendant 1 heure.
+|-
+| '''Potion de Volatile''' || Consommable / Objet de Créature (Volatile) / Augmente la Précision pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.<
+|-
+| '''Potion de Volatile Niv. 2''' || Consommable / Objet de Créature / Augmente la Précision pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Yeti Niv. 2''' || Consommable / Objet de Créature / Augmente la Défense pendant 1 heure. Partage le temps de recharge de la Potion de Création. / Réutilisable après 60 secondes.
+|-
+| '''Potion de Yéti''' || Consommable / Objet de Créature (Yéti) / Augmente fortement la Défense pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion de changement de sexe''' || Consommable - Guilde des Marchands / Permet de changer le sexe de votre personnage.
+|-
+| '''Potion de croissance Luciad''' || Buvez ceci pour gagner 200% d'EXP et de JP supplémentaires lorsque vous chassez des monstres. / Peut être utilisé à partir du Niv. 1 ou plus. / Se cumule avec l'Économiseur d'Énergie et la Potion Miraculeuse.
+|-
+| '''Potion de re-spécialisation de Compétence aléatoire du maître''' || Parmi les compétences aléatoires, seules celles dont le niveau n'a pas été augmenté sont réinitialisées. / Si vous utilisez la potion de reconversion et que vous l'utilisez après avoir augmenté le niveau uniquement des c
+|-
+| '''Potion de re-spécialisation parfaite''' || Réinitialise toutes les compétences apprises et rend CP et TP.
+|-
+| '''Potion du Boucher''' || Consommable / Objet de Créature / Augmente l'Attaque, l'Attaque Magique et la Vitesse de Déplacement pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion du Grand Maître Hector''' || Objet de création de créature. / Force, Intelligence, Attaque et attaque M. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion du Grand Maître Hector Nv.2''' || Objet de création de créature. / Force, Intelligence, Attaque et attaque M. augmenté pendant 1 heure (partage le temps de recharge avec la potion de création). / Réutilisable après 60 secondes.
+|-
+| '''Potion du Minotaure''' || Consommable / Objet de Créature / Augmente l'Attaque, la Défense et la Vitesse de Déplacement pendant 1 heure. / L'activation d'un autre Objet de Créature remplacera ce bienfait.
+|-
+| '''Potion du Virus Amoureux''' || Objet / Le virus de l'amour vous a atteint ! Augmente la régénération de HP durant 20 minutes.
+|}
+
+=== Économiseurs & Boosts XP/Butin (23) ===
+{| class="wikitable sortable" style="width:100%;"
+! Nom !! Effet / Description
+|-
+| '''Bienfait pour tous : Bénédiction''' || Consommable - Guilde des Marchands / Pendant 30 minutes, votre expérience, celle de votre créature ainsi que le taux de butin augmentent. Les effets perdurent en cas de mort. / Ne peut être combiné avec les bienfaits ser
+|-
+| '''Bienfait pour tous : Bénédiction - 1 heure''' || Consommable - Guilde des Marchands / Pendant 1 heure, votre expérience, celle de votre créature ainsi que le taux de butin augmentent. Les effets perdurent en cas de mort. / Ne peut être combiné avec les bienfaits serveu
+|-
+| '''Bienfait pour tous : Bénédiction - 12 heures''' || Consommable - Guilde des Marchands / Pendant 12 heures, votre expérience, celle de votre créature ainsi que le taux de butin augmentent. Les effets perdurent en cas de mort. / Ne peut être combiné avec les bienfaits serv
+|-
+| '''Bienfait pour tous : Bénédiction - 6 heures''' || Consommable - Guilde des Marchands / Pendant 6 heure, votre expérience, celle de votre créature ainsi que le taux de butin augmentent. Les effets perdurent en cas de mort. / Ne peut être combiné avec les bienfaits serveu
+|-
+| '''Bénédiction d'Aventure''' || Boîte Mystère - Evénement / Vos efforts n'ont pas été en vain, ouvrez ce présent afin d'en dévoiler le contenu ! / Niveau Requis :
+|-
+| '''Bénédiction des Dieux''' || Consommable - Guilde des Marchands / Cette magnifique tablette ornée de runes anciennes contient un pouvoir incroyable et octroie à celui qui l'utilise une énorme panoplie de bienfaits puissants provenant des 3 races de 
+|-
+| '''Economiseur d'Energie''' || Consommable - Guilde des Marchands / Redonne un peu d'énergie et permet de chasser pendant 1 heure sans perte d'énergie.
+|-
+| '''Economiseur d'Energie (7 jours)''' || Consommable / Redonne un peu d'Energie et permet de ne pas en consommer pendant une heure.
+|-
+| '''Economiseur d'Energie (non-échangeable)''' || Consommable / Redonne un peu d'énergie et permet de chasser pendant 1 heure sans perte d'énergie. / Non-échangeable
+|-
+| '''Economiseur d'Energie Deluxe''' || Consommable - Guilde des Marchands / Redonne un peu d'énergie et permet de chasser pendant 2 heures sans perte d'énergie.
+|-
+| '''Economiseur d'Energie d'Apprenti''' || Consommable / Redonne un peu d'énergie et permet de chasser pendant 1 heure sans perte d'énergie. P — Félicitations pour votre changement de classe !
+|-
+| '''Economiseur d'Energie d'Evènement (30 mins.)''' || Consommable / Redonne un peu d'énergie et permet de chasser pendant 30 mins sans perte d'Energie.
+|-
+| '''Economiseur d'Energie d'Evènement (60 mins.)''' || Consommable / Redonne un peu d'énergie et permet de chasser pendant 1 heure sans perte d'Energie.
+|-
+| '''Horrible Economiseur d'Energie''' || Consommable - Guilde des Marchands / Cette potion inhabituelle restaure instantanément 200 d'énergie et permet de chasser pendant 1 heure sans perte d'énergie. Persiste en cas de mort du personnage. / Obtenu lors de l'év
+|-
+| '''Mini Economiseur d'Energie''' || Consommable - Guilde des Marchands / Redonne un peu d'énergie et permet de chasser pendant 30 minutes sans perte d'énergie.
+|-
+| '''Mini Potion Miraculeuse''' || Consommable - Guilde des Marchands / Permet de recevoir 200% d'expérience et CP en chassant des monstres. Utilisable seulement en dessous du niveau 120. / Recharge : 30 minutes.
+|-
+| '''Potion Miraculeuse''' || Consommable - Guilde des Marchands / Permet de recevoir 200% d'expérience et CP en chassant des monstres pendant une heure. Utilisable seulement en dessous du niveau 120. / Recharge : 1 heure.
+|-
+| '''Potion Miraculeuse (28 jours)''' || Consommable - Guilde des Marchands / Permet de recevoir 200% d'expérience et CP en chassant des monstres pendant une heure. Utilisable seulement en dessous du niveau 120. / Recharge : 1 heure.
+|-
+| '''Potion Miraculeuse Deluxe''' || Consommable - Guilde des Marchands / Permet de recevoir 200% d'expérience et CP en chassant des monstres pendant une heure. Utilisable du niveau 1 à 150. / Recharge : 1 heure.
+|-
+| '''Potion Miraculeuse Extrême''' || Consommable - Guilde des Marchands / Permet de recevoir 200% d'expérience et CP en chassant des monstres. / Utilisable à partir du niveau 1. / Recharge : 1 heure
+|-
+| '''Potion Miraculeuse Ultime''' || Consommable - Guilde des Marchands / Permet de recevoir 200% d'expérience et CP en chassant des monstres pendant une heure. Utilisable du niveau 151 à 170. / Recharge : 1 heure.
+|-
+| '''Potion Miraculeuse d'Apprenti''' || Permet de recevoir 200% d'expérience supplémentaire en chassant des monstres. / Utilisable du niveau 51 à 100. / Temps de recharge : 30 min
+|-
+| '''Potion Miraculeuse du Forgeron''' || Permet de recevoir 200% d'expérience et CP en chassant des monstres pendant une heure. Utilisable seulement en dessous du niveau 120. / Recharge : 1 heure.
+|}
+
+=== Parchemins (188) ===
+{| class="wikitable sortable" style="width:100%;"
+! Nom !! Effet / Description
+|-
+| '''Parchemin Apaisant''' || Consommable / Régénère 20% des MP pendant 60 secondes. 1% lorsqu'utilisé sur une créature. / Utilisable après 2 minutes.
+|-
+| '''Parchemin Apaisant et Revitalisant''' || Consommable / Régénère 10% des HP et des MP pendant 60 secondes. / Utilisable après 2 minutes.
+|-
+| '''Parchemin Briseur de Sorts Maître''' || Consommable - Objet de Quête / Un Parchemin Briseur de Sorts permettant d'annuler un sort d'un monstre.
+|-
+| '''Parchemin Miraculeux''' || FF6600 — Consommable / Elimine la fatigue physique et vous aide à regagner vos forces. / Régénère 30% de votre Vitalité et de votre Mana sur 1 minute.
+|-
+| '''Parchemin Revitalisant''' || Consommable / Régénère 20% des HP pendant 60 secondes. 1% lorsqu'il s'agit d'une créature. / Utilisable après 2 minutes.
+|-
+| '''Parchemin d'Apprivoisement de Créature''' || Consommable - Guilde des Marchands / Parchemin permettant d'apprivoiser une créature. Peut être utilisé à tout moment, peu importe le temps de recharge de votre compétence d'apprivoisement. / Sélectionnez la créature dés
+|-
+| '''Parchemin d'Hôtel des Ventes''' || Objet - Guilde des Marchands / Vous permet de consulter l'Hôtel des Ventes peu importe l'endroit où vous vous trouvez.
+|-
+| '''Parchemin de Banque''' || Objet - Guilde des Marchands / Vous permet de consulter votre banque peu importe l'endroit où vous vous trouvez.
+|-
+| '''Parchemin de Contrepoison Niv. 1''' || Objet / Soigne une cible légèrement affectée par le poison.
+|-
+| '''Parchemin de Contrepoison Niv. 2''' || Objet / Soigne une cible normalement affectée par le poison.
+|-
+| '''Parchemin de Contrepoison Niv. 3''' || Objet / Soigne une cible grandement affectée par le poison.
+|-
+| '''Parchemin de Guérison Niv. 1''' || Objet / A utiliser sur une cible, restaure instantanément 80 HP. / Réutilisable après 60 Secondes. / Niveau requis : 1
+|-
+| '''Parchemin de Guérison Niv. 2''' || Objet / A utiliser sur une cible, restaure instantanément 160 HP. / Réutilisable après 60 Secondes. / Niveau requis : 20
+|-
+| '''Parchemin de Guérison Niv. 3''' || Objet / A utiliser sur une cible, restaure instantanément 270 HP. / Réutilisable après 60 Secondes. / Niveau requis : 40
+|-
+| '''Parchemin de Guérison Niv. 4''' || Objet / A utiliser sur une cible, restaure instantanément 80 HP. / Réutilisable après 60 Secondes. / Niveau requis : 60
+|-
+| '''Parchemin de Guérison Niv. 5''' || Objet / A utiliser sur une cible, restaure instantanément 500 HP. / Réutilisable après 60 Secondes. / Niveau requis : 80
+|-
+| '''Parchemin de Guérison Niv. 6''' || Objet / A utiliser sur une cible, restaure instantanément 700 HP. / Réutilisable après 60 Secondes. / Niveau requis : 100
+|-
+| '''Parchemin de Guérison Niv. 7''' || Objet / A utiliser sur une cible, restaure instantanément 700 HP. / Réutilisable après 60 Secondes. / Niveau requis : 100
+|-
+| '''Parchemin de Guérison Niv. 8''' || Objet / A utiliser sur une cible, restaure instantanément 700 HP. / Réutilisable après 60 Secondes. / Niveau requis : 100
+|-
+| '''Parchemin de Lak''' || Objet - Guilde des Marchands / Vous permet d'acheter des Fragments de Lune peu importe l'endroit où vous vous trouvez.
+|-
+| '''Parchemin de Puissance de Créature''' || Ce parchemin est imprégné de la magie de Lamia. Accorde les bienfaits du personnage à sa créature pendant 30 minutes.
+|-
+| '''Parchemin de Pétrification (Maître)''' || Consommable - Objet de Quête / Un Parchemin de Pétrification permettant de figer les monstres, mais n'empêchant pas d'infliger des dégâts à la cible.
+|-
+| '''Parchemin de Pétrification de zone (Maître)''' || Consommable - Objet de Quête / Un Parchemin de Pétrification permettant de figer les monstres, mais n'empêchant pas d'infliger des dégâts à la cible.
+|-
+| '''Parchemin de Rafraîchissement''' || Ce parchemin est imprégné de la magie de Lucian. Passe la durée de tous les bienfaits du personnage à 1h.
+|-
+| '''Parchemin de Renaissance''' || Consommable - Guilde des Marchands / Réinitialise la classe et les compétences du personnage, en réattribuant l'ensemble des CLv et CP ainsi qu'un maximum de 3 Points de Talent ! Il vous faudra reprendre votre classe maî
+|-
+| '''Parchemin de Restauration Mana Niv. 1''' || Objet / A utiliser sur une cible, restaure instantanément 80 MP. / Réutilisable après 60 Secondes. / Niveau requis : 1
+|-
+| '''Parchemin de Restauration Mana Niv. 2''' || Objet / A utiliser sur une cible, restaure instantanément 160 MP. / Réutilisable après 60 Secondes. / Niveau requis : 20
+|-
+| '''Parchemin de Restauration Mana Niv. 3''' || Objet / A utiliser sur une cible, restaure instantanément 270 MP. / Réutilisable après 60 Secondes. / Niveau requis : 40
+|-
+| '''Parchemin de Restauration Mana Niv. 4''' || Objet / A utiliser sur une cible, restaure instantanément 400 MP. / Réutilisable après 60 Secondes. / Niveau requis : 60
+|-
+| '''Parchemin de Restauration Mana Niv. 5''' || Objet / A utiliser sur une cible, restaure instantanément 500 MP. / Réutilisable après 60 Secondes. / Niveau requis : 80
+|-
+| '''Parchemin de Restauration Mana Niv. 6''' || Objet / A utiliser sur une cible, restaure instantanément 700 MP. / Réutilisable après 60 Secondes. / Niveau requis : 100
+|-
+| '''Parchemin de Restauration Mana Niv. 7''' || Objet / A utiliser sur une cible, restaure instantanément 850 MP. / Réutilisable après 60 Secondes. / Niveau requis : 120
+|-
+| '''Parchemin de Restauration Mana Niv. 8''' || Objet / Restaure instantanément 1 000 MP de la cible. / Réutilisable après 60 secondes. / Niveau requis : 140
+|-
+| '''Parchemin de Restauration Niv. 1''' || Objet / A utiliser sur une cible, restaure instantanément 80 HP. Peut être utilisé au niveau 1 ou supérieur. / Réutilisable après 60 Secondes. / Niveau requis : 1
+|-
+| '''Parchemin de Restauration Niv. 2''' || Objet / A utiliser sur une cible, restaure instantanément 160 HP. / Réutilisable après 60 Secondes. / Niveau requis : 20
+|-
+| '''Parchemin de Restauration Niv. 3''' || Objet / A utiliser sur une cible, restaure instantanément 270 HP. / Réutilisable après 60 Secondes. / Niveau requis : 40
+|-
+| '''Parchemin de Restauration Niv. 4''' || Objet / A utiliser sur une cible, restaure instantanément 400 HP. / Réutilisable après 60 Secondes. / Niveau requis : 60
+|-
+| '''Parchemin de Restauration Niv. 5''' || Objet / A utiliser sur une cible, restaure instantanément 500 HP. / Réutilisable après 60 Secondes. / Niveau requis : 80
+|-
+| '''Parchemin de Restauration Niv. 6''' || Objet / A utiliser sur une cible, restaure instantanément 700 HP. / Réutilisable après 60 Secondes. / Niveau requis : 100
+|-
+| '''Parchemin de Restauration Niv. 7''' || Objet / A utiliser sur une cible, restaure instantanément 850 HP. / Réutilisable après 60 Secondes. / Niveau requis : 120
+|-
+| '''Parchemin de Restauration Niv. 8''' || Objet / A utiliser sur une cible, restaure instantanément 1000 HP. / Réutilisable après 60 Secondes. / Niveau requis : 140
+|-
+| '''Parchemin de Retour''' || Objet / Téléporte au point de retour. Nécessite 10 secondes pour l'incantation et peut être annulé si vous êtes attaqué.
+|-
+| '''Parchemin de Résurrection''' || Objet / Ressuscite les joueurs ou les créatures décédés. Fonctionne seulement sur les membres de votre groupe.
+|-
+| '''Parchemin de Résurrection de Créature''' || Objet - Guilde des Marchands / Ressuscite la créature ciblée en restaurant l'expérience perdue suite à la mort et la totalité des HP-MP.
+|-
+| '''Parchemin de Ullr - Abhuva (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Abhuva (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Abhuva (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Abhuva (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Abhuva (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Alizea (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Alizea (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Alizea (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Alizea (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Alizea (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Ange''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Baphomet''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Boucher''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Butkadah (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Butkadah (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Butkadah (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Butkadah (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Butkadah (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Centaure''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cerbère''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Craken''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cri Primal (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cri Primal (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cri Primal (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cri Primal (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cri Primal (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Crustalino (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Crustalino (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Crustalino (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Crustalino (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Crustalino (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Cube''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Draco (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Draco (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Draco (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Draco (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Draco (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon Blanc''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon Squelettique (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon Squelettique (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon Squelettique (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon Squelettique (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon Squelettique (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon de Glace (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon de Glace (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon de Glace (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon de Glace (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Dragon de Glace (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Eimus''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Esprit Démentiel (attaque magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Esprit Démentiel (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Esprit Démentiel (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Esprit Démentiel (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Esprit Démentiel (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Furion (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Furion (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Furion (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Furion (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Furion (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Fée Bleue''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Fée Rouge''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Génie''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Génie Mystique''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Harpie''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Homme-Faucon''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Licorne Blanche''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Licorne Noire''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Likirus (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Likirus (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Likirus (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Likirus (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Likirus (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Lilith (attaque magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Lilith (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Lilith (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Lilith (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Lilith (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Loup''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Lydian''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Mephisto (attaque magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Mephisto (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Mephisto (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Mephisto (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Mephisto (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Minotaure''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Mécanymphe''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Médusa (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Médusa (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Médusa (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Médusa (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Médusa (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Oforia (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Oforia (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Oforia (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Oforia (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Oforia (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Orc''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Panthère''' || Parchemin permettant l'invocation d'une Pantera. / Chances de domptage augmentées. / Faites bien attention avec l'usage de ce parchemin, d'autres joueurs pourrait dompter cette créature avant vous ! / Les Monstres que vo
+|-
+| '''Parchemin de Ullr - Pick''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Raa (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Raa (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Raa (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Raa (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Raa (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Salamandre''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Sirène''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Soulseeker (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Soulseeker (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Soulseeker (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Soulseeker (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Soulseeker (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Squelette''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tafari''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Takin (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Takin (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Takin (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Takin (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Takin (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tamahakan (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tamahakan (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tamahakan (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tamahakan (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tamahakan (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Taranida (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Taranida (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Taranida (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Taranida (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Taranida (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Toktokkie (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Toktokkie (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Toktokkie (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Toktokkie (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Toktokkie (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Tortue''' || Parchemin permettant l'invocation d'une Tortue. / Chances de domptage augmentées. / Faites bien attention avec l'usage de ce parchemin, d'autres joueurs pourrait dompter cette créature avant vous ! / Les Monstres que vou
+|-
+| '''Parchemin de Ullr - Tyran de la Mort''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Veuve Noire (courte distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Veuve Noire (longue distance)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Veuve Noire (magique)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Veuve Noire (soins)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Veuve Noire (tank)''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de Ullr - Volatile''' || Parchemin permettant l'invocation d Poltry. / Chances de domptage augmentées. / Faites bien attention avec l'usage de ce parchemin, d'autres joueurs pourrait dompter cette créature avant vous ! / Les Monstres que vous ap
+|-
+| '''Parchemin de Ullr - Yéti''' || Consommable - Guilde des Marchands / Ce parchemin invoque un monstre particulier / et augmente vos chances de l'apprivoiser. / Une fois le monstre invoqué, vous devez initier le / combat rapidement au risque de le perdre
+|-
+| '''Parchemin de bienfait de force''' || Parchemin contenant des bienfaits lancés par plusieurs lanceurs de sorts. Fournit divers bienfaits au personnage et à la créature.
+|-
+| '''Puissant Parchemin d'Apprivoisement de Créature''' || Consommable - Guilde des Marchands / Parchemin permettant d'apprivoiser une créature. Peut être utilisé à tout moment, peu importe le temps de recharge de votre compétence d'apprivoisement. / Sélectionnez la créature dés
+|}
+
+=== Nourritures & Autres (75) ===
+{| class="wikitable sortable" style="width:100%;"
+! Nom !! Effet / Description
+|-
+| '''Bonbon''' || Bonbon / Restaure instantanément 200 HP. / Réutilisable après 10 secondes. / Disparaîtra à la fin de l'évènement.
+|-
+| '''Bonbon Bâton''' || Bonbon spécial qui restaure 10 000 MP.
+|-
+| '''Bonbon Citrouille''' || Consommable / Sucrerie très appréciée des bambins à la période d'Halloween. / Attention aux caries ! / Restaure 5 000 HP/MP. Niveau requis : 1 / Réutilisable après 30 secondes.(version:7.3) —
+|-
+| '''Bonbon d'Halloween''' || Consommable - Evénement / Des bonbons Harobi ! Pour les grands et les petits. / Restaure instantanément 200 HP. / Réutilisable après 10 secondes. / \"Attention les maux de dents !\"
+|-
+| '''Bonbons Marbre''' || Bonbon spécial qui accorde un bienfait de rang V de Rpd. Atq. pendant 60 minutes.
+|-
+| '''Bonbons Étoiles''' || Bonbon spécial qui accorde un bienfait de rang V de Vitesse de Déplacement pendant 60 minutes.
+|-
+| '''Canne de Bonbon Jaune''' || Consommable- Evénement / Joyeux Noël ! / Restaure instantanément 300HP et 150MP. / Recharge : 10 seconds
+|-
+| '''Canne de Bonbon Rouge''' || Consommable - Evénement / Rappelz vous souhaite de bonne vacances ! / Restaure instantanément 300 HP. / Disponible pour une semaine seulement. / Réutilisable après 10 secondes.
+|-
+| '''Canne de Bonbon Verte''' || Consommable - Evénement / Rappelz vous souhaite de bonne vacances ! / Restaure instantanément 150 MP. / Disponible pour une semaine seulement. / Réutilisable après 10 secondes.
+|-
+| '''Cerveau Curatif''' || Idéal pour les froussards, ce cerveau augmente l'expérience acquise en chassant des monstres de 20 % pendant 30 minutes. Réservé aux joueurs en dessous du niveau 120. / (14 jours)
+|-
+| '''Couleur de peau - Asura 1''' || Consommable - Guilde des Marchands / La couleur de peau de base Asura peut être changée pour la couleur #1 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Asura 2''' || Consommable - Guilde des Marchands / La couleur de peau de base Asura peut être changée pour la couleur #2 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Asura 3''' || Consommable - Guilde des Marchands / La couleur de peau de base Asura peut être changée pour la couleur #3 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Asura 4''' || Consommable - Guilde des Marchands / La couleur de peau de base Asura peut être changée pour la couleur #4 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Bleu''' || Consommable - Guilde des Marchands / Peut légèrement différer suivant la race.
+|-
+| '''Couleur de peau - Brun''' || Consommable - Guilde des Marchands / Peut légèrement différer suivant la race.
+|-
+| '''Couleur de peau - Deva 1''' || Consommable - Guilde des Marchands / La couleur de peau de base Deva peut être changée pour la couleur #1 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Deva 2''' || Consommable - Guilde des Marchands / La couleur de peau de base Deva peut être changée pour la couleur #2 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Deva 3''' || Consommable - Guilde des Marchands / La couleur de peau de base Deva peut être changée pour la couleur #3 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Deva 4''' || Consommable - Guilde des Marchands / La couleur de peau de base Deva peut être changée pour la couleur #4 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Gaïa 1''' || Consommable - Guilde des Marchands / La couleur de peau de base Gaïa peut être changée pour la couleur #1 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Gaïa 2''' || Consommable - Guilde des Marchands / La couleur de peau de base Gaïa peut être changée pour la couleur #2 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Gaïa 3''' || Consommable - Guilde des Marchands / La couleur de peau de base Gaïa peut être changée pour la couleur #3 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Gaïa 4''' || Consommable - Guilde des Marchands / La couleur de peau de base Gaïa peut être changée pour la couleur #4 mais / s'il y a également un changement de race cette couleur peut légèrement différer.
+|-
+| '''Couleur de peau - Jaune''' || Consommable - Guilde des Marchands / Peut légèrement différer suivant la race.
+|-
+| '''Couleur de peau - Rose''' || Consommable - Guilde des Marchands / Peut légèrement différer suivant la race.
+|-
+| '''Couleur de peau - Vert''' || Consommable - Guilde des Marchands / Peut légèrement différer suivant la race.
+|-
+| '''Curry de Ceriu''' || Régénère 1 512 HP en 30 secondes. Niveau requis : 130 / Temps de recharge : 60 secondes
+|-
+| '''Eau Sacrée''' || Consommable - Guilde des Marchands / Régénère 1000 HP et MP en 15 secondes. / Réutilisable après 10 minutes.
+|-
+| '''Eau de Source Pure''' || Régénère 180 MP pendant 30 secondes. Niveau requis : 1 / Temps de recharge : 60 secondes.
+|-
+| '''Gâteau aux Bananes''' || Consommable - Guilde des Marchands / Gâteau aux Bananes / Restaure instantanément 300 HP et 150 MP. / Réutilisable après 10 secondes.
+|-
+| '''Gâteau aux Fraises''' || Consommable - Guilde des Marchands / Gâteau aux Fraises / Restaure instantanément 300 HP. / Réutilisable après 10 secondes.
+|-
+| '''Gâteau aux Myrtilles''' || Consommable - Guilde des Marchands / Gâteau aux Bleuets / Restaure instantanément 150 MP. / Réutilisable après 10 secondes.
+|-
+| '''Gâteau de Baies Sauvages''' || Régénère 1 320 MP en 30 secondes. Niveau requis : 60 / Temps de recharge : 60 secondes
+|-
+| '''Gâteau de Riz''' || Régénère 816 HP en 30 secondes. Niveau requis : 50 / Temps de recharge : 60 secondes
+|-
+| '''Gâteau à la Fraise''' || Régénère 1 680 MP en 30 secondes. Niveau requis : 80 / Temps de recharge : 60 secondes
+|-
+| '''Gâteaux Salés à la Crevette''' || Régénère 360 HP en 30 secondes. Niveau requis : 1 / Temps de recharge : 60 secondes
+|-
+| '''Gâteaux de Riz Epicé''' || Régénère 2 040 MP en 30 secondes. Niveau requis : 100 / Temps de recharge : 60 secondes
+|-
+| '''Jus d'Orange Pur Jus''' || Régénère 2 232 MP en 30 secondes. Niveau requis : 130 / Temps de recharge : 60 secondes
+|-
+| '''Jus d'abeille''' || Augmente la Rapidité d'Attaque, la Vitesse d'Incantation et la Vitesse de Déplacement pendant 30 minutes.
+|-
+| '''Jus de Kiwi Acide''' || Régénère 2 040 HP en 30 secondes. Niveau requis : 100 / Temps de recharge : 60 secondes
+|-
+| '''Larmes de Sirène Niv.1''' || Consommable / Augmente la rapidité des Incantations pendant 1 heure. Une Sirène peut en produire à l'aide de ses compétences de création.
+|-
+| '''Larmes de Sirène Niv.2''' || Consommable / Augmente la rapidité des Incantations pendant 1 heure. Une Sirène peut en produire à l'aide de ses compétences de création.
+|-
+| '''Larmes de Sirène Niv.3''' || Consommable / Augmente la rapidité des Incantations pendant 1 heure. Une Sirène peut en produire à l'aide de ses compétences de création.
+|-
+| '''Morceau d'Agilité Brisé''' || Consommable - Guilde des Marchands / Augmente l'Agilité de 25 pendant une heure. L'effet perdure en cas de mort du personnage.
+|-
+| '''Morceau d'Intelligence Brisé''' || Consommable - Guilde des Marchands / Augmente l'Intelligence de 25 pendant une heure. L'effet perdure en cas de mort du personnage.
+|-
+| '''Morceau de Dextérité Brisé''' || Consommable - Guilde des Marchands / Augmente la Dextérité de 25 pendant une heure. L'effet perdure en cas de mort du personnage.
+|-
+| '''Morceau de Force Brisé''' || Consommable - Guilde des Marchands / Augmente la Force de 25 pendant une heure. L'effet perdure en cas de mort du personnage.
+|-
+| '''Morceau de Sagesse Brisé''' || Consommable - Guilde des Marchands / Augmente la Sagesse de 25 pendant une heure. L'effet perdure en cas de mort du personnage.
+|-
+| '''Morceau de Tissu de Devildom''' || Composant servant à fabriquer une Cape de Devildom.
+|-
+| '''Morceau de Vitalité Brisé''' || Consommable - Guilde des Marchands / Augmente la Vitalité de 25 pendant une heure. L'effet perdure en cas de mort du personnage.
+|-
+| '''Nourriture pour créature - Mana Niv. 1''' || Consommable / Régénère 500 MP des créatures pendant 30 secondes. Niveau requis : 1 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 2''' || Consommable / Régénère 1 000 MP des créatures pendant 30 secondes. Niveau requis : 20 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 3''' || Consommable / Régénère 1 500 MP des créatures pendant 30 secondes. Niveau requis : 40 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 4''' || Consommable / Régénère 2 000 MP des créatures pendant 30 secondes. Niveau requis : 60 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 5''' || Consommable / Régénère 2 500 MP des créatures pendant 30 secondes. Niveau requis : 80 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 6''' || Consommable / Régénère 3 000 MP des créatures pendant 30 secondes. Niveau requis : 100 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 7''' || Consommable / Régénère 3 500 MP des créatures pendant 30 secondes. Niveau requis : 20 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Mana Niv. 8''' || Consommable / Régénère 4 000 MP des créatures pendant 30 secondes. Niveau requis : 40 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 1''' || Consommable / Régénère 500 HP des créatures pendant 30 secondes. Niveau requis : 1 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 2''' || Consommable / Régénère 1 000 HP des créatures pendant 30 secondes. Niveau requis : 20 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 3''' || Consommable / Régénère 1 500 HP des créatures pendant 30 secondes. Niveau requis : 40 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 4''' || Consommable / Régénère 2 000 HP des créatures pendant 30 secondes. Niveau requis : 60 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 5''' || Consommable / Régénère 2 500 HP des créatures pendant 30 secondes. Niveau requis : 80 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 6''' || Consommable / Régénère 3 000 HP des créatures pendant 30 secondes. Niveau requis : 100 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 7''' || Consommable / Régénère 4 000 HP des créatures pendant 30 secondes. Niveau requis : 20 / Utilisable après 90 secondes.
+|-
+| '''Nourriture pour créature - Vitalité Niv. 8''' || Consommable / Régénère 5 000 HP des créatures pendant 30 secondes. Niveau requis : 40 / Utilisable après 90 secondes.
+|-
+| '''Pain d'Épice''' || Consommable - Evénement / Régénère 50% des HP en 15 secondes. / Réutilisable après 3 minutes.
+|-
+| '''Pain d'Épice du Colisée''' || Régénère 30% des HP en 30 secondes. / Régénère 180 HP en 60 secondes. / Partage le temps de recharge des Pots de Miel.
+|-
+| '''Pain de Pâques''' || Consommable - Evénement / Délicieux Pain de Pâques / Régénère 50% de vos HP sur 15 secondes. / \"Joyeuses Pâques !\"
+|-
+| '''Paquet de Bonbons d'Halloween''' || Consommable / Augmente l'Attaque et la Défense de 15% pendant 1 heure. / Réutilisable après 30 minutes. / Niveau requis : 1
+|-
+| '''Plateau Complet''' || Régénère 2 508 MP en 30 secondes. Niveau requis : 145 / Temps de recharge : 60 secondes
+|-
+| '''Soupe Epicée''' || Régénère 1 320 HP en 30 secondes. Niveau requis : 60 / Temps de recharge : 60 secondes
+|-
+| '''Soupe Fraîche''' || Régénère 1 140 MP en 30 secondes. Niveau requis : 70 / Temps de recharge : 60 secondes
+|-
+| '''Soupe de Gâteau de Riz''' || Une soupe de gâteau de riz délicieuse et équilibrée! Parfaite pour garder la ligne. / Récupération immédiate de 3000 PV.
+|}
+
+<!-- CATALOGUE_FIN -->

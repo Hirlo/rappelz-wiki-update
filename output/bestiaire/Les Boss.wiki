@@ -1,0 +1,21 @@
+Cette page répertorie les principaux '''Boss''' de Rappelz, classés par catégorie et par niveau, avec leur zone ou donjon d'apparition et leur race.
+
+* Voir aussi : [[Donjons]] • [[Les Cartes de Boss]]
+
+== Boss de Donjon et d'Instance (118) ==
+{{#invoke:Bestiaire|boss|cat=donjon}}
+
+== Boss de Donjons Cachés (19) ==
+{{#invoke:Bestiaire|boss|cat=donjon_cache}}
+
+== Boss de Terrain et Mini-Boss (21) ==
+{{#invoke:Bestiaire|boss|cat=terrain,miniboss}}
+
+== Boss de Quête (29) ==
+{{#invoke:Bestiaire|boss|cat=quete}}
+
+== Boss d'Événements (36) ==
+{{#invoke:Bestiaire|boss|cat=event}}
+
+[[Catégorie:Monstres]]
+[[Catégorie:Boss]]

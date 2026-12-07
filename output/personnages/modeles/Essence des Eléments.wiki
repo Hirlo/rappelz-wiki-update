@@ -39,7 +39,7 @@
 
 <!-- prérequis par classe -->
 |preSkill.Vagabond = 
-| 1JLv.Vagabond = 10
+| 1JLv.Vagabond = 5
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -1,6 +1,10 @@
 {{Arbre de compétence
 | NAME       = Adepte
 | IMAGENAME  = adepte.png
+| JOB0       = Adepte
+| JOB1       = none
+| JOB2       = none
+| JOB3       = none
 | JOB CHANGE = 0
 | SKILL11    = Entraînement Physique
 | SKILL21    = Vivacité Sinistre

@@ -19,7 +19,7 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Provocation Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque l'ennemi dans le but d'augmenter le niveau de menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Provocation Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2> <BR><size:10><#ffffff><OFFSET:44>Sort d'attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque un monstre dans le but d'augmenter votre niveau de menace contre la cible, tout en augmentant vos propres HP max.<size:6><#ffffff><BR><BR><size:10><#ffffcc><#ffffff><BR><size:6><size:10><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = permanent menace increase
 |fx1magn = +800

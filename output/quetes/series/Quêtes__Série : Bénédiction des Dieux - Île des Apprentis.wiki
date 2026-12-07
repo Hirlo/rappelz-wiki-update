@@ -1,0 +1,3 @@
+{{#invoke:Quêtes|serie|Bénédiction des Dieux - Île des Apprentis}}
+
+[[Catégorie:Quêtes]]

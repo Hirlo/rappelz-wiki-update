@@ -3,7 +3,7 @@
 |icon = [[Image:Flèches de Destruction.png]]
 
 |cast = 0.6s
-|cool = 25s
+|cool = 30s
 |durn = 
 
 |tick = 

@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=45815 | EN=Creation:  Dragon Scale | icon=icon_skill_passive_0077 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Création :  Écaille de Dragon Blanc
 |libellé = Compétence de créationCrée une Écaille de Dragon Blanc à utiliser pour des compétences spécifiques.
 |incantation = 5 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 2
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 1000
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 1000
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 1
 |Req1 = évo 2
 |Req2 = évo 3

@@ -3,7 +3,7 @@
 |icon = [[Image:Déluge de Lames.png]]
 
 |cast = 0.5s
-|cool = 10s
+|cool = 15s
 |durn = 10s
 
 |tick = 

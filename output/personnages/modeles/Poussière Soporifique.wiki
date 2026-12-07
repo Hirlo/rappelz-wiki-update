@@ -10,8 +10,8 @@
 |rnge = 
 |desc = Endort momentanément la cible.
 
-|typeMagic = 
-|typeAttck = cac
+|typeMagic = ombre
+|typeAttck = magie
 |typeBenef = 
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->

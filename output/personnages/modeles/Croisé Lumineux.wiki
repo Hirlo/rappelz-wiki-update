@@ -3,8 +3,8 @@
 |icon = [[Image:Croisé Lumineux.png]]
 
 |cast = 1.5s
-|cool = 20s
-|durn = 
+|cool = 15s
+|durn = 10s
 
 |tick = 
 |rnge = 20

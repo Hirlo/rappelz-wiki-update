@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente brièvement la rapidité.
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 

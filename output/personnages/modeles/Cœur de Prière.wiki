@@ -22,27 +22,31 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cœur de Prière<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP Max proportionnellement à votre Défense.<br>L'Attaque et l'Attaque Magique augmentent proportionnellement à vos HP Max. -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente [[HP Max]] de
-|fx1magn = 200%
-|fx1pLvl = +50%
+|fx1magn = 220%
+|fx1pLvl = +60%
 |fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente [[HP Max]] de
-|1fx1 = 200%
-|2fx1 = 250%
+|1fx1 = 220%
+|2fx1 = 280%
+|3fx1 = 340%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = 
 | 1JLv.Templier = 0
 | 2JLv.Templier = 0
+| 3JLv.Templier = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -3,8 +3,8 @@
 |icon = [[Image:Lance des Cieux.png]]
 
 |cast = 1.5s
-|cool = 20s
-|durn = 
+|cool = 25s
+|durn = 10s
 
 |tick = 
 |rnge = 20
@@ -19,7 +19,7 @@
 |MPpLvl  = MP +23
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance des Cieux Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible à l'aide d'une lance de lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance des Cieux Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible et les personnes à proximité avec une lance de lumière, appliquant des dégâts de lumière sur la durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Dégâts de base
 |fx1magn = 80
@@ -92,7 +92,7 @@
 |10fx2 = 1.7
 
 <!-- prérequis par classe -->
-|preSkill.Clerc = [[Armure Lumineuse]] Lv1
+|preSkill.Clerc = [[Sauveur de lumière]] Lv1
 | 1JLv.Clerc = 25
 | 2JLv.Clerc = 25
 | 3JLv.Clerc = 25

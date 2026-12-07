@@ -17,7 +17,7 @@
 | SKILL42    = Bénédiction de Vitalité
 | SKILL52    = Bénédiction de Sagesse
 | SKILL13    = 
-| SKILL23    = Armure Lumineuse
+| SKILL23    = Sauveur de lumière
 | SKILL33    = Flash
 | SKILL43    = Bénédiction de Force
 | SKILL53    = Bénédiction d'Intelligence

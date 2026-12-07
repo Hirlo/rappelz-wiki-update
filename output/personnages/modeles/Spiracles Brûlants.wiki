@@ -10,7 +10,7 @@
 |rnge = 
 |desc = affects basic attacks; consumes 5 [[spiracle]]s
 
-|typeMagic = 
+|typeMagic = feu
 |typeAttck = 
 |typeBenef = autobuff
 

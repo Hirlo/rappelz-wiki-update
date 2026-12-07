@@ -1,0 +1,1087 @@
+Cette page recense les '''531 recettes de combinaison''' disponibles dans la fenêtre de combinaison de Rappelz, classées par catégorie.
+
+Voir aussi : [[Améliorations]] | [[Enchantement de l'équipement]] | [[Démontage]]
+
+== Cubes, Pierres & Matériaux (91) ==
+{| class="wikitable sortable" style="width:100%;"
+! Résultat !! Taux !! Matériaux requis
+|-
+| '''Cube de lave''' || style="text-align:center;" | 100% || Goutte de lave + Cristal de Typhon
+|-
+| '''Cube de lave avancé''' || style="text-align:center;" | 100% || 3 × Goutte de lave + 3 × Cristal de Typhon
+|-
+| '''Oreilles d'Ourson [Mur d'Acier]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Mur d'Acier]
+|-
+| '''Oreilles de Chat [Mur d'Acier]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Mur d'Acier]
+|-
+| '''Oreilles de Chiot [Mur d'Acier]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Mur d'Acier]
+|-
+| '''Oreilles de Lapin [Mur d'Acier]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Mur d'Acier]
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 6)''' || style="text-align:center;" | 100% || Ailes de défence en lave + Cube de lave
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 6)''' || style="text-align:center;" | 100% || Ailes de lave avancées + Cube de lave avancé
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 6)''' || style="text-align:center;" | 100% || Ailes magiques de lave + Cube de lave
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 6)''' || style="text-align:center;" | 100% || Ailes physiques de lave + Cube de lave
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 6)''' || style="text-align:center;" | 100% || Cape de Dragon Blanc du Devildom +2 + Cube Obscur
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 6)''' || style="text-align:center;" | 100% || Cape de la Griffe-Noire du Devildom +2 + Cube Obscur
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 7)''' || style="text-align:center;" | 100% || Ailes de défence en lave + Cube de lave
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 7)''' || style="text-align:center;" | 100% || Ailes de lave avancées + Cube de lave avancé
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 7)''' || style="text-align:center;" | 100% || Ailes magiques de lave + Cube de lave
+|-
+| '''Pierre d'Âme d'Amélioration (emplacement 7)''' || style="text-align:center;" | 100% || Ailes physiques de lave + Cube de lave
+|-
+| '''Pierre du Chaos Céleste''' || style="text-align:center;" | 100% || 100 × Fargment de Pierre du Chaos Céleste + 100 × Perle Céleste
+|-
+| '''Pierre du chaos en mithril''' || style="text-align:center;" | 100% || 50 × Minerai de mithril + L'étincelle d'âme de Vulcain
+|-
+| '''Rune de la Vallée de Cristal''' || style="text-align:center;" | 100% || Rune Brisée de la Vallée de Cristal 1 + Rune Brisée de la Vallée de Cristal 2 + Rune Brisée de la Vallée de Cristal 3 + Rune Brisée de la Vallée de Cristal 4
+|-
+| '''[III] Cube de Défense''' || style="text-align:center;" | 85% || 3 × Morceau de Cube de Défense + 3 × Acier Inoxydable
+|-
+| '''[III] Cube de Défense''' || style="text-align:center;" | 85% || 30 × Morceau de Cube de Défense + 30 × Acier Inoxydable
+|-
+| '''[III] Cube de Défense Amélioré''' || style="text-align:center;" | 80% || 3 × Morceau de Cube de Défense Amélioré + 6 × Acier Inoxydable
+|-
+| '''[III] Cube de Défense Amélioré''' || style="text-align:center;" | 80% || 30 × Morceau de Cube de Défense Amélioré + 60 × Acier Inoxydable
+|-
+| '''[III] Cube de Défense Béni''' || style="text-align:center;" | 75% || 3 × Morceau de Cube de Défense Béni + 12 × Acier Inoxydable
+|-
+| '''[III] Cube de Défense Béni''' || style="text-align:center;" | 75% || 30 × Morceau de Cube de Défense Béni + 120 × Acier Inoxydable
+|-
+| '''[III] Cube de Force''' || style="text-align:center;" | 85% || 3 × Morceau de Cube de Force + 6 × Acier Inoxydable
+|-
+| '''[III] Cube de Force''' || style="text-align:center;" | 85% || 30 × Morceau de Cube de Force + 60 × Acier Inoxydable
+|-
+| '''[III] Cube de Force Amélioré''' || style="text-align:center;" | 80% || 3 × Morceau de Cube de Force Amélioré + 12 × Acier Inoxydable
+|-
+| '''[III] Cube de Force Amélioré''' || style="text-align:center;" | 80% || 30 × Morceau de Cube de Force Amélioré + 120 × Acier Inoxydable
+|-
+| '''[III] Cube de Force Béni''' || style="text-align:center;" | 75% || 3 × Morceau de Cube de Force Béni + 24 × Acier Inoxydable
+|-
+| '''[III] Cube de Force Béni''' || style="text-align:center;" | 75% || 30 × Morceau de Cube de Force Béni + 240 × Acier Inoxydable
+|-
+| '''[II] Cube de Défense''' || style="text-align:center;" | 100% || 2 × Morceau de Cube de Défense + 2 × Acier Inoxydable
+|-
+| '''[II] Cube de Défense''' || style="text-align:center;" | 100% || 20 × Morceau de Cube de Défense + 20 × Acier Inoxydable
+|-
+| '''[II] Cube de Défense Amélioré''' || style="text-align:center;" | 85% || 2 × Morceau de Cube de Défense Amélioré + 4 × Acier Inoxydable
+|-
+| '''[II] Cube de Défense Amélioré''' || style="text-align:center;" | 85% || 20 × Morceau de Cube de Défense Amélioré + 40 × Acier Inoxydable
+|-
+| '''[II] Cube de Défense Béni''' || style="text-align:center;" | 80% || 2 × Morceau de Cube de Défense Béni + 8 × Acier Inoxydable
+|-
+| '''[II] Cube de Défense Béni''' || style="text-align:center;" | 80% || 20 × Morceau de Cube de Défense Béni + 80 × Acier Inoxydable
+|-
+| '''[II] Cube de Force''' || style="text-align:center;" | 100% || 2 × Morceau de Cube de Force + 4 × Acier Inoxydable
+|-
+| '''[II] Cube de Force''' || style="text-align:center;" | 100% || 20 × Morceau de Cube de Force + 40 × Acier Inoxydable
+|-
+| '''[II] Cube de Force Amélioré''' || style="text-align:center;" | 85% || 2 × Morceau de Cube de Force Amélioré + 8 × Acier Inoxydable
+|-
+| '''[II] Cube de Force Amélioré''' || style="text-align:center;" | 85% || 20 × Morceau de Cube de Force Amélioré + 80 × Acier Inoxydable
+|-
+| '''[II] Cube de Force Béni''' || style="text-align:center;" | 80% || 2 × Morceau de Cube de Force Béni + 16 × Acier Inoxydable
+|-
+| '''[II] Cube de Force Béni''' || style="text-align:center;" | 80% || 20 × Morceau de Cube de Force Béni + 160 × Acier Inoxydable
+|-
+| '''[IV] Cube de Défense''' || style="text-align:center;" | 80% || 4 × Morceau de Cube de Défense + 4 × Acier Inoxydable
+|-
+| '''[IV] Cube de Défense''' || style="text-align:center;" | 80% || 40 × Morceau de Cube de Défense + 40 × Acier Inoxydable
+|-
+| '''[IV] Cube de Défense Amélioré''' || style="text-align:center;" | 75% || 4 × Morceau de Cube de Défense Amélioré + 8 × Acier Inoxydable
+|-
+| '''[IV] Cube de Défense Amélioré''' || style="text-align:center;" | 75% || 40 × Morceau de Cube de Défense Amélioré + 80 × Acier Inoxydable
+|-
+| '''[IV] Cube de Défense Béni''' || style="text-align:center;" | 70% || 4 × Morceau de Cube de Défense Béni + 16 × Acier Inoxydable
+|-
+| '''[IV] Cube de Défense Béni''' || style="text-align:center;" | 70% || 40 × Morceau de Cube de Défense Béni + 160 × Acier Inoxydable
+|-
+| '''[IV] Cube de Force''' || style="text-align:center;" | 80% || 4 × Morceau de Cube de Force + 8 × Acier Inoxydable
+|-
+| '''[IV] Cube de Force''' || style="text-align:center;" | 80% || 40 × Morceau de Cube de Force + 80 × Acier Inoxydable
+|-
+| '''[IV] Cube de Force Amélioré''' || style="text-align:center;" | 75% || 4 × Morceau de Cube de Force Amélioré + 16 × Acier Inoxydable
+|-
+| '''[IV] Cube de Force Amélioré''' || style="text-align:center;" | 75% || 40 × Morceau de Cube de Force Amélioré + 160 × Acier Inoxydable
+|-
+| '''[IV] Cube de Force Béni''' || style="text-align:center;" | 70% || 4 × Morceau de Cube de Force Béni + 32 × Acier Inoxydable
+|-
+| '''[IV] Cube de Force Béni''' || style="text-align:center;" | 70% || 40 × Morceau de Cube de Force Béni + 320 × Acier Inoxydable
+|-
+| '''[VII] Cube de Défense''' || style="text-align:center;" | 65% || 7 × Morceau de Cube de Défense + 7 × Acier Inoxydable
+|-
+| '''[VII] Cube de Défense''' || style="text-align:center;" | 65% || 70 × Morceau de Cube de Défense + 70 × Acier Inoxydable
+|-
+| '''[VII] Cube de Défense Amélioré''' || style="text-align:center;" | 60% || 7 × Morceau de Cube de Défense Amélioré + 14 × Acier Inoxydable
+|-
+| '''[VII] Cube de Défense Amélioré''' || style="text-align:center;" | 60% || 70 × Morceau de Cube de Défense Amélioré + 140 × Acier Inoxydable
+|-
+| '''[VII] Cube de Défense Béni''' || style="text-align:center;" | 55% || 7 × Morceau de Cube de Défense Béni + 28 × Acier Inoxydable
+|-
+| '''[VII] Cube de Défense Béni''' || style="text-align:center;" | 55% || 70 × Morceau de Cube de Défense Béni + 280 × Acier Inoxydable
+|-
+| '''[VII] Cube de Force''' || style="text-align:center;" | 65% || 7 × Morceau de Cube de Force + 14 × Acier Inoxydable
+|-
+| '''[VII] Cube de Force''' || style="text-align:center;" | 65% || 70 × Morceau de Cube de Force + 140 × Acier Inoxydable
+|-
+| '''[VII] Cube de Force Amélioré''' || style="text-align:center;" | 60% || 7 × Morceau de Cube de Force Amélioré + 28 × Acier Inoxydable
+|-
+| '''[VII] Cube de Force Amélioré''' || style="text-align:center;" | 60% || 70 × Morceau de Cube de Force Amélioré + 280 × Acier Inoxydable
+|-
+| '''[VII] Cube de Force Béni''' || style="text-align:center;" | 55% || 7 × Morceau de Cube de Force Béni + 56 × Acier Inoxydable
+|-
+| '''[VII] Cube de Force Béni''' || style="text-align:center;" | 55% || 70 × Morceau de Cube de Force Béni + 560 × Acier Inoxydable
+|-
+| '''[VI] Cube de Défense''' || style="text-align:center;" | 70% || 6 × Morceau de Cube de Défense + 6 × Acier Inoxydable
+|-
+| '''[VI] Cube de Défense''' || style="text-align:center;" | 70% || 60 × Morceau de Cube de Défense + 60 × Acier Inoxydable
+|-
+| '''[VI] Cube de Défense Amélioré''' || style="text-align:center;" | 65% || 6 × Morceau de Cube de Défense Amélioré + 12 × Acier Inoxydable
+|-
+| '''[VI] Cube de Défense Amélioré''' || style="text-align:center;" | 65% || 60 × Morceau de Cube de Défense Amélioré + 120 × Acier Inoxydable
+|-
+| '''[VI] Cube de Défense Béni''' || style="text-align:center;" | 60% || 6 × Morceau de Cube de Défense Béni + 24 × Acier Inoxydable
+|-
+| '''[VI] Cube de Défense Béni''' || style="text-align:center;" | 60% || 60 × Morceau de Cube de Défense Béni + 240 × Acier Inoxydable
+|-
+| '''[VI] Cube de Force''' || style="text-align:center;" | 70% || 6 × Morceau de Cube de Force + 12 × Acier Inoxydable
+|-
+| '''[VI] Cube de Force''' || style="text-align:center;" | 70% || 60 × Morceau de Cube de Force + 120 × Acier Inoxydable
+|-
+| '''[VI] Cube de Force Amélioré''' || style="text-align:center;" | 65% || 6 × Morceau de Cube de Force Amélioré + 24 × Acier Inoxydable
+|-
+| '''[VI] Cube de Force Amélioré''' || style="text-align:center;" | 65% || 60 × Morceau de Cube de Force Amélioré + 240 × Acier Inoxydable
+|-
+| '''[VI] Cube de Force Béni''' || style="text-align:center;" | 60% || 6 × Morceau de Cube de Force Béni + 48 × Acier Inoxydable
+|-
+| '''[VI] Cube de Force Béni''' || style="text-align:center;" | 60% || 60 × Morceau de Cube de Force Béni + 480 × Acier Inoxydable
+|-
+| '''[V] Cube de Défense''' || style="text-align:center;" | 75% || 5 × Morceau de Cube de Défense + 5 × Acier Inoxydable
+|-
+| '''[V] Cube de Défense''' || style="text-align:center;" | 75% || 50 × Morceau de Cube de Défense + 50 × Acier Inoxydable
+|-
+| '''[V] Cube de Défense Amélioré''' || style="text-align:center;" | 70% || 5 × Morceau de Cube de Défense Amélioré + 10 × Acier Inoxydable
+|-
+| '''[V] Cube de Défense Amélioré''' || style="text-align:center;" | 70% || 50 × Morceau de Cube de Défense Amélioré + 100 × Acier Inoxydable
+|-
+| '''[V] Cube de Défense Béni''' || style="text-align:center;" | 65% || 5 × Morceau de Cube de Défense Béni + 20 × Acier Inoxydable
+|-
+| '''[V] Cube de Défense Béni''' || style="text-align:center;" | 65% || 50 × Morceau de Cube de Défense Béni + 200 × Acier Inoxydable
+|-
+| '''[V] Cube de Force''' || style="text-align:center;" | 75% || 5 × Morceau de Cube de Force + 10 × Acier Inoxydable
+|-
+| '''[V] Cube de Force''' || style="text-align:center;" | 75% || 50 × Morceau de Cube de Force + 100 × Acier Inoxydable
+|-
+| '''[V] Cube de Force Amélioré''' || style="text-align:center;" | 70% || 5 × Morceau de Cube de Force Amélioré + 20 × Acier Inoxydable
+|-
+| '''[V] Cube de Force Amélioré''' || style="text-align:center;" | 70% || 50 × Morceau de Cube de Force Amélioré + 200 × Acier Inoxydable
+|-
+| '''[V] Cube de Force Béni''' || style="text-align:center;" | 65% || 5 × Morceau de Cube de Force Béni + 40 × Acier Inoxydable
+|-
+| '''[V] Cube de Force Béni''' || style="text-align:center;" | 65% || 50 × Morceau de Cube de Force Béni + 400 × Acier Inoxydable
+|}
+
+== Armes & Armures (8) ==
+{| class="wikitable sortable" style="width:100%;"
+! Résultat !! Taux !! Matériaux requis
+|-
+| '''Cape de Brise-Dune du Devildom''' || style="text-align:center;" | 100% || 175 × Essence de Yushiva + 15000 × Perle de Dragon Blanc + 3000 × Perle de Griffe-Noire + 1000 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 150 × Morceau de Tissu Blanc + 100 × Écaille de Brise-Dune + Cape de Dragon Blanc du Devildom +10
+|-
+| '''Cape de Brise-Dune du Devildom''' || style="text-align:center;" | 100% || 175 × Essence de Yushiva + 15000 × Perle de Dragon Blanc + 3000 × Perle de Griffe-Noire + 1000 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 150 × Morceau de Tissu Blanc + 100 × Écaille de Brise-Dune + Cape de la Griffe-Noire du Devildom +10
+|-
+| '''Cape de Brise-Dune du Devildom''' || style="text-align:center;" | 100% || 35 × Essence de Yushiva + 7500 × Perle de Dragon Blanc + 1500 × Perle de Griffe-Noire + 500 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 5 × Morceau de Tissu Blanc + 100 × Écaille de Brise-Dune + Cape des Épreuves de Devildom (Dragon Blanc)
+|-
+| '''Cape de Brise-Dune du Devildom''' || style="text-align:center;" | 100% || 35 × Essence de Yushiva + 7500 × Perle de Dragon Blanc + 1500 × Perle de Griffe-Noire + 500 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 5 × Morceau de Tissu Blanc + 100 × Écaille de Brise-Dune + Cape des Épreuves de Devildom (Griffe-Noire)
+|-
+| '''Cape de Dragon Blanc du Devildom''' || style="text-align:center;" | 100% || 35 × Essence de Yushiva + 15000 × Perle de Dragon Blanc + 3000 × Perle de Griffe-Noire + 1000 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 50 × Morceau de Tissu Blanc + 100 × Écaille de Dragon Blanc
+|-
+| '''Cape de la Griffe-Noire du Devildom''' || style="text-align:center;" | 100% || 35 × Essence de Yushiva + 15000 × Perle de Dragon Blanc + 3000 × Perle de Griffe-Noire + 1000 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 50 × Morceau de Tissu Blanc + 100 × Écaille de la Griffe-Noire
+|-
+| '''Cape des Épreuves de Devildom (Dragon Blanc)''' || style="text-align:center;" | 100% || 15 × Essence de Yushiva + 7500 × Perle de Dragon Blanc + 1500 × Perle de Griffe-Noire + 500 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 5 × Morceau de Tissu Blanc + 100 × Écaille de Dragon Blanc
+|-
+| '''Cape des Épreuves de Devildom (Griffe-Noire)''' || style="text-align:center;" | 100% || 15 × Essence de Yushiva + 7500 × Perle de Dragon Blanc + 1500 × Perle de Griffe-Noire + 500 × Perle de Brise-Dune + 500 × Cristal des Ténèbres Raffiné + 500 × Acier Blanc + 5 × Morceau de Tissu Blanc + 100 × Écaille de la Griffe-Noire
+|}
+
+== Accessoires & Ceintures (5) ==
+{| class="wikitable sortable" style="width:100%;"
+! Résultat !! Taux !! Matériaux requis
+|-
+| '''Anneau Hivernal''' || style="text-align:center;" | 100% || Anneau Bleu + Anneau Jaune + Anneau Noir + Anneau Vert + Anneau Rouge + Flambeau
+|-
+| '''Anneau de la Paix''' || style="text-align:center;" | 100% || Anneau Bleu + Anneau Jaune + Anneau Noir + Anneau Vert + Anneau Rouge + Flamme Olympique
+|-
+| '''Ceinture de Yushiva''' || style="text-align:center;" | 100% || Ceinture en Peau d'Ours (+0) + 50 × Essence de Yushiva + 500 × Perle de Dragon Blanc + 300 × Perle de Griffe-Noire + 200 × Perle de Brise-Dune + 500 × Acier Blanc + 500 × Cristal des Ténèbres Raffiné
+|-
+| '''Médaille Ordinaire''' || style="text-align:center;" | 100% || 10 × Éclat de Médaille de Naha
+|-
+| '''Médaille Ordinaire''' || style="text-align:center;" | 100% || 1000 × Plans de Base de Naha + 500 × Plans de Naha + 100 × Plans Avancés de Naha + Éclat de Médaille Avancé de Naha
+|}
+
+== Consommables & Autres (427) ==
+{| class="wikitable sortable" style="width:100%;"
+! Résultat !! Taux !! Matériaux requis
+|-
+| '''Ailes de défence en lave''' || style="text-align:center;" | 100% || 100 × Goutte de lave + 500 × Acier Blanc + 350 × Éclat de défense de lave + 100 × Cristal de Typhon
+|-
+| '''Ailes de lave avancées''' || style="text-align:center;" | 100% || Ailes physiques de lave + Ailes magiques de lave + Ailes de défence en lave + 100 × Cristal de Typhon
+|-
+| '''Ailes magiques de lave''' || style="text-align:center;" | 100% || 100 × Goutte de lave + 500 × Acier Blanc + 350 × Éclat de lave magique + 100 × Cristal de Typhon
+|-
+| '''Ailes physiques de lave''' || style="text-align:center;" | 100% || 100 × Goutte de lave + 500 × Acier Blanc + 350 × Éclat physique de lave + 100 × Cristal de Typhon
+|-
+| '''Ancient: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Antique
+|-
+| '''Ancient: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Antique
+|-
+| '''Arbalète en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Arbalète de Lycan + 38 × Cristal de Typhon
+|-
+| '''Arbalète en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Arbalète de Lycan + 75 × Cristal de Typhon
+|-
+| '''Arc long en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Arc de Lartis + 75 × Cristal de Typhon
+|-
+| '''Armure en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + 25 × Boîte de Décoration Unique : Costume de Mage Ténébreux + 35 × Cristal de Typhon
+|-
+| '''Armure en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + Armure de Nusylite + 35 × Cristal de Typhon
+|-
+| '''Artefact de Compétences de Créature''' || style="text-align:center;" | 100% || Artefact de Compétences de Créature + Parchemin de Contrainte : Artefact
+|-
+| '''Baguette à deux mains en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Bâton de Branium + 75 × Cristal de Typhon
+|-
+| '''Baguette à une main en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Bâton de Mark + 38 × Cristal de Typhon
+|-
+| '''Baguette à une main en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Bâton de Mark + 75 × Cristal de Typhon
+|-
+| '''Barre de Chocolat Sucrée''' || style="text-align:center;" | 100% || Cœur en Chocolat + Chocolat aux Fruits
+|-
+| '''Barre de Chocolat Sucrée''' || style="text-align:center;" | 100% || Cœur en Chocolat Blanc + Chocolat Blanc aux Fruits
+|-
+| '''Bigos''' || style="text-align:center;" | 100% || Saucisses + 5 × Chou + 15 × Champignons
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 11 + Numéro 2 + Numéro 8
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 13 + Numéro 10 + Numéro 11
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 13 + Numéro 24 + Numéro 8
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 16 + Numéro 10 + Numéro 2
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 21 + Numéro 10 + Numéro 8
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 21 + Numéro 16 + Numéro 13
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 21 + Numéro 4 + Numéro 11
+|-
+| '''Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 4 + Numéro 10 + Numéro 24
+|-
+| '''Bingo Bingo ! Boîte Surprise''' || style="text-align:center;" | 100% || Numéro 21 + Numéro 16 + Numéro 13 + Numéro 4 + Numéro 10 + Numéro 24 + Numéro 11 + Numéro 2 + Numéro 8
+|-
+| '''Bottes Féeriques d'Halloween''' || style="text-align:center;" | 100% || Bottes Féeriques d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Bottes d'Ours d'Halloween''' || style="text-align:center;" | 100% || Bottes d'Ours d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Bottes de Chat d'Halloween''' || style="text-align:center;" | 100% || Bottes de Chat d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Bottes de Pingouin d'Halloween''' || style="text-align:center;" | 100% || Bottes de Pingouin d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Bottes en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + 25 × Boîte de Décoration Unique : Bottes de Mage Ténébreux + 35 × Cristal de Typhon
+|-
+| '''Bottes en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + Bottes de Nusylite + 35 × Cristal de Typhon
+|-
+| '''Bouclier en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Bouclier de Janua + 38 × Cristal de Typhon
+|-
+| '''Bouclier en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Bouclier de Janua + 75 × Cristal de Typhon
+|-
+| '''Bouclier magique en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Miroir de Janua + 38 × Cristal de Typhon
+|-
+| '''Bouclier magique en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Miroir de Janua + 75 × Cristal de Typhon
+|-
+| '''Boîte Mystère de Namur''' || style="text-align:center;" | 100% || 3 × Esprit de Namur
+|-
+| '''Boîte de la Saint-Valentin''' || style="text-align:center;" | 100% || Rose Rouge + Herbe Apaisante + Orchidée Azuréenne + Lys Doré + Ipomea Divine
+|-
+| '''Cadeau''' || style="text-align:center;" | 100% || Cœur en Chocolat Blanc + Cœur en Chocolat + Chocolat Blanc aux Fruits + Chocolat aux Fruits + 3 × Barre de Chocolat Sucrée
+|-
+| '''Cadeau''' || style="text-align:center;" | 100% || Rose Rouge + Herbe Apaisante + 2 × Orchidée Azuréenne + 2 × Lys Doré + 3 × Ipomea Divine
+|-
+| '''Cape de lave''' || style="text-align:center;" | 100% || 300 × Goutte de lave + 300 × Cristal de Typhon + 100 × Perle de Griffe-Noire + 1000 × Éclat physique de lave + 1000 × Éclat de lave magique + 1000 × Éclat de défense de lave
+|-
+| '''Cape de lave''' || style="text-align:center;" | 100% || 300 × Goutte de lave + 300 × Cristal de Typhon + Cape de ToutDouxBinks +5 + 1000 × Éclat physique de lave + 1000 × Éclat de lave magique + 1000 × Éclat de défense de lave
+|-
+| '''Carpaccio''' || style="text-align:center;" | 100% || Sel + 4 × Viande Crue
+|-
+| '''Casque en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + 25 × Boîte de Décoration Unique : Casque de Mage Ténébreux + 35 × Cristal de Typhon
+|-
+| '''Casque en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + Casque de Nusylite + 35 × Cristal de Typhon
+|-
+| '''Chapeau d'Ours d'Halloween''' || style="text-align:center;" | 100% || Chapeau d'Ours d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Chapeau de Chat d'Halloween''' || style="text-align:center;" | 100% || Chapeau de Chat d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Chapeau de Pingouin d'Halloween''' || style="text-align:center;" | 100% || Chapeau de Pingouin d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Chapeau de Singe d'Halloween''' || style="text-align:center;" | 100% || Chapeau de Singe d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Coiffe Féerique d'Halloween''' || style="text-align:center;" | 100% || Coiffe Féerique d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Costume Féerique d'Halloween''' || style="text-align:center;" | 100% || Costume Féerique d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Costume d'Ours d'Halloween''' || style="text-align:center;" | 100% || Costume d'Ours d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Costume de Chat d'Halloween''' || style="text-align:center;" | 100% || Costume de Chat d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Costume de Pingouin d'Halloween''' || style="text-align:center;" | 100% || Costume de Pingouin d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Couronne Florale d'Intelligence''' || style="text-align:center;" | 100% || Numéro Magique de Noël - 21 + Numéro Magique de Noël - 22 + Numéro Magique de Noël - 23 + Numéro Magique de Noël - 24 + Numéro Magique de Noël - 25 + Numéro Magique de Noël - 26
+|-
+| '''Couronne Florale de Force''' || style="text-align:center;" | 100% || Numéro Magique de Noël - 1 + Numéro Magique de Noël - 2 + Numéro Magique de Noël - 3 + Numéro Magique de Noël - 4 + Numéro Magique de Noël - 5 + Numéro Magique de Noël - 6
+|-
+| '''Couronne Florale de Vitalité''' || style="text-align:center;" | 100% || Numéro Magique de Noël - 11 + Numéro Magique de Noël - 12 + Numéro Magique de Noël - 13 + Numéro Magique de Noël - 14 + Numéro Magique de Noël - 15 + Numéro Magique de Noël - 16
+|-
+| '''Creature: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Humanoïde
+|-
+| '''Creature: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Humanoïde
+|-
+| '''Dragon: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Dragon
+|-
+| '''Dragon: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Dragon
+|-
+| '''Elixir de Vie Estival''' || style="text-align:center;" | 100% || Poussière d'Etoile + 3 × Câble
+|-
+| '''Epée longue à deux mains en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Epée de Bellatrix + 75 × Cristal de Typhon
+|-
+| '''Epée longue à une main en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Gladius + 38 × Cristal de Typhon
+|-
+| '''Epée longue à une main en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Gladius + 75 × Cristal de Typhon
+|-
+| '''Evil: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Démon
+|-
+| '''Evil: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Démon
+|-
+| '''Gants Féeriques d'Halloween''' || style="text-align:center;" | 100% || Gants Féeriques d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Gants d'Ours d'Halloween''' || style="text-align:center;" | 100% || Gants d'Ours d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Gants de Chat d'Halloween''' || style="text-align:center;" | 100% || Gants de Chat d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Gants de Pingouin d'Halloween''' || style="text-align:center;" | 100% || Gants de Pingouin d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Gants en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + 25 × Boîte de Décoration Unique : Gants de Mage Ténébreux + 35 × Cristal de Typhon
+|-
+| '''Gants en lave''' || style="text-align:center;" | 100% || 35 × Goutte de lave + Gants de Nusylite + 35 × Cristal de Typhon
+|-
+| '''Gentilhomme d'Halloween''' || style="text-align:center;" | 100% || Gentilhomme d'Halloween + Parchemin d'Eveil : Accessoires
+|-
+| '''Gros Sac en Duvet''' || style="text-align:center;" | 10% || Petit Sac en Duvet + Kit de Couture
+|-
+| '''Gâteau de Pâques''' || style="text-align:center;" | 100% || 8 × Farine + 10 × Sucre + 6 × Sel + 14 × Eau + 11 × Œuf
+|-
+| '''Hache à deux mains en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Hors-la-loi de Rhegium + 75 × Cristal de Typhon
+|-
+| '''Hache à une main en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Hache Diabolique + 38 × Cristal de Typhon
+|-
+| '''Hache à une main en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Hache Diabolique + 75 × Cristal de Typhon
+|-
+| '''Human: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Mortel
+|-
+| '''Human: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Mortel
+|-
+| '''Jambon''' || style="text-align:center;" | 100% || Sel + 3 × Viande Crue
+|-
+| '''Kebab''' || style="text-align:center;" | 100% || Carpaccio + 5 × Poivrons + 15 × Oignons
+|-
+| '''Lance de lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Lance de Behemoth + 75 × Cristal de Typhon
+|-
+| '''Light: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Ange
+|-
+| '''Light: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Ange
+|-
+| '''Masque de lave''' || style="text-align:center;" | 100% || 300 × Goutte de lave + 300 × Cristal de Typhon + 100 × Perle de Dragon Blanc + 1000 × Éclat physique de lave + 1000 × Éclat de lave magique + 1000 × Éclat de défense de lave
+|-
+| '''Masque de lave''' || style="text-align:center;" | 100% || 300 × Goutte de lave + 300 × Cristal de Typhon + mask of chaos + 1000 × Éclat physique de lave + 1000 × Éclat de lave magique + 1000 × Éclat de défense de lave
+|-
+| '''Masse à deux mains en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Marteau d'Hermes + 75 × Cristal de Typhon
+|-
+| '''Masse à une main en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Bénédiction de Strooder + 38 × Cristal de Typhon
+|-
+| '''Masse à une main en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Bénédiction de Strooder + 75 × Cristal de Typhon
+|-
+| '''Mecca: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Mecha
+|-
+| '''Mecca: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Mecha
+|-
+| '''Monster: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Bête
+|-
+| '''Monster: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Bête
+|-
+| '''Mozzarella''' || style="text-align:center;" | 100% || Sucre + 4 × Lait
+|-
+| '''Oreilles d'Ourson [Concentration]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Concentration]
+|-
+| '''Oreilles d'Ourson [Foi]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Foi]
+|-
+| '''Oreilles d'Ourson [Fourberie]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Fourberie]
+|-
+| '''Oreilles d'Ourson [Gardien]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Gardien]
+|-
+| '''Oreilles d'Ourson [Intuition]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Intuition]
+|-
+| '''Oreilles d'Ourson [Lucidité]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Lucidité]
+|-
+| '''Oreilles d'Ourson [Pouvoir]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Pouvoir]
+|-
+| '''Oreilles d'Ourson [Puissance]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Puissance]
+|-
+| '''Oreilles d'Ourson [Rage]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Rage]
+|-
+| '''Oreilles d'Ourson [Vision]''' || style="text-align:center;" | 100% || Oreilles d'Ourson + Pierre Précieuse [Vision]
+|-
+| '''Oreilles de Chat [Concentration]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Concentration]
+|-
+| '''Oreilles de Chat [Foi]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Foi]
+|-
+| '''Oreilles de Chat [Fourberie]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Fourberie]
+|-
+| '''Oreilles de Chat [Gardien]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Gardien]
+|-
+| '''Oreilles de Chat [Intuition]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Intuition]
+|-
+| '''Oreilles de Chat [Lucidité]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Lucidité]
+|-
+| '''Oreilles de Chat [Pouvoir]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Pouvoir]
+|-
+| '''Oreilles de Chat [Puissance]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Puissance]
+|-
+| '''Oreilles de Chat [Rage]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Rage]
+|-
+| '''Oreilles de Chat [Vision]''' || style="text-align:center;" | 100% || Oreilles de Chat + Pierre Précieuse [Vision]
+|-
+| '''Oreilles de Chiot [Concentration]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Concentration]
+|-
+| '''Oreilles de Chiot [Foi]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Foi]
+|-
+| '''Oreilles de Chiot [Fourberie]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Fourberie]
+|-
+| '''Oreilles de Chiot [Gardien]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Gardien]
+|-
+| '''Oreilles de Chiot [Intuition]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Intuition]
+|-
+| '''Oreilles de Chiot [Lucidité]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Lucidité]
+|-
+| '''Oreilles de Chiot [Pouvoir]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Pouvoir]
+|-
+| '''Oreilles de Chiot [Puissance]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Puissance]
+|-
+| '''Oreilles de Chiot [Rage]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Rage]
+|-
+| '''Oreilles de Chiot [Vision]''' || style="text-align:center;" | 100% || Oreilles de Chiot + Pierre Précieuse [Vision]
+|-
+| '''Oreilles de Lapin [Concentration]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Concentration]
+|-
+| '''Oreilles de Lapin [Foi]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Foi]
+|-
+| '''Oreilles de Lapin [Fourberie]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Fourberie]
+|-
+| '''Oreilles de Lapin [Gardien]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Gardien]
+|-
+| '''Oreilles de Lapin [Intuition]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Intuition]
+|-
+| '''Oreilles de Lapin [Lucidité]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Lucidité]
+|-
+| '''Oreilles de Lapin [Pouvoir]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Pouvoir]
+|-
+| '''Oreilles de Lapin [Puissance]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Puissance]
+|-
+| '''Oreilles de Lapin [Rage]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Rage]
+|-
+| '''Oreilles de Lapin [Vision]''' || style="text-align:center;" | 100% || Oreilles de Lapin + Pierre Précieuse [Vision]
+|-
+| '''Pain de Pâques''' || style="text-align:center;" | 100% || 3 × Farine + 2 × Sucre + 2 × Eau
+|-
+| '''Petit Sac en Duvet''' || style="text-align:center;" | 25% || Sac Magique + Kit de Couture
+|-
+| '''Pizza''' || style="text-align:center;" | 100% || Mozzarella + 5 × Tomates + 15 × Basilic
+|-
+| '''Plateau d'argent''' || style="text-align:center;" | 100% || Carte d'argent numéro 1 + Carte d'argent numéro 2 + Carte d'argent numéro 3 + Carte d'argent numéro 4 + Carte d'argent numéro 5 + Carte d'argent numéro 6
+|-
+| '''Plateau d'or''' || style="text-align:center;" | 100% || Carte d'or numéro 1 + Carte d'or numéro 2 + Carte d'or numéro 3 + Carte d'or numéro 4 + Carte d'or numéro 5 + Carte d'or numéro 6
+|-
+| '''Plateau de Jeu''' || style="text-align:center;" | 100% || -1 + Plateau de Jeu
+|-
+| '''Plateau de Jeu''' || style="text-align:center;" | 100% || 1 + Plateau de Jeu
+|-
+| '''Plateau de Jeu''' || style="text-align:center;" | 100% || 2 + Plateau de Jeu
+|-
+| '''Plateau de Jeu''' || style="text-align:center;" | 100% || 3 + Plateau de Jeu
+|-
+| '''Plateau de Jeu''' || style="text-align:center;" | 100% || 4 + Plateau de Jeu
+|-
+| '''Plateau de Jeu''' || style="text-align:center;" | 100% || 5 + Plateau de Jeu
+|-
+| '''Plateau de Jeu Terminé''' || style="text-align:center;" | 100% || 1 + Plateau de Jeu
+|-
+| '''Plateau de Jeu Terminé''' || style="text-align:center;" | 100% || 2 + Plateau de Jeu
+|-
+| '''Plateau de Jeu Terminé''' || style="text-align:center;" | 100% || 3 + Plateau de Jeu
+|-
+| '''Plateau de Jeu Terminé''' || style="text-align:center;" | 100% || 4 + Plateau de Jeu
+|-
+| '''Plateau de Jeu Terminé''' || style="text-align:center;" | 100% || 5 + Plateau de Jeu
+|-
+| '''Plateau de platine''' || style="text-align:center;" | 100% || Carte de platine numéro 1 + Carte de platine numéro 2 + Carte de platine numéro 3 + Carte de platine numéro 4 + Carte de platine numéro 5 + Carte de platine numéro 6
+|-
+| '''Plume de lave''' || style="text-align:center;" | 100% || 5 × Goutte de lave + 5 × Cristal de Typhon
+|-
+| '''Poignard en lave''' || style="text-align:center;" | 100% || 38 × Goutte de lave + Dague Empoisonnée + 38 × Cristal de Typhon
+|-
+| '''Poignard en lave''' || style="text-align:center;" | 100% || 75 × Goutte de lave + Dague Empoisonnée + 75 × Cristal de Typhon
+|-
+| '''Pot de Fleur #2''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur #1
+|-
+| '''Pot de Fleur #3''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur #2
+|-
+| '''Pot de Fleur #4''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur #3
+|-
+| '''Pot de Fleur #5''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur #4
+|-
+| '''Pot de Fleur - Fleur #1''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Tige #5
+|-
+| '''Pot de Fleur - Fleur #2''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur #1
+|-
+| '''Pot de Fleur - Fleur #3''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur #2
+|-
+| '''Pot de Fleur - Fleur #4''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur #3
+|-
+| '''Pot de Fleur - Fleur #5''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur #4
+|-
+| '''Pot de Fleur - Fleur Eclose #1''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur #5
+|-
+| '''Pot de Fleur - Fleur Eclose #2''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur Eclose #1
+|-
+| '''Pot de Fleur - Fleur Eclose #3''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur Eclose #2
+|-
+| '''Pot de Fleur - Fleur Eclose #4''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur Eclose #3
+|-
+| '''Pot de Fleur - Fleur Eclose #5''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Fleur Eclose #4
+|-
+| '''Pot de Fleur - Germe #1''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur #5
+|-
+| '''Pot de Fleur - Germe #2''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Germe #1
+|-
+| '''Pot de Fleur - Germe #3''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Germe #2
+|-
+| '''Pot de Fleur - Germe #4''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Germe #3
+|-
+| '''Pot de Fleur - Germe #5''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Germe #4
+|-
+| '''Pot de Fleur - Tige #1''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Germe #5
+|-
+| '''Pot de Fleur - Tige #2''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Tige #1
+|-
+| '''Pot de Fleur - Tige #3''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Tige #2
+|-
+| '''Pot de Fleur - Tige #4''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Tige #3
+|-
+| '''Pot de Fleur - Tige #5''' || style="text-align:center;" | 100% || Fiole d'Eau Bénite de Namur + Pot de Fleur - Tige #4
+|-
+| '''Potion Bleue Estivale''' || style="text-align:center;" | 100% || Poussière de Cristal + 3 × Câble
+|-
+| '''Potion Rouge Estivale''' || style="text-align:center;" | 100% || Morceau de Boule + 3 × Câble
+|-
+| '''Potion Rouge Niv.1''' || style="text-align:center;" | 100% || For bingo combination + Groupe #97
+|-
+| '''Potion de HP de Pâques''' || style="text-align:center;" | 100% || 2 × Sucre + 2 × Eau
+|-
+| '''Potion de MP de Pâques''' || style="text-align:center;" | 100% || 2 × Sel + 2 × Eau
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 10 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 11 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 12 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 13 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 14 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 15 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 16 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 17 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 18 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 19 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 2 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 20 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 21 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 22 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 23 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 24 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 25 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 26 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 27 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 28 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 29 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 3 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 30 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 31 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 32 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 33 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 34 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 35 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 36 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 37 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 38 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 39 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 4 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 40 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 5 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 6 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 7 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 8 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + 9 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Armure''' || style="text-align:center;" | 100% || Rang 7 + Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 10 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 11 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 12 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 13 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 14 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 15 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 16 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 17 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 18 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 19 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 2 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 20 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 21 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 22 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 23 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 24 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 25 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 26 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 27 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 28 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 29 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 3 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 30 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 31 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 32 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 33 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 34 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 35 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 36 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 37 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 38 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 39 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 4 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 40 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 5 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 6 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 7 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 8 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + 9 × Extracteur de pouvoir de Luciad
+|-
+| '''Pouvoir de Luciad : Médaille''' || style="text-align:center;" | 100% || Rang 7 + Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 10 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 11 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 12 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 13 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 14 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 15 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 16 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 17 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 18 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 19 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 2 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 20 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 21 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 22 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 23 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 24 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 25 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 26 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 27 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 28 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 29 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 3 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 30 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 31 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 32 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 33 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 34 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 35 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 36 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 37 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 38 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 39 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 4 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 40 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 5 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 6 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 7 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 8 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + 9 × Extracteur de pouvoir de Luciad
+|-
+| '''Puissance de Luciad : Arme''' || style="text-align:center;" | 100% || Arme Rang 7 + Extracteur de pouvoir de Luciad
+|-
+| '''Quiche Lorraine''' || style="text-align:center;" | 100% || Jambon + 5 × Fromage + 15 × Oeufs
+|-
+| '''Raid Boul de Yéti''' || style="text-align:center;" | 100% || 10 × Sirop Taissère d'Orc
+|-
+| '''Rune de Cubric''' || style="text-align:center;" | 100% || Rune Brisée de Cubric 1 + Rune Brisée de Cubric 2 + Rune Brisée de Cubric 3 + Rune Brisée de Cubric 4
+|-
+| '''Rune de Palmir''' || style="text-align:center;" | 100% || Rune Brisée de Palmir 1 + Rune Brisée de Palmir 2 + Rune Brisée de Palmir 3 + Rune Brisée de Palmir 4
+|-
+| '''Rune de la Mine de Valmore''' || style="text-align:center;" | 100% || Rune Brisée de la Mine de Valmore 1 + Rune Brisée de la Mine de Valmore 2 + Rune Brisée de la Mine de Valmore 3 + Rune Brisée de la Mine de Valmore 4
+|-
+| '''Rune du Cirque''' || style="text-align:center;" | 100% || Rune Brisée du Cirque 1 + Rune Brisée du Cirque 2 + Rune Brisée du Cirque 3 + Rune Brisée du Cirque 4
+|-
+| '''Rune du Clair de Lune''' || style="text-align:center;" | 100% || Rune Brisée du Clair de Lune 1 + Rune Brisée du Clair de Lune 2 + Rune Brisée du Clair de Lune 3 + Rune Brisée du Clair de Lune 4
+|-
+| '''Sac Magique''' || style="text-align:center;" | 50% || Sac d'Explorateur + Kit de Couture
+|-
+| '''Sac d'Aventurier''' || style="text-align:center;" | 50% || Sac de Vagabond + Kit de Couture
+|-
+| '''Sac d'Explorateur''' || style="text-align:center;" | 50% || Sac d'Aventurier + Kit de Couture
+|-
+| '''Sac de Vagabond''' || style="text-align:center;" | 50% || Petit Sac en Peau de Yak + Kit de Couture
+|-
+| '''Sac en Peau de Yak''' || style="text-align:center;" | 5% || Gros Sac en Duvet + Kit de Couture
+|-
+| '''Saucisses''' || style="text-align:center;" | 100% || Sel + Viande Crue
+|-
+| '''Schnitzel''' || style="text-align:center;" | 100% || Viande de Porc Grillée + 5 × Pommes de Terre + 15 × Laitue
+|-
+| '''Sirop Taissère d'Orc''' || style="text-align:center;" | 100% || 10 × Jus Multivitaminé de Fée
+|-
+| '''Steak de Pâques''' || style="text-align:center;" | 100% || 3 × Mouton + 2 × Sel + 2 × Eau
+|-
+| '''Ticket du mondial''' || style="text-align:center;" | 100% || Ticket W + Ticket O + Ticket R + Ticket L + Ticket D
+|-
+| '''Tête de Citrouille''' || style="text-align:center;" | 100% || Tête de Citrouille + Parchemin d'Eveil : Accessoires
+|-
+| '''Viande de Porc Grillée''' || style="text-align:center;" | 100% || Sel + 2 × Viande Crue
+|-
+| '''Zombie: Cloak of ToutDouxBinks +5''' || style="text-align:center;" | 100% || Cape de ToutDouxBinks +5 + Pierre de Yushiva : Mort-Vivant
+|-
+| '''Zombie: mask of chaos''' || style="text-align:center;" | 100% || mask of chaos + Pierre de Yushiva : Mort-Vivant
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Ancient: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Creature: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Dragon: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Evil: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Human: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Light: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Mecca: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Monster: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''mask of chaos''' || style="text-align:center;" | 100% || Zombie: mask of chaos + Extracteur de Ceinture de Yushiva
+|-
+| '''Œuf de Noël (16)''' || style="text-align:center;" | 100% || Œuf de Noël A(13) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (16)''' || style="text-align:center;" | 100% || Œuf de Noël A(14) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (16)''' || style="text-align:center;" | 100% || Œuf de Noël A(15) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (17)''' || style="text-align:center;" | 100% || Œuf de Noël (16) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (17)''' || style="text-align:center;" | 100% || Œuf de Noël A(14) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (17)''' || style="text-align:center;" | 100% || Œuf de Noël A(15) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (18)''' || style="text-align:center;" | 100% || Œuf de Noël (16) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (18)''' || style="text-align:center;" | 100% || Œuf de Noël (17) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (18)''' || style="text-align:center;" | 100% || Œuf de Noël A(15) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (19)''' || style="text-align:center;" | 100% || Œuf de Noël (16) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (19)''' || style="text-align:center;" | 100% || Œuf de Noël (17) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (19)''' || style="text-align:center;" | 100% || Œuf de Noël (18) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (20)''' || style="text-align:center;" | 100% || Œuf de Noël (17) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (20)''' || style="text-align:center;" | 100% || Œuf de Noël (18) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (20)''' || style="text-align:center;" | 100% || Œuf de Noël (19) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (21)''' || style="text-align:center;" | 100% || Œuf de Noël (18) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (21)''' || style="text-align:center;" | 100% || Œuf de Noël (19) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (21)''' || style="text-align:center;" | 100% || Œuf de Noël (20) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (22)''' || style="text-align:center;" | 100% || Œuf de Noël (19) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (22)''' || style="text-align:center;" | 100% || Œuf de Noël (20) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (22)''' || style="text-align:center;" | 100% || Œuf de Noël (21) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (23)''' || style="text-align:center;" | 100% || Œuf de Noël (20) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (23)''' || style="text-align:center;" | 100% || Œuf de Noël (21) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (23)''' || style="text-align:center;" | 100% || Œuf de Noël (22) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (24)''' || style="text-align:center;" | 100% || Œuf de Noël (21) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (24)''' || style="text-align:center;" | 100% || Œuf de Noël (22) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (24)''' || style="text-align:center;" | 100% || Œuf de Noël (23) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (25)''' || style="text-align:center;" | 100% || Œuf de Noël (22) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (25)''' || style="text-align:center;" | 100% || Œuf de Noël (23) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (25)''' || style="text-align:center;" | 100% || Œuf de Noël (24) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (26)''' || style="text-align:center;" | 100% || Œuf de Noël (23) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (26)''' || style="text-align:center;" | 100% || Œuf de Noël (24) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (26)''' || style="text-align:center;" | 100% || Œuf de Noël (25) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (27)''' || style="text-align:center;" | 100% || Œuf de Noël (24) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (27)''' || style="text-align:center;" | 100% || Œuf de Noël (25) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (27)''' || style="text-align:center;" | 100% || Œuf de Noël (26) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (28)''' || style="text-align:center;" | 100% || Œuf de Noël (25) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (28)''' || style="text-align:center;" | 100% || Œuf de Noël (26) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (28)''' || style="text-align:center;" | 100% || Œuf de Noël (27) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (29)''' || style="text-align:center;" | 100% || Œuf de Noël (26) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (29)''' || style="text-align:center;" | 100% || Œuf de Noël (27) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (29)''' || style="text-align:center;" | 100% || Œuf de Noël (28) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (30)''' || style="text-align:center;" | 100% || Œuf de Noël (27) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (30)''' || style="text-align:center;" | 100% || Œuf de Noël (28) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (30)''' || style="text-align:center;" | 100% || Œuf de Noël (28) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël (30)''' || style="text-align:center;" | 100% || Œuf de Noël (29) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël (30)''' || style="text-align:center;" | 100% || Œuf de Noël (29) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël (30)''' || style="text-align:center;" | 100% || Œuf de Noël (29) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël A(11)''' || style="text-align:center;" | 100% || Œuf de Noël B(10) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël A(11)''' || style="text-align:center;" | 100% || Œuf de Noël B(8) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël A(11)''' || style="text-align:center;" | 100% || Œuf de Noël B(9) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël A(12)''' || style="text-align:center;" | 100% || Œuf de Noël A(11) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël A(12)''' || style="text-align:center;" | 100% || Œuf de Noël B(10) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël A(12)''' || style="text-align:center;" | 100% || Œuf de Noël B(9) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël A(13)''' || style="text-align:center;" | 100% || Œuf de Noël A(11) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël A(13)''' || style="text-align:center;" | 100% || Œuf de Noël A(12) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël A(13)''' || style="text-align:center;" | 100% || Œuf de Noël B(10) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël A(14)''' || style="text-align:center;" | 100% || Œuf de Noël A(11) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël A(14)''' || style="text-align:center;" | 100% || Œuf de Noël A(12) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël A(14)''' || style="text-align:center;" | 100% || Œuf de Noël A(13) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël A(15)''' || style="text-align:center;" | 100% || Œuf de Noël A(12) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël A(15)''' || style="text-align:center;" | 100% || Œuf de Noël A(13) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël A(15)''' || style="text-align:center;" | 100% || Œuf de Noël A(14) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël B(10)''' || style="text-align:center;" | 100% || Œuf de Noël B(7) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël B(10)''' || style="text-align:center;" | 100% || Œuf de Noël B(8) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël B(10)''' || style="text-align:center;" | 100% || Œuf de Noël B(9) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël B(6)''' || style="text-align:center;" | 100% || Œuf de Noël C(3) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël B(6)''' || style="text-align:center;" | 100% || Œuf de Noël C(4) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël B(6)''' || style="text-align:center;" | 100% || Œuf de Noël C(5) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël B(7)''' || style="text-align:center;" | 100% || Œuf de Noël B(6) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël B(7)''' || style="text-align:center;" | 100% || Œuf de Noël C(4) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël B(7)''' || style="text-align:center;" | 100% || Œuf de Noël C(5) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël B(8)''' || style="text-align:center;" | 100% || Œuf de Noël B(6) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël B(8)''' || style="text-align:center;" | 100% || Œuf de Noël B(7) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël B(8)''' || style="text-align:center;" | 100% || Œuf de Noël C(5) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël B(9)''' || style="text-align:center;" | 100% || Œuf de Noël B(6) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël B(9)''' || style="text-align:center;" | 100% || Œuf de Noël B(7) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël B(9)''' || style="text-align:center;" | 100% || Œuf de Noël B(8) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël C(1)''' || style="text-align:center;" | 100% || Œuf de Noël + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël C(2)''' || style="text-align:center;" | 100% || Œuf de Noël + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël C(2)''' || style="text-align:center;" | 100% || Œuf de Noël C(1) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël C(3)''' || style="text-align:center;" | 100% || Œuf de Noël + Raid Boul de Yéti
+|-
+| '''Œuf de Noël C(3)''' || style="text-align:center;" | 100% || Œuf de Noël C(1) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël C(3)''' || style="text-align:center;" | 100% || Œuf de Noël C(2) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël C(4)''' || style="text-align:center;" | 100% || Œuf de Noël C(1) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël C(4)''' || style="text-align:center;" | 100% || Œuf de Noël C(2) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël C(4)''' || style="text-align:center;" | 100% || Œuf de Noël C(3) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Noël C(5)''' || style="text-align:center;" | 100% || Œuf de Noël C(2) + Raid Boul de Yéti
+|-
+| '''Œuf de Noël C(5)''' || style="text-align:center;" | 100% || Œuf de Noël C(3) + Sirop Taissère d'Orc
+|-
+| '''Œuf de Noël C(5)''' || style="text-align:center;" | 100% || Œuf de Noël C(4) + Jus Multivitaminé de Fée
+|-
+| '''Œuf de Pâques''' || style="text-align:center;" | 100% || 3 × Œuf + 2 × Eau + 2 × Sel
+|}
+
+[[Catégorie:Améliorations]]

@@ -10,7 +10,7 @@
 |rnge = 
 |desc = Augmente la pénétration des dégâts et des dégâts magiques lorsque vous utilisez des attaques magiques.
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 

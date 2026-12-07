@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=48010 | EN=Spirit Form | icon=icon_baphomet_act_quickwavempreg -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Vague Fulgurante : Restauration de MP
 |libellé = Active une Vague Fulgurante augmentant grandement la Restauration de MP.
 |incantation = 1 s
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 5
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 45
 |Inc1 = 30
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 45
+|Inc2 = 30
+|SgnAp2 = 
 |CP = 2
 |Req1 = évo 2
 |Req2 = 

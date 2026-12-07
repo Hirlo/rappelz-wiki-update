@@ -7,7 +7,7 @@
 |durn = 
 
 |tick = 
-|rnge = 8
+|rnge = 12
 |desc = affects enemies in line of fire with target for [[AOE]] range
 
 |typeMagic = feu

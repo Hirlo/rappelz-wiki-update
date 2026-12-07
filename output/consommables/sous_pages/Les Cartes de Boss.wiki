@@ -1,0 +1,74 @@
+<!-- CATALOGUE_DEBUT -->
+=Cartes de Boss récentes=
+
+==Carte de Phénix Chaotique : Guerrier==
+[[Fichier:Game_image_card_phenixchaotique_guerrier.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : Vous otenez l'effet Phénix Chaotique : Guerrier / Possibilité d'absorber 1% des dégâts sous forme de PV avec les attaques physiques. / Arrêt de la régénération des PV. / Cette carte ne peut être équipée que par les les classes Guerrier et Chasseur !
+
+{{ancre|PhénixChaotiqueGuerrier|}}
+===[Collection] Phénix Chaotique : Guerrier ===
+* Quantité de cartes requises : ?
+* Effet : Atq. Phy. 5%
+
+==Carte de Phénix Chaotique : Magicien==
+[[Fichier:Game_image_card_phenixchaotique_magicien.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : Vous obtenez l'effet Phénix Chaotique : Magicien / 20% du mana de tous les sorts est réduit. / Arrêt de la régénération des PV. / Cette carte ne peut être équipée que par les les classes Magicien !
+
+{{ancre|PhénixChaotiqueMagicien|}}
+===[Collection] Phénix Chaotique : Magicien ===
+* Quantité de cartes requises : ?
+* Effet : Atq. Mag. 5%
+
+==Carte de Phénix Chaotique : Invocateur==
+[[Fichier:Game_image_card_phenixchaotique_invocateur.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : +5 Stimulation de Créature / +3 Expansion des PV/MP des créatures / Cette carte ne peut être équipée que par les les classes Invocateur !
+
+{{ancre|PhénixChaotiqueInvocateur|}}
+===[Collection] Phénix Chaotique : Invocateur ===
+* Quantité de cartes requises : ?
+* Effet : 30 For/Int/Vit, 20 For Crit
+
+==Carte de Ombre de la Faucheuse, Necron==
+[[Fichier:Game_image_card_necron.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : Augmente l'Empreinte du Bestiaire, l'Empreinte du Dompteur, l'Empreinte de Démoniste de 5 niveaux / Augmente la Stimulation de Créature de 7 niveaux / Augmente le Renforcement de Créature et l'Assagissement de Créature de 5 niveaux / Réduit le Contrôle de Créature de 2 niveaux
+
+{{ancre|OmbredelaFaucheuseNecron|}}
+===[Collection] Ombre de la Faucheuse, Necron ===
+* Quantité de cartes requises : ?
+* Effet : Force/Intelligence : +50
+
+==Carte de Alchimiste noir, Saragon==
+[[Fichier:Game_image_card_saragon.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : Attaque Physique / Attaque Magique : +10%, Chance : +30, PV/MP : -50% — Vos attaques ont une chance d'augmenter votre taux de butin pendant une courte durée.
+
+{{ancre|AlchimistenoirSaragon|}}
+===[Collection] Alchimiste noir, Saragon ===
+* Quantité de cartes requises : ?
+* Effet : Taux de Critique : +10%, Attaque Physique, Attaque Magique : +450
+
+==Carte de Bête sanguinaire, Karmos==
+[[Fichier:Game_image_card_karmos.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : Vitalité : +10%, PV max : +20%, Force/Intelligence : -15%, Attaque Physique, Attaque Magique : -10% — Lors des attaques avec une certaine probabilité, l'effet de Restauration Démoniaque sera appliqué.
+
+{{ancre|BêtesanguinaireKarmos|}}
+===[Collection] Bête sanguinaire, Karmos ===
+* Quantité de cartes requises : ?
+* Effet : Vitalité : +50, PV max : +2000
+
+==Carte de Boucher Vulcain==
+[[Fichier:Game_image_card_vulcain.png|frameless|right|80px]]
+* Niveau requis pour porter la carte : 220
+* Effet : Perforation Physique, Pénétration Magique : +20%, Force Critique : +110 — Les dégâts entrants sont augmentés de 5%
+
+{{ancre|BoucherVulcain|}}
+===[Collection] Boucher Vulcain ===
+* Quantité de cartes requises : ?
+* Effet : Pénétration Physique/Magique : +500, Force Critique : +30
+
+<!-- CATALOGUE_FIN -->

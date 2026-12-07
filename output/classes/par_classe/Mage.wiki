@@ -1,0 +1,9 @@
+<!-- STATS_DE_BASE_DEBUT -->
+== Statistiques de base ==
+{| class="wikitable" style="text-align:center;"
+! Force !! Vitalité !! Dextérité !! Agilité !! Intelligence !! Sagesse !! Chance !! Total
+|-
+| 14 || 16 || 13 || 13 || 20 || 20 || 10 || '''106'''
+|}
+''Voir le comparatif complet : [[Stats de base des classes]]''
+<!-- STATS_DE_BASE_FIN -->

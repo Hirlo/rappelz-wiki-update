@@ -3,7 +3,7 @@
 |icon = [[Image:Fissure Spatiale.png]]
 
 |cast = 0.5s
-|cool = 2min
+|cool = 1min
 |durn = 
 
 |tick = 

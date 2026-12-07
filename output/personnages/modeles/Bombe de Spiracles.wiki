@@ -3,7 +3,7 @@
 |icon = [[Image:Bombe de Spiracles.png]]
 
 |cast = 0.8s
-|cool = 1min
+|cool = 40s
 |durn = 
 
 |tick = 

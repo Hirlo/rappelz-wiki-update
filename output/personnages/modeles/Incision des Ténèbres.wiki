@@ -22,27 +22,31 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Incision des Ténèbres<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et l'Attaque magique. Améliore l'Ignorance de Défense et de Défense Magique.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
-|fx1magn = 17.5%
-|fx1pLvl = +7.5%
+|fx1magn = 25.5%
+|fx1pLvl = +10.5%
 |fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
-|1fx1 = 17.5%
-|2fx1 = 25%
+|1fx1 = 25.5%
+|2fx1 = 36%
+|3fx1 = 46.5%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = 
 | 1JLv.Exécuteur = 0
 | 2JLv.Exécuteur = 0
+| 3JLv.Exécuteur = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

@@ -3,14 +3,14 @@
 |icon = [[Image:Bourrasque de Flèches.png]]
 
 |cast = 0s
-|cool = 150s
-|durn = 6s
+|cool = 3min
+|durn = 30s
 
 |tick = 
 |rnge = 
 |desc = Augmente la rapidité d'attaque mais rend brièvement les mouvements impossibles.Nécessite : Arbalète
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 

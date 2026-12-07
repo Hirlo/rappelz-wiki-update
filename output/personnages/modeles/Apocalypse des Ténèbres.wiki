@@ -3,8 +3,8 @@
 |icon = [[Image:Apocalypse des Ténèbres.png]]
 
 |cast = 0s
-|cool = 10s
-|durn = 
+|cool = 30s
+|durn = 3s
 
 |tick = 
 |rnge = 
@@ -22,14 +22,14 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apocalypse des Ténèbres<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque au corps à corps. Entaille les ennemis à proximité à l'aide d'une série d'attaques d'Ombre.<br>Le nombre d'attaques portées et leur puissance augmentent en fonction du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Epées ou Double Dagues<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Dégâts = [[Att.Phys]] ×
-|fx1magn = 105%
+|fx1magn = 125%
 |fx1pLvl = +35%
-|fx1card = +1700%
+|fx1card = +2500%
 
 |fx2desc = Temps de recharge
-|fx2magn = 10s
+|fx2magn = 30s
 |fx2pLvl = +0
-|fx2card = -1.0%
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -69,16 +69,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Dégâts = [[Att.Phys]] ×
-|1fx1 = 105%
-|2fx1 = 140%
-|3fx1 = 175%
-|4fx1 = 210%
-|5fx1 = 245%
-|6fx1 = 280%
-|7fx1 = 315%
-|8fx1 = 350%
-|9fx1 = 385%
-|10fx1 = 420%
+|1fx1 = 125%
+|2fx1 = 160%
+|3fx1 = 195%
+|4fx1 = 230%
+|5fx1 = 265%
+|6fx1 = 300%
+|7fx1 = 335%
+|8fx1 = 370%
+|9fx1 = 405%
+|10fx1 = 440%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Prière de Surate]] Lv1

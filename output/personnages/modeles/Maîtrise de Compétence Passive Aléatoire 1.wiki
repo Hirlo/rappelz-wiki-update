@@ -1,0 +1,43 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Maîtrise de Compétence Passive Aléatoire 1
+|icon = [[Image:Maîtrise de Compétence Passive Aléatoire 1.png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = L'une des compétences passives en matière de PT peut être apprise au hasard.[Sorts Disponibles]Lumière Intérieure (Compétence aléatoire)Adrénaline (Compétence aléatoire)Instinct Sauvage (Compétence aléatoire)Apôtre des Ténèbres (Compétence aléatoire)Terreur Impérissable (Compétence aléatoire)Prédation sur les Faibles (Compétence aléatoire)Accord Spirituel (Compétence aléatoire)Bénédiction d'Eau Purifiée (Compétence aléatoire)
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Compétence Passive Aléatoire 1<Gods Knight> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>L'une des compétences passives en matière de PT peut être apprise au hasard.<BR><BR>[Sorts Disponibles]<BR><BR>Lumière Intérieure (Compétence aléatoire)<BR>Adrénaline (Compétence aléatoire)<BR>Instinct Sauvage (Compétence aléatoire)<BR>Apôtre des Ténèbres (Compétence aléatoire)<BR>Terreur Impérissable (Compétence aléatoire)<BR>Prédation sur les Faibles (Compétence aléatoire)<BR>Accord Spirituel (Compétence aléatoire)<BR>Bénédiction d'Eau Purifiée (Compétence aléatoire) -->
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 0
+| 3jp = 0
+
+<!-- prérequis par classe -->
+|preSkill.Templier = 
+| 1JLv.Templier = 105
+| 2JLv.Templier = 115
+| 3JLv.Templier = 123
+
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

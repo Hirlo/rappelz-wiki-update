@@ -3,8 +3,8 @@
 |icon = [[Image:Pluie Infernale.png]]
 
 |cast = 0.3s
-|cool = 1min
-|durn = 1s
+|cool = 90s
+|durn = 3s
 
 |tick = 
 |rnge = 5

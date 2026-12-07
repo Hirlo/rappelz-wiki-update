@@ -7,19 +7,19 @@
 | JOB3       = Héros
 | JOB CHANGE = 3
 | SKILL11    = Unité Séculaire
-| SKILL21    = Revivre
+| SKILL21    = Maîtrise de Compétence Passive Aléatoire 1
 | SKILL31    = Duo Fatal
-| SKILL41    = 
+| SKILL41    = Maîtrise de Compétence Passive Aléatoire 2
 | SKILL51    = Charge Sacrée Avancée
 | SKILL12    = Souffle Mortel Putride
 | SKILL22    = Colporter
 | SKILL32    = Force d'Immortalité
-| SKILL42    = 
+| SKILL42    = Revivre
 | SKILL52    = Charge Rayonnante
 | SKILL13    = Souffle Mortel Putride Renforcé
 | SKILL23    = 
 | SKILL33    = Force d'Immortalité Renforcée
-| SKILL43    = 
+| SKILL43    = Stimulation de Créature
 | SKILL53    = Charge Rayonnante Renforcée
 | SKILL14    = Provocation
 | SKILL24    = Expert des Doubles Epées
@@ -34,7 +34,7 @@
 | SKILL16    = Ecrasement Puissant
 | SKILL26    = 
 | SKILL36    = Restriction
-| SKILL46    = 
+| SKILL46    = Maîtrise de l'Armure
 | SKILL56    = Bénédiction
 | SKILL17    = Liens Sacrés : Croyance Ultime
 | SKILL27    = 
@@ -49,6 +49,6 @@
 | SKILL19    = Liens Sacrés : Destin Scellé
 | SKILL29    = Position Défensive
 | SKILL39    = Œil de Lynx
-| SKILL49    = 
+| SKILL49    = Incantation Accélérée
 | SKILL59    = Briseur de Mental
 }}

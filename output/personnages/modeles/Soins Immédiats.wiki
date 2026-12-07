@@ -3,7 +3,7 @@
 |icon = [[Image:Soins Immédiats.png]]
 
 |cast = 0.6s
-|cool = 4s
+|cool = 2s
 |durn = 
 
 |tick = 

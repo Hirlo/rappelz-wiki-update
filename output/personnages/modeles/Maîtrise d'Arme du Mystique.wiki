@@ -19,7 +19,7 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Mystique Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Bâtons et Haches équipées. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Mystique<Kahuna> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'attaque magique de la hache et du bâton équipés. Le niveau 1 augmente également la Vitesse d'Attaque de 5%.<BR> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente l'[[Att.Phys]] de
 |fx1magn = 15

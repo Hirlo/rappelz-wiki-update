@@ -23,15 +23,18 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- prérequis par classe -->
 |preSkill.Héros = 
 | 1JLv.Héros = 0
 | 2JLv.Héros = 0
+| 3JLv.Héros = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

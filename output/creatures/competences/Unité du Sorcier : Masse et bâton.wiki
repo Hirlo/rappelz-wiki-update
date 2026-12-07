@@ -1,5 +1,5 @@
 <!-- Client FR 2021-04-05 | skill_id=7790 | EN=Wizard Unit: Mace and Staff | icon=icon_skill_passive_0053 -->
-{{Compétence Familier 4col
+{{Compétence Familier 5col
 |Compétence = Unité du Sorcier : Masse et bâton
 |libellé = Augmente l'Intelligence, la Sagesse et l'Attaque M. de votre familier lorsqu'une Masse ou Bâton est équipée.Cette compétence est affectée par les objets et les compétences.
 |incantation = Passif
@@ -7,12 +7,17 @@
 |Entete1 = Niveau
 |Entete2 = CP
 |Entete3 = Coût en MP
-|Entete4 = Requis
+|Entete4 = Coût en MP
+|Entete5 = Requis
 |Niv = 1
-|SgnAv = 
+|SgnAv1 = 
 |Val1 = 0
 |Inc1 = 0
-|SgnAp =  MP
+|SgnAp1 = 
+|SgnAv2 = 
+|Val2 = 0
+|Inc2 = 0
+|SgnAp2 = 
 |CP = 2
 |Req1 = 
 |Req2 = 

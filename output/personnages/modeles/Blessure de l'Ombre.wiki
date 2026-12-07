@@ -3,15 +3,15 @@
 |icon = [[Image:Blessure de l'Ombre.png]]
 
 |cast = 0s
-|cool = 1min
-|durn = 1min
+|cool = 90s
+|durn = 90s
 
 |tick = 
 |rnge = 
 |desc = Pour les dagues et les épées à une et à deux mains. Diminue la Précision de la cible et cause une plaie ouverte. Vous devez être camouflé mais perdrez votre Cape de l'Ombre 60 secondes après l'attaque. Cette compétence peut être affectée par des objets et d'autres compétences.
 
-|typeMagic = 
-|typeAttck = cac
+|typeMagic = ombre
+|typeAttck = magie
 |typeBenef = 
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->

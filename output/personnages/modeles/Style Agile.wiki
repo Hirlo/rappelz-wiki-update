@@ -10,7 +10,7 @@
 |rnge = 1
 |desc = Augmente la Vitesse de Déplacement, l'Esquive et la Rapidité d'Attaque.
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = toggle
 

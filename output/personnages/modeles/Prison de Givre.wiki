@@ -3,8 +3,8 @@
 |icon = [[Image:Prison de Givre.png]]
 
 |cast = 2s
-|cool = 25s
-|durn = 3s
+|cool = 35s
+|durn = 5s
 
 |tick = 
 |rnge = 16

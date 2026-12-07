@@ -3,7 +3,7 @@
 |icon = [[Image:Reflet du Bouclier.png]]
 
 |cast = 0s
-|cool = 10s
+|cool = 6s
 |durn = 2s
 
 |tick = 

@@ -3,14 +3,14 @@
 |icon = [[Image:Cape de l'Ombre.png]]
 
 |cast = 0s
-|cool = 100s
+|cool = 30s
 |durn = 2min
 
 |tick = 
 |rnge = 1
 |desc = make caster hide, also had a chance to give 2 cloaked skill attacks
 
-|typeMagic = 
+|typeMagic = ombre
 |typeAttck = 
 |typeBenef = autobuff
 

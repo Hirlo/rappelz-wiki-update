@@ -66,6 +66,10 @@
 |22lv = 22
 |23lv = 23
 |24lv = 24
+|25lv = 25
+|26lv = 26
+|27lv = 27
+|28lv = 28
 
 <!-- coût en JP par niveau -->
 | 1jp = 240
@@ -92,6 +96,10 @@
 |22jp = 1561000
 |23jp = 1667000
 |24jp = 1773000
+|25jp = 1879000
+|26jp = 1985000
+|27jp = 2091000
+|28jp = 2197000
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente la vitesse d'attaque de
@@ -182,7 +190,31 @@
 |21JLv.Berserker = 105
 |22JLv.Berserker = 110
 |23JLv.Berserker = 115
-|24JLv.Berserker = 120
+|24JLv.Berserker = 117
+|25JLv.Berserker = 119
+|26JLv.Berserker = 121
+|27JLv.Berserker = 123
+|28JLv.Berserker = 125
+
+|preSkill.Métamorphe = [[Maîtrise des Doubles Haches]] Lv10
+|11JLv.Métamorphe = 55
+|12JLv.Métamorphe = 60
+|13JLv.Métamorphe = 65
+|14JLv.Métamorphe = 70
+|15JLv.Métamorphe = 75
+|16JLv.Métamorphe = 80
+|17JLv.Métamorphe = 85
+|18JLv.Métamorphe = 90
+|19JLv.Métamorphe = 95
+|20JLv.Métamorphe = 100
+|21JLv.Métamorphe = 105
+|22JLv.Métamorphe = 110
+|23JLv.Métamorphe = 115
+|24JLv.Métamorphe = 117
+|25JLv.Métamorphe = 119
+|26JLv.Métamorphe = 121
+|27JLv.Métamorphe = 123
+|28JLv.Métamorphe = 125
 
 }}<noinclude>
 {{Compétence/présentation}}

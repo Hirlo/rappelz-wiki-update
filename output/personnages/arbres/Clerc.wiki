@@ -27,7 +27,7 @@
 | SKILL44    = Bénédiction de Force
 | SKILL54    = Bénédiction d'Intelligence
 | SKILL15    = Restauration Angélique
-| SKILL25    = Armure Lumineuse
+| SKILL25    = Sauveur de lumière
 | SKILL35    = Restauration
 | SKILL45    = 
 | SKILL55    = 

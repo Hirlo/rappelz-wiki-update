@@ -10,7 +10,7 @@
 |rnge = 
 |desc = Augmente temporairement l'Attaque et ne consomme aucun Spiracle lorsque vous utilisez des compétences nécessitant un ou plusieurs Spiracles.
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 

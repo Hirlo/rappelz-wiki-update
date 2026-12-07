@@ -29,14 +29,17 @@
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
+| 3lv = 3
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+| 3jp = 1 PT
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1070
 | 2mp = 1190
+| 3mp = 1310
 
 <!-- effets cumulés par niveau -->
 |0fx1 = effet Ange de la Résurrection pendant
@@ -56,6 +59,7 @@
 |preSkill.Oracle = 
 | 1JLv.Oracle = 0
 | 2JLv.Oracle = 0
+| 3JLv.Oracle = 116
 
 }}<noinclude>
 {{Compétence/présentation}}

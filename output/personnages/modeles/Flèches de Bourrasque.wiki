@@ -4,20 +4,20 @@
 
 |cast = 1s
 |cool = 30s
-|durn = 5min
+|durn = 30min
 
 |tick = 
 |rnge = 
 |desc = Ajoute des dégâts supplémentaires de vent aux attaques de base et de faibles chances d'étourdir.Nécessite : Arbalète ~ Arc
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 
 <!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
-|MPmagn  = MP 120
-|MPpLvl  = MP +20
-|MPcard  = MP -12
+|MPmagn  = MP 6550
+|MPpLvl  = 
+|MPcard  = MP -65
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches de Bourrasque Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts supplémentaires de vent aux attaques de base et de faibles chances d'étourdir.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
@@ -63,17 +63,17 @@
 |11jp = 51402000
 
 <!-- coût en MP par utilisation -->
-| 1mp = 120
-| 2mp = 140
-| 3mp = 160
-| 4mp = 180
-| 5mp = 200
-| 6mp = 220
-| 7mp = 240
-| 8mp = 260
-| 9mp = 280
-|10mp = 300
-|11mp = 320
+| 1mp = 6550
+| 2mp = 6500
+| 3mp = 6450
+| 4mp = 6400
+| 5mp = 6350
+| 6mp = 6300
+| 7mp = 6250
+| 8mp = 6200
+| 9mp = 6150
+|10mp = 6100
+|11mp = 6050
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente les dégâts de

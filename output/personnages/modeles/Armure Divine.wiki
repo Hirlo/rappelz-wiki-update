@@ -22,8 +22,8 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Armure Divine Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP max.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente [[HP Max]] de
-|fx1magn = 22.5%
-|fx1pLvl = +2.5%
+|fx1magn = 4%
+|fx1pLvl = +4%
 |fx1card = 
 
 <!-- niveaux de compétence -->
@@ -52,16 +52,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente [[HP Max]] de
-|1fx1 = 22.5%
-|2fx1 = 25%
-|3fx1 = 27.5%
-|4fx1 = 30%
-|5fx1 = 32.5%
-|6fx1 = 35%
-|7fx1 = 37.5%
-|8fx1 = 40%
-|9fx1 = 42.5%
-|10fx1 = 45%
+|1fx1 = 4%
+|2fx1 = 8%
+|3fx1 = 12%
+|4fx1 = 16%
+|5fx1 = 20%
+|6fx1 = 24%
+|7fx1 = 28%
+|8fx1 = 32%
+|9fx1 = 36%
+|10fx1 = 40%
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = 

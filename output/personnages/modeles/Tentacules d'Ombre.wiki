@@ -29,12 +29,12 @@
 |fx2desc = Dégâts de base
 |fx2magn = 15
 |fx2pLvl = +15
-|fx2card = +4.5
+|fx2card = 
 
 |fx3desc = Durée
-|fx3magn = 1.3s
-|fx3pLvl = +0.3s
-|fx3card = +0.1s
+|fx3magn = 1.4s
+|fx3pLvl = +0.4s
+|fx3card = +0.3s
 
 |fx4desc = Temps de recharge
 |fx4magn = 1min

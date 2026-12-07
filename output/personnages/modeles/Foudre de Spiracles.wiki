@@ -10,7 +10,7 @@
 |rnge = 
 |desc = consume 5 [[spiracle]]s to add slow effect to basic attacks
 
-|typeMagic = 
+|typeMagic = air
 |typeAttck = 
 |typeBenef = autobuff
 
