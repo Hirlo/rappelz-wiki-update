@@ -54,6 +54,18 @@ local function computeMaxVal(v1, inc, ml)
     return fmt .. u1
 end
 
+local function computeCard10(cardStr)
+    if not cardStr or cardStr == "" then return "" end
+    local pre, num, suf = cardStr:match("^(.-)([%+%-]?%d+%.?%d*)(.*)$")
+    if not num then return "" end
+    local n = tonumber(num)
+    if not n or n == 0 then return "" end
+    local val = n * 10
+    local sign = (val > 0 and num:sub(1, 1) == "+") and "+" or ""
+    local fmt = (math.abs(val - math.floor(val + 0.5)) < 1e-4) and tostring(math.floor(val + 0.5)) or string.format("%.2f", val):gsub("0+$", ""):gsub("%.$", "")
+    return pre .. sign .. fmt .. suf
+end
+
 local function renderCard(name, s, withLink)
     local titleHtml = withLink and ("[[" .. name .. "]]") or name
     local icHtml = (s.ic ~= "") and ("[[Fichier:" .. s.ic .. "|36px|link=" .. name .. "]] ") or ""
@@ -62,7 +74,7 @@ local function renderCard(name, s, withLink)
         '<div id="' .. name .. '"></div>',
         '{| class="wikitable" style="width:100%; margin-bottom:10px;"',
         '|-',
-        '! colspan="5" style="text-align:left; font-size:1.05em;" | ' .. icHtml .. "'''" .. titleHtml .. "''' " .. typeBadges(s),
+        '! colspan="6" style="text-align:left; font-size:1.05em;" | ' .. icHtml .. "'''" .. titleHtml .. "''' " .. typeBadges(s),
     }
 
     -- Timing, max level & range row
@@ -75,11 +87,11 @@ local function renderCard(name, s, withLink)
     if s.ti ~= "" then table.insert(infos, "'''Tick :''' " .. s.ti) end
     if s.rg ~= "" then table.insert(infos, "'''Portée :''' " .. s.rg .. " m") end
     table.insert(out, "|-")
-    table.insert(out, '| colspan="5" | ' .. table.concat(infos, " &nbsp;•&nbsp; "))
+    table.insert(out, '| colspan="6" | ' .. table.concat(infos, " &nbsp;•&nbsp; "))
 
     if s.ds ~= "" then
         table.insert(out, "|-")
-        table.insert(out, '| colspan="5" | ' .. formatDesc(s.ds))
+        table.insert(out, '| colspan="6" | ' .. formatDesc(s.ds))
     end
 
     -- Prerequisites by class
@@ -92,18 +104,18 @@ local function renderCard(name, s, withLink)
             table.insert(reqs, txt)
         end
         table.insert(out, "|-")
-        table.insert(out, '| colspan="5" | ' .. "'''Classes :''' " .. table.concat(reqs, " • "))
+        table.insert(out, '| colspan="6" | ' .. "'''Classes :''' " .. table.concat(reqs, " • "))
     end
 
-    -- Incremental summary (MP + fx1..fx6) with Niv. 1 AND Niv. max
+    -- Incremental summary (MP + fx1..fx6) with Niv. 1, Niv. max, Par carte & Carte +10
     local hasInc = (s.mm ~= "") or (tlen(s.fx) > 0)
     if hasInc then
         table.insert(out, "|-")
-        table.insert(out, '! style="width:40%;" | Effet / Coût !! style="width:15%; text-align:center;" | Niv. 1 !! style="width:15%; text-align:center;" | Par niveau !! style="width:15%; text-align:center;" | Niv. max (' .. ml .. ') !! style="width:15%; text-align:center;" | Par carte')
+        table.insert(out, '! style="width:34%;" | Effet / Coût !! style="width:13%; text-align:center;" | Niv. 1 !! style="width:13%; text-align:center;" | Par niveau !! style="width:14%; text-align:center;" | Niv. max (' .. ml .. ') !! style="width:13%; text-align:center;" | Par carte !! style="width:13%; text-align:center;" | Carte +10')
         if s.mm ~= "" then
             local mpMax = (tlen(s.mv) >= ml and s.mv[ml] ~= "") and ("MP " .. s.mv[ml]) or ""
             table.insert(out, "|-")
-            table.insert(out, '| Coût en [[MP]] || style="text-align:center;" | ' .. s.mm .. ' || style="text-align:center;" | ' .. s.mp .. ' || style="text-align:center;" | ' .. mpMax .. ' || style="text-align:center;" | ' .. s.mc)
+            table.insert(out, '| Coût en [[MP]] || style="text-align:center;" | ' .. s.mm .. ' || style="text-align:center;" | ' .. s.mp .. ' || style="text-align:center;" | ' .. mpMax .. ' || style="text-align:center;" | ' .. s.mc .. ' || style="text-align:center;" | ' .. computeCard10(s.mc))
         end
         for idx, f in ipairs(s.fx) do
             local maxVal = ""
@@ -113,7 +125,7 @@ local function renderCard(name, s, withLink)
                 maxVal = computeMaxVal(f[2], f[3], ml)
             end
             table.insert(out, "|-")
-            table.insert(out, "| " .. f[1] .. ' || style="text-align:center;" | ' .. f[2] .. ' || style="text-align:center;" | ' .. f[3] .. ' || style="text-align:center; font-weight:bold;" | ' .. maxVal .. ' || style="text-align:center;" | ' .. f[4])
+            table.insert(out, "| " .. f[1] .. ' || style="text-align:center;" | ' .. f[2] .. ' || style="text-align:center;" | ' .. f[3] .. ' || style="text-align:center; font-weight:bold;" | ' .. maxVal .. ' || style="text-align:center;" | ' .. f[4] .. ' || style="text-align:center; font-weight:bold;" | ' .. computeCard10(f[4]))
         end
     end
 
