@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Bienfaisante<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la régénération de HP du personnage.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Bienfaisante<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la régénération de HP du personnage.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Bonus par niveau
+|fx1magn = 3%
+|fx1pLvl = +3%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -27,6 +33,11 @@
 <!-- coût en JP par niveau -->
 | 1jp = 14026000
 | 2jp = 63960000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Bonus par niveau
+|1fx1 = 3%
+|2fx1 = 6%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Cœur de Prière]] Lv1

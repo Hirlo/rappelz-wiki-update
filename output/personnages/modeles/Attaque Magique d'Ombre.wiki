@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Attaque Magique d'Ombre<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts d'Ombre à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Temps de recharge
-|fx1magn = 5s
-|fx1pLvl = +0
-|fx1card = -1.0%
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 165%
+|fx1pLvl = +25%
+|fx1card = +11.7%
+
+|fx2desc = Dégâts de base
+|fx2magn = 120
+|fx2pLvl = +60
+|fx2card = +19.8
+
+|fx3desc = Temps de recharge
+|fx3magn = 5s
+|fx3pLvl = +0
+|fx3card = -1.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,6 +71,30 @@
 | 8mp = 368
 | 9mp = 413
 |10mp = 458
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 165%
+|2fx1 = 190%
+|3fx1 = 215%
+|4fx1 = 240%
+|5fx1 = 265%
+|6fx1 = 290%
+|7fx1 = 315%
+|8fx1 = 340%
+|9fx1 = 365%
+|10fx1 = 390%
+|0fx2 = Dégâts de base
+|1fx2 = 120
+|2fx2 = 180
+|3fx2 = 240
+|4fx2 = 300
+|5fx2 = 360
+|6fx2 = 420
+|7fx2 = 480
+|8fx2 = 540
+|9fx2 = 600
+|10fx2 = 660
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Incision des Ténèbres]] Lv1

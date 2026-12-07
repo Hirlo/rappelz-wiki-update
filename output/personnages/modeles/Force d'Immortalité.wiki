@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force d'Immortalité<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Rend temporairement immortel lorsque la compétence est active. Restaure des HP une fois l'effet estompé.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 15s
+|fx1desc = Effet de survie / réduction
+|fx1magn = 30%
 |fx1pLvl = +0
-|fx1card = +0.5s
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 15s
+|fx2pLvl = +0
+|fx2card = +0.5s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +39,10 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 620
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Effet de survie / réduction
+|1fx1 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Duo Fatal]] Lv2

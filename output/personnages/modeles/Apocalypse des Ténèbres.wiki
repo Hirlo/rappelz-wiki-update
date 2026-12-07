@@ -26,10 +26,15 @@
 |fx1pLvl = +35%
 |fx1card = +2500%
 
-|fx2desc = Temps de recharge
-|fx2magn = 30s
-|fx2pLvl = +0
-|fx2card = -3.0%
+|fx2desc = Dégâts de base
+|fx2magn = 57
+|fx2pLvl = +7
+|fx2card = +1
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -79,6 +84,17 @@
 |8fx1 = 370%
 |9fx1 = 405%
 |10fx1 = 440%
+|0fx2 = Dégâts de base
+|1fx2 = 57
+|2fx2 = 64
+|3fx2 = 71
+|4fx2 = 78
+|5fx2 = 85
+|6fx2 = 92
+|7fx2 = 99
+|8fx2 = 106
+|9fx2 = 113
+|10fx2 = 120
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Prière de Surate]] Lv1

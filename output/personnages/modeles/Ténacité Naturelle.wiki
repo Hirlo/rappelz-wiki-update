@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ténacité Naturelle<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la réduction des dégâts finale d'un certain pourcentage lorsque vous êtes frappé. Votre santé doit être inférieure à 50%. Moins vous avez de santé et plus le niveau de la compétence est élevé, plus puissant sera l’effet.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 21s
-|fx1pLvl = +1s
+|fx1desc = Bonus par niveau
+|fx1magn = 30%
+|fx1pLvl = +30%
 |fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 21s
+|fx2pLvl = +1s
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -49,6 +54,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Bonus par niveau
+|1fx1 = 30%
+|2fx1 = 60%
+|3fx1 = 90%
+|4fx1 = 120%
+|5fx1 = 150%
+|6fx1 = 180%
+|7fx1 = 210%
+|8fx1 = 240%
+|9fx1 = 270%
+|10fx1 = 300%
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Garde Défensive]] Lv1

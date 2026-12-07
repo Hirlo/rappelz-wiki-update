@@ -21,15 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sagesse de la Salamandre<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Les dégâts sur le temps augmentent en fonction de l'Intelligence du personnage.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
+|fx1desc = Augmente [[Att.Mag]] de
+|fx1magn = 15%
 |fx1pLvl = +0
-|fx1card = +3min
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 15s
+|fx2desc = Durée
+|fx2magn = 30min
 |fx2pLvl = +0
-|fx2card = -3.0%
+|fx2card = +3min
+
+|fx3desc = Temps de recharge
+|fx3magn = 15s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +71,19 @@
 | 8mp = 1040
 | 9mp = 1070
 |10mp = 1100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Mag]] de
+|1fx1 = 15%
+|2fx1 = 15%
+|3fx1 = 15%
+|4fx1 = 15%
+|5fx1 = 15%
+|6fx1 = 15%
+|7fx1 = 15%
+|8fx1 = 15%
+|9fx1 = 15%
+|10fx1 = 15%
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = [[Aura de Cristal]] Lv2

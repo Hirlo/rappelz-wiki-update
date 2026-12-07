@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Réduction des dégâts reçus
+|fx3magn = 10%
+|fx3pLvl = +10%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -78,6 +83,17 @@
 |8fx2 = 10s
 |9fx2 = 10s
 |10fx2 = 10s
+|0fx3 = Réduction des dégâts reçus
+|1fx3 = 10%
+|2fx3 = 20%
+|3fx3 = 30%
+|4fx3 = 40%
+|5fx3 = 50%
+|6fx3 = 60%
+|7fx3 = 70%
+|8fx3 = 80%
+|9fx3 = 90%
+|10fx3 = 100%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv1

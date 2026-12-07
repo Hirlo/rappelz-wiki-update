@@ -19,7 +19,28 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Nuage de Faiblesse<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'infliger un effet sur le temps à l'ennemi lorsque vous recevez une attaque critique.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Nuage de Faiblesse<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'infliger un effet sur le temps à l'ennemi lorsque vous recevez une attaque critique.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 6%
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Réduit [[Att.Phys]] / [[Att.Mag]] de
+|fx3magn = 1%
+|fx3pLvl = +1%
+|fx3card = 
+
+|fx4desc = Réduit Vitesse de déplacement de
+|fx4magn = 5%
+|fx4pLvl = +5%
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +64,52 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 6%
+|2fx1 = 6%
+|3fx1 = 6%
+|4fx1 = 6%
+|5fx1 = 6%
+|6fx1 = 6%
+|7fx1 = 6%
+|8fx1 = 6%
+|9fx1 = 6%
+|10fx1 = 6%
+|0fx2 = Durée de l'effet
+|1fx2 = 10s
+|2fx2 = 10s
+|3fx2 = 10s
+|4fx2 = 10s
+|5fx2 = 10s
+|6fx2 = 10s
+|7fx2 = 10s
+|8fx2 = 10s
+|9fx2 = 10s
+|10fx2 = 10s
+|0fx3 = Réduit [[Att.Phys]] / [[Att.Mag]] de
+|1fx3 = 1%
+|2fx3 = 2%
+|3fx3 = 3%
+|4fx3 = 4%
+|5fx3 = 5%
+|6fx3 = 6%
+|7fx3 = 7%
+|8fx3 = 8%
+|9fx3 = 9%
+|10fx3 = 10%
+|0fx4 = Réduit Vitesse de déplacement de
+|1fx4 = 5%
+|2fx4 = 10%
+|3fx4 = 15%
+|4fx4 = 20%
+|5fx4 = 25%
+|6fx4 = 30%
+|7fx4 = 35%
+|8fx4 = 40%
+|9fx4 = 45%
+|10fx4 = 50%
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Frayeur Eternelle]] Lv1

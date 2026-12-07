@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Expertise du Traqueur<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les effets sur le temps en fonction de l'Agilité et de la Dextérité du personnage.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
+|fx1desc = Augmente [[Att.Phys]] de
+|fx1magn = 10%
 |fx1pLvl = +0
-|fx1card = +3min
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0
+|fx2card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,6 +66,19 @@
 | 8mp = 690
 | 9mp = 720
 |10mp = 750
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] de
+|1fx1 = 10%
+|2fx1 = 10%
+|3fx1 = 10%
+|4fx1 = 10%
+|5fx1 = 10%
+|6fx1 = 10%
+|7fx1 = 10%
+|8fx1 = 10%
+|9fx1 = 10%
+|10fx1 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = [[Instinct Sauvage]] Lv1

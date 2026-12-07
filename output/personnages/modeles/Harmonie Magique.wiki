@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Harmonie Magique<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et l'Attaque Magique en fonction de la Force et de l'Intelligence de la créature.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Harmonie Magique<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque et l'Attaque Magique en fonction de la Force et de l'Intelligence de la créature.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] (% de Force / Intelligence)
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] (% de Force / Intelligence)
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+|7fx1 = 14%
+|8fx1 = 16%
+|9fx1 = 18%
+|10fx1 = 20%
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Créature Magique]] Lv1

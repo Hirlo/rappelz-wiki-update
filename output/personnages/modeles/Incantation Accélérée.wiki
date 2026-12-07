@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Incantation Accélérée Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la vitesse de récupération lors de l'utilisation d'armes à deux mains. -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Incantation Accélérée Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la vitesse de récupération lors de l'utilisation d'armes à deux mains. -->
+<!-- effets incrémentaux -->
+|fx1desc = Vitesse d'incantation
+|fx1magn = 3.5%
+|fx1pLvl = +3.5%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Vitesse d'incantation
+|1fx1 = 3.5%
+|2fx1 = 7%
+|3fx1 = 10.5%
+|4fx1 = 14%
+|5fx1 = 17.5%
+|6fx1 = 21%
+|7fx1 = 24.5%
+|8fx1 = 28%
+|9fx1 = 31.5%
+|10fx1 = 35%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Duo Fatal]] Lv1

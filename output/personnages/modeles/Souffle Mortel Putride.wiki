@@ -26,20 +26,25 @@
 |fx1pLvl = +0
 |fx1card = 
 
-|fx2desc = Réduit [[Att.Phys]] de
-|fx2magn = 20%
-|fx2pLvl = +20%
-|fx2card = 
+|fx2desc = Dégâts de base
+|fx2magn = 6505
+|fx2pLvl = +5
+|fx2card = +1
 
-|fx3desc = Durée
-|fx3magn = 5s
-|fx3pLvl = +0
-|fx3card = +0.2s
+|fx3desc = Réduit [[Att.Phys]] de
+|fx3magn = 20%
+|fx3pLvl = +20%
+|fx3card = 
 
-|fx4desc = Temps de recharge
-|fx4magn = 8s
+|fx4desc = Durée
+|fx4magn = 5s
 |fx4pLvl = +0
-|fx4card = -3.0%
+|fx4card = +0.2s
+
+|fx5desc = Temps de recharge
+|fx5magn = 8s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,8 +58,10 @@
 <!-- effets cumulés par niveau -->
 |0fx1 = Dégâts = [[Att.Phys]] ×
 |1fx1 = 450%
-|0fx2 = Réduit [[Att.Phys]] de
-|1fx2 = 20%
+|0fx2 = Dégâts de base
+|1fx2 = 6505
+|0fx3 = Réduit [[Att.Phys]] de
+|1fx3 = 20%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv2

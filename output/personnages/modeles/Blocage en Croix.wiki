@@ -21,10 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Blocage en Croix Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de blocages si deux épées ou deux poignards sont équipés.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 15s
-|fx1pLvl = +5s
+|fx1desc = Chances de déclenchement
+|fx1magn = 5%
+|fx1pLvl = +5%
 |fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 60s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Réduction des dégâts reçus
+|fx3magn = 1%
+|fx3pLvl = +1%
+|fx3card = 
+
+|fx4desc = Durée
+|fx4magn = 15s
+|fx4pLvl = +5s
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -47,6 +62,38 @@
 | 7jp = 4279000
 | 8jp = 15609000
 | 9jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|4fx1 = 20%
+|5fx1 = 25%
+|6fx1 = 30%
+|7fx1 = 35%
+|8fx1 = 40%
+|9fx1 = 45%
+|0fx2 = Durée de l'effet
+|1fx2 = 60s
+|2fx2 = 60s
+|3fx2 = 60s
+|4fx2 = 60s
+|5fx2 = 60s
+|6fx2 = 60s
+|7fx2 = 60s
+|8fx2 = 60s
+|9fx2 = 60s
+|0fx3 = Réduction des dégâts reçus
+|1fx3 = 1%
+|2fx3 = 2%
+|3fx3 = 3%
+|4fx3 = 4%
+|5fx3 = 5%
+|6fx3 = 6%
+|7fx3 = 7%
+|8fx3 = 8%
+|9fx3 = 9%
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Expert des Doubles Armes]] Lv6

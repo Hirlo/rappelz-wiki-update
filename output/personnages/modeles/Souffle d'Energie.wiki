@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle d'Energie, War Kahuna(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les PV maximum et les PV récupérés par les sorts de soins.<BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle d'Energie, War Kahuna(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les PV maximum et les PV récupérés par les sorts de soins.<BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP Max]] de
+|fx1magn = 17%
+|fx1pLvl = +2%
+|fx1card = 
+
+|fx2desc = Régénération
+|fx2magn = 1.5%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP Max]] de
+|1fx1 = 17%
+|2fx1 = 19%
+|3fx1 = 21%
+|4fx1 = 23%
+|5fx1 = 25%
+|6fx1 = 27%
+|7fx1 = 29%
+|8fx1 = 31%
+|9fx1 = 33%
+|10fx1 = 35%
+|0fx2 = Régénération
+|1fx2 = 1.5%
+|2fx2 = 1.5%
+|3fx2 = 1.5%
+|4fx2 = 1.5%
+|5fx2 = 1.5%
+|6fx2 = 1.5%
+|7fx2 = 1.5%
+|8fx2 = 1.5%
+|9fx2 = 1.5%
+|10fx2 = 1.5%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Enchantement Céleste]] Lv1

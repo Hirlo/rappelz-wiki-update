@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mana Vampirique<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Draine la Mana de votre adversaire lorsque vous utilisez des attaques magiques.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mana Vampirique<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Draine la Mana de votre adversaire lorsque vous utilisez des attaques magiques.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 50%
+|fx1pLvl = +10%
+|fx1card = 
+
+|fx2desc = Drain de MP
+|fx2magn = 0.8%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 50%
+|2fx1 = 60%
+|3fx1 = 70%
+|0fx2 = Drain de MP
+|1fx2 = 0.8%
+|2fx2 = 0.8%
+|3fx2 = 0.8%
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = 

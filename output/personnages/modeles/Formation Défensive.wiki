@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Formation Défensive<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance de réduire le temps de Recharge des compétences ci-dessous de 3 secondes pour chaque attaque reçue. La probabilité d'activation augmente avec le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Formation Défensive<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance de réduire le temps de Recharge des compétences ci-dessous de 3 secondes pour chaque attaque reçue. La probabilité d'activation augmente avec le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 0.6s
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Chances de déclenchement
+|fx2magn = 1%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 0.6s
+|2fx1 = 0.6s
+|3fx1 = 0.6s
+|4fx1 = 0.6s
+|5fx1 = 0.6s
+|6fx1 = 0.6s
+|7fx1 = 0.6s
+|8fx1 = 0.6s
+|9fx1 = 0.6s
+|10fx1 = 0.6s
+|0fx2 = Chances de déclenchement
+|1fx2 = 1%
+|2fx2 = 1%
+|3fx2 = 1%
+|4fx2 = 1%
+|5fx2 = 1%
+|6fx2 = 1%
+|7fx2 = 1%
+|8fx2 = 1%
+|9fx2 = 1%
+|10fx2 = 1%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Cœur de Prière]] Lv1

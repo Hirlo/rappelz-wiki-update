@@ -19,12 +19,22 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echange Equitable<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>La puissance des attaques physiques augmente en fonction du Max HP de la créature et celle des attaques magiques en fonction du Max MP. Affecte toutes les créatures invoquées. -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echange Equitable<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>La puissance des attaques physiques augmente en fonction du Max HP de la créature et celle des attaques magiques en fonction du Max MP. Affecte toutes les créatures invoquées. -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] (% de [[HP Max]])
+|fx1magn = 12%
+|fx1pLvl = +0
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] (% de [[HP Max]])
+|1fx1 = 12%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Créature Eclair]] Lv2

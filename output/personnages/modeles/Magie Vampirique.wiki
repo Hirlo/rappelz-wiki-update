@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Vampirique<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'absorber une partie des HP de la cible lors d'une attaque. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Vampirique<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'absorber une partie des HP de la cible lors d'une attaque. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 55%
+|fx1pLvl = +5%
+|fx1card = 
+
+|fx2desc = Drain de HP
+|fx2magn = 1.5%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 55%
+|2fx1 = 60%
+|3fx1 = 65%
+|4fx1 = 70%
+|5fx1 = 75%
+|6fx1 = 80%
+|7fx1 = 85%
+|8fx1 = 90%
+|9fx1 = 95%
+|10fx1 = 100%
+|0fx2 = Drain de HP
+|1fx2 = 1.5%
+|2fx2 = 1.5%
+|3fx2 = 1.5%
+|4fx2 = 1.5%
+|5fx2 = 1.5%
+|6fx2 = 1.5%
+|7fx2 = 1.5%
+|8fx2 = 1.5%
+|9fx2 = 1.5%
+|10fx2 = 1.5%
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv1

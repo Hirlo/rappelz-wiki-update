@@ -26,10 +26,15 @@
 |fx1pLvl = +5%
 |fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 30s
-|fx2pLvl = +0
-|fx2card = -3.0%
+|fx2desc = Dégâts de base
+|fx2magn = 11
+|fx2pLvl = +2
+|fx2card = +0.6
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -79,6 +84,17 @@
 |8fx1 = 90%
 |9fx1 = 95%
 |10fx1 = 100%
+|0fx2 = Dégâts de base
+|1fx2 = 11
+|2fx2 = 13
+|3fx2 = 15
+|4fx2 = 17
+|5fx2 = 19
+|6fx2 = 21
+|7fx2 = 23
+|8fx2 = 25
+|9fx2 = 27
+|10fx2 = 29
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = [[Double Impact Eclair]] Lv1

@@ -4,7 +4,7 @@
 - **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
   - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **346**
   - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **30**
-  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **63**
+  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **47**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
 |---:|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | 31505 | Affection Divine | Fervor Aura | existant_maj | rdb_inferred | `Affection Divine.wiki` |
 | 41333 | Aide Divine | Cyclone Lord's Blessing | existant_maj | rdb_inferred | `Aide Divine.wiki` |
 | 3752 | Amplification de Gravité | Gravity Amplification | existant_maj | wiki_us_2026-05-09 | `Amplification de Gravité.wiki` |
-| 21528 | Amélioration des Capacités Physiques | Expert Caretaker | existant_maj | rdb_only | `Amélioration des Capacités Physiques.wiki` |
+| 21528 | Amélioration des Capacités Physiques | Expert Caretaker | existant_maj | rdb_inferred | `Amélioration des Capacités Physiques.wiki` |
 | 21401 | Ange de la Résurrection | Guardian Angel | existant_maj | wiki_fr | `Ange de la Résurrection.wiki` |
 | 3204 | Antidote | Clear Poison | existant_maj | wiki_us_2026-05-08 | `Antidote.wiki` |
 | 2071 | Apocalypse | Apocalypse | existant_maj | wiki_us_2026-05-08 | `Apocalypse.wiki` |
@@ -175,7 +175,7 @@
 | 21421 | Dés Machiavéliques Renforcés | Kismet | existant_maj | rdb_only | `Dés Machiavéliques Renforcés.wiki` |
 | 3222 | Eau Régénératrice | Restoring Purified Water | existant_maj | wiki_us_2026-05-09 | `Eau Régénératrice.wiki` |
 | 63012 | Eboulement | Rock Pin | existant_maj | wiki_us_2026-05-09 | `Eboulement.wiki` |
-| 21521 | Echange Equitable | Law of Exchange | existant_maj | rdb_only | `Echange Equitable.wiki` |
+| 21521 | Echange Equitable | Law of Exchange | existant_maj | rdb_inferred | `Echange Equitable.wiki` |
 | 21522 | Echange Equitable Renforcé | Potency | existant_maj | rdb_only | `Echange Equitable Renforcé.wiki` |
 | 2321 | Echo d'Onde de Choc | Resonance Shockwave | existant_maj | wiki_us_2026-05-09 | `Echo d'Onde de Choc.wiki` |
 | 3017 | Eclaboussure d'Eclairs | Splash Thunder | existant_maj | wiki_us_2026-05-09 | `Eclaboussure d'Eclairs.wiki` |
@@ -195,7 +195,7 @@
 | 31310 | Endurance Silencieuse | Sharp Tongue | existant_maj | rdb_inferred | `Endurance Silencieuse.wiki` |
 | 50202 | Endurance de Surate | Evasive Resilience | existant_maj | wiki_us_2026-05-16 | `Endurance de Surate.wiki` |
 | 41110 | Energie Berserker | Berserker Rage | existant_maj | rdb_inferred | `Energie Berserker.wiki` |
-| 21128 | Energie Bienfaisante | Quick Mending | existant_maj | rdb_only | `Energie Bienfaisante.wiki` |
+| 21128 | Energie Bienfaisante | Quick Mending | existant_maj | rdb_inferred | `Energie Bienfaisante.wiki` |
 | 2668 | Energie Mystérieuse | Mysterious Energy | existant_maj | wiki_us_2026-05-09 | `Energie Mystérieuse.wiki` |
 | 21408 | Energie Progressive | Divine Recovery | existant_maj | rdb_inferred | `Energie Progressive.wiki` |
 | 3224 | Energie Restauratrice | Essence of Life | existant_maj | wiki_us_2026-05-09 | `Energie Restauratrice.wiki` |
@@ -212,14 +212,14 @@
 | 21407 | Epanouissement d'Energie | Rapture | existant_maj | rdb_inferred | `Epanouissement d'Energie.wiki` |
 | 31329 | Esprit de Lumière | Tempest | existant_maj | rdb_inferred | `Esprit de Lumière.wiki` |
 | 3901 | Esprit de Restauration | Spirit of Restoration | existant_maj | wiki_us_2026-05-09 | `Esprit de Restauration.wiki` |
-| 41306 | Esprit de la Providence | Angelic Mist | existant_maj | rdb_only | `Esprit de la Providence.wiki` |
+| 41306 | Esprit de la Providence | Angelic Mist | existant_maj | rdb_inferred | `Esprit de la Providence.wiki` |
 | 63428 | Esprit du Feu | Spirit of Fire | existant_maj | wiki_us_2026-05-09 | `Esprit du Feu.wiki` |
 | 3608 | Esprit en Crise | Mind Crisis | existant_maj | wiki_us_2026-05-09 | `Esprit en Crise.wiki` |
 | 2601 | Esquive Ultime | Deep Evasion | existant_maj | wiki_us_2026-05-24 | `Esquive Ultime.wiki` |
 | 41527 | Essence de Vigueur | Feral Regeneration | existant_maj | wiki_fr | `Essence de Vigueur.wiki` |
 | 1891 | Essence des Eléments | Essence of Gaia | existant_maj | wiki_fr | `Essence des Eléments.wiki` |
 | 3037 | Etincelle Glacée | Cold Bolt | existant_maj | wiki_us_2026-05-08 | `Etincelle Glacée.wiki` |
-| 1157 | Expert de l'Arbalète | Cross Bow Expert | existant_maj | rdb_only | `Expert de l'Arbalète.wiki` |
+| 1157 | Expert de l'Arbalète | Cross Bow Expert | existant_maj | rdb_inferred | `Expert de l'Arbalète.wiki` |
 | 31209 | Expert de l'Esquive | Lightning Reflexes | existant_maj | rdb_inferred | `Expert de l'Esquive.wiki` |
 | 31218 | Expert de la Chasse | Stopping Power | existant_maj | rdb_inferred | `Expert de la Chasse.wiki` |
 | 1151 | Expert des Armes à Deux Mains | Two-Handed Sword Expert | existant_maj | wiki_us_2026-05-09 | `Expert des Armes à Deux Mains.wiki` |
@@ -277,7 +277,7 @@
 | 41321 | Force des Eléments Renforcée | Heavenly Power | existant_maj | rdb_only | `Force des Eléments Renforcée.wiki` |
 | 3412 | Force des Ténèbres | Dark Might | existant_maj | wiki_us_2026-05-08 | `Force des Ténèbres.wiki` |
 | 3425 | Force du Feu Sacré | Force of Sacred Fire | existant_maj | wiki_us_2026-05-09 | `Force du Feu Sacré.wiki` |
-| 21110 | Formation Défensive | Crusade | existant_maj | rdb_only | `Formation Défensive.wiki` |
+| 21110 | Formation Défensive | Crusade | existant_maj | rdb_inferred | `Formation Défensive.wiki` |
 | 21319 | Formule Soignante | Mass Restoration | existant_maj | rdb_inferred | `Formule Soignante.wiki` |
 | 31315 | Foudre Suprême | Maelstrom Bolt | existant_maj | rdb_inferred | `Foudre Suprême.wiki` |
 | 2656 | Foudre de Spiracles | Essence of Thunder | existant_maj | wiki_us_2026-05-09 | `Foudre de Spiracles.wiki` |
@@ -313,7 +313,7 @@
 | 3209 | Guérison du Poison | Poison Healing | existant_maj | wiki_us_2026-05-09 | `Guérison du Poison.wiki` |
 | 41502 | Harmonie Interdite de Vie | Soul Harmony | existant_maj | wiki_fr | `Harmonie Interdite de Vie.wiki` |
 | 41503 | Harmonie Interdite de Vie Renforcée | Deep Connection | existant_maj | wiki_fr | `Harmonie Interdite de Vie Renforcée.wiki` |
-| 41407 | Harmonie Magique | Symbiosis | existant_maj | rdb_only | `Harmonie Magique.wiki` |
+| 41407 | Harmonie Magique | Symbiosis | existant_maj | rdb_inferred | `Harmonie Magique.wiki` |
 | 31210 | Harmonie de Combat | Combat Prowess | existant_maj | rdb_inferred | `Harmonie de Combat.wiki` |
 | 41417 | Harmonie de la Nature | Thicket Armor | existant_maj | rdb_inferred | `Harmonie de la Nature.wiki` |
 | 64001 | Harmonie de la Vie | Harmony of Life | existant_maj | wiki_us_2026-05-09 | `Harmonie de la Vie.wiki` |
@@ -326,7 +326,7 @@
 | 31126 | Impact de Surate | After Image | existant_maj | rdb_inferred | `Impact de Surate.wiki` |
 | 31202 | Imprévisible | Shadow Orb | existant_maj | rdb_inferred | `Imprévisible.wiki` |
 | 31203 | Imprévisible Renforcé | Unpredictable | existant_maj | rdb_only | `Imprévisible Renforcé.wiki` |
-| 21223 | Incantation Accélérée | Accelerated Casting | nouveau | rdb_only | `Incantation Accélérée.wiki` |
+| 21223 | Incantation Accélérée | Accelerated Casting | nouveau | rdb_inferred | `Incantation Accélérée.wiki` |
 | 31110 | Incision des Ténèbres | Phase Blades | existant_maj | rdb_inferred | `Incision des Ténèbres.wiki` |
 | 50301 | Instinct Naturel | Gaian Strength | existant_maj | wiki_fr | `Instinct Naturel.wiki` |
 | 31201 | Instinct Sauvage | Wild Instinct | existant_maj | rdb_inferred | `Instinct Sauvage.wiki` |
@@ -367,13 +367,13 @@
 | 41412 | Magie Perforante Renforcée | Expert Combatant | existant_maj | rdb_only | `Magie Perforante Renforcée.wiki` |
 | 3461 | Magie Soudaine | Haste of Conjuror | existant_maj | wiki_us_2026-05-09 | `Magie Soudaine.wiki` |
 | 21308 | Magie Synchrone | Magical Requisition | existant_maj | rdb_inferred | `Magie Synchrone.wiki` |
-| 31309 | Magie Vampirique | Sadism | existant_maj | rdb_only | `Magie Vampirique.wiki` |
+| 31309 | Magie Vampirique | Sadism | existant_maj | rdb_inferred | `Magie Vampirique.wiki` |
 | 41111 | Magie de Lumière et d'Ombre | Hysteria | existant_maj | rdb_inferred | `Magie de Lumière et d'Ombre.wiki` |
 | 41112 | Magie de Lumière et d'Ombre Renforcée | Blind Fury | existant_maj | rdb_only | `Magie de Lumière et d'Ombre Renforcée.wiki` |
 | 21410 | Malice d'Ange | Angel's Deception | existant_maj | rdb_inferred | `Malice d'Ange.wiki` |
 | 31521 | Mana Extrême | Desperate Blow | existant_maj | rdb_inferred | `Mana Extrême.wiki` |
 | 31522 | Mana Extrême Améliorée | Hopelessness | existant_maj | rdb_only | `Mana Extrême Améliorée.wiki` |
-| 31410 | Mana Vampirique | Vampirism | existant_maj | rdb_only | `Mana Vampirique.wiki` |
+| 31410 | Mana Vampirique | Vampirism | existant_maj | rdb_inferred | `Mana Vampirique.wiki` |
 | 21510 | Marais Magique | Critical Resonance | existant_maj | rdb_inferred | `Marais Magique.wiki` |
 | 63601 | Marais d'Acide | Acid Swamp | existant_maj | wiki_us_2026-05-08 | `Marais d'Acide.wiki` |
 | 21301 | Masque Magique | Inner Light | existant_maj | rdb_inferred | `Masque Magique.wiki` |
@@ -422,7 +422,7 @@
 | 31513 | Météore de Feu Renforcé | Raze | existant_maj | rdb_only | `Météore de Feu Renforcé.wiki` |
 | 3435 | Neutralisation Magique | Neutralize Magic | existant_maj | wiki_us_2026-05-09 | `Neutralisation Magique.wiki` |
 | 21506 | Noble Rétablissement | Mass Soothing | existant_maj | rdb_inferred | `Noble Rétablissement.wiki` |
-| 31408 | Nuage de Faiblesse | Void Swarm | existant_maj | rdb_only | `Nuage de Faiblesse.wiki` |
+| 31408 | Nuage de Faiblesse | Void Swarm | existant_maj | rdb_inferred | `Nuage de Faiblesse.wiki` |
 | 63202 | Offrande Céleste | Celestial Offering | existant_maj | wiki_us_2026-05-08 | `Offrande Céleste.wiki` |
 | 31301 | Ombre des Apôtres | Apostle of Darkness | existant_maj | rdb_inferred | `Ombre des Apôtres.wiki` |
 | 62012 | Onde de Choc Animale | Beast Shockwave | existant_maj | wiki_us_2026-05-08 | `Onde de Choc Animale.wiki` |
@@ -446,8 +446,8 @@
 | 63017 | Pluie Météorique | Meteor Shower | existant_maj | wiki_us_2026-05-09 | `Pluie Météorique.wiki` |
 | 62305 | Pluie de Flèches | Steel Cage | existant_maj | wiki_us_2026-05-09 | `Pluie de Flèches.wiki` |
 | 3187 | Pluie des Esprits | Rain of the Spirits | existant_maj | wiki_us_2026-05-09 | `Pluie des Esprits.wiki` |
-| 31227 | Position Défensive : Chien de Chasse | Wolf's Guile | existant_maj | rdb_only | `Position Défensive : Chien de Chasse.wiki` |
-| 31228 | Position Défensive : Hyène | Feline Haste | existant_maj | rdb_only | `Position Défensive : Hyène.wiki` |
+| 31227 | Position Défensive : Chien de Chasse | Wolf's Guile | existant_maj | rdb_inferred | `Position Défensive : Chien de Chasse.wiki` |
+| 31228 | Position Défensive : Hyène | Feline Haste | existant_maj | rdb_inferred | `Position Défensive : Hyène.wiki` |
 | 21222 | Position Défensive | Defensive Stance | existant_maj | rdb_inferred | `Position Défensive.wiki` |
 | 2044 | Pourfendeur | Log Split | existant_maj | wiki_us_2026-05-09 | `Pourfendeur.wiki` |
 | 3033 | Pourfendeur d'Eclair | Thunder Slayer | existant_maj | wiki_us_2026-05-09 | `Pourfendeur d'Eclair.wiki` |
@@ -455,7 +455,7 @@
 | 2623 | Poussière Soporifique | Sleeping Dust | existant_maj | wiki_us_2026-05-09 | `Poussière Soporifique.wiki` |
 | 3201 | Premiers Soins | Minor Healing | existant_maj | wiki_us_2026-05-09 | `Premiers Soins.wiki` |
 | 3003 | Prison de Givre | Frozen Snare | existant_maj | wiki_us_2026-05-09 | `Prison de Givre.wiki` |
-| 31101 | Prière de Surate | Surge of Adrenaline | existant_maj | rdb_only | `Prière de Surate.wiki` |
+| 31101 | Prière de Surate | Surge of Adrenaline | existant_maj | rdb_inferred | `Prière de Surate.wiki` |
 | 41318 | Profondeurs Scellées | Earthly Presence | existant_maj | rdb_inferred | `Profondeurs Scellées.wiki` |
 | 21124 | Protection Divine | Godly Protection | existant_maj | wiki_us_2026-05-09 | `Protection Divine.wiki` |
 | 63201 | Protection Eternelle | Eternal Lifeguard | existant_maj | wiki_us_2026-05-09 | `Protection Eternelle.wiki` |
@@ -535,7 +535,7 @@
 | 21203 | Souffle Mortel Putride Renforcé | No Mercy | existant_maj | rdb_only | `Souffle Mortel Putride Renforcé.wiki` |
 | 41402 | Souffle d'Angoisse | Enchanted Slash | existant_maj | rdb_inferred | `Souffle d'Angoisse.wiki` |
 | 41403 | Souffle d'Angoisse Renforcé | Swift Enchanter | existant_maj | rdb_only | `Souffle d'Angoisse Renforcé.wiki` |
-| 41332 | Souffle d'Energie | Breath of Life | existant_maj | rdb_only | `Souffle d'Energie.wiki` |
+| 41332 | Souffle d'Energie | Breath of Life | existant_maj | rdb_inferred | `Souffle d'Energie.wiki` |
 | 41102 | Souffle de Gaïa | Earth Shatter | existant_maj | rdb_inferred | `Souffle de Gaïa.wiki` |
 | 41103 | Souffle de Gaïa Renforcé | Short Temper | existant_maj | rdb_only | `Souffle de Gaïa Renforcé.wiki` |
 | 63431 | Soutien Magique | Magic Support | existant_maj | wiki_us_2026-05-09 | `Soutien Magique.wiki` |
@@ -584,7 +584,7 @@
 | 2070 | Tranchant Sonique | Sonic Blade | existant_maj | wiki_us_2026-05-09 | `Tranchant Sonique.wiki` |
 | 4012 | Transfert de Douleur | Pass Damage | existant_maj | wiki_us_2026-05-09 | `Transfert de Douleur.wiki` |
 | 3211 | Transfert de Vie | Life Transfer | existant_maj | wiki_us_2026-05-09 | `Transfert de Vie.wiki` |
-| 41316 | Transmission d'Intelligence | Mental Link | existant_maj | rdb_only | `Transmission d'Intelligence.wiki` |
+| 41316 | Transmission d'Intelligence | Mental Link | existant_maj | rdb_inferred | `Transmission d'Intelligence.wiki` |
 | 63013 | Tremblement de Terre | Earthquake | existant_maj | wiki_us_2026-05-09 | `Tremblement de Terre.wiki` |
 | 3602 | Tremblements du Vent | Windy Shackle | existant_maj | wiki_us_2026-05-09 | `Tremblements du Vent.wiki` |
 | 3614 | Tremblements du Vent Puissant | Wide Windy Shackles | existant_maj | wiki_us_2026-05-09 | `Tremblements du Vent Puissant.wiki` |

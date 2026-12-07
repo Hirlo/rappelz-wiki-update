@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Océanique<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible à l'aide d'eau salée.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 1s
-|fx1pLvl = +0
-|fx1card = +0.1s
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 275%
+|fx1pLvl = +15%
+|fx1card = +5%
+
+|fx2desc = Dégâts de base
+|fx2magn = 250
+|fx2pLvl = +100
+|fx2card = +50
+
+|fx3desc = Durée
+|fx3magn = 1s
+|fx3pLvl = +0
+|fx3card = +0.1s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,6 +71,30 @@
 | 8mp = 850
 | 9mp = 950
 |10mp = 1050
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 275%
+|2fx1 = 290%
+|3fx1 = 305%
+|4fx1 = 320%
+|5fx1 = 335%
+|6fx1 = 350%
+|7fx1 = 365%
+|8fx1 = 380%
+|9fx1 = 395%
+|10fx1 = 410%
+|0fx2 = Dégâts de base
+|1fx2 = 250
+|2fx2 = 350
+|3fx2 = 450
+|4fx2 = 550
+|5fx2 = 650
+|6fx2 = 750
+|7fx2 = 850
+|8fx2 = 950
+|9fx2 = 1050
+|10fx2 = 1150
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Créature Magique]] Lv1

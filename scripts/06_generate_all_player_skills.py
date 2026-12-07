@@ -349,19 +349,32 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
         add_block("Augmente l'[[Att.Phys]] de", v[0] + v[1], v[1])
 
     # 3. Physical / Magical Attack skills
-    elif (101 <= et <= 152 or 30001 <= et <= 30017) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+    elif (101 <= et <= 152 or 30001 <= et <= 30017 or et == 32021) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
         add_block("Dégâts = [[Att.Phys]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
-    elif (201 <= et <= 273) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+        if v[3] > 0 or v[4] > 0:
+            add_block("Dégâts de base", v[3] + v[4], v[4], v[5])
+    elif (201 <= et <= 273 or et == 32022) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
         add_block("Dégâts = [[Att.Mag]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
         if v[3] > 0 or v[4] > 0:
             add_block("Dégâts de base", v[3] + v[4], v[4], v[5])
+    elif et == 32062 and v[0] > 0:
+        stat_lbl = "[[Att.Mag]]" if skill["is_spell_act"] else "[[Att.Phys]]"
+        add_block(f"Dégâts = {stat_lbl} ×", v[0] * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
+        if v[3] > 0:
+            add_block("Dégâts de base", v[3], 0.0)
+        if v[4] > 0:
+            add_block("Nombre de cibles", v[4], 0.0)
+    elif et == 501 and (v[0] > 0 or v[1] > 0):
+        add_block("Soin ([[Att.Mag]] ×)", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[4] * 100.0, is_pct=True)
+        if v[2] > 0 or v[3] > 0:
+            add_block("Soin fixe", v[2] + v[3], v[3])
 
     # 4. Toggle Aura upkeep (701, 702)
     if et in (701, 702) and v[0] > 0:
         add_block("Coût d'entretien (MP) par tick", v[0], v[1], v[2], unit=" MP")
 
-    # 4b. Passive proc skills (10048..10056): proc chance (v[6] + v[7]*lv) & state duration (v[4] or v[5])
-    if et in (10048, 10049, 10050, 10051, 10052, 10054, 10056):
+    # 4b. Passive proc skills (10048..10058): proc chance (v[6] + v[7]*lv) & state duration (v[4] or v[5])
+    if et in (10048, 10049, 10050, 10051, 10052, 10053, 10054, 10055, 10056, 10058):
         if v[6] > 0 or v[7] > 0:
             add_block("Chances de déclenchement", v[6] + v[7], v[7], is_pct=True)
         dur_s = v[4] if v[4] > 0 else v[5]
@@ -372,8 +385,8 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
     if et == 32183 and (abs(v[1]) > 1e-6 or abs(v[2]) > 1e-6):
         add_block("Effet par niveau", (v[1] + v[2]) * 100.0, v[2] * 100.0, is_pct=True)
 
-    # 4d. Cooldown reduction passives (10063, 10065, 32281)
-    if et in (10063, 10065, 32281):
+    # 4d. Cooldown reduction passives (10063, 10064, 10065, 32281)
+    if et in (10063, 10064, 10065, 32281):
         if v[4] < 0 or v[5] < 0:
             add_block("Réduction du temps de recharge", abs(v[4] + v[5]), abs(v[5]), unit="s")
         elif v[1] < 0 or v[2] < 0:
@@ -389,7 +402,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
         if v[4] > 0:
             add_block("Nombre de cibles", v[4] + v[5], v[5])
 
-    # 4f. Percentage reduction / threshold bonus (32171, 32202)
+    # 4f. Percentage reduction / threshold / vampire / stat conversion / passive boosts
     if et == 32171 and v[8] < 0:
         add_block("Réduction", abs(v[8]) * 100.0, 0.0, is_pct=True)
     if et == 32202:
@@ -397,6 +410,35 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block("Bonus principal", (v[2] + v[3]) * 100.0, v[3] * 100.0, is_pct=True)
         elif v[4] > 0:
             add_block("Bonus principal", v[4] * 100.0, 0.0, is_pct=True)
+    if et == 32211:
+        if v[6] > 0 or v[7] > 0:
+            add_block("Chances de déclenchement", v[6] + v[7], v[7], is_pct=True)
+        if v[0] > 0:
+            add_block("Drain de HP", v[0] * 100.0, 0.0, is_pct=True)
+        if v[3] > 0:
+            add_block("Drain de MP", v[3] * 100.0, 0.0, is_pct=True)
+    if et in (32303, 32304):
+        dst_s = decode_stat_mask(v[0])
+        src_s = decode_stat_mask(v[12])
+        if dst_s and (v[1] > 0 or v[2] > 0):
+            lbl = f"Augmente {dst_s} (% de {src_s})" if src_s else f"Augmente {dst_s} de"
+            add_block(lbl, (v[1] + v[2]) * 100.0, v[2] * 100.0, is_pct=True)
+    if et == 32272:
+        st_n = decode_stat_mask(v[0])
+        if st_n and (v[1] > 0 or v[2] > 0):
+            add_block(f"Augmente {st_n} de", (v[1] + v[2]) * 100.0, v[2] * 100.0, is_pct=True)
+        if v[13] > 0:
+            add_block("Régénération", v[13] * 100.0, 0.0, is_pct=True)
+    if et == 32271 and v[13] > 0:
+        add_block("Bonus par niveau", v[13] * 100.0, v[13] * 100.0, is_pct=True)
+    if et == 31001 and v[1] > 0:
+        add_block("Bonus d'attaque", v[1] * 100.0, v[1] * 100.0, is_pct=True)
+        if v[3] > 0:
+            add_block("Bonus secondaire", v[3] * 100.0, v[3] * 100.0, is_pct=True)
+    if et == 31003 and v[9] > 0:
+        add_block("Vitesse d'incantation", v[9] * 100.0, v[9] * 100.0, is_pct=True)
+    if et in (10032, 10071) and v[1] > 0:
+        add_block("Bonus par niveau", v[1] * 100.0, v[1] * 100.0, is_pct=True)
 
     # 5. State effects from db_tenacity.rdb (direct state, dual-state 300..399 in v[0]/v[5], or proc state in v[0])
     target_states: list[tuple[dict, bool, str]] = []  # (state_obj, use_skill_slv, suffix_label)
@@ -414,18 +456,19 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             lbl = " (cible)" if (not state and len(target_states) > 0) else ""
             target_states.append((states_by_id[sid0], True, lbl))
             seen_sids.add(sid0)
-    elif not state and states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10054, 10056, 32032) and v[0] > 0:
+    elif not state and states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10053, 10054, 10055, 10056, 10058, 32032) and v[0] > 0:
         st_proc = states_by_id.get(int(round(v[0])))
         if st_proc and st_proc["id"] not in seen_sids:
             target_states.append((st_proc, False, ""))
             seen_sids.add(st_proc["id"])
 
-    # Expand proc-trigger states (effect_type 36..39: e.g. Créature Eclair -> sub-state in fv[0])
+    # Expand proc-trigger states (effect_type 26, 36..39: e.g. Créature Eclair, Flèche Lente -> sub-state in fv[0])
     expanded_states: list[tuple[dict, bool, str]] = []
     for ts, use_slv, lbl in target_states:
         expanded_states.append((ts, use_slv, lbl))
-        if states_by_id and ts["effect_type"] in (36, 37, 38, 39):
-            fv = ts["fvalue"]
+        setype = ts["effect_type"]
+        fv = ts["fvalue"]
+        if states_by_id and setype in (26, 36, 37, 38, 39):
             if fv[6] > 0 or fv[7] > 0:
                 add_block("Chances de déclenchement", fv[6] + fv[7], fv[7], is_pct=True)
             if fv[4] > 0:
@@ -434,8 +477,24 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             if sub_id > 100 and sub_id in states_by_id and sub_id not in seen_sids:
                 expanded_states.append((states_by_id[sub_id], use_slv, lbl))
                 seen_sids.add(sub_id)
-        elif ts["effect_type"] == 73 and ts["fvalue"][3] > 0:
-            add_block("Régénération HP", ts["fvalue"][3] * 100.0, 0.0, is_pct=True)
+        elif setype == 73 and fv[3] > 0:
+            add_block("Régénération HP", fv[3] * 100.0, 0.0, is_pct=True)
+        elif setype == 64 and fv[0] > 0:
+            add_block("Régénération", fv[0] * 100.0, 0.0, is_pct=True)
+        elif setype == 21 and fv[1] > 0:
+            add_block("Chances de double frappe", fv[1] * 100.0, 0.0, is_pct=True)
+        elif setype == 3071 and fv[2] > 0:
+            st_n = decode_stat_mask(fv[12]) or "Dégâts"
+            add_block(f"Augmente {st_n} de", fv[2] * 100.0, 0.0, is_pct=True)
+        elif setype == 3062 and (fv[0] > 0 or fv[1] > 0):
+            add_block("Multiplicateur d'attaque", (fv[0] + fv[1]) * 100.0, fv[1] * 100.0, is_pct=True)
+        elif setype == 3111 and fv[3] > 0:
+            add_block("Effet de survie / réduction", fv[3] * 100.0, 0.0, is_pct=True)
+        elif setype == 3121 and fv[0] > 0:
+            add_block("Bonus", fv[0], 0.0)
+        elif setype == 46 and (0 < fv[1] < 1 or 0 < fv[3] < 1):
+            val_r = max(fv[1], fv[3])
+            add_block("Réduction des dégâts reçus", val_r * 100.0, val_r * 100.0, is_pct=True)
 
     for target_state, use_skill_slv, lbl_suf in expanded_states:
         slv_base = skill["state_level_base"]

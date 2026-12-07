@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle Faucheur<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à la fois physiques et magiques à la cible. Donne une chance de réduire la Vitesse de déplacement de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit Vitesse de déplacement de
-|fx1magn = 30%
-|fx1pLvl = +0
-|fx1card = 
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 168%
+|fx1pLvl = +18%
+|fx1card = +6%
 
-|fx2desc = Durée
-|fx2magn = 3s
-|fx2pLvl = +1s
-|fx2card = +0.4s
+|fx2desc = Dégâts de base
+|fx2magn = 240
+|fx2pLvl = +40
+|fx2card = +12
+
+|fx3desc = Réduit Vitesse de déplacement de
+|fx3magn = 30%
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Durée
+|fx4magn = 3s
+|fx4pLvl = +1s
+|fx4card = +0.4s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,17 +78,39 @@
 |10mp = 165
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit Vitesse de déplacement de
-|1fx1 = 30%
-|2fx1 = 30%
-|3fx1 = 30%
-|4fx1 = 30%
-|5fx1 = 30%
-|6fx1 = 30%
-|7fx1 = 30%
-|8fx1 = 30%
-|9fx1 = 30%
-|10fx1 = 30%
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 168%
+|2fx1 = 186%
+|3fx1 = 204%
+|4fx1 = 222%
+|5fx1 = 240%
+|6fx1 = 258%
+|7fx1 = 276%
+|8fx1 = 294%
+|9fx1 = 312%
+|10fx1 = 330%
+|0fx2 = Dégâts de base
+|1fx2 = 240
+|2fx2 = 280
+|3fx2 = 320
+|4fx2 = 360
+|5fx2 = 400
+|6fx2 = 440
+|7fx2 = 480
+|8fx2 = 520
+|9fx2 = 560
+|10fx2 = 600
+|0fx3 = Réduit Vitesse de déplacement de
+|1fx3 = 30%
+|2fx3 = 30%
+|3fx3 = 30%
+|4fx3 = 30%
+|5fx3 = 30%
+|6fx3 = 30%
+|7fx3 = 30%
+|8fx3 = 30%
+|9fx3 = 30%
+|10fx3 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv1

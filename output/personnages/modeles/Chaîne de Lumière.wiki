@@ -21,10 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chaîne de Lumière<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Lance un éclair qui bondit d'un ennemi à l'autre en lui infligeant des dégâts.<br>Réduction progressive des dommages à chaque nouvelle cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Temps de recharge
-|fx1magn = 3s
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 590%
 |fx1pLvl = +0
-|fx1card = -3.0%
+|fx1card = +20%
+
+|fx2desc = Dégâts de base
+|fx2magn = 600
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Nombre de cibles
+|fx3magn = 5
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 3s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +49,14 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1010
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 590%
+|0fx2 = Dégâts de base
+|1fx2 = 600
+|0fx3 = Nombre de cibles
+|1fx3 = 5
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = [[Aura de Cristal]] Lv2

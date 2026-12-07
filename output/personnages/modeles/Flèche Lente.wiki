@@ -21,15 +21,35 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Lente<ShadowStalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'ajouter l'effet ralentissement à vos attaques.<br>Peut être cumulé jusqu'à 10 fois.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
-|fx1pLvl = +0
-|fx1card = +3min
+|fx1desc = Chances de déclenchement
+|fx1magn = 12%
+|fx1pLvl = +2%
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 30s
+|fx2desc = Durée de l'effet
+|fx2magn = 10s
 |fx2pLvl = +0
-|fx2card = -3.0%
+|fx2card = 
+
+|fx3desc = Chances de déclenchement
+|fx3magn = 5.3%
+|fx3pLvl = +0.3%
+|fx3card = 
+
+|fx4desc = Durée de l'effet
+|fx4magn = 15s
+|fx4pLvl = +0
+|fx4card = 
+
+|fx5desc = Réduit Vitesse de déplacement de
+|fx5magn = 30%
+|fx5pLvl = +0
+|fx5card = 
+
+|fx6desc = Réduit Vitesse de déplacement de
+|fx6magn = 6%
+|fx6pLvl = +6%
+|fx6card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +86,74 @@
 | 8mp = 6200
 | 9mp = 6150
 |10mp = 6100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 12%
+|2fx1 = 14%
+|3fx1 = 16%
+|4fx1 = 18%
+|5fx1 = 20%
+|6fx1 = 22%
+|7fx1 = 24%
+|8fx1 = 26%
+|9fx1 = 28%
+|10fx1 = 30%
+|0fx2 = Durée de l'effet
+|1fx2 = 10s
+|2fx2 = 10s
+|3fx2 = 10s
+|4fx2 = 10s
+|5fx2 = 10s
+|6fx2 = 10s
+|7fx2 = 10s
+|8fx2 = 10s
+|9fx2 = 10s
+|10fx2 = 10s
+|0fx3 = Chances de déclenchement
+|1fx3 = 5.3%
+|2fx3 = 5.6%
+|3fx3 = 5.9%
+|4fx3 = 6.2%
+|5fx3 = 6.5%
+|6fx3 = 6.8%
+|7fx3 = 7.1%
+|8fx3 = 7.4%
+|9fx3 = 7.7%
+|10fx3 = 8%
+|0fx4 = Durée de l'effet
+|1fx4 = 15s
+|2fx4 = 15s
+|3fx4 = 15s
+|4fx4 = 15s
+|5fx4 = 15s
+|6fx4 = 15s
+|7fx4 = 15s
+|8fx4 = 15s
+|9fx4 = 15s
+|10fx4 = 15s
+|0fx5 = Réduit Vitesse de déplacement de
+|1fx5 = 30%
+|2fx5 = 30%
+|3fx5 = 30%
+|4fx5 = 30%
+|5fx5 = 30%
+|6fx5 = 30%
+|7fx5 = 30%
+|8fx5 = 30%
+|9fx5 = 30%
+|10fx5 = 30%
+|0fx6 = Réduit Vitesse de déplacement de
+|1fx6 = 6%
+|2fx6 = 12%
+|3fx6 = 18%
+|4fx6 = 24%
+|5fx6 = 30%
+|6fx6 = 36%
+|7fx6 = 42%
+|8fx6 = 48%
+|9fx6 = 54%
+|10fx6 = 60%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = [[Instinct Sauvage]] Lv1
