@@ -257,31 +257,50 @@ local function typeBadges(s)
     return table.concat(b, " ")
 end
 
+local function formatDesc(ds)
+    if not ds or ds == "" then return "" end
+    local pre, rest = ds:match("^(.-)%[Sorts Disponibles%](.+)$")
+    if pre and rest then
+        local items = {}
+        for sk in rest:gmatch("([^%(]+%(Compétence aléatoire%))") do
+            local clean = mw.text.trim(sk)
+            if clean ~= "" then
+                table.insert(items, "* [[" .. clean .. "]]")
+            end
+        end
+        if #items > 0 then
+            return mw.text.trim(pre) .. "\\n\\n'''Sorts disponibles :'''\\n" .. table.concat(items, "\\n")
+        end
+    end
+    return ds
+end
+
 local function renderCard(name, s, withLink)
     local titleHtml = withLink and ("[[" .. name .. "]]") or name
     local icHtml = (s.ic ~= "") and ("[[Fichier:" .. s.ic .. "|36px|link=" .. name .. "]] ") or ""
+    local ml = s.ml or 1
     local out = {
         '<div id="' .. name .. '"></div>',
         '{| class="wikitable" style="width:100%; margin-bottom:10px;"',
         '|-',
-        '! colspan="4" style="text-align:left; font-size:1.05em;" | ' .. icHtml .. "'''" .. titleHtml .. "''' " .. typeBadges(s),
+        '! colspan="5" style="text-align:left; font-size:1.05em;" | ' .. icHtml .. "'''" .. titleHtml .. "''' " .. typeBadges(s),
     }
 
-    -- Timing & range row
-    local infos = {}
-    if s.ca ~= "" then table.insert(infos, "'''Incantation :''' " .. s.ca) end
-    if s.co ~= "" then table.insert(infos, "'''Recharge :''' " .. s.co) end
+    -- Timing, max level & range row
+    local infos = { "'''Niveau max :''' " .. ml }
+    if s.ta ~= "passif" then
+        if s.ca ~= "" then table.insert(infos, "'''Incantation :''' " .. s.ca) end
+        if s.co ~= "" then table.insert(infos, "'''Recharge :''' " .. s.co) end
+    end
     if s.du ~= "" then table.insert(infos, "'''Durée :''' " .. s.du) end
     if s.ti ~= "" then table.insert(infos, "'''Tick :''' " .. s.ti) end
     if s.rg ~= "" then table.insert(infos, "'''Portée :''' " .. s.rg .. " m") end
-    if #infos > 0 then
-        table.insert(out, "|-")
-        table.insert(out, '| colspan="4" | ' .. table.concat(infos, " &nbsp;•&nbsp; "))
-    end
+    table.insert(out, "|-")
+    table.insert(out, '| colspan="5" | ' .. table.concat(infos, " &nbsp;•&nbsp; "))
 
     if s.ds ~= "" then
         table.insert(out, "|-")
-        table.insert(out, '| colspan="4" | ' .. s.ds)
+        table.insert(out, '| colspan="5" | ' .. formatDesc(s.ds))
     end
 
     -- Prerequisites by class
@@ -293,21 +312,26 @@ local function renderCard(name, s, withLink)
             table.insert(reqs, txt)
         end
         table.insert(out, "|-")
-        table.insert(out, '| colspan="4" | ' .. "'''Classes :''' " .. table.concat(reqs, " • "))
+        table.insert(out, '| colspan="5" | ' .. "'''Classes :''' " .. table.concat(reqs, " • "))
     end
 
-    -- Incremental summary (MP + fx1..fx6)
+    -- Incremental summary (MP + fx1..fx6) with Niv. 1 AND Niv. max
     local hasInc = (s.mm ~= "") or (tlen(s.fx) > 0)
     if hasInc then
         table.insert(out, "|-")
-        table.insert(out, '! style="width:46%;" | Effet / Coût !! style="width:18%; text-align:center;" | Niv. 1 !! style="width:18%; text-align:center;" | Par niveau !! style="width:18%; text-align:center;" | Par carte')
+        table.insert(out, '! style="width:40%;" | Effet / Coût !! style="width:15%; text-align:center;" | Niv. 1 !! style="width:15%; text-align:center;" | Par niveau !! style="width:15%; text-align:center;" | Niv. max (' .. ml .. ') !! style="width:15%; text-align:center;" | Par carte')
         if s.mm ~= "" then
+            local mpMax = (tlen(s.mv) >= ml and s.mv[ml] ~= "") and ("MP " .. s.mv[ml]) or ""
             table.insert(out, "|-")
-            table.insert(out, '| Coût en [[MP]] || style="text-align:center;" | ' .. s.mm .. ' || style="text-align:center;" | ' .. s.mp .. ' || style="text-align:center;" | ' .. s.mc)
+            table.insert(out, '| Coût en [[MP]] || style="text-align:center;" | ' .. s.mm .. ' || style="text-align:center;" | ' .. s.mp .. ' || style="text-align:center;" | ' .. mpMax .. ' || style="text-align:center;" | ' .. s.mc)
         end
-        for _, f in ipairs(s.fx) do
+        for idx, f in ipairs(s.fx) do
+            local maxVal = ""
+            if s.cu[idx] and s.cu[idx].v and s.cu[idx].v[ml] then
+                maxVal = s.cu[idx].v[ml]
+            end
             table.insert(out, "|-")
-            table.insert(out, "| " .. f[1] .. ' || style="text-align:center;" | ' .. f[2] .. ' || style="text-align:center;" | ' .. f[3] .. ' || style="text-align:center;" | ' .. f[4])
+            table.insert(out, "| " .. f[1] .. ' || style="text-align:center;" | ' .. f[2] .. ' || style="text-align:center;" | ' .. f[3] .. ' || style="text-align:center; font-weight:bold;" | ' .. maxVal .. ' || style="text-align:center;" | ' .. f[4])
         end
     end
 
