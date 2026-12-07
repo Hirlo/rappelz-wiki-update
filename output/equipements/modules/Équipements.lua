@@ -16,6 +16,13 @@ local function filterRows(data, cat)
     return res
 end
 
+local function iconCell(ic)
+    if ic and ic ~= "" then
+        return "[[Fichier:" .. ic .. "|frameless|32px|link=]]"
+    end
+    return ""
+end
+
 -- {{#invoke:Équipements|armes}} ou {{#invoke:Équipements|armes|Épées}}
 function p.armes(frame)
     local cat = mw.text.trim(frame.args[1] or "")
@@ -25,12 +32,13 @@ function p.armes(frame)
     local out = {
         "== " .. title .. " (" .. tlen(rows) .. ") ==",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Rang !! Niv. !! Type !! Nom !! Att.Phys !! Att.Mag !! Vit.Att !! Emplacements",
+        '! class="unsortable" style="width:4%;" | Icône !! Rang !! Niv. !! Type !! Nom !! Att.Phys !! Att.Mag !! Vit.Att !! Emplacements',
     }
     for _, w in ipairs(rows) do
         table.insert(out, "|-")
         table.insert(out,
-            '| style="text-align:center;" | R' .. w.r
+            '| style="text-align:center;" | ' .. iconCell(w.ic)
+            .. ' || style="text-align:center;" | R' .. w.r
             .. ' || style="text-align:center;" | ' .. w.lv
             .. ' || ' .. w.tp
             .. ' || ' .. w.n
@@ -53,12 +61,13 @@ function p.armures(frame)
     local out = {
         "== " .. title .. " (" .. tlen(rows) .. ") ==",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Rang !! Niv. !! Catégorie !! Nom !! Déf.Phys !! Déf.Mag !! Emplacements",
+        '! class="unsortable" style="width:4%;" | Icône !! Rang !! Niv. !! Catégorie !! Nom !! Déf.Phys !! Déf.Mag !! Emplacements',
     }
     for _, a in ipairs(rows) do
         table.insert(out, "|-")
         table.insert(out,
-            '| style="text-align:center;" | R' .. a.r
+            '| style="text-align:center;" | ' .. iconCell(a.ic)
+            .. ' || style="text-align:center;" | R' .. a.r
             .. ' || style="text-align:center;" | ' .. a.lv
             .. ' || ' .. a.tp
             .. ' || ' .. a.n
@@ -80,12 +89,13 @@ function p.accessoires(frame)
     local out = {
         "== " .. title .. " (" .. tlen(rows) .. ") ==",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Rang !! Niv. !! Type !! Nom !! Statistiques de base",
+        '! class="unsortable" style="width:4%;" | Icône !! Rang !! Niv. !! Type !! Nom !! Statistiques de base',
     }
     for _, a in ipairs(rows) do
         table.insert(out, "|-")
         table.insert(out,
-            '| style="text-align:center;" | R' .. a.r
+            '| style="text-align:center;" | ' .. iconCell(a.ic)
+            .. ' || style="text-align:center;" | R' .. a.r
             .. ' || style="text-align:center;" | ' .. a.lv
             .. ' || ' .. a.tp
             .. ' || ' .. a.n
@@ -181,12 +191,13 @@ function p.legendaires(frame)
         "Voir aussi : [[Les armes]] | [[Armes]] | [[Les sets]]",
         "",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Type !! Nom !! Rang !! Niv. !! Att.Phys !! Att.Mag !! Effet spécial !! Stats bonus",
+        '! class="unsortable" style="width:4%;" | Icône !! Type !! Nom !! Rang !! Niv. !! Att.Phys !! Att.Mag !! Effet spécial !! Stats bonus',
     }
     for _, w in ipairs(data) do
         table.insert(out, "|-")
         table.insert(out,
-            "| " .. w.tp
+            '| style="text-align:center;" | ' .. iconCell(w.ic)
+            .. " || " .. w.tp
             .. " || '''" .. w.n .. "'''"
             .. ' || data-sort-value="' .. w.r .. '" style="text-align:center;" | R' .. w.r
             .. ' || data-sort-value="' .. w.lv .. '" style="text-align:center;" | ' .. w.lv

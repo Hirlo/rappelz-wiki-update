@@ -20,9 +20,11 @@ from importlib import import_module
 p02 = import_module("02_parse_rdb")
 p15 = import_module("15_generate_equipment")
 p18 = import_module("18_generate_boss_cards_consumables")
+p35 = import_module("35_extract_and_upload_equip_icons")
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 RDB_DIR = BASE_DIR / "extracted/rdb"
+EQUIP_ICON_DIR = BASE_DIR / "extracted/equip_icons"
 OUT_DIR = BASE_DIR / "output/equipements"
 MOD_DIR = OUT_DIR / "modules"
 SUB_DIR = OUT_DIR / "sous_pages"
@@ -72,6 +74,13 @@ local function filterRows(data, cat)
     return res
 end
 
+local function iconCell(ic)
+    if ic and ic ~= "" then
+        return "[[Fichier:" .. ic .. "|frameless|32px|link=]]"
+    end
+    return ""
+end
+
 -- {{#invoke:Équipements|armes}} ou {{#invoke:Équipements|armes|Épées}}
 function p.armes(frame)
     local cat = mw.text.trim(frame.args[1] or "")
@@ -81,12 +90,13 @@ function p.armes(frame)
     local out = {
         "== " .. title .. " (" .. tlen(rows) .. ") ==",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Rang !! Niv. !! Type !! Nom !! Att.Phys !! Att.Mag !! Vit.Att !! Emplacements",
+        '! class="unsortable" style="width:4%;" | Icône !! Rang !! Niv. !! Type !! Nom !! Att.Phys !! Att.Mag !! Vit.Att !! Emplacements',
     }
     for _, w in ipairs(rows) do
         table.insert(out, "|-")
         table.insert(out,
-            '| style="text-align:center;" | R' .. w.r
+            '| style="text-align:center;" | ' .. iconCell(w.ic)
+            .. ' || style="text-align:center;" | R' .. w.r
             .. ' || style="text-align:center;" | ' .. w.lv
             .. ' || ' .. w.tp
             .. ' || ' .. w.n
@@ -109,12 +119,13 @@ function p.armures(frame)
     local out = {
         "== " .. title .. " (" .. tlen(rows) .. ") ==",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Rang !! Niv. !! Catégorie !! Nom !! Déf.Phys !! Déf.Mag !! Emplacements",
+        '! class="unsortable" style="width:4%;" | Icône !! Rang !! Niv. !! Catégorie !! Nom !! Déf.Phys !! Déf.Mag !! Emplacements',
     }
     for _, a in ipairs(rows) do
         table.insert(out, "|-")
         table.insert(out,
-            '| style="text-align:center;" | R' .. a.r
+            '| style="text-align:center;" | ' .. iconCell(a.ic)
+            .. ' || style="text-align:center;" | R' .. a.r
             .. ' || style="text-align:center;" | ' .. a.lv
             .. ' || ' .. a.tp
             .. ' || ' .. a.n
@@ -136,12 +147,13 @@ function p.accessoires(frame)
     local out = {
         "== " .. title .. " (" .. tlen(rows) .. ") ==",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Rang !! Niv. !! Type !! Nom !! Statistiques de base",
+        '! class="unsortable" style="width:4%;" | Icône !! Rang !! Niv. !! Type !! Nom !! Statistiques de base',
     }
     for _, a in ipairs(rows) do
         table.insert(out, "|-")
         table.insert(out,
-            '| style="text-align:center;" | R' .. a.r
+            '| style="text-align:center;" | ' .. iconCell(a.ic)
+            .. ' || style="text-align:center;" | R' .. a.r
             .. ' || style="text-align:center;" | ' .. a.lv
             .. ' || ' .. a.tp
             .. ' || ' .. a.n
@@ -237,12 +249,13 @@ function p.legendaires(frame)
         "Voir aussi : [[Les armes]] | [[Armes]] | [[Les sets]]",
         "",
         '{| class="wikitable sortable" style="width:100%;"',
-        "! Type !! Nom !! Rang !! Niv. !! Att.Phys !! Att.Mag !! Effet spécial !! Stats bonus",
+        '! class="unsortable" style="width:4%;" | Icône !! Type !! Nom !! Rang !! Niv. !! Att.Phys !! Att.Mag !! Effet spécial !! Stats bonus',
     }
     for _, w in ipairs(data) do
         table.insert(out, "|-")
         table.insert(out,
-            "| " .. w.tp
+            '| style="text-align:center;" | ' .. iconCell(w.ic)
+            .. " || " .. w.tp
             .. " || '''" .. w.n .. "'''"
             .. ' || data-sort-value="' .. w.r .. '" style="text-align:center;" | R' .. w.r
             .. ' || data-sort-value="' .. w.lv .. '" style="text-align:center;" | ' .. w.lv
@@ -266,6 +279,15 @@ def main():
     str_fr = p02.parse_string_rdb(RDB_DIR / "db_string_fr.rdb")
     items = p15.parse_items(str_fr)
     sets = p15.parse_sets(str_fr)
+    code_to_icon = p35.build_code_to_icon()
+    available_icons = {p.name.lower(): p.name for p in EQUIP_ICON_DIR.glob("*.png")} if EQUIP_ICON_DIR.exists() else {}
+
+    def get_wiki_icon(code: int) -> str:
+        stem = code_to_icon.get(code, "")
+        if not stem:
+            return ""
+        wn = p35.equip_wiki_filename(stem)
+        return available_icons.get(wn.lower(), "")
 
     # 1. Module:Équipements/armes
     weapons = p15.dedup_items([it for it in items if it["group"] == 1 and it["class"] in p15.WEAPON_CLASS_FR])
@@ -274,8 +296,9 @@ def main():
         pa = p15.fmt_num(w["stats"][11][0]) if 11 in w["stats"] else "—"
         ma = p15.fmt_num(w["stats"][12][0]) if 12 in w["stats"] else "—"
         aspd = p15.fmt_num(w["stats"][14][0]) if 14 in w["stats"] else "—"
+        ic = get_wiki_icon(w["code"])
         w_lines.append(
-            f"  {{r={w['rank']}, lv={w['min_lv']}, cat={lua_str(WEAPON_CAT_BY_CLS[w['class']])}, "
+            f"  {{ic={lua_str(ic)}, r={w['rank']}, lv={w['min_lv']}, cat={lua_str(WEAPON_CAT_BY_CLS[w['class']])}, "
             f"tp={lua_str(p15.WEAPON_CLASS_FR[w['class']])}, n={lua_str(w['name'])}, "
             f"pa={lua_str(pa)}, ma={lua_str(ma)}, as={lua_str(aspd)}, sk={w['socket']}}},"
         )
@@ -290,8 +313,9 @@ def main():
         md = p15.fmt_num(a["stats"][16][0]) if 16 in a["stats"] else "—"
         cat = ARMOR_CAT_BY_GRP[a["group"]]
         subcls = p15.ARMOR_SUBCLASS_FR.get(a["class"], cat)
+        ic = get_wiki_icon(a["code"])
         a_lines.append(
-            f"  {{r={a['rank']}, lv={a['min_lv']}, cat={lua_str(cat)}, tp={lua_str(subcls)}, "
+            f"  {{ic={lua_str(ic)}, r={a['rank']}, lv={a['min_lv']}, cat={lua_str(cat)}, tp={lua_str(subcls)}, "
             f"n={lua_str(a['name'])}, pd={lua_str(pd)}, md={lua_str(md)}, sk={a['socket']}}},"
         )
     a_lines.append("}")
@@ -302,8 +326,9 @@ def main():
     c_lines = ["-- Données des accessoires de Rappelz", "return {"]
     for a in accs:
         stat_parts = [f"{p15.OPT_TYPE_FR.get(k, f'Stat #{k}')} +{p15.fmt_num(v[0])}" for k, v in a["stats"].items()]
+        ic = get_wiki_icon(a["code"])
         c_lines.append(
-            f"  {{r={a['rank']}, lv={a['min_lv']}, cat={lua_str(ACC_CAT_BY_CLS[a['class']])}, "
+            f"  {{ic={lua_str(ic)}, r={a['rank']}, lv={a['min_lv']}, cat={lua_str(ACC_CAT_BY_CLS[a['class']])}, "
             f"tp={lua_str(p15.ACC_CLASS_FR[a['class']])}, n={lua_str(a['name'])}, "
             f"st={lua_str(', '.join(stat_parts) or '—')}}},"
         )
@@ -538,6 +563,7 @@ def main():
         key = (nm.lower(), rank, icls)
         if key not in leg_seen or len(eff_str) > len(leg_seen[key]["eff"]):
             leg_seen[key] = {
+                "ic": get_wiki_icon(code),
                 "r": rank, "lv": min_lv, "tp": p15.WEAPON_CLASS_FR[icls],
                 "n": nm, "pa": pa, "ma": ma, "eff": eff_str, "st": st_str,
             }
@@ -546,7 +572,7 @@ def main():
     l_lines = ["-- Données des armes légendaires (effets spéciaux) de Rappelz", "return {"]
     for w in leg_rows:
         l_lines.append(
-            f"  {{r={w['r']}, lv={w['lv']}, tp={lua_str(w['tp'])}, n={lua_str(w['n'])}, "
+            f"  {{ic={lua_str(w['ic'])}, r={w['r']}, lv={w['lv']}, tp={lua_str(w['tp'])}, n={lua_str(w['n'])}, "
             f"pa={lua_str(w['pa'])}, ma={lua_str(w['ma'])}, eff={lua_str(w['eff'])}, st={lua_str(w['st'])}}},"
         )
     l_lines.append("}")
