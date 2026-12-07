@@ -3,8 +3,8 @@
 - **42 arbres de classes** : `output/personnages/arbres/`
 - **634 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
   - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **87**
-  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **2**
-  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **6**
+  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **1**
+  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **5**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
 |---:|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 63203 | Absorption des HP d'un Cadavre | Corpse HP Drain | existant_maj | rdb_inferred | `Absorption des HP d'un Cadavre.wiki` |
 | 3212 | Absorption des MP d'un Cadavre | Corpse MP Drain | existant_maj | rdb_inferred | `Absorption des MP d'un Cadavre.wiki` |
 | 41430 | Abysses d'Emeraude | Prismatic Soul | existant_maj | rdb_inferred | `Abysses d'Emeraude.wiki` |
-| 41305 | Accord Spirituel (Compétence aléatoire) | Spiritual Attunement (Random Skill) | nouveau | rdb_only | `Accord Spirituel (Compétence aléatoire).wiki` |
+| 41305 | Accord Spirituel (Compétence aléatoire) | Spiritual Attunement (Random Skill) | nouveau | rdb_inferred | `Accord Spirituel (Compétence aléatoire).wiki` |
 | 31220 | Acuité | Demonic Howl | existant_maj | rdb_inferred | `Acuité.wiki` |
 | 31221 | Acuité Renforcée | Booming Voice | existant_maj | rdb_inferred | `Acuité Renforcée.wiki` |
 | 50102 | Adresse Divine | Divine Purpose | existant_maj | rdb_inferred | `Adresse Divine.wiki` |
@@ -155,7 +155,7 @@
 | 31535 | Crête de Force | Blood Synergy | existant_maj | rdb_inferred | `Crête de Force.wiki` |
 | 41308 | Culture Magique | Ponder | existant_maj | rdb_inferred | `Culture Magique.wiki` |
 | 21417 | Cycles Circulaires | Mass Repentance | existant_maj | rdb_inferred | `Cycles Circulaires.wiki` |
-| 41301 | Cérémonie Magique | Spiritual Attunement | existant_maj | wiki_fr | `Cérémonie Magique.wiki` |
+| 41301 | Cérémonie Magique | Spiritual Attunement | existant_maj | rdb_inferred | `Cérémonie Magique.wiki` |
 | 21102 | Cœur de Prière | Righteous Purpose | existant_maj | rdb_inferred | `Cœur de Prière.wiki` |
 | 2060 | Danse Funeste | Deadly Dancing | existant_maj | rdb_inferred | `Danse Funeste.wiki` |
 | 41207 | Diffusion de Spiracles | Effortless Skill | existant_maj | rdb_inferred | `Diffusion de Spiracles.wiki` |

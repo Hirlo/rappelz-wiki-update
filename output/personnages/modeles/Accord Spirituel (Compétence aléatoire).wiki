@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Accord Spirituel (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la quantité de PM gagnés avec les potions, les parchemins et la nourriture.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Accord Spirituel (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la quantité de PM gagnés avec les potions, les parchemins et la nourriture.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente la récupération de [[MP]] (objets) de
+|fx1magn = 20%
+|fx1pLvl = +20%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +35,12 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente la récupération de [[MP]] (objets) de
+|1fx1 = 20%
+|2fx1 = 40%
+|3fx1 = 60%
 
 <!-- prérequis par classe -->
 }}<noinclude>

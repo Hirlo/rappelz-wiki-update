@@ -811,8 +811,11 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block(f"Augmente {st_n} de", (v[1] + v[2]) * 100.0, v[2] * 100.0, is_pct=True)
         if v[13] > 0:
             add_block("Régénération", v[13] * 100.0, 0.0, is_pct=True)
-    if et == 32271 and v[13] > 0:
-        add_block("Bonus par niveau", v[13] * 100.0, v[13] * 100.0, is_pct=True)
+    if et == 32271:
+        if v[13] > 0:
+            add_block("Augmente la récupération de [[HP]] (objets) de", v[13] * 100.0, v[13] * 100.0, is_pct=True)
+        if v[15] > 0:
+            add_block("Augmente la récupération de [[MP]] (objets) de", v[15] * 100.0, v[15] * 100.0, is_pct=True)
     if et == 31001 and v[1] > 0:
         add_block("Bonus d'attaque", v[1] * 100.0, v[1] * 100.0, is_pct=True)
         if v[3] > 0:
