@@ -19,12 +19,17 @@
 |MPpLvl  = MP +45
 |MPcard  = MP -31
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Formule Soignante<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère périodiquement les HP des membres du groupe ainsi que ceux de leurs créatures pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Formule Soignante<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère périodiquement les HP des membres du groupe ainsi que ceux de leurs créatures pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
-|fx1card = 
+|fx1desc = Durée
+|fx1magn = 31s
+|fx1pLvl = +0
+|fx1card = +0.9s
+
+|fx2desc = Temps de recharge
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -40,9 +45,6 @@
 | 1mp = 995
 | 2mp = 1040
 | 3mp = 1085
-
-<!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = 

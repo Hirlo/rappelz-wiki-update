@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Attaque de l'Ombre Avancée<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compténce Attaque de l'Ombre lorsque vous tuez une cible dans votre tranche de niveau.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Attaque de l'Ombre Avancée<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compténce Attaque de l'Ombre lorsque vous tuez une cible dans votre tranche de niveau.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 18s
+|fx1pLvl = +18s
+|fx1card = 
+
+|fx2desc = Chances de déclenchement
+|fx2magn = 50%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 18s
+|2fx1 = 36s
+|3fx1 = 54s
+|0fx2 = Chances de déclenchement
+|1fx2 = 50%
+|2fx2 = 50%
+|3fx2 = 50%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = 

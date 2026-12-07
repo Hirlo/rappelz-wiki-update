@@ -19,7 +19,18 @@
 |MPpLvl  = MP +70
 |MPcard  = MP -50
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Boomerang Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Soigne tous les membres et créatures du groupe.<br>Les bonds réduiront l'efficacité des soins. Chaque membre ou créature du groupe ne peut être touché que par un bond.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Boomerang Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Soigne tous les membres et créatures du groupe.<br>Les bonds réduiront l'efficacité des soins. Chaque membre ou créature du groupe ne peut être touché que par un bond.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Puissance du soin
+|fx1magn = 15%
+|fx1pLvl = +0
+|fx1card = +2.5%
+
+|fx2desc = Nombre de cibles
+|fx2magn = 8
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -28,6 +39,12 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1570
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Puissance du soin
+|1fx1 = 15%
+|0fx2 = Nombre de cibles
+|1fx2 = 8
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Cérémonie Magique]] Lv2

@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité Défensive Totale<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accorde un effet sur le temps avec une certaine probabilité lorsque vous êtes attaqué. Le taux d'activation de l'effet augmente en même temps que le niveau de la compétence.<br>Cumulable jusqu'à 5 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité Défensive Totale<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accorde un effet sur le temps avec une certaine probabilité lorsque vous êtes attaqué. Le taux d'activation de l'effet augmente en même temps que le niveau de la compétence.<br>Cumulable jusqu'à 5 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 22%
+|fx1pLvl = +2%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 20s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 22%
+|2fx1 = 24%
+|3fx1 = 26%
+|4fx1 = 28%
+|5fx1 = 30%
+|6fx1 = 32%
+|7fx1 = 34%
+|8fx1 = 36%
+|9fx1 = 38%
+|10fx1 = 40%
+|0fx2 = Durée de l'effet
+|1fx2 = 20s
+|2fx2 = 20s
+|3fx2 = 20s
+|4fx2 = 20s
+|5fx2 = 20s
+|6fx2 = 20s
+|7fx2 = 20s
+|8fx2 = 20s
+|9fx2 = 20s
+|10fx2 = 20s
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Garde Défensive]] Lv1

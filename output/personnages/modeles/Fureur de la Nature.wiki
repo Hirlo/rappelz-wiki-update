@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur de la Nature<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de Amplification de Gravité à un certain taux lorsque vous effectuez des attaques normales.  Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur de la Nature<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de Amplification de Gravité à un certain taux lorsque vous effectuez des attaques normales.  Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 1s
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Chances de déclenchement
+|fx2magn = 10%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 1s
+|2fx1 = 1s
+|3fx1 = 1s
+|4fx1 = 1s
+|5fx1 = 1s
+|6fx1 = 1s
+|7fx1 = 1s
+|8fx1 = 1s
+|9fx1 = 1s
+|10fx1 = 1s
+|0fx2 = Chances de déclenchement
+|1fx2 = 10%
+|2fx2 = 10%
+|3fx2 = 10%
+|4fx2 = 10%
+|5fx2 = 10%
+|6fx2 = 10%
+|7fx2 = 10%
+|8fx2 = 10%
+|9fx2 = 10%
+|10fx2 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Créature Magique]] Lv1

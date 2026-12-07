@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Second Souffle<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques lorsque la santé de la cible atteint un certain seuil.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Second Souffle<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques lorsque la santé de la cible atteint un certain seuil.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Bonus principal
+|fx1magn = 15%
+|fx1pLvl = +5%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +35,12 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Bonus principal
+|1fx1 = 15%
+|2fx1 = 20%
+|3fx1 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = 

@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement d'Endurance<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne un effet lorsque l'adversaire est tué ou que de l'expérience est gagnée. Ne fonctionne que sur les adversaires dans votre tranche de niveau.<br>Cumulable jusqu'à 99 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement d'Endurance<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne un effet lorsque l'adversaire est tué ou que de l'expérience est gagnée. Ne fonctionne que sur les adversaires dans votre tranche de niveau.<br>Cumulable jusqu'à 99 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 10%
+|fx1pLvl = +10%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 360s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 10%
+|2fx1 = 20%
+|3fx1 = 30%
+|4fx1 = 40%
+|5fx1 = 50%
+|6fx1 = 60%
+|7fx1 = 70%
+|8fx1 = 80%
+|9fx1 = 90%
+|10fx1 = 100%
+|0fx2 = Durée de l'effet
+|1fx2 = 360s
+|2fx2 = 360s
+|3fx2 = 360s
+|4fx2 = 360s
+|5fx2 = 360s
+|6fx2 = 360s
+|7fx2 = 360s
+|8fx2 = 360s
+|9fx2 = 360s
+|10fx2 = 360s
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1

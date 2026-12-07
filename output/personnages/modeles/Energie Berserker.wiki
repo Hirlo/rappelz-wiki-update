@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Énergie de Berserker<God of fight(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Compétence passive qui augmente la force et la vitalité lors de l'attaque.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée à l'objet et à la compétence.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Énergie de Berserker<God of fight(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Compétence passive qui augmente la force et la vitalité lors de l'attaque.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée à l'objet et à la compétence.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 5%
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 120s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 5%
+|2fx1 = 5%
+|3fx1 = 5%
+|0fx2 = Durée de l'effet
+|1fx2 = 120s
+|2fx2 = 120s
+|3fx2 = 120s
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = 

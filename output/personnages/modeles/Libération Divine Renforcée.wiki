@@ -19,13 +19,7 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Libération Divine Renforcée<Saint(version:7.3)>  Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Libération Divine.<#ffffff><BR><size:6><BR><size:10> -->
-<!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
-|fx1card = 
-
+<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Libération Divine Renforcée<Saint(version:7.3)>  Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Libération Divine.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -47,9 +41,6 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
-
-<!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Libération Divine]] Lv1

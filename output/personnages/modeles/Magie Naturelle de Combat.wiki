@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Naturelle de Combat<Magus> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilisez votre maîtrise des éléments pour créer des vents brûlants. L'utilisation du Souffle Faucheur réduit le temps de recharge de Flamme Ecorchante.<BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Naturelle de Combat<Magus> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilisez votre maîtrise des éléments pour créer des vents brûlants. L'utilisation du Souffle Faucheur réduit le temps de recharge de Flamme Ecorchante.<BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 0.2s
+|fx1pLvl = +0.2s
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 0.2s
+|2fx1 = 0.4s
+|3fx1 = 0.6s
+|4fx1 = 0.8s
+|5fx1 = 1s
+|6fx1 = 1.2s
+|7fx1 = 1.4s
+|8fx1 = 1.6s
+|9fx1 = 1.8s
+|10fx1 = 2s
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv1

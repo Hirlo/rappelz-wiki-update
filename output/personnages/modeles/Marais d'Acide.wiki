@@ -36,6 +36,11 @@
 |fx3pLvl = +100
 |fx3card = +0
 
+|fx4desc = 
+|fx4magn = 
+|fx4pLvl = 
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2

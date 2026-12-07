@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ruse d'Exécution<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc><br>Inflige un effet sur le temps à votre cible en l'attaquant.<br>Peut être cumulé jusqu'à 2 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ruse d'Exécution<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc><br>Inflige un effet sur le temps à votre cible en l'attaquant.<br>Peut être cumulé jusqu'à 2 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 0.4%
+|fx1pLvl = +0.2%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -35,6 +46,22 @@
 | 4jp = 6035000
 | 5jp = 17613000
 | 6jp = 51402000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 0.4%
+|2fx1 = 0.6%
+|3fx1 = 0.8%
+|4fx1 = 1%
+|5fx1 = 1.2%
+|6fx1 = 1.4%
+|0fx2 = Durée de l'effet
+|1fx2 = 30s
+|2fx2 = 30s
+|3fx2 = 30s
+|4fx2 = 30s
+|5fx2 = 30s
+|6fx2 = 30s
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Attaque de l'Ombre Avancée]] Lv1

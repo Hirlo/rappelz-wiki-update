@@ -19,12 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sablier<Archmage(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Tuer un ennemi de votre niveau peut réduire le temps de refroidissement de vos compétences. Cet effet est également déclenché lorsqu'un membre du groupe tue un ennemi.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sablier<Archmage(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Tuer un ennemi de votre niveau peut réduire le temps de refroidissement de vos compétences. Cet effet est également déclenché lorsqu'un membre du groupe tue un ennemi.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 56.5%
+|fx1pLvl = +6.5%
 |fx1card = 
+
+|fx2desc = Chances de déclenchement
+|fx2magn = 0.27%
+|fx2pLvl = +0
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -51,7 +56,28 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 56.5%
+|2fx1 = 63%
+|3fx1 = 69.5%
+|4fx1 = 76%
+|5fx1 = 82.5%
+|6fx1 = 89%
+|7fx1 = 95.5%
+|8fx1 = 102%
+|9fx1 = 108.5%
+|10fx1 = 115%
+|0fx2 = Chances de déclenchement
+|1fx2 = 0.27%
+|2fx2 = 0.27%
+|3fx2 = 0.27%
+|4fx2 = 0.27%
+|5fx2 = 0.27%
+|6fx2 = 0.27%
+|7fx2 = 0.27%
+|8fx2 = 0.27%
+|9fx2 = 0.27%
+|10fx2 = 0.27%
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Trou Noir]] Lv1

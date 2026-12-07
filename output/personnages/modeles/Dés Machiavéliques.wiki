@@ -19,12 +19,17 @@
 |MPpLvl  = MP +50
 |MPcard  = MP -9
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Dés Machiavéliques<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Roulez les dés et octroyez aléatoirement à votre groupe soit un bienfait, soit un malus pour la durée de l'effet.<br>Augmente ou diminue aléatoirement l'Attaque, l'Attaque Magique, la Vitesse d'Incantation et la Rapidité d'Attaque.<br>Faites vos jeux !<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Dés Machiavéliques<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Roulez les dés et octroyez aléatoirement à votre groupe soit un bienfait, soit un malus pour la durée de l'effet.<br>Augmente ou diminue aléatoirement l'Attaque, l'Attaque Magique, la Vitesse d'Incantation et la Rapidité d'Attaque.<br>Faites vos jeux !<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
-|fx1card = 
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +3min
+
+|fx2desc = Temps de recharge
+|fx2magn = 16min
+|fx2pLvl = +0
+|fx2card = -2.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,9 +39,6 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 310
-
-<!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Bénédiction du Ciel]] Lv2

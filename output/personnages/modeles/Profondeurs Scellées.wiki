@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Profondeurs Scellées<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la résistance à l'effet : Scellé.<br>Vous serez immunisé à l'effet au dernier niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Profondeurs Scellées<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la résistance à l'effet : Scellé.<br>Vous serez immunisé à l'effet au dernier niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Effet par niveau
+|fx1magn = 10%
+|fx1pLvl = +10%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Effet par niveau
+|1fx1 = 10%
+|2fx1 = 20%
+|3fx1 = 30%
+|4fx1 = 40%
+|5fx1 = 50%
+|6fx1 = 60%
+|7fx1 = 70%
+|8fx1 = 80%
+|9fx1 = 90%
+|10fx1 = 100%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv1

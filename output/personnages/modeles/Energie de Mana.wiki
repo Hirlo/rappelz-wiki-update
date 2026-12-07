@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie de Mana<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne un effet sur le temps qui régénère la Mana lorsque l'adversaire est tué ou que de l'expérience est gagnée.<br>Ne fonctionne que sur les adversaires dans votre tranche de niveau (15 niveaux de plus + ou -).<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie de Mana<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne un effet sur le temps qui régénère la Mana lorsque l'adversaire est tué ou que de l'expérience est gagnée.<br>Ne fonctionne que sur les adversaires dans votre tranche de niveau (15 niveaux de plus + ou -).<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 100%
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 300s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 100%
+|2fx1 = 100%
+|3fx1 = 100%
+|0fx2 = Durée de l'effet
+|1fx2 = 300s
+|2fx2 = 300s
+|3fx2 = 300s
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = 

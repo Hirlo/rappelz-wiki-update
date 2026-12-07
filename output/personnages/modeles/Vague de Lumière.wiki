@@ -19,12 +19,17 @@
 |MPpLvl  = MP +40
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague de Lumière<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque à distance. Attaque les ennemis à portée à l'aide d'une vague de lumière.<br>Peut être utilisé à la fois sur 7 cibles maximum.<Change to Normal Skill><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague de Lumière<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque à distance. Attaque les ennemis à portée à l'aide d'une vague de lumière.<br>Peut être utilisé à la fois sur 7 cibles maximum.<Change to Normal Skill><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
-|fx1card = 
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 205%
+|fx1pLvl = +40%
+|fx1card = +20%
+
+|fx2desc = Dégâts de base
+|fx2magn = 93.4
+|fx2pLvl = +15.4
+|fx2card = +20
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -63,7 +68,28 @@
 |10mp = 780
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 205%
+|2fx1 = 245%
+|3fx1 = 285%
+|4fx1 = 325%
+|5fx1 = 365%
+|6fx1 = 405%
+|7fx1 = 445%
+|8fx1 = 485%
+|9fx1 = 525%
+|10fx1 = 565%
+|0fx2 = Dégâts de base
+|1fx2 = 93.4
+|2fx2 = 108.8
+|3fx2 = 124.2
+|4fx2 = 139.6
+|5fx2 = 155
+|6fx2 = 170.4
+|7fx2 = 185.8
+|8fx2 = 201.2
+|9fx2 = 216.6
+|10fx2 = 232
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Masque Magique]] Lv1

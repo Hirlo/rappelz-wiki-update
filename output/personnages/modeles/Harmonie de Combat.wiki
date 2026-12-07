@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Harmonie de Combat<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance de diminuer le temps de Recharge des compétences Coup Empoisonné et Flèches Percantes lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Harmonie de Combat<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance de diminuer le temps de Recharge des compétences Coup Empoisonné et Flèches Percantes lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 0.5s
+|fx1pLvl = +0.5s
+|fx1card = 
+
+|fx2desc = Chances de déclenchement
+|fx2magn = 25%
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 0.5s
+|2fx1 = 1s
+|3fx1 = 1.5s
+|0fx2 = Chances de déclenchement
+|1fx2 = 25%
+|2fx2 = 25%
+|3fx2 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = 

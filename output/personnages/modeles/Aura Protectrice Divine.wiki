@@ -19,12 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura Protectrice Divine<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'obtenir un effet protecteur temporaire lorsque vous êtes attaqué. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura Protectrice Divine<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'obtenir un effet protecteur temporaire lorsque vous êtes attaqué. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
+|fx1desc = Chances de déclenchement
+|fx1magn = 3%
+|fx1pLvl = +3%
 |fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 3.4s
+|fx2pLvl = +0
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -51,7 +56,28 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
+|0fx1 = Chances de déclenchement
+|1fx1 = 3%
+|2fx1 = 6%
+|3fx1 = 9%
+|4fx1 = 12%
+|5fx1 = 15%
+|6fx1 = 18%
+|7fx1 = 21%
+|8fx1 = 24%
+|9fx1 = 27%
+|10fx1 = 30%
+|0fx2 = Durée de l'effet
+|1fx2 = 3.4s
+|2fx2 = 3.4s
+|3fx2 = 3.4s
+|4fx2 = 3.4s
+|5fx2 = 3.4s
+|6fx2 = 3.4s
+|7fx2 = 3.4s
+|8fx2 = 3.4s
+|9fx2 = 3.4s
+|10fx2 = 3.4s
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Malice d'Ange]] Lv1

@@ -19,11 +19,11 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction du Ciel<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la consommation de mana pour toutes les compétences mis à part les compétences consommant de la Mana régulièrement.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction du Ciel<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la consommation de mana pour toutes les compétences mis à part les compétences consommant de la Mana régulièrement.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
+|fx1desc = Réduction
+|fx1magn = 15%
+|fx1pLvl = +0
 |fx1card = 
 
 <!-- niveaux de compétence -->
@@ -37,7 +37,10 @@
 | 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
+|0fx1 = Réduction
+|1fx1 = 15%
+|2fx1 = 15%
+|3fx1 = 15%
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = 

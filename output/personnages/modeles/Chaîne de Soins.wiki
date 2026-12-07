@@ -19,12 +19,17 @@
 |MPpLvl  = MP +80
 |MPcard  = MP -21
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chaîne de Soins<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Lance un sort de guérison qui bondit d'un membre du groupe à l'autre jusqu'à un maximum de 8 fois.<Change to Normal Skill><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chaîne de Soins<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Lance un sort de guérison qui bondit d'un membre du groupe à l'autre jusqu'à un maximum de 8 fois.<Change to Normal Skill><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
-|fx1card = 
+|fx1desc = Puissance du soin
+|fx1magn = 13%
+|fx1pLvl = +8%
+|fx1card = +1.5%
+
+|fx2desc = Nombre de cibles
+|fx2magn = 2.5
+|fx2pLvl = +0.5
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -63,7 +68,28 @@
 |10mp = 1405
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
+|0fx1 = Puissance du soin
+|1fx1 = 13%
+|2fx1 = 21%
+|3fx1 = 29%
+|4fx1 = 37%
+|5fx1 = 45%
+|6fx1 = 53%
+|7fx1 = 61%
+|8fx1 = 69%
+|9fx1 = 77%
+|10fx1 = 85%
+|0fx2 = Nombre de cibles
+|1fx2 = 2.5
+|2fx2 = 3
+|3fx2 = 3.5
+|4fx2 = 4
+|5fx2 = 4.5
+|6fx2 = 5
+|7fx2 = 5.5
+|8fx2 = 6
+|9fx2 = 6.5
+|10fx2 = 7
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Formule Soignante]] Lv1

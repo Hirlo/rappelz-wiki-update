@@ -233,28 +233,30 @@ def translate_fx_desc(text: str) -> str:
 
 def extract_fx_blocks(params: dict[str, str], translate: bool = False) -> tuple[list[dict], dict[str, str]]:
     """Extract fx1..fx6 incremental blocks and 0fx1..Nfx6 cumulative values, ignoring empty placeholders."""
-    inc_blocks = []
-    for k in range(1, 7):
-        desc = params.get(f"fx{k}desc", "")
-        magn = params.get(f"fx{k}magn", "")
-        plvl = params.get(f"fx{k}pLvl", "")
-        card = params.get(f"fx{k}card", "")
-        if is_placeholder(desc) and not any((magn, plvl, card)):
-            continue
-        if is_placeholder(desc):
-            desc = ""
-        if any((desc, magn, plvl, card)):
-            inc_blocks.append({
-                "idx": k,
-                "desc": translate_fx_desc(desc) if translate else desc,
-                "magn": magn,
-                "pLvl": plvl,
-                "card": card,
-            })
     cum_params = {}
     for k, v in params.items():
         if re.match(r"^\d+fx[1-6]$", k) and v and not is_placeholder(v):
             cum_params[k] = translate_fx_desc(v) if (translate and k.startswith("0fx")) else v
+
+    inc_blocks = []
+    for k in range(1, 7):
+        desc = params.get(f"fx{k}desc", "").strip()
+        magn = params.get(f"fx{k}magn", "").strip()
+        plvl = params.get(f"fx{k}pLvl", "").strip()
+        card = params.get(f"fx{k}card", "").strip()
+        has_cum_vals = any(re.match(rf"^[1-9]\d*fx{k}$", ck) for ck in cum_params)
+        # Skip dummy blocks with no actual numbers (e.g. fx1desc="Effet" with empty magn/pLvl/card and no 1fx1..Nfx1)
+        if not any((magn, plvl, card)) and not has_cum_vals:
+            continue
+        if is_placeholder(desc):
+            desc = ""
+        inc_blocks.append({
+            "idx": k,
+            "desc": translate_fx_desc(desc) if translate else desc,
+            "magn": magn,
+            "pLvl": plvl,
+            "card": card,
+        })
     return inc_blocks, cum_params
 
 
@@ -355,6 +357,44 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int) -> tuple[l
     # 4. Toggle Aura upkeep (701, 702)
     if et in (701, 702) and v[0] > 0:
         add_block("Coût d'entretien (MP) par tick", v[0], v[1], v[2], unit=" MP")
+
+    # 4b. Passive proc skills (10048..10056): proc chance (v[6] + v[7]*lv) & state duration (v[4] or v[5])
+    if et in (10048, 10049, 10050, 10051, 10052, 10054, 10056):
+        if v[6] > 0 or v[7] > 0:
+            add_block("Chances de déclenchement", v[6] + v[7], v[7], is_pct=True)
+        dur_s = v[4] if v[4] > 0 else v[5]
+        if dur_s > 0:
+            add_block("Durée de l'effet", dur_s, 0.0, unit="s")
+
+    # 4c. State resistance / duration boost (32183)
+    if et == 32183 and (abs(v[1]) > 1e-6 or abs(v[2]) > 1e-6):
+        add_block("Effet par niveau", (v[1] + v[2]) * 100.0, v[2] * 100.0, is_pct=True)
+
+    # 4d. Cooldown reduction passives (10063, 10065, 32281)
+    if et in (10063, 10065, 32281):
+        if v[4] < 0 or v[5] < 0:
+            add_block("Réduction du temps de recharge", abs(v[4] + v[5]), abs(v[5]), unit="s")
+        elif v[1] < 0 or v[2] < 0:
+            is_pct = abs(v[1]) <= 1.0 and abs(v[2]) <= 1.0
+            mult = 100.0 if is_pct else 1.0
+            add_block("Réduction du temps de recharge", abs(v[1] + v[2]) * mult, abs(v[2]) * mult, is_pct=is_pct, unit="" if is_pct else "s")
+        if 0 < v[10] <= 100:
+            add_block("Chances de déclenchement", v[10], 0.0, is_pct=True)
+
+    # 4e. Multi-target healing (32063: Chaîne de Soins, Soins Boomerang)
+    if et == 32063 and (v[0] > 0 or v[1] > 0):
+        add_block("Puissance du soin", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
+        if v[4] > 0:
+            add_block("Nombre de cibles", v[4] + v[5], v[5])
+
+    # 4f. Percentage reduction / threshold bonus (32171, 32202)
+    if et == 32171 and v[8] < 0:
+        add_block("Réduction", abs(v[8]) * 100.0, 0.0, is_pct=True)
+    if et == 32202:
+        if v[2] > 0 or v[3] > 0:
+            add_block("Bonus principal", (v[2] + v[3]) * 100.0, v[3] * 100.0, is_pct=True)
+        elif v[4] > 0:
+            add_block("Bonus principal", v[4] * 100.0, 0.0, is_pct=True)
 
     # 5. State effects from db_tenacity.rdb (STATE_PARAMETER_INCREASE=1, STATE_PARAMETER_AMPLIFY=2)
     if state and state["effect_type"] in (1, 2):

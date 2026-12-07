@@ -19,12 +19,22 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître Circulaire<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la consommation de Mana pour toutes les compétences mis à part les compétences consommant de la Mana périodiquement.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître Circulaire<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la consommation de Mana pour toutes les compétences mis à part les compétences consommant de la Mana périodiquement.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction
+|fx1magn = 40%
+|fx1pLvl = +0
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction
+|1fx1 = 40%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = [[Harmonie de Combat]] Lv2

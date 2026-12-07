@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Liens Sacrés : Armure Bestiale<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accorde un effet sur le temps lorsque vous êtes attaqué. Le taux d'activation de l'effet augmente en même temps que le niveau de la compétence.<br>Cumulable jusqu'à 5 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Liens Sacrés : Armure Bestiale<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accorde un effet sur le temps lorsque vous êtes attaqué. Le taux d'activation de l'effet augmente en même temps que le niveau de la compétence.<br>Cumulable jusqu'à 5 fois.<BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 1.5%
+|fx1pLvl = +0.5%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 60s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 1.5%
+|2fx1 = 2%
+|3fx1 = 2.5%
+|4fx1 = 3%
+|5fx1 = 3.5%
+|6fx1 = 4%
+|7fx1 = 4.5%
+|8fx1 = 5%
+|9fx1 = 5.5%
+|10fx1 = 6%
+|0fx2 = Durée de l'effet
+|1fx2 = 60s
+|2fx2 = 60s
+|3fx2 = 60s
+|4fx2 = 60s
+|5fx2 = 60s
+|6fx2 = 60s
+|7fx2 = 60s
+|8fx2 = 60s
+|9fx2 = 60s
+|10fx2 = 60s
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv1

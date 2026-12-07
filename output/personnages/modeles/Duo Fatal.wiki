@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Duo Fatal<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'augmenter la Force de Critique pendant une courte durée lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Duo Fatal<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'augmenter la Force de Critique pendant une courte durée lorsque vous attaquez. Le taux d'activation augmente en même temps que le niveau de la compétence.<br> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 25%
+|fx1pLvl = +25%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 180s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 25%
+|2fx1 = 50%
+|3fx1 = 75%
+|0fx2 = Durée de l'effet
+|1fx2 = 180s
+|2fx2 = 180s
+|3fx2 = 180s
 
 <!-- prérequis par classe -->
 |preSkill.Héros = 

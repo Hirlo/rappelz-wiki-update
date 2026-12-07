@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Liens Sacrés : Croyance Ultime<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'augmenter la résistance aux coups lorsque les HP du personnage descendent sous un certain montant.<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Liens Sacrés : Croyance Ultime<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Octroie une chance d'augmenter la résistance aux coups lorsque les HP du personnage descendent sous un certain montant.<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 27.5%
+|fx1pLvl = +2.5%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +54,30 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 27.5%
+|2fx1 = 30%
+|3fx1 = 32.5%
+|4fx1 = 35%
+|5fx1 = 37.5%
+|6fx1 = 40%
+|7fx1 = 42.5%
+|8fx1 = 45%
+|9fx1 = 47.5%
+|10fx1 = 50%
+|0fx2 = Durée de l'effet
+|1fx2 = 10s
+|2fx2 = 10s
+|3fx2 = 10s
+|4fx2 = 10s
+|5fx2 = 10s
+|6fx2 = 10s
+|7fx2 = 10s
+|8fx2 = 10s
+|9fx2 = 10s
+|10fx2 = 10s
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv1

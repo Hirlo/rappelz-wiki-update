@@ -19,12 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Malice d'Ange<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous octroie une chance d'augmenter temporairement l'Intelligence et l'Attaque Magique lorsque vous lancez des attaques magiques. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Malice d'Ange<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous octroie une chance d'augmenter temporairement l'Intelligence et l'Attaque Magique lorsque vous lancez des attaques magiques. Le taux d'activation augmente en même temps que le niveau de la compétence.<br>Peut être cumulé jusqu'à 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Effet
-|fx1magn = 
-|fx1pLvl = 
+|fx1desc = Chances de déclenchement
+|fx1magn = 2%
+|fx1pLvl = +2%
 |fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -37,7 +42,14 @@
 | 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Temps de recharge
+|0fx1 = Chances de déclenchement
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|0fx2 = Durée de l'effet
+|1fx2 = 30s
+|2fx2 = 30s
+|3fx2 = 30s
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = 

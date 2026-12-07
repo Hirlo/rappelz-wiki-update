@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact de Surate<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'obtenir le bienfait Impact de Surate lorsque vous attaquez.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact de Surate<Spector(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'obtenir le bienfait Impact de Surate lorsque vous attaquez.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 2.5%
+|fx1pLvl = +2.5%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 5s
+|fx2pLvl = +0
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -31,6 +42,18 @@
 | 2jp = 4279000
 | 3jp = 15609000
 | 4jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 2.5%
+|2fx1 = 5%
+|3fx1 = 7.5%
+|4fx1 = 10%
+|0fx2 = Durée de l'effet
+|1fx2 = 5s
+|2fx2 = 5s
+|3fx2 = 5s
+|4fx2 = 5s
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Attaque de l'Ombre Avancée]] Lv1

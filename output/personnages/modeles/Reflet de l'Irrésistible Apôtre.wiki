@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Reflet de l'Apôtre<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit le temps de Recharge de la compétence Pétrification Désespérée à chaque utilisation de Réflexion de l'Ame ou Réflexion du Corps.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Reflet de l'Apôtre<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit le temps de Recharge de la compétence Pétrification Désespérée à chaque utilisation de Réflexion de l'Ame ou Réflexion du Corps.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 6s
+|fx1pLvl = +6s
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 6s
+|2fx1 = 12s
+|3fx1 = 18s
+|4fx1 = 24s
+|5fx1 = 30s
+|6fx1 = 36s
+|7fx1 = 42s
+|8fx1 = 48s
+|9fx1 = 54s
+|10fx1 = 60s
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Cérémonie Magique]] Lv1
