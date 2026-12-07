@@ -230,19 +230,33 @@ def translate_fx_desc(text: str) -> str:
     return " ".join(out.split()).strip()
 
 
+def strip_noinclude(s: str) -> str:
+    if not s:
+        return ""
+    return re.sub(r"<noinclude>.*?</noinclude>", "", s, flags=re.I | re.S).strip()
+
+
 def extract_fx_blocks(params: dict[str, str], translate: bool = False) -> tuple[list[dict], dict[str, str]]:
     """Extract fx1..fx6 incremental blocks and 0fx1..Nfx6 cumulative values, ignoring empty placeholders."""
     cum_params = {}
     for k, v in params.items():
-        if re.match(r"^\d+fx[1-6]$", k) and v and not is_placeholder(v):
-            cum_params[k] = translate_fx_desc(v) if (translate and k.startswith("0fx")) else v
+        if re.match(r"^\d+fx[1-6]$", k):
+            cv = strip_noinclude(v)
+            if cv and not is_placeholder(cv):
+                cum_params[k] = translate_fx_desc(cv) if (translate and k.startswith("0fx")) else cv
 
     inc_blocks = []
     for k in range(1, 7):
-        desc = params.get(f"fx{k}desc", "").strip()
-        magn = params.get(f"fx{k}magn", "").strip()
-        plvl = params.get(f"fx{k}pLvl", "").strip()
-        card = params.get(f"fx{k}card", "").strip()
+        desc = strip_noinclude(params.get(f"fx{k}desc", ""))
+        magn = strip_noinclude(params.get(f"fx{k}magn", ""))
+        plvl = strip_noinclude(params.get(f"fx{k}pLvl", ""))
+        card = strip_noinclude(params.get(f"fx{k}card", ""))
+        if is_placeholder(magn):
+            magn = ""
+        if is_placeholder(plvl):
+            plvl = ""
+        if is_placeholder(card):
+            card = ""
         has_cum_vals = any(re.match(rf"^[1-9]\d*fx{k}$", ck) for ck in cum_params)
         # Skip dummy blocks with no actual numbers (e.g. fx1desc="Effet" with empty magn/pLvl/card and no 1fx1..Nfx1)
         if not any((magn, plvl, card)) and not has_cum_vals:

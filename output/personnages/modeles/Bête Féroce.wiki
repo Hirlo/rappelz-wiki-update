@@ -19,17 +19,32 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bête Féroce<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement de façon temporaire votre Attaque, votre Taux de Critique et votre Force de Critique tout en infligeant un malus de Vitesse à votre cible.<br>Afin de pouvoir activer cette compétence, il vous faut avoir accumulé 5 charges de Puissance du Métamorphe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bête Féroce<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement de façon temporaire votre Attaque, votre Taux de Critique et votre Force de Critique tout en infligeant un malus de Vitesse à votre cible.<br>Afin de pouvoir activer cette compétence, il vous faut avoir accumulé 5 charges de Puissance du Métamorphe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = 
-|fx1magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
-|fx1pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
-|fx1card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+|fx1desc = Augmente [[Att.Phys]] (lanceur) de
+|fx1magn = 2000
+|fx1pLvl = +0
+|fx1card = 
 
-|fx2desc = 
-|fx2magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
-|fx2pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
-|fx2card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+|fx2desc = Augmente Taux critique (lanceur) de
+|fx2magn = 10
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente Taux régénération MP (lanceur) de
+|fx3magn = 30
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Réduit Vitesse de déplacement (cible) de
+|fx4magn = 70%
+|fx4pLvl = +0
+|fx4card = 
+
+|fx5desc = Temps de recharge
+|fx5magn = 1min
+|fx5pLvl = +nans
+|fx5card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +81,52 @@
 | 8mp = 380
 | 9mp = 400
 |10mp = 420
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] (lanceur) de
+|1fx1 = 2000
+|2fx1 = 2000
+|3fx1 = 2000
+|4fx1 = 2000
+|5fx1 = 2000
+|6fx1 = 2000
+|7fx1 = 2000
+|8fx1 = 2000
+|9fx1 = 2000
+|10fx1 = 2000
+|0fx2 = Augmente Taux critique (lanceur) de
+|1fx2 = 10
+|2fx2 = 10
+|3fx2 = 10
+|4fx2 = 10
+|5fx2 = 10
+|6fx2 = 10
+|7fx2 = 10
+|8fx2 = 10
+|9fx2 = 10
+|10fx2 = 10
+|0fx3 = Augmente Taux régénération MP (lanceur) de
+|1fx3 = 30
+|2fx3 = 30
+|3fx3 = 30
+|4fx3 = 30
+|5fx3 = 30
+|6fx3 = 30
+|7fx3 = 30
+|8fx3 = 30
+|9fx3 = 30
+|10fx3 = 30
+|0fx4 = Réduit Vitesse de déplacement (cible) de
+|1fx4 = 70%
+|2fx4 = 70%
+|3fx4 = 70%
+|4fx4 = 70%
+|5fx4 = 70%
+|6fx4 = 70%
+|7fx4 = 70%
+|8fx4 = 70%
+|9fx4 = 70%
+|10fx4 = 70%
 
 <!-- prérequis par classe -->
 |preSkill.Métamorphe = [[Instinct de Créature Maligne]] Lv1

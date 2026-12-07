@@ -19,17 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Faveur de la Bête<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Chance et la Force Critique pour les créatures de tous les membres du groupe.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Faveur de la Bête<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Chance et la Force Critique pour les créatures de tous les membres du groupe.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = 
-|fx1magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
-|fx1pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
-|fx1card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 5.5 MP
+|fx1pLvl = +1.5 MP
+|fx1card = 
 
-|fx2desc = 
-|fx2magn = <noinclude>  valeur au lvl1 de la compétence  </noinclude>
-|fx2pLvl = <noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
-|fx2card = <noinclude>  modification apporté par une carte de compétence  </noinclude>
+|fx2desc = Augmente Chance de
+|fx2magn = 17
+|fx2pLvl = +7
+|fx2card = 
+
+|fx3desc = Augmente Taux régénération MP de
+|fx3magn = 11.5
+|fx3pLvl = +1.5
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +71,41 @@
 | 8mp = 165
 | 9mp = 180
 |10mp = 195
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 5.5 MP
+|2fx1 = 7 MP
+|3fx1 = 8.5 MP
+|4fx1 = 10 MP
+|5fx1 = 11.5 MP
+|6fx1 = 13 MP
+|7fx1 = 14.5 MP
+|8fx1 = 16 MP
+|9fx1 = 17.5 MP
+|10fx1 = 19 MP
+|0fx2 = Augmente Chance de
+|1fx2 = 17
+|2fx2 = 24
+|3fx2 = 31
+|4fx2 = 38
+|5fx2 = 45
+|6fx2 = 52
+|7fx2 = 59
+|8fx2 = 66
+|9fx2 = 73
+|10fx2 = 80
+|0fx3 = Augmente Taux régénération MP de
+|1fx3 = 11.5
+|2fx3 = 13
+|3fx3 = 14.5
+|4fx3 = 16
+|5fx3 = 17.5
+|6fx3 = 19
+|7fx3 = 20.5
+|8fx3 = 22
+|9fx3 = 23.5
+|10fx3 = 25
 
 <!-- prérequis par classe -->
 |preSkill.Métamorphe = [[Rapidité de la Bête]] Lv1

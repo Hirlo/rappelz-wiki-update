@@ -19,17 +19,27 @@
 |MPpLvl  = MP +35
 |MPcard  = MP -55
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cercle de Magie<High Druid, Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque et d'Incantation des membres et créatures du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cercle de Magie<High Druid, Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque et d'Incantation des membres et créatures du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = 
-|fx1magn = <noinclude  </noinclude>  valeur au lvl1 de la compétence  </noinclude>
-|fx1pLvl = <noinclude  </noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
-|fx1card = <noinclude  </noinclude>  modification apporté par une carte de compétence  </noinclude>
+|fx1desc = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse / [[Att.Phys]] / [[Att.Mag]] / [[Déf.Phys]] / [[Déf.Mag]] / Vitesse d'attaque / Vitesse d'incantation / Précision / Précision Magique / Esquive / Résistance Magique / [[HP Max]] / [[MP Max]] de
+|fx1magn = 10.2%
+|fx1pLvl = +0.2%
+|fx1card = 
 
-|fx2desc = 
-|fx2magn = <noinclude  </noinclude>  valeur au lvl1 de la compétence  </noinclude>
-|fx2pLvl = <noinclude  </noinclude>  valeur supplémentaire entre le Lv1 et 2  </noinclude>
-|fx2card = <noinclude  </noinclude>  modification apporté par une carte de compétence  </noinclude>
+|fx2desc = Augmente Vitesse d'incantation / Vitesse de déplacement / Taux régénération MP de
+|fx2magn = 5%
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 45s
+|fx3pLvl = +0
+|fx3card = +1.5s
+
+|fx4desc = Temps de recharge
+|fx4magn = 750s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +76,30 @@
 | 8mp = 1480
 | 9mp = 1515
 |10mp = 1550
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse / [[Att.Phys]] / [[Att.Mag]] / [[Déf.Phys]] / [[Déf.Mag]] / Vitesse d'attaque / Vitesse d'incantation / Précision / Précision Magique / Esquive / Résistance Magique / [[HP Max]] / [[MP Max]] de
+|1fx1 = 10.2%
+|2fx1 = 10.4%
+|3fx1 = 10.6%
+|4fx1 = 10.8%
+|5fx1 = 11%
+|6fx1 = 11.2%
+|7fx1 = 11.4%
+|8fx1 = 11.6%
+|9fx1 = 11.8%
+|10fx1 = 12%
+|0fx2 = Augmente Vitesse d'incantation / Vitesse de déplacement / Taux régénération MP de
+|1fx2 = 5%
+|2fx2 = 5%
+|3fx2 = 5%
+|4fx2 = 5%
+|5fx2 = 5%
+|6fx2 = 5%
+|7fx2 = 5%
+|8fx2 = 5%
+|9fx2 = 5%
+|10fx2 = 5%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Enchantement Céleste]] Lv1
