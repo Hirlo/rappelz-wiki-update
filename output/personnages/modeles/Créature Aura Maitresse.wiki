@@ -36,7 +36,7 @@
 |fx3pLvl = +0.9%
 |fx3card = +0.4%
 
-|fx4desc = Augmente Taux régénération MP de
+|fx4desc = Augmente Force Critique de
 |fx4magn = 1.8%
 |fx4pLvl = +1.8%
 |fx4card = +0.8%
@@ -69,7 +69,7 @@
 |1fx3 = 1.9%
 |2fx3 = 2.8%
 |3fx3 = 3.7%
-|0fx4 = Augmente Taux régénération MP de
+|0fx4 = Augmente Force Critique de
 |1fx4 = 1.8%
 |2fx4 = 3.6%
 |3fx4 = 5.4%

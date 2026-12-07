@@ -1,0 +1,68 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Tromperie Angélique (Compétence aléatoire)
+|icon = [[Image:Tromperie Angélique (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = YVos sorts néfastes ont une chance d'augmenter votre intelligence et votre attaque magique. S'empile 3 fois.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tromperie Angélique (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>YVos sorts néfastes ont une chance d'augmenter votre intelligence et votre attaque magique. S'empile 3 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente Intelligence / [[Att.Mag]] de
+|fx3magn = 3%
+|fx3pLvl = +3%
+|fx3card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|0fx2 = Durée de l'effet
+|1fx2 = 30s
+|2fx2 = 30s
+|3fx2 = 30s
+|0fx3 = Augmente Intelligence / [[Att.Mag]] de
+|1fx3 = 3%
+|2fx3 = 6%
+|3fx3 = 9%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

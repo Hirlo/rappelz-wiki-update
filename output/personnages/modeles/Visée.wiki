@@ -21,7 +21,7 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Visée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques lors de vos attaques de base.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Taux régénération MP de
+|fx1desc = Augmente Force Critique de
 |fx1magn = 0.5%
 |fx1pLvl = +0.5%
 |fx1card = 
@@ -73,7 +73,7 @@
 |10mp = 180
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Taux régénération MP de
+|0fx1 = Augmente Force Critique de
 |1fx1 = 0.5%
 |2fx1 = 1%
 |3fx1 = 1.5%

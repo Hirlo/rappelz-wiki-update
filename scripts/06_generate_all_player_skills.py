@@ -563,11 +563,29 @@ STAT_BITMASK_FR = {
 }
 
 
-def decode_stat_mask(mask_val: float) -> str:
+HIGH_STAT_BITMASK_FR = {
+    1 << 1: "Résistance Feu",
+    1 << 2: "Résistance Eau",
+    1 << 3: "Résistance Vent",
+    1 << 4: "Résistance Terre",
+    1 << 5: "Résistance Lumière",
+    1 << 6: "Résistance Ombre",
+    1 << 8: "Portée d'attaque",
+    1 << 9: "Blocage parfait",
+    1 << 10: "Ignorance [[Déf.Phys]]",
+    1 << 11: "Ignorance [[Déf.Mag]]",
+    1 << 12: "Pénétration Physique",
+    1 << 13: "Pénétration Magique",
+    1 << 28: "Force Critique",
+}
+
+
+def decode_stat_mask(mask_val: float, high: bool = False) -> str:
     m = int(round(mask_val))
     if m <= 0:
         return ""
-    names = [label for bit, label in STAT_BITMASK_FR.items() if m & bit]
+    table = HIGH_STAT_BITMASK_FR if high else STAT_BITMASK_FR
+    names = [label for bit, label in table.items() if m & bit]
     return " / ".join(names)
 
 
@@ -599,12 +617,12 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             val = lv1_val + per_lv * (lv - 1)
             cum[f"{lv}fx{idx}"] = f"{fmt_num(val)}{suf}"
 
-    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022) — all slots (0, 3, 6, 9)
+    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022) — slots (0, 3) = low mask, slot (6) = high FLAG_ET_* mask
     if et in (3, 4, 10021, 10022):
-        for offset in (0, 3, 6, 9):
+        for offset in (0, 3, 6):
             if offset + 2 >= len(v):
                 break
-            stat_name = decode_stat_mask(v[offset])
+            stat_name = decode_stat_mask(v[offset], high=(offset == 6))
             if stat_name and (abs(v[offset + 1]) > 1e-6 or abs(v[offset + 2]) > 1e-6):
                 is_amp = et in (4, 10022) or (abs(v[offset + 1]) < 5 and abs(v[offset + 2]) < 2 and (v[offset + 1] != int(v[offset + 1]) or v[offset + 2] != int(v[offset + 2])))
                 mult = 100.0 if is_amp else 1.0
@@ -979,7 +997,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             mult = 100.0 if is_amp else 1.0
             fv = target_state["fvalue"]
             for offset in (0, 3, 6):
-                stat_name = decode_stat_mask(fv[offset])
+                stat_name = decode_stat_mask(fv[offset], high=(offset == 6))
                 if not stat_name:
                     continue
                 s_base = fv[offset + 1]
@@ -1086,7 +1104,8 @@ def build_skill_template(
                 if e["jp_ratio"] > 0:
                     jp_ratio = e["jp_ratio"]
 
-    # Exact French keywords required by Modèle:Skilltype on Wiki FR:
+    if not per_job and "(Compétence aléatoire)" in skill["name_fr"]:
+        max_lv = 3
     #   typeMagic: lumière, ombre, terre, eau, air, feu
     #   typeAttck: cac, distance, magie, piège, passif
     #   typeBenef: autobuff, toggle, ciblé
@@ -1390,6 +1409,11 @@ def main():
             key=lambda jid: len(tset & disp_sets[jid]) / max(1, len(tset | disp_sets[jid])),
         )
         tree_to_job[tid] = jobs_by_id[best_jid]
+
+    # Also include the 24 Master random PT passive skills ("(Compétence aléatoire)")
+    for s in skills:
+        if "(Compétence aléatoire)" in (s.get("name_fr") or ""):
+            all_player_skill_ids.add(s["id"])
 
     # 3. Generate all unique player Modèle:Compétence/*
     print("3. Generating all unique player Modèle:Compétence/* files...")

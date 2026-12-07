@@ -26,7 +26,7 @@
 |fx1pLvl = +90
 |fx1card = 
 
-|fx2desc = Augmente [[Déf.Phys]] de
+|fx2desc = Augmente Blocage parfait de
 |fx2magn = 1
 |fx2pLvl = +1
 |fx2card = 
@@ -49,7 +49,7 @@
 |2fx1 = 180
 |3fx1 = 270
 |4fx1 = 360
-|0fx2 = Augmente [[Déf.Phys]] de
+|0fx2 = Augmente Blocage parfait de
 |1fx2 = 1
 |2fx2 = 2
 |3fx2 = 3

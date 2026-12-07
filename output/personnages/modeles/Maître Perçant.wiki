@@ -31,7 +31,7 @@
 |fx2pLvl = +0
 |fx2card = 
 
-|fx3desc = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|fx3desc = Augmente Pénétration Physique / Pénétration Magique de
 |fx3magn = 1.5%
 |fx3pLvl = +0
 |fx3card = 
@@ -50,7 +50,7 @@
 |1fx1 = 250 MP
 |0fx2 = Augmente [[Att.Phys]] / [[Att.Mag]] de
 |1fx2 = 4.5%
-|0fx3 = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|0fx3 = Augmente Pénétration Physique / Pénétration Magique de
 |1fx3 = 1.5%
 
 <!-- prérequis par classe -->

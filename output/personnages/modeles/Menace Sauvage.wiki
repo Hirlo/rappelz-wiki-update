@@ -19,12 +19,12 @@
 |MPpLvl  = MP +1
 |MPcard  = 
 
-<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Menace Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la taille de la créature mais la rend enragée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Menace Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la taille de la créature mais la rend enragée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Att.Phys]] de
-|fx1magn = 95%
-|fx1pLvl = -10%
-|fx1card = 
+|fx1desc = durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +0.4s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,19 +61,6 @@
 | 8mp = 9
 | 9mp = 10
 |10mp = 11
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Att.Phys]] de
-|1fx1 = 95%
-|2fx1 = 85%
-|3fx1 = 75%
-|4fx1 = 65%
-|5fx1 = 55%
-|6fx1 = 45%
-|7fx1 = 35%
-|8fx1 = 25%
-|9fx1 = 15%
-|10fx1 = 5%
 
 <!-- prérequis par classe -->
 |preSkill.Dresseur = [[Guérison de Créature]] Lv1

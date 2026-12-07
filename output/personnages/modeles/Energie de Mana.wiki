@@ -36,7 +36,7 @@
 |fx3pLvl = +4%
 |fx3card = 
 
-|fx4desc = Augmente Vitesse d'incantation de
+|fx4desc = Augmente Pénétration Physique de
 |fx4magn = 30%
 |fx4pLvl = +0
 |fx4card = 
@@ -64,7 +64,7 @@
 |1fx3 = 4%
 |2fx3 = 8%
 |3fx3 = 12%
-|0fx4 = Augmente Vitesse d'incantation de
+|0fx4 = Augmente Pénétration Physique de
 |1fx4 = 30%
 |2fx4 = 30%
 |3fx4 = 30%

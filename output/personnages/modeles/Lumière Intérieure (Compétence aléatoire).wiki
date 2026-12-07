@@ -1,0 +1,68 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lumière Intérieure (Compétence aléatoire)
+|icon = [[Image:Lumière Intérieure (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente l'Ignorance Phy., la Puissance d'attaque magique et la Récupération de MP.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lumière Intérieure (Compétence aléatoire) Lv. #@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Ignorance Phy., la Puissance d'attaque magique et la Récupération de MP.<BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Mag]] de
+|fx1magn = 13.5%
+|fx1pLvl = +13.5%
+|fx1card = 
+
+|fx2desc = Augmente Régénération MP de
+|fx2magn = 30%
+|fx2pLvl = +30%
+|fx2card = 
+
+|fx3desc = Augmente Pénétration Magique de
+|fx3magn = 7.5%
+|fx3pLvl = +7.5%
+|fx3card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Mag]] de
+|1fx1 = 13.5%
+|2fx1 = 27%
+|3fx1 = 40.5%
+|0fx2 = Augmente Régénération MP de
+|1fx2 = 30%
+|2fx2 = 60%
+|3fx2 = 90%
+|0fx3 = Augmente Pénétration Magique de
+|1fx3 = 7.5%
+|2fx3 = 15%
+|3fx3 = 22.5%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

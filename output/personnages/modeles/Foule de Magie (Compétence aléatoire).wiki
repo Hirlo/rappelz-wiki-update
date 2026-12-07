@@ -1,0 +1,68 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Foule de Magie (Compétence aléatoire)
+|icon = [[Image:Foule de Magie (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 3min
+
+|tick = 
+|rnge = 
+|desc = Passif. Lorsque vous réussissez une attaque, un bienfait est appliqué. Plus le niveau de compétence est élevé, plus le taux d'activation augmente. Peut s'empiler jusqu'à 3 fois.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Foule de Magie (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Passif. Lorsque vous réussissez une attaque, un bienfait est appliqué. Plus le niveau de compétence est élevé, plus le taux d'activation augmente. <br> Peut s'empiler jusqu'à 3 fois. -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 7.5%
+|fx1pLvl = +7.5%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 180s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente Force / Intelligence de
+|fx3magn = 10%
+|fx3pLvl = +10%
+|fx3card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 7.5%
+|2fx1 = 15%
+|3fx1 = 22.5%
+|0fx2 = Durée de l'effet
+|1fx2 = 180s
+|2fx2 = 180s
+|3fx2 = 180s
+|0fx3 = Augmente Force / Intelligence de
+|1fx3 = 10%
+|2fx3 = 20%
+|3fx3 = 30%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

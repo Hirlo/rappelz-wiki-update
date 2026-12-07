@@ -31,7 +31,7 @@
 |fx2pLvl = +60
 |fx2card = +30
 
-|fx3desc = Augmente Taux régénération MP de
+|fx3desc = Augmente Force Critique de
 |fx3magn = 20
 |fx3pLvl = +5
 |fx3card = +2.5
@@ -41,7 +41,7 @@
 |fx4pLvl = +0.8%
 |fx4card = +0.4%
 
-|fx5desc = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|fx5desc = Augmente Pénétration Physique / Pénétration Magique de
 |fx5magn = 3.2%
 |fx5pLvl = +1.2%
 |fx5card = +0.6%
@@ -110,7 +110,7 @@
 |8fx2 = 480
 |9fx2 = 540
 |10fx2 = 600
-|0fx3 = Augmente Taux régénération MP de
+|0fx3 = Augmente Force Critique de
 |1fx3 = 20
 |2fx3 = 25
 |3fx3 = 30
@@ -132,7 +132,7 @@
 |8fx4 = 10.4%
 |9fx4 = 11.2%
 |10fx4 = 12%
-|0fx5 = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|0fx5 = Augmente Pénétration Physique / Pénétration Magique de
 |1fx5 = 3.2%
 |2fx5 = 4.4%
 |3fx5 = 5.6%

@@ -1,0 +1,59 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Raison d'Être (Compétence aléatoire)
+|icon = [[Image:Raison d'Être (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Passif. Les PV max. augmentent en fonction d'un certain montant de Déf.Phy.Atq. Phy. Atq. Mag augmente d'un certain montant de PV max.Les PV max. et le % d'augmentation des PV ne sont pas affectés par cette compétence.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Raison d'Être (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Passif. Les PV max. augmentent en fonction d'un certain montant de Déf.Phy.<br>Atq. Phy. Atq. Mag augmente d'un certain montant de PV max.<br>Les PV max. et le % d'augmentation des PV ne sont pas affectés par cette compétence. -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[HP Max]] (% de [[Déf.Phys]])
+|fx1magn = 200%
+|fx1pLvl = +50%
+|fx1card = 
+
+|fx2desc = Augmente [[Att.Phys]] / [[Att.Mag]] (% de [[HP Max]])
+|fx2magn = 7.8%
+|fx2pLvl = +2.8%
+|fx2card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP Max]] (% de [[Déf.Phys]])
+|1fx1 = 200%
+|2fx1 = 250%
+|3fx1 = 300%
+|0fx2 = Augmente [[Att.Phys]] / [[Att.Mag]] (% de [[HP Max]])
+|1fx2 = 7.8%
+|2fx2 = 10.6%
+|3fx2 = 13.4%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

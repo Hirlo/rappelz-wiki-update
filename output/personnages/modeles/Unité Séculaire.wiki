@@ -36,7 +36,7 @@
 |fx3pLvl = +6%
 |fx3card = +2%
 
-|fx4desc = Augmente [[Déf.Mag]] de
+|fx4desc = Augmente Ignorance [[Déf.Phys]] de
 |fx4magn = 1.2%
 |fx4pLvl = +1.2%
 |fx4card = +0.4%
@@ -69,7 +69,7 @@
 |1fx3 = 16%
 |2fx3 = 22%
 |3fx3 = 28%
-|0fx4 = Augmente [[Déf.Mag]] de
+|0fx4 = Augmente Ignorance [[Déf.Phys]] de
 |1fx4 = 1.2%
 |2fx4 = 2.4%
 |3fx4 = 3.6%

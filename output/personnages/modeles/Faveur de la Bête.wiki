@@ -31,7 +31,7 @@
 |fx2pLvl = +7
 |fx2card = 
 
-|fx3desc = Augmente Taux régénération MP de
+|fx3desc = Augmente Force Critique de
 |fx3magn = 11.5
 |fx3pLvl = +1.5
 |fx3card = 
@@ -95,7 +95,7 @@
 |8fx2 = 66
 |9fx2 = 73
 |10fx2 = 80
-|0fx3 = Augmente Taux régénération MP de
+|0fx3 = Augmente Force Critique de
 |1fx3 = 11.5
 |2fx3 = 13
 |3fx3 = 14.5

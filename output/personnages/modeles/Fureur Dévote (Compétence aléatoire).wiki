@@ -1,0 +1,59 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Fureur Dévote (Compétence aléatoire)
+|icon = [[Image:Fureur Dévote (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Augmente votre vitesse d'attaque et le montant de la défense magique et physique que vos attaques ignorent.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur Dévote (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre vitesse d'attaque et le montant de la défense magique et physique que vos attaques ignorent.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Vitesse d'attaque de
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = 
+
+|fx2desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx2magn = 8%
+|fx2pLvl = +8%
+|fx2card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Vitesse d'attaque de
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|0fx2 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx2 = 8%
+|2fx2 = 16%
+|3fx2 = 24%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

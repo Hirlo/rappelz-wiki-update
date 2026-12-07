@@ -41,7 +41,7 @@
 |fx4pLvl = +1
 |fx4card = 
 
-|fx5desc = Augmente Taux régénération MP de
+|fx5desc = Augmente Force Critique de
 |fx5magn = 3
 |fx5pLvl = +3
 |fx5card = 
@@ -61,7 +61,7 @@
 |1fx3 = 200
 |0fx4 = Augmente Taux critique de
 |1fx4 = 1
-|0fx5 = Augmente Taux régénération MP de
+|0fx5 = Augmente Force Critique de
 |1fx5 = 3
 
 <!-- prérequis par classe -->

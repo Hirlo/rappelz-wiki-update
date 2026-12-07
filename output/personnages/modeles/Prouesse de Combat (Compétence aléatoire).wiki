@@ -1,0 +1,59 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Prouesse de Combat (Compétence aléatoire)
+|icon = [[Image:Prouesse de Combat (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Vos attaques ont une chance de réduire le temps de refroidissement restant de vos compétences Coup Empoisonné et Flèches Perçantes.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Prouesse de Combat (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vos attaques ont une chance de réduire le temps de refroidissement restant de vos compétences Coup Empoisonné et Flèches Perçantes.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction du temps de recharge
+|fx1magn = 0.5s
+|fx1pLvl = +0.5s
+|fx1card = 
+
+|fx2desc = Chances de déclenchement
+|fx2magn = 25%
+|fx2pLvl = +0
+|fx2card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction du temps de recharge
+|1fx1 = 0.5s
+|2fx1 = 1s
+|3fx1 = 1.5s
+|0fx2 = Chances de déclenchement
+|1fx2 = 25%
+|2fx2 = 25%
+|3fx2 = 25%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

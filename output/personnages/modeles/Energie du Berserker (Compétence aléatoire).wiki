@@ -1,0 +1,68 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Energie du Berserker (Compétence aléatoire)
+|icon = [[Image:Energie du Berserker (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Compétence passive qui augmente la Force et la Vitalité lors des attaques.Cette compétence est affectée à l'objet et à la compétence.
+
+|typeMagic = lumière
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie du Berserker (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Compétence passive qui augmente la Force et la Vitalité lors des attaques.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée à l'objet et à la compétence.<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 5%
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 120s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente Force / Vitalité de
+|fx3magn = 100
+|fx3pLvl = +100
+|fx3card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 5%
+|2fx1 = 5%
+|3fx1 = 5%
+|0fx2 = Durée de l'effet
+|1fx2 = 120s
+|2fx2 = 120s
+|3fx2 = 120s
+|0fx3 = Augmente Force / Vitalité de
+|1fx3 = 100
+|2fx3 = 200
+|3fx3 = 300
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

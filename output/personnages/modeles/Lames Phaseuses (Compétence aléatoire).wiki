@@ -1,0 +1,68 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Lames Phaseuses (Compétence aléatoire)
+|icon = [[Image:Lames Phaseuses (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Vos lames se déphasent partiellement dans une autre dimension, ce qui permet à vos attaques d'infliger des dégâts accrus et d'ignorer la défense de vos ennemis.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lames Phaseuses (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vos lames se déphasent partiellement dans une autre dimension, ce qui permet à vos attaques d'infliger des dégâts accrus et d'ignorer la défense de vos ennemis.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx1magn = 25.5%
+|fx1pLvl = +10.5%
+|fx1card = 
+
+|fx2desc = Augmente Force / Intelligence de
+|fx2magn = 15.5%
+|fx2pLvl = +10.5%
+|fx2card = 
+
+|fx3desc = Augmente Ignorance [[Déf.Phys]] / Ignorance [[Déf.Mag]] de
+|fx3magn = 15%
+|fx3pLvl = +5%
+|fx3card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx1 = 25.5%
+|2fx1 = 36%
+|3fx1 = 46.5%
+|0fx2 = Augmente Force / Intelligence de
+|1fx2 = 15.5%
+|2fx2 = 26%
+|3fx2 = 36.5%
+|0fx3 = Augmente Ignorance [[Déf.Phys]] / Ignorance [[Déf.Mag]] de
+|1fx3 = 15%
+|2fx3 = 20%
+|3fx3 = 25%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

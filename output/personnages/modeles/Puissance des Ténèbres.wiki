@@ -26,7 +26,7 @@
 |fx1pLvl = +0.2%
 |fx1card = 
 
-|fx2desc = Augmente Vitesse de déplacement de
+|fx2desc = Augmente Pénétration Magique de
 |fx2magn = 10%
 |fx2pLvl = +0
 |fx2card = 
@@ -124,7 +124,7 @@
 |18fx1 = 8.6%
 |19fx1 = 8.8%
 |20fx1 = 9%
-|0fx2 = Augmente Vitesse de déplacement de
+|0fx2 = Augmente Pénétration Magique de
 |1fx2 = 10%
 |2fx2 = 10%
 |3fx2 = 10%

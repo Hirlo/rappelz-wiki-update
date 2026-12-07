@@ -1,0 +1,77 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Chant de la Victoire (Compétence aléatoire)
+|icon = [[Image:Chant de la Victoire (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 5min
+
+|tick = 
+|rnge = 
+|desc = Tuer un ennemi à portée de votre niveau régénère un pourcentage de votre mana maximum sur la durée. Cet effet est également déclenché lorsqu'un membre du groupe tue un ennemi.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chant de la Victoire (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Tuer un ennemi à portée de votre niveau régénère un pourcentage de votre mana maximum sur la durée. Cet effet est également déclenché lorsqu'un membre du groupe tue un ennemi.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 100%
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 300s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente [[Att.Phys]] de
+|fx3magn = 4%
+|fx3pLvl = +4%
+|fx3card = 
+
+|fx4desc = Augmente Pénétration Physique de
+|fx4magn = 30%
+|fx4pLvl = +0
+|fx4card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 100%
+|2fx1 = 100%
+|3fx1 = 100%
+|0fx2 = Durée de l'effet
+|1fx2 = 300s
+|2fx2 = 300s
+|3fx2 = 300s
+|0fx3 = Augmente [[Att.Phys]] de
+|1fx3 = 4%
+|2fx3 = 8%
+|3fx3 = 12%
+|0fx4 = Augmente Pénétration Physique de
+|1fx4 = 30%
+|2fx4 = 30%
+|3fx4 = 30%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

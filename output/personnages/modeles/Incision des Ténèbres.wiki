@@ -31,7 +31,7 @@
 |fx2pLvl = +10.5%
 |fx2card = 
 
-|fx3desc = Augmente [[Déf.Mag]] / Vitesse d'attaque de
+|fx3desc = Augmente Ignorance [[Déf.Phys]] / Ignorance [[Déf.Mag]] de
 |fx3magn = 15%
 |fx3pLvl = +5%
 |fx3card = 
@@ -55,7 +55,7 @@
 |1fx2 = 15.5%
 |2fx2 = 26%
 |3fx2 = 36.5%
-|0fx3 = Augmente [[Déf.Mag]] / Vitesse d'attaque de
+|0fx3 = Augmente Ignorance [[Déf.Phys]] / Ignorance [[Déf.Mag]] de
 |1fx3 = 15%
 |2fx3 = 20%
 |3fx3 = 25%

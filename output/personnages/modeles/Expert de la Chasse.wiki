@@ -21,7 +21,7 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Expert de la Chasse<ShadowStalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de Pénétration de Défense en fonction de la Dextérité du personnage.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Déf.Mag]] de
+|fx1desc = Augmente Ignorance [[Déf.Phys]] de
 |fx1magn = 1%
 |fx1pLvl = +1%
 |fx1card = 
@@ -51,7 +51,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Déf.Mag]] de
+|0fx1 = Augmente Ignorance [[Déf.Phys]] de
 |1fx1 = 1%
 |2fx1 = 2%
 |3fx1 = 3%

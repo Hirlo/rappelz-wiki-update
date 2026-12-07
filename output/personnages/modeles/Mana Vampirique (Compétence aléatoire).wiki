@@ -1,0 +1,59 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Mana Vampirique (Compétence aléatoire)
+|icon = [[Image:Mana Vampirique (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 
+
+|tick = 
+|rnge = 
+|desc = Vos sorts offensifs restaurent un pourcentage de mana égal aux dégâts infligés.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mana Vampirique (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vos sorts offensifs restaurent un pourcentage de mana égal aux dégâts infligés.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 50%
+|fx1pLvl = +10%
+|fx1card = 
+
+|fx2desc = Drain de MP
+|fx2magn = 0.8%
+|fx2pLvl = +0
+|fx2card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 50%
+|2fx1 = 60%
+|3fx1 = 70%
+|0fx2 = Drain de MP
+|1fx2 = 0.8%
+|2fx2 = 0.8%
+|3fx2 = 0.8%
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

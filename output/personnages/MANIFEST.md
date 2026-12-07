@@ -1,10 +1,10 @@
 # Manifeste — Compétences Personnages générées
 
 - **42 arbres de classes** : `output/personnages/arbres/`
-- **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
+- **634 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
   - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **87**
-  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **1**
-  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **5**
+  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **2**
+  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **6**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
 |---:|---|---|---|---|---|
@@ -12,9 +12,11 @@
 | 63203 | Absorption des HP d'un Cadavre | Corpse HP Drain | existant_maj | rdb_inferred | `Absorption des HP d'un Cadavre.wiki` |
 | 3212 | Absorption des MP d'un Cadavre | Corpse MP Drain | existant_maj | rdb_inferred | `Absorption des MP d'un Cadavre.wiki` |
 | 41430 | Abysses d'Emeraude | Prismatic Soul | existant_maj | rdb_inferred | `Abysses d'Emeraude.wiki` |
+| 41305 | Accord Spirituel (Compétence aléatoire) | Spiritual Attunement (Random Skill) | nouveau | rdb_only | `Accord Spirituel (Compétence aléatoire).wiki` |
 | 31220 | Acuité | Demonic Howl | existant_maj | rdb_inferred | `Acuité.wiki` |
 | 31221 | Acuité Renforcée | Booming Voice | existant_maj | rdb_inferred | `Acuité Renforcée.wiki` |
 | 50102 | Adresse Divine | Divine Purpose | existant_maj | rdb_inferred | `Adresse Divine.wiki` |
+| 31104 | Adrénaline (Compétence aléatoire) | Adrenaline (Random Skill) | nouveau | rdb_inferred | `Adrénaline (Compétence aléatoire).wiki` |
 | 31505 | Affection Divine | Fervor Aura | existant_maj | rdb_inferred | `Affection Divine.wiki` |
 | 41333 | Aide Divine | Cyclone Lord's Blessing | existant_maj | rdb_inferred | `Aide Divine.wiki` |
 | 3752 | Amplification de Gravité | Gravity Amplification | existant_maj | rdb_inferred | `Amplification de Gravité.wiki` |
@@ -25,6 +27,7 @@
 | 31105 | Apocalypse des Ténèbres | Hellstorm | existant_maj | rdb_inferred | `Apocalypse des Ténèbres.wiki` |
 | 4003 | Apprivoisement | Creature Taming | existant_maj | wiki_us_2026-05-29 | `Apprivoisement.wiki` |
 | 21527 | Appuis Solides | Bestial Cry | existant_maj | rdb_inferred | `Appuis Solides.wiki` |
+| 31305 | Apôtre des Ténèbres (Compétence aléatoire) | Apostle of Darkness(Random Skill) | nouveau | rdb_inferred | `Apôtre des Ténèbres (Compétence aléatoire).wiki` |
 | 3454 | Arme Etincelante | Shining Weapon | existant_maj | rdb_inferred | `Arme Etincelante.wiki` |
 | 3402 | Arme Lumineuse | Minor Shining Weapon | existant_maj | rdb_inferred | `Arme Lumineuse.wiki` |
 | 63429 | Arme de Vent | Wind Weapon | existant_maj | rdb_inferred | `Arme de Vent.wiki` |
@@ -39,6 +42,7 @@
 | 31504 | Aura Bestiale | Aura of Inspiration | existant_maj | rdb_inferred | `Aura Bestiale.wiki` |
 | 21418 | Aura Protectrice Divine | Holy Protection | existant_maj | rdb_inferred | `Aura Protectrice Divine.wiki` |
 | 31311 | Aura de Cristal | Crystal Aura | existant_maj | rdb_inferred | `Aura de Cristal.wiki` |
+| 31316 | Aura de Cristal (Compétence aléatoire) | Crystal Aura (Random Skill) | nouveau | rdb_inferred | `Aura de Cristal (Compétence aléatoire).wiki` |
 | 21322 | Aura de Protection | Celestial Protection | existant_maj | rdb_inferred | `Aura de Protection.wiki` |
 | 21321 | Aura de Protection Renforcée | Celestial Protection Enhancement | existant_maj | rdb_inferred | `Aura de Protection Renforcée.wiki` |
 | 2046 | Avalanche de Pierres | Blasting Rock Cut | existant_maj | rdb_inferred | `Avalanche de Pierres.wiki` |
@@ -77,6 +81,7 @@
 | 21427 | Bénédiction Massive de Coordination | Hymn of Focus | existant_maj | rdb_inferred | `Bénédiction Massive de Coordination.wiki` |
 | 63439 | Bénédiction Massive de Pouvoir | Mass Bless Magic Power | existant_maj | rdb_inferred | `Bénédiction Massive de Pouvoir.wiki` |
 | 41401 | Bénédiction d'Eau Pure | Blessing of Purified Water | existant_maj | rdb_inferred | `Bénédiction d'Eau Pure.wiki` |
+| 41405 | Bénédiction d'Eau Purifiée (Compétence aléatoire) | Blessing of Purified Water (Random Skill) | nouveau | rdb_inferred | `Bénédiction d'Eau Purifiée (Compétence aléatoire).wiki` |
 | 63405 | Bénédiction d'Intelligence | Blessing of Intelligence | existant_maj | rdb_inferred | `Bénédiction d'Intelligence.wiki` |
 | 63407 | Bénédiction de Force | Blessing of Strength | existant_maj | rdb_inferred | `Bénédiction de Force.wiki` |
 | 63406 | Bénédiction de Sagesse | Blessing of Wisdom | existant_maj | rdb_inferred | `Bénédiction de Sagesse.wiki` |
@@ -98,6 +103,7 @@
 | 63005 | Champ Electrique | Lightning Field | existant_maj | rdb_inferred | `Champ Electrique.wiki` |
 | 3815 | Champ d'Attraction | Hate Aura | existant_maj | wiki_us_2026-05-09 | `Champ d'Attraction.wiki` |
 | 41521 | Chance Naturelle | Howl at the Moon | existant_maj | rdb_inferred | `Chance Naturelle.wiki` |
+| 41215 | Chant de la Victoire (Compétence aléatoire) | Victory Cheer (Random Skill) | nouveau | rdb_inferred | `Chant de la Victoire (Compétence aléatoire).wiki` |
 | 2645 | Charge Contraignante | Loading Restrain | existant_maj | rdb_inferred | `Charge Contraignante.wiki` |
 | 21220 | Charge Rayonnante | Killer's Desire | existant_maj | rdb_inferred | `Charge Rayonnante.wiki` |
 | 21221 | Charge Rayonnante Renforcée | Lust for Blood | existant_maj | rdb_inferred | `Charge Rayonnante Renforcée.wiki` |
@@ -165,6 +171,7 @@
 | 63421 | Débordement des Puissances Terrestres | Recklessness of Earth | existant_maj | rdb_inferred | `Débordement des Puissances Terrestres.wiki` |
 | 63419 | Débordement du Feu Infernal | Recklessness of Fire | existant_maj | rdb_inferred | `Débordement du Feu Infernal.wiki` |
 | 62306 | Décharge de Flèches | Lightning Fury | existant_maj | rdb_inferred | `Décharge de Flèches.wiki` |
+| 41515 | Déchirer et Lacérer (Compétence aléatoire) | Rend and Tear (Random Skill) | nouveau | rdb_inferred | `Déchirer et Lacérer (Compétence aléatoire).wiki` |
 | 21108 | Défense Eclair | Zeal | existant_maj | rdb_inferred | `Défense Eclair.wiki` |
 | 1202 | Défense Physique | Defense Practice | existant_maj | wiki_us_2026-05-08 | `Défense Physique.wiki` |
 | 61011 | Défense Psychologique | Mind Defense | existant_maj | wiki_us_2026-05-09 | `Défense Psychologique.wiki` |
@@ -202,6 +209,7 @@
 | 41526 | Energie Sauvage | Aspect of the Beast | existant_maj | rdb_inferred | `Energie Sauvage.wiki` |
 | 41210 | Energie de Mana | Victory Cheer | existant_maj | rdb_inferred | `Energie de Mana.wiki` |
 | 3424 | Energie de la Pierre | Rock Energy | existant_maj | rdb_inferred | `Energie de la Pierre.wiki` |
+| 41115 | Energie du Berserker (Compétence aléatoire) | Energy of Berserker (Random Skill) | nouveau | rdb_inferred | `Energie du Berserker (Compétence aléatoire).wiki` |
 | 3023 | Enracinement | Shackle of the Ground | existant_maj | wiki_us_2026-05-09 | `Enracinement.wiki` |
 | 1003 | Entraînement Défensif | Defense Training | existant_maj | wiki_us_2026-05-08 | `Entraînement Défensif.wiki` |
 | 61009 | Entraînement Mental | Magical Training Mastery | existant_maj | rdb_inferred | `Entraînement Mental.wiki` |
@@ -238,6 +246,7 @@
 | 3183 | Feu Eternel | Eternal Pillar of Fire | existant_maj | rdb_inferred | `Feu Eternel.wiki` |
 | 2058 | Feu des Enfers | Hellfire Flame | existant_maj | rdb_inferred | `Feu des Enfers.wiki` |
 | 2053 | Fissure Spatiale | Whirlwind Assault | existant_maj | rdb_inferred | `Fissure Spatiale.wiki` |
+| 41314 | Flambeur (Compétence aléatoire) | Flamemonger (Random Skill) | nouveau | rdb_inferred | `Flambeur (Compétence aléatoire).wiki` |
 | 3013 | Flamme Brûlante | Flame Burn | existant_maj | rdb_inferred | `Flamme Brûlante.wiki` |
 | 3001 | Flamme Divine | Divine Flare | existant_maj | rdb_inferred | `Flamme Divine.wiki` |
 | 2082 | Flamme Déchaînée | Shuddering Flame | existant_maj | rdb_inferred | `Flamme Déchaînée.wiki` |
@@ -281,6 +290,7 @@
 | 21319 | Formule Soignante | Mass Restoration | existant_maj | rdb_inferred | `Formule Soignante.wiki` |
 | 31315 | Foudre Suprême | Maelstrom Bolt | existant_maj | rdb_inferred | `Foudre Suprême.wiki` |
 | 2656 | Foudre de Spiracles | Essence of Thunder | existant_maj | wiki_us_2026-05-09 | `Foudre de Spiracles.wiki` |
+| 41414 | Foule de Magie (Compétence aléatoire) | Mob of Magic (Random Skill) | nouveau | rdb_inferred | `Foule de Magie (Compétence aléatoire).wiki` |
 | 6010 | Fragment de Lune | Skill: Luna Chip | existant_maj | rdb_inferred | `Fragment de Lune.wiki` |
 | 2041 | Frappe Centrifuge | Spinning Blow | existant_maj | rdb_inferred | `Frappe Centrifuge.wiki` |
 | 2001 | Frappe Centrée | Smite | existant_maj | rdb_inferred | `Frappe Centrée.wiki` |
@@ -291,6 +301,7 @@
 | 31401 | Frayeur Eternelle | Undying Terror | existant_maj | rdb_inferred | `Frayeur Eternelle.wiki` |
 | 3753 | Fumée Pétrifiante | Petrified Stench | existant_maj | wiki_us_2026-05-09 | `Fumée Pétrifiante.wiki` |
 | 2067 | Fureur Divine | Heaven's Madness | existant_maj | rdb_inferred | `Fureur Divine.wiki` |
+| 21115 | Fureur Dévote (Compétence aléatoire) | Devout Fury (Random Skill) | nouveau | rdb_inferred | `Fureur Dévote (Compétence aléatoire).wiki` |
 | 63427 | Fureur Sauvage | Anger of the Wild | existant_maj | rdb_inferred | `Fureur Sauvage.wiki` |
 | 2502 | Fureur de l'Assassin | Assassin Impact | existant_maj | rdb_inferred | `Fureur de l'Assassin.wiki` |
 | 64801 | Fureur de l'Esprit | Anger of Spirit | existant_maj | wiki_us_2026-05-08 | `Fureur de l'Esprit.wiki` |
@@ -311,6 +322,7 @@
 | 21503 | Guérison Néophyte Renforcée | Feral Aspect | existant_maj | rdb_inferred | `Guérison Néophyte Renforcée.wiki` |
 | 64202 | Guérison de Créature | Soothe Creature | existant_maj | rdb_inferred | `Guérison de Créature.wiki` |
 | 3209 | Guérison du Poison | Poison Healing | existant_maj | wiki_us_2026-05-09 | `Guérison du Poison.wiki` |
+| 31516 | Génie (Compétence aléatoire) | Mastermind (Random Skill) | nouveau | rdb_inferred | `Génie (Compétence aléatoire).wiki` |
 | 41502 | Harmonie Interdite de Vie | Soul Harmony | existant_maj | rdb_inferred | `Harmonie Interdite de Vie.wiki` |
 | 41503 | Harmonie Interdite de Vie Renforcée | Deep Connection | existant_maj | rdb_inferred | `Harmonie Interdite de Vie Renforcée.wiki` |
 | 41407 | Harmonie Magique | Symbiosis | existant_maj | rdb_inferred | `Harmonie Magique.wiki` |
@@ -330,6 +342,7 @@
 | 31110 | Incision des Ténèbres | Phase Blades | existant_maj | rdb_inferred | `Incision des Ténèbres.wiki` |
 | 50301 | Instinct Naturel | Gaian Strength | existant_maj | rdb_inferred | `Instinct Naturel.wiki` |
 | 31201 | Instinct Sauvage | Wild Instinct | existant_maj | rdb_inferred | `Instinct Sauvage.wiki` |
+| 31205 | Instinct Sauvage (Compétence aléatoire) | Wild Instinct (Random Skill) | nouveau | rdb_inferred | `Instinct Sauvage (Compétence aléatoire).wiki` |
 | 41510 | Instinct de Créature Maligne | Rend and Tear | existant_maj | rdb_inferred | `Instinct de Créature Maligne.wiki` |
 | 21519 | Intelligence Vitale | Primal Concentration | existant_maj | rdb_inferred | `Intelligence Vitale.wiki` |
 | 3814 | Interception de Sorts | Spell Intercept | existant_maj | wiki_us_2026-05-11 | `Interception de Sorts.wiki` |
@@ -346,11 +359,13 @@
 | 2033 | Lame Sanglante | Bloody Blade | existant_maj | rdb_inferred | `Lame Sanglante.wiki` |
 | 31111 | Lame d'Assassin | Envenom | existant_maj | rdb_inferred | `Lame d'Assassin.wiki` |
 | 31112 | Lame d'Assassin Renforcée | Poison Mastery | existant_maj | rdb_inferred | `Lame d'Assassin Renforcée.wiki` |
+| 31115 | Lames Phaseuses (Compétence aléatoire) | Phase Blades (Random Skill) | nouveau | rdb_inferred | `Lames Phaseuses (Compétence aléatoire).wiki` |
 | 63015 | Lance Enflammée | Spear of Flame | existant_maj | rdb_inferred | `Lance Enflammée.wiki` |
 | 63001 | Lance Terrestre | Earth Spear | existant_maj | rdb_inferred | `Lance Terrestre.wiki` |
 | 21511 | Lance de Glace | Glacial Whorl | existant_maj | rdb_inferred | `Lance de Glace.wiki` |
 | 21512 | Lance de Glace Renforcée | Frozen Core | existant_maj | rdb_inferred | `Lance de Glace Renforcée.wiki` |
 | 63004 | Lance des Cieux | Heaven's Spear | existant_maj | rdb_inferred | `Lance des Cieux.wiki` |
+| 21215 | Liaison Fatale (Compétence aléatoire) | Fatal Bind (Random Skill) | nouveau | rdb_inferred | `Liaison Fatale (Compétence aléatoire).wiki` |
 | 21402 | Libération Divine | Brilliant Harmony | existant_maj | rdb_inferred | `Libération Divine.wiki` |
 | 21403 | Libération Divine Renforcée | Dignity | existant_maj | rdb_inferred | `Libération Divine Renforcée.wiki` |
 | 21508 | Lien Sacré | Holy Link | existant_maj | rdb_inferred | `Lien Sacré.wiki` |
@@ -359,6 +374,7 @@
 | 21209 | Liens Sacrés : Destin Scellé | Reckless Vivacity | existant_maj | rdb_inferred | `Liens Sacrés : Destin Scellé.wiki` |
 | 21411 | Lumière Débordante | Radiant Flare | existant_maj | rdb_inferred | `Lumière Débordante.wiki` |
 | 21412 | Lumière Débordante Renforcée | Premonition | existant_maj | rdb_inferred | `Lumière Débordante Renforcée.wiki` |
+| 21305 | Lumière Intérieure (Compétence aléatoire) | Inner Light (Random Skill) | nouveau | rdb_inferred | `Lumière Intérieure (Compétence aléatoire).wiki` |
 | 41415 | Magicien du Souffle | Merciless | existant_maj | rdb_inferred | `Magicien du Souffle.wiki` |
 | 21517 | Magie Corporelle | Mortal Coil | existant_maj | rdb_inferred | `Magie Corporelle.wiki` |
 | 41317 | Magie Naturelle de Combat | Versatility | existant_maj | rdb_inferred | `Magie Naturelle de Combat.wiki` |
@@ -370,10 +386,12 @@
 | 31309 | Magie Vampirique | Sadism | existant_maj | rdb_inferred | `Magie Vampirique.wiki` |
 | 41111 | Magie de Lumière et d'Ombre | Hysteria | existant_maj | rdb_inferred | `Magie de Lumière et d'Ombre.wiki` |
 | 41112 | Magie de Lumière et d'Ombre Renforcée | Blind Fury | existant_maj | rdb_inferred | `Magie de Lumière et d'Ombre Renforcée.wiki` |
+| 21315 | Magie du Vortex (Compétence aléatoire) | Vortex Magic (Random Skill) | nouveau | rdb_inferred | `Magie du Vortex (Compétence aléatoire).wiki` |
 | 21410 | Malice d'Ange | Angel's Deception | existant_maj | rdb_inferred | `Malice d'Ange.wiki` |
 | 31521 | Mana Extrême | Desperate Blow | existant_maj | rdb_inferred | `Mana Extrême.wiki` |
 | 31522 | Mana Extrême Améliorée | Hopelessness | existant_maj | rdb_inferred | `Mana Extrême Améliorée.wiki` |
 | 31410 | Mana Vampirique | Vampirism | existant_maj | rdb_inferred | `Mana Vampirique.wiki` |
+| 31415 | Mana Vampirique (Compétence aléatoire) | Vampiric Mana (Random Skill) | nouveau | rdb_inferred | `Mana Vampirique (Compétence aléatoire).wiki` |
 | 21510 | Marais Magique | Critical Resonance | existant_maj | rdb_inferred | `Marais Magique.wiki` |
 | 63601 | Marais d'Acide | Acid Swamp | existant_maj | rdb_inferred | `Marais d'Acide.wiki` |
 | 21301 | Masque Magique | Inner Light | existant_maj | rdb_inferred | `Masque Magique.wiki` |
@@ -411,7 +429,7 @@
 | 1082 | Maîtrise des Spiracles | Energy Mastery | existant_maj | rdb_only | `Maîtrise des Spiracles.wiki` |
 | 1211 | Maîtrise du Bouclier | Shield Mastery | existant_maj | wiki_us_2026-05-09 | `Maîtrise du Bouclier.wiki` |
 | 61012 | Maîtrise du Combat du Mercenaire | Fighter's Combat Skill | existant_maj | rdb_inferred | `Maîtrise du Combat du Mercenaire.wiki` |
-| 41529 | Menace Sauvage | Girl Bears Four Leaf Clover | existant_maj | rdb_inferred | `Menace Sauvage.wiki` |
+| 41529 | Menace Sauvage | Girl Bears Four Leaf Clover | existant_maj | wiki_fr | `Menace Sauvage.wiki` |
 | 63604 | Menace Spirituelle | Threat of Spirit | existant_maj | wiki_us_2026-05-09 | `Menace Spirituelle.wiki` |
 | 63206 | Miracle | Miracle | existant_maj | rdb_inferred | `Miracle.wiki` |
 | 41202 | Mouvement de Spiracles | Endless Energy | existant_maj | rdb_inferred | `Mouvement de Spiracles.wiki` |
@@ -459,7 +477,9 @@
 | 41318 | Profondeurs Scellées | Earthly Presence | existant_maj | rdb_inferred | `Profondeurs Scellées.wiki` |
 | 21124 | Protection Divine | Godly Protection | existant_maj | wiki_us_2026-05-09 | `Protection Divine.wiki` |
 | 63201 | Protection Eternelle | Eternal Lifeguard | existant_maj | wiki_us_2026-05-09 | `Protection Eternelle.wiki` |
+| 31215 | Prouesse de Combat (Compétence aléatoire) | Combat Prowess (Random Skill) | nouveau | rdb_inferred | `Prouesse de Combat (Compétence aléatoire).wiki` |
 | 2635 | Provocation | Provocation | existant_maj | rdb_inferred | `Provocation.wiki` |
+| 41205 | Prédation sur les Faibles (Compétence aléatoire) | Prey Upon the Weak (Random Skill) | nouveau | rdb_inferred | `Prédation sur les Faibles (Compétence aléatoire).wiki` |
 | 41406 | Préparation Circulaire | Lucid Dream | existant_maj | rdb_inferred | `Préparation Circulaire.wiki` |
 | 3411 | Préservation des Ténèbres | Darkness Saver | existant_maj | wiki_us_2026-05-08 | `Préservation des Ténèbres.wiki` |
 | 63444 | Puissance des Ténèbres | Strength of Darkness | existant_maj | rdb_inferred | `Puissance des Ténèbres.wiki` |
@@ -476,6 +496,7 @@
 | 3022 | Rafale de Vent | Chainsickle Wind | existant_maj | rdb_inferred | `Rafale de Vent.wiki` |
 | 1451 | Rafraîchisseur de Compétences | Skill Cool Time Reduce | existant_maj | rdb_inferred | `Rafraîchisseur de Compétences.wiki` |
 | 62501 | Rage Barbare | Barbarian Rage | existant_maj | rdb_inferred | `Rage Barbare.wiki` |
+| 21105 | Raison d'Être (Compétence aléatoire) | Righteous Purpose (Random Skill) | nouveau | rdb_inferred | `Raison d'Être (Compétence aléatoire).wiki` |
 | 41520 | Rapidité de la Bête | Overrun | existant_maj | rdb_inferred | `Rapidité de la Bête.wiki` |
 | 4002 | Rappel de Créature | Recall Creature | existant_maj | wiki_us_2026-05-09 | `Rappel de Créature.wiki` |
 | 2333 | Rayon Etourdissant | Stun Shaft | existant_maj | rdb_inferred | `Rayon Etourdissant.wiki` |
@@ -504,6 +525,7 @@
 | 63414 | Résistance Inorganique | Inorganic Resistance | existant_maj | rdb_inferred | `Résistance Inorganique.wiki` |
 | 63415 | Résistance Spirituelle | Spirit Resistance | existant_maj | rdb_inferred | `Résistance Spirituelle.wiki` |
 | 63416 | Résistance Élémentaire | Elemental Resistance | existant_maj | rdb_inferred | `Résistance Élémentaire.wiki` |
+| 21515 | Résonance Critique (Compétence aléatoire) | Critical Resonance (Random Skill) | nouveau | rdb_inferred | `Résonance Critique (Compétence aléatoire).wiki` |
 | 3205 | Résurrection | Resurrection | existant_maj | rdb_inferred | `Résurrection.wiki` |
 | 31302 | Rêves de Surate | Crushing Shadows | existant_maj | rdb_inferred | `Rêves de Surate.wiki` |
 | 31303 | Rêves de Surate Renforcés | Suppression | existant_maj | rdb_inferred | `Rêves de Surate Renforcés.wiki` |
@@ -571,6 +593,7 @@
 | 3103 | Tempête Electrique | Thunderstorm Slayer | existant_maj | rdb_inferred | `Tempête Electrique.wiki` |
 | 63006 | Tempête de Feu | Fire Storm | existant_maj | rdb_inferred | `Tempête de Feu.wiki` |
 | 31308 | Tentacules d'Ombre | Abyssal Grip | existant_maj | rdb_inferred | `Tentacules d'Ombre.wiki` |
+| 31405 | Terreur Impérissable (Compétence aléatoire) | Undying Terror (Random Skill) | nouveau | rdb_inferred | `Terreur Impérissable (Compétence aléatoire).wiki` |
 | 2334 | Tir Aveuglant | Blinding Shot | existant_maj | rdb_inferred | `Tir Aveuglant.wiki` |
 | 2322 | Tir Perçant | Penetrating Shot | existant_maj | rdb_inferred | `Tir Perçant.wiki` |
 | 2303 | Tir Provocateur | Provoke Shot | existant_maj | rdb_inferred | `Tir Provocateur.wiki` |
@@ -589,6 +612,7 @@
 | 3602 | Tremblements du Vent | Windy Shackle | existant_maj | rdb_inferred | `Tremblements du Vent.wiki` |
 | 3614 | Tremblements du Vent Puissant | Wide Windy Shackles | existant_maj | rdb_inferred | `Tremblements du Vent Puissant.wiki` |
 | 2032 | Triple Assaut | Dark Strike | existant_maj | rdb_inferred | `Triple Assaut.wiki` |
+| 21415 | Tromperie Angélique (Compétence aléatoire) | Angel's Deception (Random Skill) | nouveau | rdb_inferred | `Tromperie Angélique (Compétence aléatoire).wiki` |
 | 21310 | Trou Noir | Vortex Magic | existant_maj | rdb_inferred | `Trou Noir.wiki` |
 | 2078 | Turbulence Pourpre | Crimson Turbulence | existant_maj | rdb_inferred | `Turbulence Pourpre.wiki` |
 | 41108 | Ténacité Naturelle | Final Defense | existant_maj | rdb_inferred | `Ténacité Naturelle.wiki` |

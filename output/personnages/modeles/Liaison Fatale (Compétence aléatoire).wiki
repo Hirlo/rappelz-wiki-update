@@ -1,0 +1,77 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Liaison Fatale (Compétence aléatoire)
+|icon = [[Image:Liaison Fatale (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 3min
+
+|tick = 
+|rnge = 
+|desc = Vos attaques ont une chance d'augmenter votre puissance de critique.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Liaison Fatale (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vos attaques ont une chance d'augmenter votre puissance de critique.<BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 25%
+|fx1pLvl = +25%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 180s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente [[Att.Phys]] de
+|fx3magn = 120
+|fx3pLvl = +120
+|fx3card = 
+
+|fx4desc = Augmente Force Critique de
+|fx4magn = 6
+|fx4pLvl = +6
+|fx4card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 25%
+|2fx1 = 50%
+|3fx1 = 75%
+|0fx2 = Durée de l'effet
+|1fx2 = 180s
+|2fx2 = 180s
+|3fx2 = 180s
+|0fx3 = Augmente [[Att.Phys]] de
+|1fx3 = 120
+|2fx3 = 240
+|3fx3 = 360
+|0fx4 = Augmente Force Critique de
+|1fx4 = 6
+|2fx4 = 12
+|3fx4 = 18
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

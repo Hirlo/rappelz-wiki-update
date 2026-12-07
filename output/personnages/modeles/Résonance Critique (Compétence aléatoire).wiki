@@ -1,0 +1,77 @@
+{{ {{{1}}} |{{{2|}}}|
+|name = Résonance Critique (Compétence aléatoire)
+|icon = [[Image:Résonance Critique (Compétence aléatoire).png]]
+
+|cast = 0s
+|cool = 0s
+|durn = 10s
+
+|tick = 
+|rnge = 
+|desc = Les coups critiques de vos sorts nuisibles ont une chance d'augmenter votre ratio d'attaque magique et de critique. Les chances augmentent avec le niveau de compétence. S'empile 5 fois.
+
+|typeMagic = 
+|typeAttck = passif
+|typeBenef = 
+
+<!-- coût incrémental par utilisation (Client FR 2021-04-05) -->
+|MPmagn  = 
+|MPpLvl  = 
+|MPcard  = 
+
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Résonance Critique (Compétence aléatoire) Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Les coups critiques de vos sorts nuisibles ont une chance d'augmenter votre ratio d'attaque magique et de critique. Les chances augmentent avec le niveau de compétence. S'empile 5 fois.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = 
+
+|fx2desc = Durée de l'effet
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente [[Att.Mag]] de
+|fx3magn = 280
+|fx3pLvl = +280
+|fx3card = 
+
+|fx4desc = Augmente Taux critique de
+|fx4magn = 2
+|fx4pLvl = +2
+|fx4card = 
+
+<!-- niveaux de compétence -->
+| 1lv = 1
+| 2lv = 2
+| 3lv = 3
+
+<!-- coût en JP par niveau -->
+| 1jp = 1 PT
+| 2jp = 1 PT
+| 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|0fx2 = Durée de l'effet
+|1fx2 = 10s
+|2fx2 = 10s
+|3fx2 = 10s
+|0fx3 = Augmente [[Att.Mag]] de
+|1fx3 = 280
+|2fx3 = 560
+|3fx3 = 840
+|0fx4 = Augmente Taux critique de
+|1fx4 = 2
+|2fx4 = 4
+|3fx4 = 6
+
+<!-- prérequis par classe -->
+}}<noinclude>
+{{Compétence/présentation}}
+{{Compétence/format}}
+[[Catégorie:Skill data records]]
+</noinclude>

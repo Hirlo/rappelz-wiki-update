@@ -21,7 +21,7 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apôtre des Ténèbres<Void Mage(version:7.3)> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous devenez un apôtre des ténèbres, ce qui augmente votre pénétration des sorts.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Vitesse de déplacement de
+|fx1desc = Augmente Pénétration Magique de
 |fx1magn = 20%
 |fx1pLvl = +20%
 |fx1card = 
@@ -37,7 +37,7 @@
 | 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Vitesse de déplacement de
+|0fx1 = Augmente Pénétration Magique de
 |1fx1 = 20%
 |2fx1 = 40%
 |3fx1 = 60%
