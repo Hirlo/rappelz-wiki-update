@@ -19,7 +19,23 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle d'Angoisse Renforcé<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge et d'Incantation de la compétence Souffle d'Angoisse.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle d'Angoisse Renforcé<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge et d'Incantation de la compétence Souffle d'Angoisse.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps d'incantation
+|fx1magn = -0.04s
+|fx1pLvl = -0.04s
+|fx1card = 
+
+|fx2desc = Bonus d'effet
+|fx2magn = 10%
+|fx2pLvl = +10%
+|fx2card = 
+
+|fx3desc = Bonus d'effet
+|fx3magn = 50%
+|fx3pLvl = +50%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +57,38 @@
 | 7jp = 2147483647
 | 8jp = 0
 | 9jp = 0
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps d'incantation
+|1fx1 = -0.04s
+|2fx1 = -0.08s
+|3fx1 = -0.12s
+|4fx1 = -0.16s
+|5fx1 = -0.2s
+|6fx1 = -0.24s
+|7fx1 = -0.28s
+|8fx1 = -0.32s
+|9fx1 = -0.36s
+|0fx2 = Bonus d'effet
+|1fx2 = 10%
+|2fx2 = 20%
+|3fx2 = 30%
+|4fx2 = 40%
+|5fx2 = 50%
+|6fx2 = 60%
+|7fx2 = 70%
+|8fx2 = 80%
+|9fx2 = 90%
+|0fx3 = Bonus d'effet
+|1fx3 = 50%
+|2fx3 = 100%
+|3fx3 = 150%
+|4fx3 = 200%
+|5fx3 = 250%
+|6fx3 = 300%
+|7fx3 = 350%
+|8fx3 = 400%
+|9fx3 = 450%
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Souffle d'Angoisse]] Lv1

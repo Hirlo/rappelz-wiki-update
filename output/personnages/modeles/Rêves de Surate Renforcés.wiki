@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rêves de Surate Renforcés<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la durée de Rêves de Surate.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rêves de Surate Renforcés<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la durée de Rêves de Surate.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée supplémentaire
+|fx1magn = 2s
+|fx1pLvl = +2s
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée supplémentaire
+|1fx1 = 2s
+|2fx1 = 4s
+|3fx1 = 6s
+|4fx1 = 8s
+|5fx1 = 10s
+|6fx1 = 12s
+|7fx1 = 14s
+|8fx1 = 16s
+|9fx1 = 18s
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = [[Rêves de Surate]] Lv1

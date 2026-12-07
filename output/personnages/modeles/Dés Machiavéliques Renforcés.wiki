@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Dés Machiavéliques Renforcés<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Dés Machiavéliques.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Dés Machiavéliques Renforcés<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Dés Machiavéliques.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = -80s
+|fx1pLvl = -80s
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge
+|1fx1 = -80s
+|2fx1 = -160s
+|3fx1 = -240s
+|4fx1 = -320s
+|5fx1 = -400s
+|6fx1 = -480s
+|7fx1 = -560s
+|8fx1 = -640s
+|9fx1 = -720s
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Dés Machiavéliques]] Lv1

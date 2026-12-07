@@ -19,7 +19,23 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître Perçant Renforcé<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les effets et diminue le temps de Recharge de la compétence Maître Perçant.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître Perçant Renforcé<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les effets et diminue le temps de Recharge de la compétence Maître Perçant.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = -1.25s
+|fx1pLvl = -1.25s
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 3s
+|fx2pLvl = +3s
+|fx2card = 
+
+|fx3desc = Niveau d'effet
+|fx3magn = 2
+|fx3pLvl = +2
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +57,38 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge
+|1fx1 = -1.25s
+|2fx1 = -2.5s
+|3fx1 = -3.75s
+|4fx1 = -5s
+|5fx1 = -6.25s
+|6fx1 = -7.5s
+|7fx1 = -8.75s
+|8fx1 = -10s
+|9fx1 = -11.25s
+|0fx2 = Durée
+|1fx2 = 3s
+|2fx2 = 6s
+|3fx2 = 9s
+|4fx2 = 12s
+|5fx2 = 15s
+|6fx2 = 18s
+|7fx2 = 21s
+|8fx2 = 24s
+|9fx2 = 27s
+|0fx3 = Niveau d'effet
+|1fx3 = 2
+|2fx3 = 4
+|3fx3 = 6
+|4fx3 = 8
+|5fx3 = 10
+|6fx3 = 12
+|7fx3 = 14
+|8fx3 = 16
+|9fx3 = 18
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Maître Perçant]] Lv1

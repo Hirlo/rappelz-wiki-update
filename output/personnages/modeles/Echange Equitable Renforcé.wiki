@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echange Equitable Renforcé<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Améliore l'effet de la compétence Echange Equitable.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echange Equitable Renforcé<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Améliore l'effet de la compétence Echange Equitable.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Bonus d'effet
+|fx1magn = 1.5%
+|fx1pLvl = +1.5%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Bonus d'effet
+|1fx1 = 1.5%
+|2fx1 = 3%
+|3fx1 = 4.5%
+|4fx1 = 6%
+|5fx1 = 7.5%
+|6fx1 = 9%
+|7fx1 = 10.5%
+|8fx1 = 12%
+|9fx1 = 13.5%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Echange Equitable]] Lv1

@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie de Lumière et d'Ombre Renforcée<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Magie de Lumière et d'Ombre.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie de Lumière et d'Ombre Renforcée<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Magie de Lumière et d'Ombre.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = -1.25s
+|fx1pLvl = -1.25s
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge
+|1fx1 = -1.25s
+|2fx1 = -2.5s
+|3fx1 = -3.75s
+|4fx1 = -5s
+|5fx1 = -6.25s
+|6fx1 = -7.5s
+|7fx1 = -8.75s
+|8fx1 = -10s
+|9fx1 = -11.25s
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Magie de Lumière et d'Ombre]] Lv1

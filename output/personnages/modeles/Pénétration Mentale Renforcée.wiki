@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pénétration Mentale Renforcée<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'efficacité du bienfait d'Intelligence apportée par la compétence Pénétration Mentale.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pénétration Mentale Renforcée<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'efficacité du bienfait d'Intelligence apportée par la compétence Pénétration Mentale.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Niveau d'effet
+|fx1magn = 20
+|fx1pLvl = +20
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Niveau d'effet
+|1fx1 = 20
+|2fx1 = 40
+|3fx1 = 60
+|4fx1 = 80
+|5fx1 = 100
+|6fx1 = 120
+|7fx1 = 140
+|8fx1 = 160
+|9fx1 = 180
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Pénétration Mentale]] Lv1

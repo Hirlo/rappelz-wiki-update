@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge Rayonnante Renforcée<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Amélioration de compétence augmentant les dégâts supplémentaires. -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge Rayonnante Renforcée<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Amélioration de compétence augmentant les dégâts supplémentaires. -->
+<!-- effets incrémentaux -->
+|fx1desc = Bonus d'effet
+|fx1magn = 4%
+|fx1pLvl = +4%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Bonus d'effet
+|1fx1 = 4%
+|2fx1 = 8%
+|3fx1 = 12%
+|4fx1 = 16%
+|5fx1 = 20%
+|6fx1 = 24%
+|7fx1 = 28%
+|8fx1 = 32%
+|9fx1 = 36%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Charge Rayonnante]] Lv1

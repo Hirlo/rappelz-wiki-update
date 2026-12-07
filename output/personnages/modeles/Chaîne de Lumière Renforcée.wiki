@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chaîne de Lumière Renforcée<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit le temps d'Incantation et augmente les dégâts de la compétence Chaîne de Lumière.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Chaîne de Lumière Renforcée<Doomsayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit le temps d'Incantation et augmente les dégâts de la compétence Chaîne de Lumière.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps d'incantation
+|fx1magn = -0.26s
+|fx1pLvl = -0.26s
+|fx1card = 
+
+|fx2desc = Bonus d'effet
+|fx2magn = 30%
+|fx2pLvl = +30%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +52,28 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps d'incantation
+|1fx1 = -0.26s
+|2fx1 = -0.52s
+|3fx1 = -0.78s
+|4fx1 = -1.04s
+|5fx1 = -1.3s
+|6fx1 = -1.56s
+|7fx1 = -1.82s
+|8fx1 = -2.08s
+|9fx1 = -2.34s
+|0fx2 = Bonus d'effet
+|1fx2 = 30%
+|2fx2 = 60%
+|3fx2 = 90%
+|4fx2 = 120%
+|5fx2 = 150%
+|6fx2 = 180%
+|7fx2 = 210%
+|8fx2 = 240%
+|9fx2 = 270%
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = [[Chaîne de Lumière]] Lv1

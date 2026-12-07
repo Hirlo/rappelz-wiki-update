@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction de la Providence Renforcée<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue les MP consommés toutes les 10 secondes par la compétence Bénédiction de la Providence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction de la Providence Renforcée<Gods knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue les MP consommés toutes les 10 secondes par la compétence Bénédiction de la Providence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Coût en [[MP]]
+|fx1magn = -48 MP
+|fx1pLvl = -48 MP
+|fx1card = 
+
+|fx2desc = Niveau d'effet
+|fx2magn = 1
+|fx2pLvl = +1
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +52,28 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût en [[MP]]
+|1fx1 = -48 MP
+|2fx1 = -96 MP
+|3fx1 = -144 MP
+|4fx1 = -192 MP
+|5fx1 = -240 MP
+|6fx1 = -288 MP
+|7fx1 = -336 MP
+|8fx1 = -384 MP
+|9fx1 = -432 MP
+|0fx2 = Niveau d'effet
+|1fx2 = 1
+|2fx2 = 2
+|3fx2 = 3
+|4fx2 = 4
+|5fx2 = 5
+|6fx2 = 6
+|7fx2 = 7
+|8fx2 = 8
+|9fx2 = 9
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Bénédiction de la Providence]] Lv1

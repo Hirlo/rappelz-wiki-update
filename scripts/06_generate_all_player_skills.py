@@ -473,6 +473,35 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
     if et in (10032, 10071) and v[1] > 0:
         add_block("Bonus par niveau", v[1] * 100.0, v[1] * 100.0, is_pct=True)
 
+    # 4g. Master-class "Renforcée" skill enhancers (32011): modifiers live in delay/cost/state fields (per skill level)
+    if et == 32011:
+        import math
+        def clean_f(x):
+            return 0.0 if (x is None or (isinstance(x, float) and math.isnan(x))) else float(x)
+
+        cd_cs = clean_f(skill.get("delay_cooltime_cs")) + clean_f(skill.get("delay_cooltime_per_skl_cs"))
+        if abs(cd_cs) > 1e-6:
+            add_block("Temps de recharge", cd_cs / 100.0, cd_cs / 100.0, unit="s")
+        ct_cs = clean_f(skill.get("delay_cast_cs")) + clean_f(skill.get("delay_cast_per_skl_cs"))
+        if abs(ct_cs) > 1e-6:
+            add_block("Temps d'incantation", ct_cs / 100.0, ct_cs / 100.0, unit="s")
+        du_cs = clean_f(skill.get("state_second_cs")) + clean_f(skill.get("state_second_per_skl_cs"))
+        if abs(du_cs) > 1e-6:
+            add_block("Durée", du_cs / 100.0, du_cs / 100.0, unit="s")
+        mp_mod = clean_f(skill.get("cost_mp")) + clean_f(skill.get("cost_mp_per_skl"))
+        if abs(mp_mod) > 1e-6:
+            add_block("Coût en [[MP]]", mp_mod, mp_mod, unit=" MP")
+        slv_mod = clean_f(skill.get("state_level_base")) + clean_f(skill.get("state_level_per_skl"))
+        if abs(slv_mod) > 1e-6:
+            add_block("Niveau d'effet", slv_mod, slv_mod)
+        # Additional var[] bonus if present
+        for vi in (1, 4, 6, 8):
+            vv = clean_f(v[vi])
+            if abs(vv) > 1e-6 and abs(vv) < 2.0:
+                add_block("Bonus d'effet", vv * 100.0, vv * 100.0, is_pct=True)
+            elif abs(vv) >= 2.0 and vi == 4:
+                add_block("Durée supplémentaire", vv, vv, unit="s")
+
     # 5. State effects from db_tenacity.rdb (direct state, dual-state 300..399 in v[0]/v[5], or proc state in v[0])
     target_states: list[tuple[dict, bool, str]] = []  # (state_obj, use_skill_slv, suffix_label)
     seen_sids: set[int] = set()

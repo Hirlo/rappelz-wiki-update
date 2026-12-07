@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Perforante Renforcée<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Magie Perforante.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Perforante Renforcée<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Magie Perforante.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = -2.5s
+|fx1pLvl = -2.5s
+|fx1card = 
+
+|fx2desc = Niveau d'effet
+|fx2magn = 1
+|fx2pLvl = +1
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +52,28 @@
 | 7jp = 2147483647
 | 8jp = 0
 | 9jp = 0
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge
+|1fx1 = -2.5s
+|2fx1 = -5s
+|3fx1 = -7.5s
+|4fx1 = -10s
+|5fx1 = -12.5s
+|6fx1 = -15s
+|7fx1 = -17.5s
+|8fx1 = -20s
+|9fx1 = -22.5s
+|0fx2 = Niveau d'effet
+|1fx2 = 1
+|2fx2 = 2
+|3fx2 = 3
+|4fx2 = 4
+|5fx2 = 5
+|6fx2 = 6
+|7fx2 = 7
+|8fx2 = 8
+|9fx2 = 9
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Magie Perforante]] Lv1

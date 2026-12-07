@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ténèbres Immortelles Renforcées<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'effet sur le temps de la compétence Ténèbres Immortelles.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ténèbres Immortelles Renforcées<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'effet sur le temps de la compétence Ténèbres Immortelles.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Durée
+|fx1magn = 1s
+|fx1pLvl = +1s
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Durée
+|1fx1 = 1s
+|2fx1 = 2s
+|3fx1 = 3s
+|4fx1 = 4s
+|5fx1 = 5s
+|6fx1 = 6s
+|7fx1 = 7s
+|8fx1 = 8s
+|9fx1 = 9s
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Ténèbres Immortelles]] Lv1

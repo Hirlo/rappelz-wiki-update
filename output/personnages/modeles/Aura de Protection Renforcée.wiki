@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura de Protection Renforcée<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'effet et diminue le temps de Recharge de la compétence Aura de Protection.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura de Protection Renforcée<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'effet et diminue le temps de Recharge de la compétence Aura de Protection.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = -10s
+|fx1pLvl = -10s
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 0.25s
+|fx2pLvl = +0.25s
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +52,28 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge
+|1fx1 = -10s
+|2fx1 = -20s
+|3fx1 = -30s
+|4fx1 = -40s
+|5fx1 = -50s
+|6fx1 = -60s
+|7fx1 = -70s
+|8fx1 = -80s
+|9fx1 = -90s
+|0fx2 = Durée
+|1fx2 = 0.25s
+|2fx2 = 0.5s
+|3fx2 = 0.75s
+|4fx2 = 1s
+|5fx2 = 1.25s
+|6fx2 = 1.5s
+|7fx2 = 1.75s
+|8fx2 = 2s
+|9fx2 = 2.25s
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Aura de Protection]] Lv1

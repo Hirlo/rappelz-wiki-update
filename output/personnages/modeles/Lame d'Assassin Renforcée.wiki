@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lame d'Assassin Renforcée<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Lame d'Assassin.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lame d'Assassin Renforcée<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Lame d'Assassin.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Niveau d'effet
+|fx1magn = 1
+|fx1pLvl = +1
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Niveau d'effet
+|1fx1 = 1
+|2fx1 = 2
+|3fx1 = 3
+|4fx1 = 4
+|5fx1 = 5
+|6fx1 = 6
+|7fx1 = 7
+|8fx1 = 8
+|9fx1 = 9
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Lame d'Assassin]] Lv1

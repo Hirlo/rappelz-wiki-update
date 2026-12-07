@@ -19,7 +19,23 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Boomerang Renforcés<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le nombre de bonds consécutifs et diminue le temps de Recharge de la compétence Soins Boomerang<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Boomerang Renforcés<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le nombre de bonds consécutifs et diminue le temps de Recharge de la compétence Soins Boomerang<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps de recharge
+|fx1magn = -4s
+|fx1pLvl = -4s
+|fx1card = 
+
+|fx2desc = Bonus d'effet
+|fx2magn = 3%
+|fx2pLvl = +3%
+|fx2card = 
+
+|fx3desc = Bonus d'effet
+|fx3magn = 2%
+|fx3pLvl = +2%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +57,38 @@
 | 7jp = 2147483647
 | 8jp = 0
 | 9jp = 0
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps de recharge
+|1fx1 = -4s
+|2fx1 = -8s
+|3fx1 = -12s
+|4fx1 = -16s
+|5fx1 = -20s
+|6fx1 = -24s
+|7fx1 = -28s
+|8fx1 = -32s
+|9fx1 = -36s
+|0fx2 = Bonus d'effet
+|1fx2 = 3%
+|2fx2 = 6%
+|3fx2 = 9%
+|4fx2 = 12%
+|5fx2 = 15%
+|6fx2 = 18%
+|7fx2 = 21%
+|8fx2 = 24%
+|9fx2 = 27%
+|0fx3 = Bonus d'effet
+|1fx3 = 2%
+|2fx3 = 4%
+|3fx3 = 6%
+|4fx3 = 8%
+|5fx3 = 10%
+|6fx3 = 12%
+|7fx3 = 14%
+|8fx3 = 16%
+|9fx3 = 18%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Soins Boomerang]] Lv1

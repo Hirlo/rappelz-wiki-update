@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Libération Divine Renforcée<Saint(version:7.3)>  Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Libération Divine.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Libération Divine Renforcée<Saint(version:7.3)>  Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue le temps de Recharge de la compétence Libération Divine.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Niveau d'effet
+|fx1magn = 6
+|fx1pLvl = +6
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Niveau d'effet
+|1fx1 = 6
+|2fx1 = 12
+|3fx1 = 18
+|4fx1 = 24
+|5fx1 = 30
+|6fx1 = 36
+|7fx1 = 42
+|8fx1 = 48
+|9fx1 = 54
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Libération Divine]] Lv1

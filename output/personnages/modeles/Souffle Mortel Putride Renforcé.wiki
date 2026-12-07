@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle Mortel Putride Renforcé<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue la Vitesse d'Incantation et la consommation des MP de la compétence Souffle Mortel Putride.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle Mortel Putride Renforcé<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue la Vitesse d'Incantation et la consommation des MP de la compétence Souffle Mortel Putride.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Temps d'incantation
+|fx1magn = -0.06s
+|fx1pLvl = -0.06s
+|fx1card = 
+
+|fx2desc = Coût en [[MP]]
+|fx2magn = -55 MP
+|fx2pLvl = -55 MP
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +52,28 @@
 | 7jp = 2100000000
 | 8jp = 2100000000
 | 9jp = 2100000000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Temps d'incantation
+|1fx1 = -0.06s
+|2fx1 = -0.12s
+|3fx1 = -0.18s
+|4fx1 = -0.24s
+|5fx1 = -0.3s
+|6fx1 = -0.36s
+|7fx1 = -0.42s
+|8fx1 = -0.48s
+|9fx1 = -0.54s
+|0fx2 = Coût en [[MP]]
+|1fx2 = -55 MP
+|2fx2 = -110 MP
+|3fx2 = -165 MP
+|4fx2 = -220 MP
+|5fx2 = -275 MP
+|6fx2 = -330 MP
+|7fx2 = -385 MP
+|8fx2 = -440 MP
+|9fx2 = -495 MP
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Souffle Mortel Putride]] Lv1
