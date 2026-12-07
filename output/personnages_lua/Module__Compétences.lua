@@ -217,7 +217,8 @@ function p.fiche(frame)
         if hasJp then table.insert(hdrs, "CP (JP)") end
         if hasMp then table.insert(hdrs, "[[MP]]") end
         for _, c in ipairs(s.cu) do
-            table.insert(hdrs, c.h)
+            local h = (c.h or ""):gsub(" / ([^%d])", "<br>%1")
+            table.insert(hdrs, h)
         end
         table.insert(out, "! " .. table.concat(hdrs, " !! "))
 
