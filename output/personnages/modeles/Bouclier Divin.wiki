@@ -135,16 +135,6 @@
 |8fx2 = 7.4s
 |9fx2 = 7.6s
 |10fx2 = 7.8s
-|11fx2 = ?
-|12fx2 = ?
-|13fx2 = ?
-|14fx2 = ?
-|15fx2 = ?
-|16fx2 = ?
-|17fx2 = ?
-|18fx2 = ?
-|19fx2 = ?
-|20fx2 = ?
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Soins Immédiats]] Lv1

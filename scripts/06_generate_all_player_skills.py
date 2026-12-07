@@ -1146,6 +1146,7 @@ def build_skill_template(
         for new_idx, b in enumerate(cleaned_blocks, 1):
             b["idx"] = new_idx
         inc_blocks = cleaned_blocks
+        cum_params = {k: v for k, v in cum_params.items() if "?" not in v}
 
     mp_lv1 = skill["cost_mp"] + skill["cost_mp_per_skl"]
     mp_inc = skill["cost_mp_per_skl"]
