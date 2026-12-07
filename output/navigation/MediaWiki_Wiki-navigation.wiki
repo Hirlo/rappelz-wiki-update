@@ -62,7 +62,7 @@
 ***Skill de famille
 ***Combinaisons de familiers
 ***Ferme aux créatures
-***Statistiques de base
+***Stats de base des familiers
 *Équipements
 **Armes|Les armes
 ***Haches

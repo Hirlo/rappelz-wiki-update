@@ -1,0 +1,16 @@
+Cette page présente le comparatif des '''statistiques de base''' (Force, Vitalité, Dextérité, Agilité, Intelligence, Sagesse, Chance) des '''44 familiers''' de Rappelz, pour chacune de leurs trois évolutions.
+
+* Voir aussi : [[Familiers]] • [[Combinaisons de familiers]] • [[Table d'expérience des familiers]] • [[Ferme aux créatures]] • [[Stats de base des classes]]
+
+== Comparatif — Évolution 3 ==
+{{#invoke:Créatures|comparatif|evo=3}}
+
+== Comparatif — Évolution 2 ==
+{{#invoke:Créatures|comparatif|evo=2}}
+
+== Comparatif — Évolution 1 ==
+{{#invoke:Créatures|comparatif|evo=1}}
+
+[[Catégorie:Créatures]]
+[[Catégorie:Familier]]
+[[Catégorie:Guide]]

@@ -29,7 +29,7 @@ Encyclopédie francophone du MMORPG gratuit '''Rappelz''', alimentée à partir 
 == [[Créatures]] ==
 === [[Familiers]] ===
 * [[Basiques]] • [[Communs]] • [[Communs-rares]] • [[Rares]] • [[Légendaires]] • [[Uniques]] • [[Epiques|Épiques]]
-* [[Table d'expérience des familiers]]
+* [[Stats de base des familiers]] • [[Table d'expérience des familiers]]
 * [[Combinaisons de familiers]]
 * [[Familiers ramasseurs]] • [[Ferme aux créatures]]
 

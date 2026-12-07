@@ -58,3 +58,75 @@
 .rz-rare-legendary { color: #ab47bc; }
 .rz-rare-unique { color: #ff9800; }
 .rz-rare-epic { color: #f44336; }
+
+/* Tooltips de compétences créatures (pure CSS, survol / focus) */
+.mw-parser-output table.rz-skills-table td {
+    overflow: visible;
+    vertical-align: top;
+}
+.rz-skill-item {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin: 2px 8px 3px 0;
+    padding: 2px 5px;
+    border-radius: 4px;
+    background: rgba(128, 128, 128, 0.08);
+    vertical-align: middle;
+}
+.rz-skill-item:hover {
+    background: rgba(128, 128, 128, 0.18);
+}
+.rz-skill-meta {
+    font-size: 0.8em;
+    opacity: 0.78;
+}
+.rz-skill-stage {
+    font-size: 0.75em;
+    font-weight: 700;
+    padding: 0 4px;
+    border-radius: 3px;
+    background: rgba(255, 152, 0, 0.22);
+    color: #ff9800;
+}
+.rz-skill-tip {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    left: 0;
+    bottom: calc(100% + 6px);
+    z-index: 9999;
+    width: 300px;
+    max-width: 80vw;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: var(--theme-page-background-color, #1e1f24);
+    color: var(--theme-page-text-color, #f0f0f0);
+    border: 1px solid var(--theme-accent-color, #6c8ebf);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    font-size: 0.84em;
+    line-height: 1.4;
+    text-align: left;
+    white-space: normal;
+    transition: opacity 0.12s ease;
+}
+.rz-skill-tip-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+    display: block;
+}
+.rz-skill-tip-meta {
+    display: block;
+    margin-top: 5px;
+    padding-top: 4px;
+    border-top: 1px solid rgba(128, 128, 128, 0.3);
+    font-size: 0.9em;
+    opacity: 0.85;
+}
+.rz-skill-item:hover .rz-skill-tip,
+.rz-skill-item:focus-within .rz-skill-tip {
+    visibility: visible;
+    opacity: 1;
+}

@@ -47,7 +47,9 @@ Les données sont croisées à partir de trois sources :
 │   ├── 26_phase4_lua_migration.py         # Migration Armes/Armures/Accessoires/Sets vers Module:Équipements
 │   ├── 27_phase4b_lua_catalogs.py         # Migration Consommables/Décorations/Combinaisons vers modules Lua dédiés
 │   ├── 28_phase1c_cleanup_remaining_files.py # Correction icônes avec ':' et suppression modèles orphelins brisés
-│   └── 29_generate_creature_farm.py       # Génère et publie la page Ferme aux créatures depuis db_creaturefarm.rdb
+│   ├── 29_generate_creature_farm.py       # Génère et publie la page Ferme aux créatures depuis db_creaturefarm.rdb
+│   ├── 30_generate_creatures_lua.py       # Génère Module:Créatures (+ /data, /skills), tooltips CSS et Stats de base des familiers
+│   └── 31_update_creature_pages.py        # Uniformise les 44 fiches de familiers avec {{#invoke:Créatures|stats/competences}}
 ├── output/
 │   ├── personnages/
 │   │   ├── arbres/                        # 42 blocs {{Arbre de compétence}}
