@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison Néophyte<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente temporairement votre Attaque Magique et la régénération de HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30s
+|fx1desc = Régénération HP
+|fx1magn = 2%
 |fx1pLvl = +0
-|fx1card = +0.9s
+|fx1card = 
+
+|fx2desc = Augmente [[Att.Mag]] de
+|fx2magn = 30%
+|fx2pLvl = +30%
+|fx2card = +0.9%
+
+|fx3desc = Durée
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = +0.9s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +44,12 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1250
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Régénération HP
+|1fx1 = 2%
+|0fx2 = Augmente [[Att.Mag]] de
+|1fx2 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Maître de l'Infini]] Lv2

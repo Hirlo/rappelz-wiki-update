@@ -31,10 +31,20 @@
 |fx2pLvl = +0
 |fx2card = 
 
-|fx3desc = Durée
-|fx3magn = 10s
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 340%
 |fx3pLvl = +0
-|fx3card = +0.3s
+|fx3card = 
+
+|fx4desc = Dégâts périodiques fixes / 1s
+|fx4magn = 200
+|fx4pLvl = +0
+|fx4card = 
+
+|fx5desc = Durée
+|fx5magn = 10s
+|fx5pLvl = +0
+|fx5card = +0.3s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -50,6 +60,10 @@
 |1fx1 = 340%
 |0fx2 = Dégâts périodiques fixes / 1s
 |1fx2 = 200
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 340%
+|0fx4 = Dégâts périodiques fixes / 1s
+|1fx4 = 200
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv2

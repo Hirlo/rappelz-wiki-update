@@ -31,15 +31,20 @@
 |fx2pLvl = +960
 |fx2card = 
 
-|fx3desc = Durée
-|fx3magn = 10s
+|fx3desc = Réduit Vitesse de déplacement de
+|fx3magn = 50%
 |fx3pLvl = +0
-|fx3card = +0.6s
+|fx3card = 
 
-|fx4desc = Temps de recharge
-|fx4magn = 6s
+|fx4desc = Durée
+|fx4magn = 10s
 |fx4pLvl = +0
-|fx4card = -3.0%
+|fx4card = +0.6s
+
+|fx5desc = Temps de recharge
+|fx5magn = 6s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -55,6 +60,8 @@
 |1fx1 = 45%
 |0fx2 = Dégâts périodiques fixes / 2s
 |1fx2 = 960
+|0fx3 = Réduit Vitesse de déplacement de
+|1fx3 = 50%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Marais Magique]] Lv2

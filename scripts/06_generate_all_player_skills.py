@@ -400,20 +400,44 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
 
     # 5. State effects from db_tenacity.rdb (direct state, dual-state 300..399 in v[0]/v[5], or proc state in v[0])
     target_states: list[tuple[dict, bool, str]] = []  # (state_obj, use_skill_slv, suffix_label)
+    seen_sids: set[int] = set()
     if state:
         target_states.append((state, True, ""))
-    elif states_by_id and 300 <= et <= 399:
-        if v[5] > 100 and int(round(v[5])) in states_by_id:
-            target_states.append((states_by_id[int(round(v[5]))], True, " (lanceur)"))
-        if v[0] > 100 and int(round(v[0])) in states_by_id:
-            lbl = " (cible)" if target_states else ""
-            target_states.append((states_by_id[int(round(v[0]))], True, lbl))
-    elif states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10054, 10056, 32032) and v[0] > 0:
+        seen_sids.add(state["id"])
+    if states_by_id and 300 <= et <= 399:
+        if v[5] > 100 and int(round(v[5])) in states_by_id and int(round(v[5])) not in seen_sids:
+            sid5 = int(round(v[5]))
+            target_states.append((states_by_id[sid5], True, " (lanceur)" if not state else ""))
+            seen_sids.add(sid5)
+        if v[0] > 100 and int(round(v[0])) in states_by_id and int(round(v[0])) not in seen_sids:
+            sid0 = int(round(v[0]))
+            lbl = " (cible)" if (not state and len(target_states) > 0) else ""
+            target_states.append((states_by_id[sid0], True, lbl))
+            seen_sids.add(sid0)
+    elif not state and states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10054, 10056, 32032) and v[0] > 0:
         st_proc = states_by_id.get(int(round(v[0])))
-        if st_proc:
+        if st_proc and st_proc["id"] not in seen_sids:
             target_states.append((st_proc, False, ""))
+            seen_sids.add(st_proc["id"])
 
-    for target_state, use_skill_slv, lbl_suf in target_states:
+    # Expand proc-trigger states (effect_type 36..39: e.g. Créature Eclair -> sub-state in fv[0])
+    expanded_states: list[tuple[dict, bool, str]] = []
+    for ts, use_slv, lbl in target_states:
+        expanded_states.append((ts, use_slv, lbl))
+        if states_by_id and ts["effect_type"] in (36, 37, 38, 39):
+            fv = ts["fvalue"]
+            if fv[6] > 0 or fv[7] > 0:
+                add_block("Chances de déclenchement", fv[6] + fv[7], fv[7], is_pct=True)
+            if fv[4] > 0:
+                add_block("Durée de l'effet", fv[4], 0.0, unit="s")
+            sub_id = int(round(fv[0]))
+            if sub_id > 100 and sub_id in states_by_id and sub_id not in seen_sids:
+                expanded_states.append((states_by_id[sub_id], use_slv, lbl))
+                seen_sids.add(sub_id)
+        elif ts["effect_type"] == 73 and ts["fvalue"][3] > 0:
+            add_block("Régénération HP", ts["fvalue"][3] * 100.0, 0.0, is_pct=True)
+
+    for target_state, use_skill_slv, lbl_suf in expanded_states:
         slv_base = skill["state_level_base"]
         slv_per = skill["state_level_per_skl"]
         slv_card = skill["state_level_per_enhance"]

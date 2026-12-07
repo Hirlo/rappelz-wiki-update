@@ -36,10 +36,20 @@
 |fx3pLvl = +5
 |fx3card = +2.5
 
-|fx4desc = Durée
-|fx4magn = 30min
-|fx4pLvl = +0
-|fx4card = +3min
+|fx4desc = Augmente Vitesse d'attaque / Vitesse d'incantation de
+|fx4magn = 4.8%
+|fx4pLvl = +0.8%
+|fx4card = +0.4%
+
+|fx5desc = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|fx5magn = 3.2%
+|fx5pLvl = +1.2%
+|fx5card = +0.6%
+
+|fx6desc = Durée
+|fx6magn = 30min
+|fx6pLvl = +0
+|fx6card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -111,6 +121,28 @@
 |8fx3 = 55
 |9fx3 = 60
 |10fx3 = 65
+|0fx4 = Augmente Vitesse d'attaque / Vitesse d'incantation de
+|1fx4 = 4.8%
+|2fx4 = 5.6%
+|3fx4 = 6.4%
+|4fx4 = 7.2%
+|5fx4 = 8%
+|6fx4 = 8.8%
+|7fx4 = 9.6%
+|8fx4 = 10.4%
+|9fx4 = 11.2%
+|10fx4 = 12%
+|0fx5 = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|1fx5 = 3.2%
+|2fx5 = 4.4%
+|3fx5 = 5.6%
+|4fx5 = 6.8%
+|5fx5 = 8%
+|6fx5 = 9.2%
+|7fx5 = 10.4%
+|8fx5 = 11.6%
+|9fx5 = 12.8%
+|10fx5 = 14%
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = [[Maître de l'Infini]] Lv1

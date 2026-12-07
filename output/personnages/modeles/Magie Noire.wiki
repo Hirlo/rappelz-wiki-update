@@ -26,6 +26,26 @@
 |fx1pLvl = +1 MP
 |fx1card = 
 
+|fx2desc = Chances de déclenchement
+|fx2magn = 5%
+|fx2pLvl = +5%
+|fx2card = 
+
+|fx3desc = Durée de l'effet
+|fx3magn = 12s
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Dégâts périodiques / 2s (×)
+|fx4magn = 160%
+|fx4pLvl = +80%
+|fx4card = 
+
+|fx5desc = Dégâts périodiques fixes / 2s
+|fx5magn = 300
+|fx5pLvl = +300
+|fx5card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -46,6 +66,22 @@
 |1fx1 = 1 MP
 |2fx1 = 2 MP
 |3fx1 = 3 MP
+|0fx2 = Chances de déclenchement
+|1fx2 = 5%
+|2fx2 = 10%
+|3fx2 = 15%
+|0fx3 = Durée de l'effet
+|1fx3 = 12s
+|2fx3 = 12s
+|3fx3 = 12s
+|0fx4 = Dégâts périodiques / 2s (×)
+|1fx4 = 160%
+|2fx4 = 240%
+|3fx4 = 320%
+|0fx5 = Dégâts périodiques fixes / 2s
+|1fx5 = 300
+|2fx5 = 600
+|3fx5 = 900
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = 

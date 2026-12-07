@@ -26,6 +26,21 @@
 |fx1pLvl = +20 MP
 |fx1card = -3.6 MP
 
+|fx2desc = Chances de déclenchement
+|fx2magn = 15%
+|fx2pLvl = +15%
+|fx2card = 
+
+|fx3desc = Durée de l'effet
+|fx3magn = 5s
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Augmente Vitesse d'attaque / Vitesse d'incantation de
+|fx4magn = 19
+|fx4pLvl = +19
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -46,6 +61,18 @@
 |1fx1 = 20 MP
 |2fx1 = 40 MP
 |3fx1 = 60 MP
+|0fx2 = Chances de déclenchement
+|1fx2 = 15%
+|2fx2 = 30%
+|3fx2 = 45%
+|0fx3 = Durée de l'effet
+|1fx3 = 5s
+|2fx3 = 5s
+|3fx3 = 5s
+|0fx4 = Augmente Vitesse d'attaque / Vitesse d'incantation de
+|1fx4 = 19
+|2fx4 = 38
+|3fx4 = 57
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = 
