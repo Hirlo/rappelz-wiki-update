@@ -19,32 +19,12 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège Réfrigérant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège qui s'active à l'approche d'un ennemi et gèle les alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège Réfrigérant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège qui s'active à l'approche d'un ennemi et gèle les alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit [[Déf.Mag]] de la cible de
-|fx1magn = ?
-|fx1pLvl = +?
-|fx1card = +0
-
-|fx2desc = Durée du piège
-|fx2magn = 60s
-|fx2pLvl = +0
-|fx2card = +0
-
-|fx3desc = Portée de déclenchement
-|fx3magn = 1m
-|fx3pLvl = +0
-|fx3card = +0
-
-|fx4desc = Temps d'incantation
-|fx4magn = 1s
-|fx4pLvl = +0s
-|fx4card = -0.1s
-
-|fx5desc = Temps de recharge
-|fx5magn = 15s
-|fx5pLvl = +0s
-|fx5card = -3%
+|fx1desc = Temps de recharge
+|fx1magn = 15s
+|fx1pLvl = +0
+|fx1card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -81,14 +61,6 @@
 | 8mp = 120
 | 9mp = 130
 |10mp = 140
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Réduit [[Déf.Mag]] de la cible de
-|1fx1 = ?
-|0fx2 = Durée du piège
-|1fx2 = 60s
-|0fx3 = Portée de déclenchement
-|1fx3 = 1m
 
 <!-- prérequis par classe -->
 |preSkill.Sagittaire = [[Piège Affaiblissant]] Lv1

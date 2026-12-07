@@ -19,27 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coup Empoisonné Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les arcs et les arbalètes. Inflige des dégâts et empoisonne la cible.<br>Cumulable 5 fois<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coup Empoisonné Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les arcs et les arbalètes. Inflige des dégâts et empoisonne la cible.<br>Cumulable 5 fois<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 30
-|fx1pLvl = +30
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 250%
+|fx1pLvl = +50%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 170%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 30
+|fx2pLvl = +30
+|fx2card = +70
 
-|fx3desc = Dégâts de poison par tick
-|fx3magn = 92
-|fx3pLvl = +12
-|fx3card = +6
+|fx3desc = Dégâts périodiques / 2s (×)
+|fx3magn = 30%
+|fx3pLvl = +0
+|fx3card = 
 
-|fx4desc = Augmente la menace de
-|fx4magn = 30%
+|fx4desc = Temps de recharge
+|fx4magn = 10s
 |fx4pLvl = +0
-|fx4card = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -81,24 +81,42 @@
 |11mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 30
-|2fx1 = 60
-|3fx1 = 90
-|4fx1 = 120
-|5fx1 = 150
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.7
-|2fx2 = 1.8
-|3fx2 = 1.9
-|4fx2 = 2.0
-|5fx2 = 2.1
-|0fx3 = Dégâts de poison par tick
-|1fx3 = 92
-|2fx3 = 104
-|3fx3 = 116
-|4fx3 = 128
-|5fx3 = 140
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 250%
+|2fx1 = 300%
+|3fx1 = 350%
+|4fx1 = 400%
+|5fx1 = 450%
+|6fx1 = 500%
+|7fx1 = 550%
+|8fx1 = 600%
+|9fx1 = 650%
+|10fx1 = 700%
+|11fx1 = 750%
+|0fx2 = Dégâts de base
+|1fx2 = 30
+|2fx2 = 60
+|3fx2 = 90
+|4fx2 = 120
+|5fx2 = 150
+|6fx2 = 180
+|7fx2 = 210
+|8fx2 = 240
+|9fx2 = 270
+|10fx2 = 300
+|11fx2 = 330
+|0fx3 = Dégâts périodiques / 2s (×)
+|1fx3 = 30%
+|2fx3 = 30%
+|3fx3 = 30%
+|4fx3 = 30%
+|5fx3 = 30%
+|6fx3 = 30%
+|7fx3 = 30%
+|8fx3 = 30%
+|9fx3 = 30%
+|10fx3 = 30%
+|11fx3 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Maîtrise de l'Arbalète]] Lv11

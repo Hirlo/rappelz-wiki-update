@@ -19,7 +19,28 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -3
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Spiracle Ultime<God of fight, Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation :#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Charge les spiracles au maximum et vous restaure des MP et HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Spiracle Ultime<God of fight, Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation :#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Charge les spiracles au maximum et vous restaure des MP et HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Restauration [[HP]] de base
+|fx1magn = 350
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Restauration [[HP Max]]
+|fx2magn = 2%
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Restauration [[MP]] de base
+|fx3magn = 175
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Restauration [[MP Max]]
+|fx4magn = 1%
+|fx4pLvl = +0
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -28,6 +49,16 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 100
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Restauration [[HP]] de base
+|1fx1 = 350
+|0fx2 = Restauration [[HP Max]]
+|1fx2 = 2%
+|0fx3 = Restauration [[MP]] de base
+|1fx3 = 175
+|0fx4 = Restauration [[MP Max]]
+|1fx4 = 1%
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Spiracle Fatal]] Lv2

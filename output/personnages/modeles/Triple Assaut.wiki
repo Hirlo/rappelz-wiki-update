@@ -19,17 +19,22 @@
 |MPpLvl  = MP +35
 |MPcard  = MP -30
 
-<!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Triple Assaut Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque infligeant trois coups consécutifs, causant de lourds dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Triple Assaut Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque infligeant trois coups consécutifs, causant de lourds dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base par coup
-|fx1magn = 55
-|fx1pLvl = +10
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 88%
+|fx1pLvl = +15%
+|fx1card = +3.2%
 
-|fx2desc = Dégâts par coup = [[Att.Phys]] ×
-|fx2magn = 88%
-|fx2pLvl = +15%
-|fx2card = +3.25%
+|fx2desc = Dégâts de base
+|fx2magn = 55
+|fx2pLvl = +10
+|fx2card = +35
+
+|fx3desc = Nombre de coups
+|fx3magn = 3
+|fx3pLvl = +0.1
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -128,48 +133,99 @@
 |30mp = 1038
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base par coup
-|1fx1 = 55
-|2fx1 = 65
-|3fx1 = 75
-|4fx1 = 85
-|5fx1 = 95
-|6fx1 = 105
-|7fx1 = 115
-|8fx1 = 125
-|9fx1 = 135
-|10fx1 = 145
-|11fx1 = 155
-|12fx1 = 165
-|13fx1 = 175
-|14fx1 = 185
-|15fx1 = 195
-|16fx1 = 205
-|17fx1 = 215
-|18fx1 = 225
-|19fx1 = 235
-|20fx1 = 245
-|0fx2 = Dégâts par coup = [[Att.Phys]] ×
-|1fx2 = 0.88
-|2fx2 = 1.03
-|3fx2 = 1.18
-|4fx2 = 1.33
-|5fx2 = 1.48
-|6fx2 = 1.63
-|7fx2 = 1.78
-|8fx2 = 1.93
-|9fx2 = 2.08
-|10fx2 = 2.23
-|11fx2 = 2.38
-|12fx2 = 2.53
-|13fx2 = 2.68
-|14fx2 = 2.83
-|15fx2 = 2.98
-|16fx2 = 3.13
-|17fx2 = 3.28
-|18fx2 = 3.43
-|19fx2 = 3.58
-|20fx2 = 3.73
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 88%
+|2fx1 = 103%
+|3fx1 = 118%
+|4fx1 = 133%
+|5fx1 = 148%
+|6fx1 = 163%
+|7fx1 = 178%
+|8fx1 = 193%
+|9fx1 = 208%
+|10fx1 = 223%
+|11fx1 = 238%
+|12fx1 = 253%
+|13fx1 = 268%
+|14fx1 = 283%
+|15fx1 = 298%
+|16fx1 = 313%
+|17fx1 = 328%
+|18fx1 = 343%
+|19fx1 = 358%
+|20fx1 = 373%
+|21fx1 = 388%
+|22fx1 = 403%
+|23fx1 = 418%
+|24fx1 = 433%
+|25fx1 = 448%
+|26fx1 = 463%
+|27fx1 = 478%
+|28fx1 = 493%
+|29fx1 = 508%
+|30fx1 = 523%
+|0fx2 = Dégâts de base
+|1fx2 = 55
+|2fx2 = 65
+|3fx2 = 75
+|4fx2 = 85
+|5fx2 = 95
+|6fx2 = 105
+|7fx2 = 115
+|8fx2 = 125
+|9fx2 = 135
+|10fx2 = 145
+|11fx2 = 155
+|12fx2 = 165
+|13fx2 = 175
+|14fx2 = 185
+|15fx2 = 195
+|16fx2 = 205
+|17fx2 = 215
+|18fx2 = 225
+|19fx2 = 235
+|20fx2 = 245
+|21fx2 = 255
+|22fx2 = 265
+|23fx2 = 275
+|24fx2 = 285
+|25fx2 = 295
+|26fx2 = 305
+|27fx2 = 315
+|28fx2 = 325
+|29fx2 = 335
+|30fx2 = 345
+|0fx3 = Nombre de coups
+|1fx3 = 3
+|2fx3 = 3.1
+|3fx3 = 3.2
+|4fx3 = 3.3
+|5fx3 = 3.4
+|6fx3 = 3.5
+|7fx3 = 3.6
+|8fx3 = 3.7
+|9fx3 = 3.8
+|10fx3 = 3.9
+|11fx3 = 4
+|12fx3 = 4.1
+|13fx3 = 4.2
+|14fx3 = 4.3
+|15fx3 = 4.4
+|16fx3 = 4.5
+|17fx3 = 4.6
+|18fx3 = 4.7
+|19fx3 = 4.8
+|20fx3 = 4.9
+|21fx3 = 5
+|22fx3 = 5.1
+|23fx3 = 5.2
+|24fx3 = 5.3
+|25fx3 = 5.4
+|26fx3 = 5.5
+|27fx3 = 5.6
+|28fx3 = 5.7
+|29fx3 = 5.8
+|30fx3 = 5.9
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Frappe Précise]] Lv1

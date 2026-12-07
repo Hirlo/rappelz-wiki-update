@@ -19,27 +19,32 @@
 |MPpLvl  = MP +33
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracle de Zeus Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque composée de trois coups latéraux qui utilise un spiracle pour générer du vent et des éclairs. Inflige des dégâts massifs et étourdi la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracle de Zeus Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque composée de trois coups latéraux qui utilise un spiracle pour générer du vent et des éclairs. Inflige des dégâts massifs et étourdi la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 28
-|fx1pLvl = +28
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 93.3%
+|fx1pLvl = +5%
+|fx1card = +6%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 43.3%
-|fx2pLvl = +5%
-|fx2card = +3.2%
+|fx2desc = Dégâts de base
+|fx2magn = 58
+|fx2pLvl = +58
+|fx2card = +55
 
-|fx3desc = Durée
-|fx3magn = 5s
+|fx3desc = Nombre de coups
+|fx3magn = 3
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = 
 
-|fx4desc = Augmente la menace de
-|fx4magn = 100%
-|fx4pLvl = +0
-|fx4card = +0
+|fx4desc = Durée
+|fx4magn = 1.2s
+|fx4pLvl = +0.2s
+|fx4card = 
+
+|fx5desc = Temps de recharge
+|fx5magn = 30s
+|fx5pLvl = +nans
+|fx5card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,28 +113,69 @@
 |20mp = 690
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 28
-|2fx1 = 56
-|3fx1 = 84
-|4fx1 = 112
-|5fx1 = 140
-|6fx1 = 168
-|7fx1 = 196
-|8fx1 = 224
-|9fx1 = 252
-|10fx1 = 280
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .433
-|2fx2 = .483
-|3fx2 = .533
-|4fx2 = .583
-|5fx2 = .633
-|6fx2 = .683
-|7fx2 = .733
-|8fx2 = .783
-|9fx2 = .833
-|10fx2 = .883
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 93.3%
+|2fx1 = 98.3%
+|3fx1 = 103.3%
+|4fx1 = 108.3%
+|5fx1 = 113.3%
+|6fx1 = 118.3%
+|7fx1 = 123.3%
+|8fx1 = 128.3%
+|9fx1 = 133.3%
+|10fx1 = 138.3%
+|11fx1 = 143.3%
+|12fx1 = 148.3%
+|13fx1 = 153.3%
+|14fx1 = 158.3%
+|15fx1 = 163.3%
+|16fx1 = 168.3%
+|17fx1 = 173.3%
+|18fx1 = 178.3%
+|19fx1 = 183.3%
+|20fx1 = 188.3%
+|0fx2 = Dégâts de base
+|1fx2 = 58
+|2fx2 = 116
+|3fx2 = 174
+|4fx2 = 232
+|5fx2 = 290
+|6fx2 = 348
+|7fx2 = 406
+|8fx2 = 464
+|9fx2 = 522
+|10fx2 = 580
+|11fx2 = 638
+|12fx2 = 696
+|13fx2 = 754
+|14fx2 = 812
+|15fx2 = 870
+|16fx2 = 928
+|17fx2 = 986
+|18fx2 = 1044
+|19fx2 = 1102
+|20fx2 = 1160
+|0fx3 = Nombre de coups
+|1fx3 = 3
+|2fx3 = 3
+|3fx3 = 3
+|4fx3 = 3
+|5fx3 = 3
+|6fx3 = 3
+|7fx3 = 3
+|8fx3 = 3
+|9fx3 = 3
+|10fx3 = 3
+|11fx3 = 3
+|12fx3 = 3
+|13fx3 = 3
+|14fx3 = 3
+|15fx3 = 3
+|16fx3 = 3
+|17fx3 = 3
+|18fx3 = 3
+|19fx3 = 3
+|20fx3 = 3
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Maîtrise des Doubles Haches]] Lv1

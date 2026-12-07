@@ -19,17 +19,37 @@
 |MPpLvl  = MP +23
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance des Cieux Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible et les personnes à proximité avec une lance de lumière, appliquant des dégâts de lumière sur la durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance des Cieux Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible et les personnes à proximité avec une lance de lumière, appliquant des dégâts de lumière sur la durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 80
-|fx1pLvl = +80
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 452%
+|fx1pLvl = +52%
+|fx1card = +15.5%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 125%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 95
+|fx2pLvl = +95
+|fx2card = +40
+
+|fx3desc = Dégâts périodiques / 2s (×)
+|fx3magn = 15%
+|fx3pLvl = +10%
+|fx3card = +5%
+
+|fx4desc = Dégâts périodiques fixes / 2s
+|fx4magn = 10
+|fx4pLvl = +10
+|fx4card = +5
+
+|fx5desc = Durée
+|fx5magn = 10.3s
+|fx5pLvl = +0.3s
+|fx5card = 
+
+|fx6desc = Temps de recharge
+|fx6magn = 25s
+|fx6pLvl = +0
+|fx6card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +88,50 @@
 |10mp = 250
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 80
-|2fx1 = 160
-|3fx1 = 240
-|4fx1 = 320
-|5fx1 = 400
-|6fx1 = 480
-|7fx1 = 560
-|8fx1 = 640
-|9fx1 = 720
-|10fx1 = 800
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 1.25
-|2fx2 = 1.3
-|3fx2 = 1.35
-|4fx2 = 1.4
-|5fx2 = 1.45
-|6fx2 = 1.5
-|7fx2 = 1.55
-|8fx2 = 1.6
-|9fx2 = 1.65
-|10fx2 = 1.7
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 452%
+|2fx1 = 504%
+|3fx1 = 556%
+|4fx1 = 608%
+|5fx1 = 660%
+|6fx1 = 712%
+|7fx1 = 764%
+|8fx1 = 816%
+|9fx1 = 868%
+|10fx1 = 920%
+|0fx2 = Dégâts de base
+|1fx2 = 95
+|2fx2 = 190
+|3fx2 = 285
+|4fx2 = 380
+|5fx2 = 475
+|6fx2 = 570
+|7fx2 = 665
+|8fx2 = 760
+|9fx2 = 855
+|10fx2 = 950
+|0fx3 = Dégâts périodiques / 2s (×)
+|1fx3 = 15%
+|2fx3 = 25%
+|3fx3 = 35%
+|4fx3 = 45%
+|5fx3 = 55%
+|6fx3 = 65%
+|7fx3 = 75%
+|8fx3 = 85%
+|9fx3 = 95%
+|10fx3 = 105%
+|0fx4 = Dégâts périodiques fixes / 2s
+|1fx4 = 10
+|2fx4 = 20
+|3fx4 = 30
+|4fx4 = 40
+|5fx4 = 50
+|6fx4 = 60
+|7fx4 = 70
+|8fx4 = 80
+|9fx4 = 90
+|10fx4 = 100
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Sauveur de lumière]] Lv1

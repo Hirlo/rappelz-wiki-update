@@ -24,22 +24,22 @@
 |fx1desc = Augmente la vitesse d'attaque de
 |fx1magn = 75.5
 |fx1pLvl = +0.5
-|fx1card = nc
+|fx1card = 
 
 |fx2desc = main-hand [[Att.Phys]]
 |fx2magn = 91%
 |fx2pLvl = +1%
-|fx2card = nc
+|fx2card = 
 
 |fx3desc = off-hand [[Att.Phys]]
 |fx3magn = 46%
 |fx3pLvl = +2%
-|fx3card = nc
+|fx3card = 
 
 |fx4desc = dual-wield Précision = Précision *
 |fx4magn = 90%
 |fx4pLvl = +1%
-|fx4card = nc
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

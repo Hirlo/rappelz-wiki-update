@@ -19,17 +19,32 @@
 |MPpLvl  = MP +51
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Feu Éternel Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Sort d'attaque de feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Endommage la cible et les ennemis à proximité et continue de les endommager sur la durée à l'aide d'un énorme pilier de feu.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Feu Éternel Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Sort d'attaque de feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Endommage la cible et les ennemis à proximité et continue de les endommager sur la durée à l'aide d'un énorme pilier de feu.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 243
-|fx1pLvl = +68
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 318%
+|fx1pLvl = +28%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 215%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 1040
+|fx2pLvl = +90
+|fx2card = +90
+
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 48%
+|fx3pLvl = +18%
+|fx3card = +15%
+
+|fx4desc = Dégâts périodiques fixes / 1s
+|fx4magn = 6
+|fx4pLvl = +6
+|fx4card = +5
+
+|fx5desc = Temps de recharge
+|fx5magn = 20s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +83,50 @@
 |10mp = 965
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 243
-|2fx1 = 311
-|3fx1 = 379
-|4fx1 = 447
-|5fx1 = 515
-|6fx1 = 583
-|7fx1 = 651
-|8fx1 = 719
-|9fx1 = 787
-|10fx1 = 855
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 2.15
-|2fx2 = 2.25
-|3fx2 = 2.35
-|4fx2 = 2.45
-|5fx2 = 2.55
-|6fx2 = 2.65
-|7fx2 = 2.75
-|8fx2 = 2.85
-|9fx2 = 2.95
-|10fx2 = 3.05
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 318%
+|2fx1 = 346%
+|3fx1 = 374%
+|4fx1 = 402%
+|5fx1 = 430%
+|6fx1 = 458%
+|7fx1 = 486%
+|8fx1 = 514%
+|9fx1 = 542%
+|10fx1 = 570%
+|0fx2 = Dégâts de base
+|1fx2 = 1040
+|2fx2 = 1130
+|3fx2 = 1220
+|4fx2 = 1310
+|5fx2 = 1400
+|6fx2 = 1490
+|7fx2 = 1580
+|8fx2 = 1670
+|9fx2 = 1760
+|10fx2 = 1850
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 48%
+|2fx3 = 66%
+|3fx3 = 84%
+|4fx3 = 102%
+|5fx3 = 120%
+|6fx3 = 138%
+|7fx3 = 156%
+|8fx3 = 174%
+|9fx3 = 192%
+|10fx3 = 210%
+|0fx4 = Dégâts périodiques fixes / 1s
+|1fx4 = 6
+|2fx4 = 12
+|3fx4 = 18
+|4fx4 = 24
+|5fx4 = 30
+|6fx4 = 36
+|7fx4 = 42
+|8fx4 = 48
+|9fx4 = 54
+|10fx4 = 60
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Lance Enflammée]] Lv1

@@ -19,22 +19,22 @@
 |MPpLvl  = MP +45
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tranchant Sonique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette de l'énergie sur la cible en frappant avec votre lame.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée ~ Poignard<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tranchant Sonique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette de l'énergie sur la cible en frappant avec votre lame.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée ~ Poignard<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 50
-|fx1pLvl = +?
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 135%
+|fx1pLvl = +40%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 103%
-|fx2pLvl = +?
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 200
+|fx2pLvl = +400
+|fx2card = +70
 
-|fx3desc = Augmente la menace de
-|fx3magn = ?
-|fx3pLvl = +?
-|fx3card = +?
+|fx3desc = Temps de recharge
+|fx3magn = 31s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -58,10 +58,18 @@
 | 5mp = 290
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = ?
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = ?
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 135%
+|2fx1 = 175%
+|3fx1 = 215%
+|4fx1 = 255%
+|5fx1 = 295%
+|0fx2 = Dégâts de base
+|1fx2 = 200
+|2fx2 = 600
+|3fx2 = 1000
+|4fx2 = 1400
+|5fx2 = 1800
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Brise Crâne]] Lv6

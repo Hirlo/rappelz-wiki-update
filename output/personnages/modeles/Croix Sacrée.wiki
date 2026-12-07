@@ -19,17 +19,27 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croix Sacrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une attaque en croix qui inflige deux coups consécutifs à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croix Sacrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Une attaque en croix qui inflige deux coups consécutifs à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 185
-|fx1pLvl = 40
-|fx1card = 70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 111%
+|fx1pLvl = +16%
+|fx1card = +40%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 103.5%
-|fx2pLvl = +09%
-|fx2card = 10%
+|fx2desc = Dégâts de base
+|fx2magn = 312
+|fx2pLvl = +92
+|fx2card = +220
+
+|fx3desc = Nombre de coups
+|fx3magn = 2
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 15s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,18 +63,24 @@
 | 5mp = 104
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 185
-|2fx1 = 225
-|3fx1 = 265
-|4fx1 = 305
-|5fx1 = 345
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.035
-|2fx2 = 1.125
-|3fx2 = 1.215
-|4fx2 = 1.305
-|5fx2 = 1.395
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 111%
+|2fx1 = 127%
+|3fx1 = 143%
+|4fx1 = 159%
+|5fx1 = 175%
+|0fx2 = Dégâts de base
+|1fx2 = 312
+|2fx2 = 404
+|3fx2 = 496
+|4fx2 = 588
+|5fx2 = 680
+|0fx3 = Nombre de coups
+|1fx3 = 2
+|2fx3 = 2
+|3fx3 = 2
+|4fx3 = 2
+|5fx3 = 2
 
 <!-- prérequis par classe -->
 |preSkill.Paladin = [[Briseur de Physique]] Lv1

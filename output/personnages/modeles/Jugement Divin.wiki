@@ -19,22 +19,17 @@
 |MPpLvl  = MP +34
 |MPcard  = MP -33
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Jugement Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque les ennemis à distance en y joignant les forces de la Lumière, avec une chance de les étourdir.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Jugement Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque les ennemis à distance en y joignant les forces de la Lumière, avec une chance de les étourdir.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 90
-|fx1pLvl = +90
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 210%
+|fx1pLvl = +20%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 200%
-|fx2pLvl = +10%
-|fx2card = +10%
-
-|fx3desc = Augmente menace de
-|fx3magn = 100%
-|fx3pLvl = +0
-|fx3card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 120
+|fx2pLvl = +120
+|fx2card = +90
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,28 +68,28 @@
 |10mp = 644
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 90
-|2fx1 = 180
-|3fx1 = 270
-|4fx1 = 360
-|5fx1 = 450
-|6fx1 = 540
-|7fx1 = 630
-|8fx1 = 720
-|9fx1 = 810
-|10fx1 = 900
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2
-|2fx2 = 2.1
-|3fx2 = 2.2
-|4fx2 = 2.3
-|5fx2 = 2.4
-|6fx2 = 2.5
-|7fx2 = 2.6
-|8fx2 = 2.7
-|9fx2 = 2.8
-|10fx2 = 2.9
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 210%
+|2fx1 = 230%
+|3fx1 = 250%
+|4fx1 = 270%
+|5fx1 = 290%
+|6fx1 = 310%
+|7fx1 = 330%
+|8fx1 = 350%
+|9fx1 = 370%
+|10fx1 = 390%
+|0fx2 = Dégâts de base
+|1fx2 = 120
+|2fx2 = 240
+|3fx2 = 360
+|4fx2 = 480
+|5fx2 = 600
+|6fx2 = 720
+|7fx2 = 840
+|8fx2 = 960
+|9fx2 = 1080
+|10fx2 = 1200
 
 <!-- prérequis par classe -->
 |preSkill.Paladin = [[Masse Assommante]] Lv6

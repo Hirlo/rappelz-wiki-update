@@ -19,17 +19,27 @@
 |MPpLvl  = MP +90
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Illumination Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause d'importants dégâts à la cible avec une série de puissantes attaques magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Illumination Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause d'importants dégâts à la cible avec une série de puissantes attaques magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 176
-|fx1pLvl = +56
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 280%
+|fx1pLvl = +30%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 29.2%
-|fx2pLvl = +5%
-|fx2card = +1.4%
+|fx2desc = Dégâts de base
+|fx2magn = 325
+|fx2pLvl = +115
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 2.3
+|fx3pLvl = +0.3
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 45s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +108,69 @@
 |20mp = 1880
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 176
-|2fx1 = 232
-|3fx1 = 288
-|4fx1 = 344
-|5fx1 = 400
-|6fx1 = 456
-|7fx1 = 512
-|8fx1 = 568
-|9fx1 = 624
-|10fx1 = 680
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = .292
-|2fx2 = .342
-|3fx2 = .392
-|4fx2 = .442
-|5fx2 = .492
-|6fx2 = .542
-|7fx2 = .592
-|8fx2 = .642
-|9fx2 = .692
-|10fx2 = .742
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 280%
+|2fx1 = 310%
+|3fx1 = 340%
+|4fx1 = 370%
+|5fx1 = 400%
+|6fx1 = 430%
+|7fx1 = 460%
+|8fx1 = 490%
+|9fx1 = 520%
+|10fx1 = 550%
+|11fx1 = 580%
+|12fx1 = 610%
+|13fx1 = 640%
+|14fx1 = 670%
+|15fx1 = 700%
+|16fx1 = 730%
+|17fx1 = 760%
+|18fx1 = 790%
+|19fx1 = 820%
+|20fx1 = 850%
+|0fx2 = Dégâts de base
+|1fx2 = 325
+|2fx2 = 440
+|3fx2 = 555
+|4fx2 = 670
+|5fx2 = 785
+|6fx2 = 900
+|7fx2 = 1015
+|8fx2 = 1130
+|9fx2 = 1245
+|10fx2 = 1360
+|11fx2 = 1475
+|12fx2 = 1590
+|13fx2 = 1705
+|14fx2 = 1820
+|15fx2 = 1935
+|16fx2 = 2050
+|17fx2 = 2165
+|18fx2 = 2280
+|19fx2 = 2395
+|20fx2 = 2510
+|0fx3 = Nombre de coups
+|1fx3 = 2.3
+|2fx3 = 2.6
+|3fx3 = 2.9
+|4fx3 = 3.2
+|5fx3 = 3.5
+|6fx3 = 3.8
+|7fx3 = 4.1
+|8fx3 = 4.4
+|9fx3 = 4.7
+|10fx3 = 5
+|11fx3 = 5.3
+|12fx3 = 5.6
+|13fx3 = 5.9
+|14fx3 = 6.2
+|15fx3 = 6.5
+|16fx3 = 6.8
+|17fx3 = 7.1
+|18fx3 = 7.4
+|19fx3 = 7.7
+|20fx3 = 8
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Croisé Lumineux]] Lv1

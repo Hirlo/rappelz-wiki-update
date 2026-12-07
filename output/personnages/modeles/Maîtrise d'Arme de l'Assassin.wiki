@@ -19,22 +19,22 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de l'Assassin Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Epées et Dagues lorsqu'elles sont équipées.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de l'Assassin Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Epées et Dagues lorsqu'elles sont équipées.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente [[Att.Phys]] de
 |fx1magn = 2%
 |fx1pLvl = +2%
-|fx1card = nc
+|fx1card = 
 
 |fx2desc = Augmente [[Att.Mag]] de
 |fx2magn = 1.5%
 |fx2pLvl = +1.5%
-|fx2card = nc
+|fx2card = 
 
-|fx3desc = Augmente [[Stats & Ability#P.Pierce|P.Pierce]] de
+|fx3desc = Augmente Vitesse d'incantation de
 |fx3magn = 1%
 |fx3pLvl = +1%
-|fx3card = nc
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -123,7 +123,7 @@
 |18fx2 = 27%
 |19fx2 = 28.5%
 |20fx2 = 30%
-|0fx3 = Augmente [[Stats & Ability#P.Pierce|P.Pierce]] de
+|0fx3 = Augmente Vitesse d'incantation de
 |1fx3 = 1%
 |2fx3 = 2%
 |3fx3 = 3%

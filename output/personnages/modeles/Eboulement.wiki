@@ -19,22 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eboulement Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts en provoquant une chute de rochers qui paralyse momentanément la cible et les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eboulement Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts en provoquant une chute de rochers qui paralyse momentanément la cible et les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 196
-|fx1pLvl = +26
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 380%
+|fx1pLvl = +20%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 190%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 392
+|fx2pLvl = +52
+|fx2card = +140
 
-|fx3desc = Durée du sceau
-|fx3magn = 10s
+|fx3desc = Temps de recharge
+|fx3magn = 40s
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,28 +73,28 @@
 |10mp = 287
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 196
-|2fx1 = 222
-|3fx1 = 248
-|4fx1 = 274
-|5fx1 = 300
-|6fx1 = 326
-|7fx1 = 352
-|8fx1 = 378
-|9fx1 = 404
-|10fx1 = 430
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 1.9
-|2fx2 = 2.0
-|3fx2 = 2.1
-|4fx2 = 2.2
-|5fx2 = 2.3
-|6fx2 = 2.4
-|7fx2 = 2.5
-|8fx2 = 2.6
-|9fx2 = 2.7
-|10fx2 = 2.8
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 380%
+|2fx1 = 400%
+|3fx1 = 420%
+|4fx1 = 440%
+|5fx1 = 460%
+|6fx1 = 480%
+|7fx1 = 500%
+|8fx1 = 520%
+|9fx1 = 540%
+|10fx1 = 560%
+|0fx2 = Dégâts de base
+|1fx2 = 392
+|2fx2 = 444
+|3fx2 = 496
+|4fx2 = 548
+|5fx2 = 600
+|6fx2 = 652
+|7fx2 = 704
+|8fx2 = 756
+|9fx2 = 808
+|10fx2 = 860
 
 <!-- prérequis par classe -->
 |preSkill.Sage = [[Lance Terrestre]] Lv6

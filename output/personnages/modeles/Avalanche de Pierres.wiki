@@ -19,27 +19,27 @@
 |MPpLvl  = MP +16
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avalanche de Pierres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige une lourde frappe causant d'importants dégâts critiques tout en étourdissant la cible. <#ffffff><BR><size:6><BR><size:10>Nécessite : Hache à une main ~ Hache à deux mains ~ Double Haches.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avalanche de Pierres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige une lourde frappe causant d'importants dégâts critiques tout en étourdissant la cible. <#ffffff><BR><size:6><BR><size:10>Nécessite : Hache à une main ~ Hache à deux mains ~ Double Haches.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 930%
+|fx1pLvl = +30%
+|fx1card = +23%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 135%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 440
+|fx2pLvl = +40
+|fx2card = +135
 
-|fx3desc = Durée d'immobilisation
-|fx3magn = 4s
-|fx3pLvl = +0s
+|fx3desc = Durée
+|fx3magn = 1.2s
+|fx3pLvl = +0.2s
 |fx3card = +0.3s
 
-|fx4desc = Augmente la menace de
-|fx4magn = 100%
-|fx4pLvl = +0
-|fx4card = +0
+|fx4desc = Temps de recharge
+|fx4magn = 40s
+|fx4pLvl = +nans
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,28 +108,48 @@
 |20mp = 340
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.35
-|2fx2 = 1.4
-|3fx2 = 1.45
-|4fx2 = 1.5
-|5fx2 = 1.55
-|6fx2 = 1.6
-|7fx2 = 1.65
-|8fx2 = 1.7
-|9fx2 = 1.75
-|10fx2 = 1.8
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 930%
+|2fx1 = 960%
+|3fx1 = 990%
+|4fx1 = 1020%
+|5fx1 = 1050%
+|6fx1 = 1080%
+|7fx1 = 1110%
+|8fx1 = 1140%
+|9fx1 = 1170%
+|10fx1 = 1200%
+|11fx1 = 1230%
+|12fx1 = 1260%
+|13fx1 = 1290%
+|14fx1 = 1320%
+|15fx1 = 1350%
+|16fx1 = 1380%
+|17fx1 = 1410%
+|18fx1 = 1440%
+|19fx1 = 1470%
+|20fx1 = 1500%
+|0fx2 = Dégâts de base
+|1fx2 = 440
+|2fx2 = 480
+|3fx2 = 520
+|4fx2 = 560
+|5fx2 = 600
+|6fx2 = 640
+|7fx2 = 680
+|8fx2 = 720
+|9fx2 = 760
+|10fx2 = 800
+|11fx2 = 840
+|12fx2 = 880
+|13fx2 = 920
+|14fx2 = 960
+|15fx2 = 1000
+|16fx2 = 1040
+|17fx2 = 1080
+|18fx2 = 1120
+|19fx2 = 1160
+|20fx2 = 1200
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Maîtrise de la Hache à deux mains]] Lv1

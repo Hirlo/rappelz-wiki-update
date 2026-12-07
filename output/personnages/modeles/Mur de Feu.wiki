@@ -19,12 +19,22 @@
 |MPpLvl  = MP +90
 |MPcard  = MP -18
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mur de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enflamme la cible et la zone qui l'entoure. Inflige des dégâts de feu sur le temps aux ennemis présents dans la zone.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mur de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enflamme la cible et la zone qui l'entoure. Inflige des dégâts de feu sur le temps aux ennemis présents dans la zone.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts par tick
-|fx1magn = 15
-|fx1pLvl = +15
-|fx1card = +0
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 108%
+|fx1pLvl = +8%
+|fx1card = +4%
+
+|fx2desc = Dégâts de base
+|fx2magn = 15
+|fx2pLvl = +15
+|fx2card = +15
+
+|fx3desc = Temps de recharge
+|fx3magn = 1min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -63,17 +73,28 @@
 |10mp = 990
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts par tick
-|1fx1 = 15
-|2fx1 = 30
-|3fx1 = 45
-|4fx1 = 60
-|5fx1 = 75
-|6fx1 = 90
-|7fx1 = 105
-|8fx1 = 120
-|9fx1 = 135
-|10fx1 = 150
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 108%
+|2fx1 = 116%
+|3fx1 = 124%
+|4fx1 = 132%
+|5fx1 = 140%
+|6fx1 = 148%
+|7fx1 = 156%
+|8fx1 = 164%
+|9fx1 = 172%
+|10fx1 = 180%
+|0fx2 = Dégâts de base
+|1fx2 = 15
+|2fx2 = 30
+|3fx2 = 45
+|4fx2 = 60
+|5fx2 = 75
+|6fx2 = 90
+|7fx2 = 105
+|8fx2 = 120
+|9fx2 = 135
+|10fx2 = 150
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Flamme Brûlante]] Lv1

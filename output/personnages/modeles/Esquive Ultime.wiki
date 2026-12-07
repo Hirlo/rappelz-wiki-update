@@ -19,22 +19,22 @@
 |MPpLvl  = MP +100
 |MPcard  = MP -60
 
-<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esquive Ultime Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement l'esquive pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esquive Ultime Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement l'esquive pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente Esquive de
 |fx1magn = 18
 |fx1pLvl = +3
-|fx1card = +1
+|fx1card = 
 
-|fx2desc = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] & [[Stats & Ability#Int|Int]] de
+|fx2desc = Augmente Force / Dextérité / Intelligence de
 |fx2magn = 15
 |fx2pLvl = +5
-|fx2card = +?
+|fx2card = 
 
-|fx3desc = Augmente [[Stats & Ability#P.Acc|P.Acc]] & [[Stats & Ability#M.Acc|M.Acc]] de
-|fx3magn = 5
-|fx3pLvl = +5
-|fx3card = +?
+|fx3desc = Durée
+|fx3magn = 20s
+|fx3pLvl = +0
+|fx3card = +2s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -76,24 +76,15 @@
 |6fx1 = 33
 |7fx1 = 36
 |8fx1 = 39
-|0fx2 = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] & [[Stats & Ability#Int|Int]] de
+|0fx2 = Augmente Force / Dextérité / Intelligence de
 |1fx2 = 15
 |2fx2 = 20
 |3fx2 = 25
 |4fx2 = 30
-|5fx2 = 35?
-|6fx2 = 40?
-|7fx2 = 45?
-|8fx2 = 50?
-|0fx3 = Augmente [[Stats & Ability#P.Acc|P.Acc]] & [[Stats & Ability#M.Acc|M.Acc]] de
-|1fx3 = 5
-|2fx3 = 10
-|3fx3 = 15
-|4fx3 = 20
-|5fx3 = 25?
-|6fx3 = 30?
-|7fx3 = 35?
-|8fx3 = 40?
+|5fx2 = 35
+|6fx2 = 40
+|7fx2 = 45
+|8fx2 = 50
 
 <!-- prérequis par classe -->
 |preSkill.Adepte = [[Frappe Centrée]] Lv1

@@ -19,17 +19,27 @@
 |MPpLvl  = MP +21
 |MPcard  = MP -21
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches de Destruction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'ombre à répétition sur la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches de Destruction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'ombre à répétition sur la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 20
-|fx1pLvl = +20
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 235%
+|fx1pLvl = +45%
+|fx1card = +30%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 68%
-|fx2pLvl = +10%
-|fx2card = +8.2%
+|fx2desc = Dégâts de base
+|fx2magn = 18
+|fx2pLvl = +18
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 5
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +78,39 @@
 |10mp = 402
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 20
-|2fx1 = 40
-|3fx1 = 60
-|4fx1 = 80
-|5fx1 = 100
-|6fx1 = 120
-|7fx1 = 140
-|8fx1 = 160
-|9fx1 = 180
-|10fx1 = 200
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .68
-|2fx2 = .78
-|3fx2 = .88
-|4fx2 = .98
-|5fx2 = 1.08
-|6fx2 = 1.18
-|7fx2 = 1.28
-|8fx2 = 1.38
-|9fx2 = 1.48
-|10fx2 = 1.58
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 235%
+|2fx1 = 280%
+|3fx1 = 325%
+|4fx1 = 370%
+|5fx1 = 415%
+|6fx1 = 460%
+|7fx1 = 505%
+|8fx1 = 550%
+|9fx1 = 595%
+|10fx1 = 640%
+|0fx2 = Dégâts de base
+|1fx2 = 18
+|2fx2 = 36
+|3fx2 = 54
+|4fx2 = 72
+|5fx2 = 90
+|6fx2 = 108
+|7fx2 = 126
+|8fx2 = 144
+|9fx2 = 162
+|10fx2 = 180
+|0fx3 = Nombre de coups
+|1fx3 = 5
+|2fx3 = 5
+|3fx3 = 5
+|4fx3 = 5
+|5fx3 = 5
+|6fx3 = 5
+|7fx3 = 5
+|8fx3 = 5
+|9fx3 = 5
+|10fx3 = 5
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Style Brûlant]] Lv1

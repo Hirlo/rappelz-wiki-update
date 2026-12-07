@@ -19,32 +19,27 @@
 |MPpLvl  = MP +5
 |MPcard  = MP -1
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restriction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts et diminue la rapidité de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restriction Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts et diminue la rapidité de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 130%
+|fx1pLvl = +20%
+|fx1card = +30%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 105%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 160
+|fx2pLvl = +160
+|fx2card = +140
 
-|fx3desc = Réduit la vitesse de déplacement de la cible de
-|fx3magn = 32%
+|fx3desc = Réduit Vitesse de déplacement de
+|fx3magn = 47%
 |fx3pLvl = +2%
-|fx3card = +0%
+|fx3card = 
 
-|fx4desc = Augmente la menace de
-|fx4magn = 30%
-|fx4pLvl = +0
-|fx4card = +0
-
-|fx5desc = Durée
-|fx5magn = 3s
-|fx5pLvl = +0.5s
-|fx5card = +0
+|fx4desc = Temps de recharge
+|fx4magn = 20s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -113,50 +108,69 @@
 |20mp = 105
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.05
-|2fx2 = 1.1
-|3fx2 = 1.15
-|4fx2 = 1.2
-|5fx2 = 1.25
-|6fx2 = 1.3
-|7fx2 = 1.35
-|8fx2 = 1.4
-|9fx2 = 1.45
-|10fx2 = 1.5
-|0fx3 = Réduit la vitesse de déplacement de la cible de
-|1fx3 = 32%
-|2fx3 = 34%
-|3fx3 = 36%
-|4fx3 = 38%
-|5fx3 = 40%
-|6fx3 = 42%
-|7fx3 = 44%
-|8fx3 = 46%
-|9fx3 = 48%
-|10fx3 = 50%
-|0fx5 = Durée
-|1fx5 = 3s
-|2fx5 = 3.5s
-|3fx5 = 4s
-|4fx5 = 4.5s
-|5fx5 = 5s
-|6fx5 = 5.5s
-|7fx5 = 6s
-|8fx5 = 6.5s
-|9fx5 = 7s
-|10fx5 = 7.5s
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 130%
+|2fx1 = 150%
+|3fx1 = 170%
+|4fx1 = 190%
+|5fx1 = 210%
+|6fx1 = 230%
+|7fx1 = 250%
+|8fx1 = 270%
+|9fx1 = 290%
+|10fx1 = 310%
+|11fx1 = 330%
+|12fx1 = 350%
+|13fx1 = 370%
+|14fx1 = 390%
+|15fx1 = 410%
+|16fx1 = 430%
+|17fx1 = 450%
+|18fx1 = 470%
+|19fx1 = 490%
+|20fx1 = 510%
+|0fx2 = Dégâts de base
+|1fx2 = 160
+|2fx2 = 320
+|3fx2 = 480
+|4fx2 = 640
+|5fx2 = 800
+|6fx2 = 960
+|7fx2 = 1120
+|8fx2 = 1280
+|9fx2 = 1440
+|10fx2 = 1600
+|11fx2 = 1760
+|12fx2 = 1920
+|13fx2 = 2080
+|14fx2 = 2240
+|15fx2 = 2400
+|16fx2 = 2560
+|17fx2 = 2720
+|18fx2 = 2880
+|19fx2 = 3040
+|20fx2 = 3200
+|0fx3 = Réduit Vitesse de déplacement de
+|1fx3 = 47%
+|2fx3 = 49%
+|3fx3 = 51%
+|4fx3 = 53%
+|5fx3 = 55%
+|6fx3 = 57%
+|7fx3 = 59%
+|8fx3 = 61%
+|9fx3 = 63%
+|10fx3 = 65%
+|11fx3 = 67%
+|12fx3 = 69%
+|13fx3 = 71%
+|14fx3 = 73%
+|15fx3 = 75%
+|16fx3 = 77%
+|17fx3 = 79%
+|18fx3 = 81%
+|19fx3 = 83%
+|20fx3 = 85%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Masse Etourdissante]] Lv1

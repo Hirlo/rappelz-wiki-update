@@ -19,22 +19,22 @@
 |MPpLvl  = MP +8
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge Contraignante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Peut brièvement figer la cible sur place<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc Long<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge Contraignante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Peut brièvement figer la cible sur place<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc Long<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 30
-|fx1pLvl = +30
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 270%
+|fx1pLvl = +80%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 100%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 30
+|fx2pLvl = +30
+|fx2card = +35
 
-|fx3desc = Augmente la menace de
-|fx3magn = 80%
+|fx3desc = Temps de recharge
+|fx3magn = 40s
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,48 +103,48 @@
 |20mp = 168
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 30
-|2fx1 = 60
-|3fx1 = 90
-|4fx1 = 120
-|5fx1 = 150
-|6fx1 = 180
-|7fx1 = 210
-|8fx1 = 240
-|9fx1 = 270
-|10fx1 = 300
-|11fx1 = 330
-|12fx1 = 360
-|13fx1 = 390
-|14fx1 = 420
-|15fx1 = 450
-|16fx1 = 480
-|17fx1 = 510
-|18fx1 = 540
-|19fx1 = 570
-|20fx1 = 600
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.0
-|2fx2 = 1.05
-|3fx2 = 1.1
-|4fx2 = 1.15
-|5fx2 = 1.2
-|6fx2 = 1.25
-|7fx2 = 1.3
-|8fx2 = 1.35
-|9fx2 = 1.4
-|10fx2 = 1.45
-|11fx2 = 1.5
-|12fx2 = 1.55
-|13fx2 = 1.6
-|14fx2 = 1.65
-|15fx2 = 1.7
-|16fx2 = 1.75
-|17fx2 = 1.8
-|18fx2 = 1.85
-|19fx2 = 1.9
-|20fx2 = 1.95
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 270%
+|2fx1 = 350%
+|3fx1 = 430%
+|4fx1 = 510%
+|5fx1 = 590%
+|6fx1 = 670%
+|7fx1 = 750%
+|8fx1 = 830%
+|9fx1 = 910%
+|10fx1 = 990%
+|11fx1 = 1070%
+|12fx1 = 1150%
+|13fx1 = 1230%
+|14fx1 = 1310%
+|15fx1 = 1390%
+|16fx1 = 1470%
+|17fx1 = 1550%
+|18fx1 = 1630%
+|19fx1 = 1710%
+|20fx1 = 1790%
+|0fx2 = Dégâts de base
+|1fx2 = 30
+|2fx2 = 60
+|3fx2 = 90
+|4fx2 = 120
+|5fx2 = 150
+|6fx2 = 180
+|7fx2 = 210
+|8fx2 = 240
+|9fx2 = 270
+|10fx2 = 300
+|11fx2 = 330
+|12fx2 = 360
+|13fx2 = 390
+|14fx2 = 420
+|15fx2 = 450
+|16fx2 = 480
+|17fx2 = 510
+|18fx2 = 540
+|19fx2 = 570
+|20fx2 = 600
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Flèche Anesthésiante]] Lv1

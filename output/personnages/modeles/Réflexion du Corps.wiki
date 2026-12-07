@@ -19,22 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion du Corps Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts magiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion du Corps Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts magiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit les dégâts subis de
-|fx1magn = 22%
-|fx1pLvl = +2%
-|fx1card = +1%
-
-|fx2desc = Dégâts physiques reçus renvoyés
-|fx2magn = 22%
-|fx2pLvl = +2%
-|fx2card = +1%
-
-|fx3desc = Durée
-|fx3magn = 30s
-|fx3pLvl = +0
-|fx3card = +1s
+|fx1desc = Niveau d'effet
+|fx1magn = 5
+|fx1pLvl = +5
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -47,14 +37,10 @@
 | 3jp = 146000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit les dégâts subis de
-|1fx1 = 22%
-|2fx1 = 24%
-|3fx1 = 26%
-|0fx2 = Dégâts physiques reçus renvoyés
-|1fx2 = 22%
-|2fx2 = 24%
-|3fx2 = 26%
+|0fx1 = Niveau d'effet
+|1fx1 = 5
+|2fx1 = 10
+|3fx1 = 15
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Soutien des Vents]] Lv6

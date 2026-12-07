@@ -19,27 +19,22 @@
 |MPpLvl  = MP +120
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclaboussure d'Eclairs Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie d'éclairs qui s'abat sur les ennemis ciblés avec de grandes chances de les paralyser.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclaboussure d'Eclairs Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie d'éclairs qui s'abat sur les ennemis ciblés avec de grandes chances de les paralyser.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 255
-|fx1pLvl = +255
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 155%
+|fx1pLvl = +5%
+|fx1card = +5%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 155%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 255
+|fx2pLvl = +255
+|fx2card = +35
 
-|fx3desc = Chances d'étourdissement
-|fx3magn = ?%
-|fx3pLvl = +?%
-|fx3card = +?%
-
-|fx4desc = Augmente la menace de
-|fx4magn = 100%
-|fx4pLvl = +0%
-|fx4card = +0%
+|fx3desc = Temps de recharge
+|fx3magn = 1min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -78,28 +73,28 @@
 |10mp = 1335
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 255
-|2fx1 = 510
-|3fx1 = 765
-|4fx1 = 1020
-|5fx1 = 1275
-|6fx1 = 1530
-|7fx1 = 1785
-|8fx1 = 2040
-|9fx1 = 2295
-|10fx1 = 2550
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 1.55
-|2fx2 = 1.6
-|3fx2 = 1.65
-|4fx2 = 1.7
-|5fx2 = 1.75
-|6fx2 = 1.8
-|7fx2 = 1.85
-|8fx2 = 1.9
-|9fx2 = 1.95
-|10fx2 = 2.0
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 155%
+|2fx1 = 160%
+|3fx1 = 165%
+|4fx1 = 170%
+|5fx1 = 175%
+|6fx1 = 180%
+|7fx1 = 185%
+|8fx1 = 190%
+|9fx1 = 195%
+|10fx1 = 200%
+|0fx2 = Dégâts de base
+|1fx2 = 255
+|2fx2 = 510
+|3fx2 = 765
+|4fx2 = 1020
+|5fx2 = 1275
+|6fx2 = 1530
+|7fx2 = 1785
+|8fx2 = 2040
+|9fx2 = 2295
+|10fx2 = 2550
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Arme de Vent]] Lv1

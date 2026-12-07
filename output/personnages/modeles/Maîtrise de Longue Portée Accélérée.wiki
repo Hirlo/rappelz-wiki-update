@@ -24,7 +24,7 @@
 |fx1desc = Augmente la vitesse d'attaque de
 |fx1magn = +1%
 |fx1pLvl = +1%
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

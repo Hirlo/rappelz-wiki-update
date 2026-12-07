@@ -24,7 +24,7 @@
 |fx1desc = Dégâts fixes
 |fx1magn = 280
 |fx1pLvl = +0
-|fx1card = +?
+|fx1card = 
 
 |fx2desc = Chances d'interrompre l'incantation
 |fx2magn = 80%
@@ -34,7 +34,7 @@
 |fx3desc = Durée du silence
 |fx3magn = 2s
 |fx3pLvl = +0
-|fx3card = +?
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

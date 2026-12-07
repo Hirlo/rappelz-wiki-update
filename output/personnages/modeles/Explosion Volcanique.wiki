@@ -19,22 +19,37 @@
 |MPpLvl  = MP +60
 |MPcard  = MP -86
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion Volcanique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une éruption volcanique qui inflige des dégâts sur le temps à la cible et aux ennemis de la zone qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion Volcanique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une éruption volcanique qui inflige des dégâts sur le temps à la cible et aux ennemis de la zone qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 338
-|fx1pLvl = +30
-|fx1card = +?
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 145%
+|fx1pLvl = +20%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Mag]]*
-|fx2magn = 80%
-|fx2pLvl = +10%
-|fx2card = +?%
+|fx2desc = Dégâts de base
+|fx2magn = 330
+|fx2pLvl = +30
+|fx2card = +70
 
-|fx3desc = menace modifier
-|fx3magn = 150%
-|fx3pLvl = 0
-|fx3card = 0
+|fx3desc = Nombre de coups
+|fx3magn = 3.25
+|fx3pLvl = +0.25
+|fx3card = 
+
+|fx4desc = Dégâts périodiques / 2s (×)
+|fx4magn = 35%
+|fx4pLvl = +10%
+|fx4card = +5%
+
+|fx5desc = Dégâts périodiques fixes / 2s
+|fx5magn = 2
+|fx5pLvl = +2
+|fx5card = +1
+
+|fx6desc = Temps de recharge
+|fx6magn = 40s
+|fx6pLvl = +0
+|fx6card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,28 +118,111 @@
 |20mp = 2000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 338
-|2fx1 = 368
-|3fx1 = 398
-|4fx1 = 428
-|5fx1 = 458
-|6fx1 = 488
-|7fx1 = 518
-|8fx1 = 548
-|9fx1 = 578
-|10fx1 = 608
-|0fx2 = Dégâts = [[Att.Mag]]*
-|1fx2 = 0.8
-|2fx2 = 0.9
-|3fx2 = 1
-|4fx2 = 1.1
-|5fx2 = 1.2
-|6fx2 = 1.3
-|7fx2 = 1.4
-|8fx2 = 1.5
-|9fx2 = 1.6
-|10fx2 = 1.7
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 145%
+|2fx1 = 165%
+|3fx1 = 185%
+|4fx1 = 205%
+|5fx1 = 225%
+|6fx1 = 245%
+|7fx1 = 265%
+|8fx1 = 285%
+|9fx1 = 305%
+|10fx1 = 325%
+|11fx1 = 345%
+|12fx1 = 365%
+|13fx1 = 385%
+|14fx1 = 405%
+|15fx1 = 425%
+|16fx1 = 445%
+|17fx1 = 465%
+|18fx1 = 485%
+|19fx1 = 505%
+|20fx1 = 525%
+|0fx2 = Dégâts de base
+|1fx2 = 330
+|2fx2 = 360
+|3fx2 = 390
+|4fx2 = 420
+|5fx2 = 450
+|6fx2 = 480
+|7fx2 = 510
+|8fx2 = 540
+|9fx2 = 570
+|10fx2 = 600
+|11fx2 = 630
+|12fx2 = 660
+|13fx2 = 690
+|14fx2 = 720
+|15fx2 = 750
+|16fx2 = 780
+|17fx2 = 810
+|18fx2 = 840
+|19fx2 = 870
+|20fx2 = 900
+|0fx3 = Nombre de coups
+|1fx3 = 3.25
+|2fx3 = 3.5
+|3fx3 = 3.75
+|4fx3 = 4
+|5fx3 = 4.25
+|6fx3 = 4.5
+|7fx3 = 4.75
+|8fx3 = 5
+|9fx3 = 5.25
+|10fx3 = 5.5
+|11fx3 = 5.75
+|12fx3 = 6
+|13fx3 = 6.25
+|14fx3 = 6.5
+|15fx3 = 6.75
+|16fx3 = 7
+|17fx3 = 7.25
+|18fx3 = 7.5
+|19fx3 = 7.75
+|20fx3 = 8
+|0fx4 = Dégâts périodiques / 2s (×)
+|1fx4 = 35%
+|2fx4 = 45%
+|3fx4 = 55%
+|4fx4 = 65%
+|5fx4 = 75%
+|6fx4 = 85%
+|7fx4 = 95%
+|8fx4 = 105%
+|9fx4 = 115%
+|10fx4 = 125%
+|11fx4 = 135%
+|12fx4 = 145%
+|13fx4 = 155%
+|14fx4 = 165%
+|15fx4 = 175%
+|16fx4 = 185%
+|17fx4 = 195%
+|18fx4 = 205%
+|19fx4 = 215%
+|20fx4 = 225%
+|0fx5 = Dégâts périodiques fixes / 2s
+|1fx5 = 2
+|2fx5 = 4
+|3fx5 = 6
+|4fx5 = 8
+|5fx5 = 10
+|6fx5 = 12
+|7fx5 = 14
+|8fx5 = 16
+|9fx5 = 18
+|10fx5 = 20
+|11fx5 = 22
+|12fx5 = 24
+|13fx5 = 26
+|14fx5 = 28
+|15fx5 = 30
+|16fx5 = 32
+|17fx5 = 34
+|18fx5 = 36
+|19fx5 = 38
+|20fx5 = 40
 
 <!-- prérequis par classe -->
 |preSkill.Chaman = [[Bouclier de Feu]] Lv11

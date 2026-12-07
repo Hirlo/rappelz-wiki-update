@@ -24,7 +24,7 @@
 |fx1desc = Augmente l'esquive de
 |fx1magn = 2%
 |fx1pLvl = +2%
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

@@ -19,27 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -11
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Glissade Enneigée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Avalanche qui paralyse tous les occupants de la zone. Les alliés sont libérés plus rapidement que les ennemis.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Glissade Enneigée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Avalanche qui paralyse tous les occupants de la zone. Les alliés sont libérés plus rapidement que les ennemis.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 325
-|fx1pLvl = +135
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 480%
+|fx1pLvl = +60%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 25%
-|fx2pLvl = +0
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 760
+|fx2pLvl = +260
+|fx2card = +140
 
-|fx3desc = Durée d'immobilisation
+|fx3desc = Temps de recharge
 |fx3magn = 15s
-|fx3pLvl = +0s
-|fx3card = +0s
-
-|fx4desc = Durée d'immobilisation de l'allié
-|fx4magn = 15s
-|fx4pLvl = +0s
-|fx4card = +0s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -81,26 +76,30 @@
 |11mp = 265
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 15s
-|2fx1 = 15s
-|3fx1 = 15s
-|4fx1 = 15s
-|5fx1 = 15s
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = ?
-|0fx3 = Durée d'immobilisation
-|1fx3 = 325
-|2fx3 = 460
-|3fx3 = 595
-|4fx3 = 730
-|5fx3 = 865
-|0fx4 = Durée d'immobilisation de l'allié
-|1fx4 = 0.25
-|2fx4 = 0.25
-|3fx4 = 0.25
-|4fx4 = 0.25
-|5fx4 = 0.25
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 480%
+|2fx1 = 540%
+|3fx1 = 600%
+|4fx1 = 660%
+|5fx1 = 720%
+|6fx1 = 780%
+|7fx1 = 840%
+|8fx1 = 900%
+|9fx1 = 960%
+|10fx1 = 1020%
+|11fx1 = 1080%
+|0fx2 = Dégâts de base
+|1fx2 = 760
+|2fx2 = 1020
+|3fx2 = 1280
+|4fx2 = 1540
+|5fx2 = 1800
+|6fx2 = 2060
+|7fx2 = 2320
+|8fx2 = 2580
+|9fx2 = 2840
+|10fx2 = 3100
+|11fx2 = 3360
 
 <!-- prérequis par classe -->
 |preSkill.Sage = [[Antidote]] Lv6

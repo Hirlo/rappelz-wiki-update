@@ -19,22 +19,17 @@
 |MPpLvl  = MP +5
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-10-21 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Garde Active Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de blocage.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Garde Active Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de blocage.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente le taux de blocage de
-|fx1magn = 1.8%
-|fx1pLvl = +1.8%
-|fx1card = +?
+|fx1desc = Durée
+|fx1magn = 30min
+|fx1pLvl = +0
+|fx1card = +10s
 
 |fx2desc = Temps de recharge
-|fx2magn = 180s
-|fx2pLvl = -0s
-|fx2card = -5.4s
-
-|fx3desc = Durée
-|fx3magn = 30min
-|fx3pLvl = +0s
-|fx3card = +10s
+|fx2magn = 15s
+|fx2pLvl = +0
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -101,19 +96,6 @@
 |18mp = 115
 |19mp = 120
 |20mp = 125
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Augmente le taux de blocage de
-|1fx1 = 1.8%
-|2fx1 = 3.6%
-|3fx1 = 5.4%
-|4fx1 = 7.2%
-|5fx1 = 9.0%
-|6fx1 = 10.8%
-|7fx1 = 12.6%
-|8fx1 = 14.4%
-|9fx1 = 16.2%
-|10fx1 = 18.0%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Frappe de Bouclier]] Lv1

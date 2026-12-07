@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force Naturelle de Spiracles<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Toutes vos attaques ont une chance de charger un Spiracle supplémentaire. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force Naturelle de Spiracles<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Toutes vos attaques ont une chance de charger un Spiracle supplémentaire. Le taux d'activation augmente en même temps que le niveau de la compétence.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de charger un Spiracle
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -35,6 +41,15 @@
 | 4jp = 6035000
 | 5jp = 17613000
 | 6jp = 51402000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de charger un Spiracle
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = [[Second Souffle]] Lv1

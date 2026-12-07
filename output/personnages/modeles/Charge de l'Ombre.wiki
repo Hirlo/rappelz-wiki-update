@@ -19,17 +19,17 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -20
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les dagues et les épées à une et à deux mains. Paralyse la cible en exerçant un point de pression. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les dagues et les épées à une et à deux mains. Paralyse la cible en exerçant un point de pression. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 46
-|fx1pLvl = +46
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 400%
+|fx1pLvl = +125%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 180%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 148
+|fx2pLvl = +244
+|fx2card = +100
 
 |fx3desc = Durée
 |fx3magn = 2s
@@ -103,28 +103,48 @@
 |20mp = 672
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 46
-|2fx1 = 92
-|3fx1 = 138
-|4fx1 = 184
-|5fx1 = 230
-|6fx1 = 276
-|7fx1 = 322
-|8fx1 = 368
-|9fx1 = 414
-|10fx1 = 460
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.8
-|2fx2 = 1.9
-|3fx2 = 2
-|4fx2 = 2.1
-|5fx2 = 2.2
-|6fx2 = 2.3
-|7fx2 = 2.4
-|8fx2 = 2.5
-|9fx2 = 2.6
-|10fx2 = 2.7
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 400%
+|2fx1 = 525%
+|3fx1 = 650%
+|4fx1 = 775%
+|5fx1 = 900%
+|6fx1 = 1025%
+|7fx1 = 1150%
+|8fx1 = 1275%
+|9fx1 = 1400%
+|10fx1 = 1525%
+|11fx1 = 1650%
+|12fx1 = 1775%
+|13fx1 = 1900%
+|14fx1 = 2025%
+|15fx1 = 2150%
+|16fx1 = 2275%
+|17fx1 = 2400%
+|18fx1 = 2525%
+|19fx1 = 2650%
+|20fx1 = 2775%
+|0fx2 = Dégâts de base
+|1fx2 = 148
+|2fx2 = 392
+|3fx2 = 636
+|4fx2 = 880
+|5fx2 = 1124
+|6fx2 = 1368
+|7fx2 = 1612
+|8fx2 = 1856
+|9fx2 = 2100
+|10fx2 = 2344
+|11fx2 = 2588
+|12fx2 = 2832
+|13fx2 = 3076
+|14fx2 = 3320
+|15fx2 = 3564
+|16fx2 = 3808
+|17fx2 = 4052
+|18fx2 = 4296
+|19fx2 = 4540
+|20fx2 = 4784
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Distorsion de la Rage]] Lv1

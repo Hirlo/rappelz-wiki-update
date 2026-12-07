@@ -19,12 +19,12 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sceau de Halisha Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sceau de Halisha Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
 |fx1magn = 11s
 |fx1pLvl = +1s
-|fx1card = +?s
+|fx1card = +1s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -46,14 +46,6 @@
 | 3mp = 160
 | 4mp = 180
 | 5mp = 200
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 11s
-|2fx1 = 12s
-|3fx1 = 13s
-|4fx1 = 14s
-|5fx1 = 15s
 
 <!-- prérequis par classe -->
 |preSkill.Cabaliste = [[Maîtrise de l'Eloquence]] Lv1

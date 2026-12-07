@@ -19,17 +19,27 @@
 |MPpLvl  = MP +90
 |MPcard  = MP -18
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Champ Electrique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Electrocute la cible et les ennemis qui l'entourent et réduit leur rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Champ Electrique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Electrocute la cible et les ennemis qui l'entourent et réduit leur rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts par tick
-|fx1magn = 10
-|fx1pLvl = +10
-|fx1card = +10
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 54%
+|fx1pLvl = +4%
+|fx1card = +2%
 
-|fx2desc = Réduit la vitesse d'attaque de l'ennemi de
-|fx2magn = 23%
-|fx2pLvl = +0%
-|fx2card = +0%
+|fx2desc = Dégâts de base
+|fx2magn = 10
+|fx2pLvl = +10
+|fx2card = +10
+
+|fx3desc = Réduit Vitesse de déplacement de
+|fx3magn = 65%
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 1min
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,17 +78,39 @@
 |10mp = 990
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts par tick
-|1fx1 = 10
-|2fx1 = 20
-|3fx1 = 30
-|4fx1 = 40
-|5fx1 = 50
-|6fx1 = 60
-|7fx1 = 70
-|8fx1 = 80
-|9fx1 = 90
-|10fx1 = 100
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 54%
+|2fx1 = 58%
+|3fx1 = 62%
+|4fx1 = 66%
+|5fx1 = 70%
+|6fx1 = 74%
+|7fx1 = 78%
+|8fx1 = 82%
+|9fx1 = 86%
+|10fx1 = 90%
+|0fx2 = Dégâts de base
+|1fx2 = 10
+|2fx2 = 20
+|3fx2 = 30
+|4fx2 = 40
+|5fx2 = 50
+|6fx2 = 60
+|7fx2 = 70
+|8fx2 = 80
+|9fx2 = 90
+|10fx2 = 100
+|0fx3 = Réduit Vitesse de déplacement de
+|1fx3 = 65%
+|2fx3 = 65%
+|3fx3 = 65%
+|4fx3 = 65%
+|5fx3 = 65%
+|6fx3 = 65%
+|7fx3 = 65%
+|8fx3 = 65%
+|9fx3 = 65%
+|10fx3 = 65%
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Tremblements du Vent]] Lv1

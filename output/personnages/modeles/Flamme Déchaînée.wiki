@@ -19,17 +19,27 @@
 |MPpLvl  = MP +40
 |MPcard  = MP -34
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Déchaînée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brandissez violemment votre hache enflammée à trois reprises pour atteindre plusieurs ennemis.<#ffffff><BR><size:6><BR><size:10>Nécessite : Haches à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Déchaînée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Brandissez violemment votre hache enflammée à trois reprises pour atteindre plusieurs ennemis.<#ffffff><BR><size:6><BR><size:10>Nécessite : Haches à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 185
-|fx1pLvl = +70
-|fx1card = +140
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 225%
+|fx1pLvl = +50%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 65%
-|fx2pLvl = +10%
-|fx2card = +8.2%
+|fx2desc = Dégâts de base
+|fx2magn = 222
+|fx2pLvl = +70
+|fx2card = +140
+
+|fx3desc = Nombre de coups
+|fx3magn = 6
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 1min
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +108,69 @@
 |20mp = 1100
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 185
-|2fx1 = 255
-|3fx1 = 325
-|4fx1 = 395
-|5fx1 = 465
-|6fx1 = 535
-|7fx1 = 605
-|8fx1 = 675
-|9fx1 = 745
-|10fx1 = 815
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .65
-|2fx2 = .75
-|3fx2 = .85
-|4fx2 = .95
-|5fx2 = 1.05
-|6fx2 = 1.15
-|7fx2 = 1.25
-|8fx2 = 1.35
-|9fx2 = 1.45
-|10fx2 = 1.55
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 225%
+|2fx1 = 275%
+|3fx1 = 325%
+|4fx1 = 375%
+|5fx1 = 425%
+|6fx1 = 475%
+|7fx1 = 525%
+|8fx1 = 575%
+|9fx1 = 625%
+|10fx1 = 675%
+|11fx1 = 725%
+|12fx1 = 775%
+|13fx1 = 825%
+|14fx1 = 875%
+|15fx1 = 925%
+|16fx1 = 975%
+|17fx1 = 1025%
+|18fx1 = 1075%
+|19fx1 = 1125%
+|20fx1 = 1175%
+|0fx2 = Dégâts de base
+|1fx2 = 222
+|2fx2 = 292
+|3fx2 = 362
+|4fx2 = 432
+|5fx2 = 502
+|6fx2 = 572
+|7fx2 = 642
+|8fx2 = 712
+|9fx2 = 782
+|10fx2 = 852
+|11fx2 = 922
+|12fx2 = 992
+|13fx2 = 1062
+|14fx2 = 1132
+|15fx2 = 1202
+|16fx2 = 1272
+|17fx2 = 1342
+|18fx2 = 1412
+|19fx2 = 1482
+|20fx2 = 1552
+|0fx3 = Nombre de coups
+|1fx3 = 6
+|2fx3 = 6
+|3fx3 = 6
+|4fx3 = 6
+|5fx3 = 6
+|6fx3 = 6
+|7fx3 = 6
+|8fx3 = 6
+|9fx3 = 6
+|10fx3 = 6
+|11fx3 = 6
+|12fx3 = 6
+|13fx3 = 6
+|14fx3 = 6
+|15fx3 = 6
+|16fx3 = 6
+|17fx3 = 6
+|18fx3 = 6
+|19fx3 = 6
+|20fx3 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Avalanche de Pierres]] Lv6

@@ -19,17 +19,22 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Centrifuge Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre une force centrifuge et attaque la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Centrifuge Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre une force centrifuge et attaque la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 51
-|fx1pLvl = +51
-|fx1card = +40
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 240%
+|fx1pLvl = +40%
+|fx1card = +18%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 118%
-|fx2pLvl = +9%
-|fx2card = +6%
+|fx2desc = Dégâts de base
+|fx2magn = 30
+|fx2pLvl = +30
+|fx2card = +24
+
+|fx3desc = Temps de recharge
+|fx3magn = 50s
+|fx3pLvl = +nans
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +103,48 @@
 |20mp = 680
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 51
-|2fx1 = 102
-|3fx1 = 153
-|4fx1 = 204
-|5fx1 = 255
-|6fx1 = 306
-|7fx1 = 357
-|8fx1 = 408
-|9fx1 = 459
-|10fx1 = 510
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.18
-|2fx2 = 1.27
-|3fx2 = 1.36
-|4fx2 = 1.45
-|5fx2 = 1.54
-|6fx2 = 1.63
-|7fx2 = 1.72
-|8fx2 = 1.81
-|9fx2 = 1.90
-|10fx2 = 1.99
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 240%
+|2fx1 = 280%
+|3fx1 = 320%
+|4fx1 = 360%
+|5fx1 = 400%
+|6fx1 = 440%
+|7fx1 = 480%
+|8fx1 = 520%
+|9fx1 = 560%
+|10fx1 = 600%
+|11fx1 = 640%
+|12fx1 = 680%
+|13fx1 = 720%
+|14fx1 = 760%
+|15fx1 = 800%
+|16fx1 = 840%
+|17fx1 = 880%
+|18fx1 = 920%
+|19fx1 = 960%
+|20fx1 = 1000%
+|0fx2 = Dégâts de base
+|1fx2 = 30
+|2fx2 = 60
+|3fx2 = 90
+|4fx2 = 120
+|5fx2 = 150
+|6fx2 = 180
+|7fx2 = 210
+|8fx2 = 240
+|9fx2 = 270
+|10fx2 = 300
+|11fx2 = 330
+|12fx2 = 360
+|13fx2 = 390
+|14fx2 = 420
+|15fx2 = 450
+|16fx2 = 480
+|17fx2 = 510
+|18fx2 = 540
+|19fx2 = 570
+|20fx2 = 600
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Maîtrise du Combat du Mercenaire]] Lv1

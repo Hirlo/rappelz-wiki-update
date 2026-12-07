@@ -21,20 +21,15 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Interruption de Sorts Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de l'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Interrompt l'Incantation de la cible en la rendant brièvement muette.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Correction de précision
-|fx1magn = ?
-|fx1pLvl = ?
-|fx1card = +1
+|fx1desc = Chances de interrupt
+|fx1magn = 32%
+|fx1pLvl = +2%
+|fx1card = +0%
 
-|fx2desc = Chances de interrupt
-|fx2magn = 32%
-|fx2pLvl = +2%
-|fx2card = +0%
-
-|fx3desc = Durée
-|fx3magn = 1.5s
-|fx3pLvl = +?s
-|fx3card = +0.2s
+|fx2desc = Durée
+|fx2magn = 1.5s
+|fx2pLvl = +0
+|fx2card = +0.2s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -76,7 +71,7 @@
 |11mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Correction de précision
+|0fx1 = Chances de interrupt
 |1fx1 = 32%
 |2fx1 = 34%
 |3fx1 = 36%

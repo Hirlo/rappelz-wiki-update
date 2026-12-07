@@ -19,17 +19,22 @@
 |MPpLvl  = MP +19
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rafale d'Energie<Archmage, Saint, Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à l'aide d'une explosion d'énergie.<br>Partage le temps de Recharge avec les autres compétences d'énergie.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rafale d'Energie<Archmage, Saint, Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à l'aide d'une explosion d'énergie.<br>Partage le temps de Recharge avec les autres compétences d'énergie.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 90
-|fx1pLvl = +90
-|fx1card = +?
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 266%
+|fx1pLvl = +50%
+|fx1card = +15.4%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 300%
-|fx2pLvl = +30%
-|fx2card = +?%
+|fx2desc = Dégâts de base
+|fx2magn = 100
+|fx2pLvl = +100
+|fx2card = +20
+
+|fx3desc = Temps de recharge
+|fx3magn = 0.6s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,28 @@
 |10mp = 209
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 90
-|2fx1 = 180
-|3fx1 = 270
-|4fx1 = 360
-|5fx1 = 450
-|6fx1 = 540
-|7fx1 = 630
-|8fx1 = 720
-|9fx1 = 810
-|10fx1 = 900
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 3.0
-|2fx2 = 3.3
-|3fx2 = 3.6
-|4fx2 = 3.9
-|5fx2 = 4.2
-|6fx2 = 4.5
-|7fx2 = 4.8
-|8fx2 = 5.1
-|9fx2 = 5.4
-|10fx2 = 5.7
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 266%
+|2fx1 = 316%
+|3fx1 = 366%
+|4fx1 = 416%
+|5fx1 = 466%
+|6fx1 = 516%
+|7fx1 = 566%
+|8fx1 = 616%
+|9fx1 = 666%
+|10fx1 = 716%
+|0fx2 = Dégâts de base
+|1fx2 = 100
+|2fx2 = 200
+|3fx2 = 300
+|4fx2 = 400
+|5fx2 = 500
+|6fx2 = 600
+|7fx2 = 700
+|8fx2 = 800
+|9fx2 = 900
+|10fx2 = 1000
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Masque Magique]] Lv1

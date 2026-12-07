@@ -19,17 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Endurance de Surate<Asura_Special(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP et MP Max en fonction du Taux d'Esquive du personnage.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences..<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Endurance de Surate<Asura_Special(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP et MP Max en fonction du Taux d'Esquive du personnage.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences..<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmentation [[HP Max]] = Esquive ×
-|fx1magn = ?
-|fx1pLvl = +?
-|fx1card = 0?
+|fx1desc = Augmente [[HP Max]] (% de Esquive)
+|fx1magn = 350%
+|fx1pLvl = +80%
+|fx1card = 
 
-|fx2desc = Augmentation [[MP Max]] = Esquive ×
-|fx2magn = ?
-|fx2pLvl = +?
-|fx2card = 0?
+|fx2desc = Augmente [[MP Max]] (% de Esquive)
+|fx2magn = 10%
+|fx2pLvl = +25%
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -50,22 +50,22 @@
 | 7jp = 6396000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmentation [[HP Max]] = Esquive ×
-|1fx1 = ?
-|2fx1 = ?
+|0fx1 = Augmente [[HP Max]] (% de Esquive)
+|1fx1 = 350%
+|2fx1 = 430%
 |3fx1 = 510%
-|4fx1 = ?
-|5fx1 = ?
-|6fx1 = ?
-|7fx1 = ?
-|0fx2 = Augmentation [[MP Max]] = Esquive ×
-|1fx2 = ?
-|2fx2 = ?
+|4fx1 = 590%
+|5fx1 = 670%
+|6fx1 = 750%
+|7fx1 = 830%
+|0fx2 = Augmente [[MP Max]] (% de Esquive)
+|1fx2 = 10%
+|2fx2 = 35%
 |3fx2 = 60%
-|4fx2 = ?
-|5fx2 = ?
-|6fx2 = ?
-|7fx2 = ?
+|4fx2 = 85%
+|5fx2 = 110%
+|6fx2 = 135%
+|7fx2 = 160%
 
 <!-- prérequis par classe -->
 |preSkill.Adepte = 

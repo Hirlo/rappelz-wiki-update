@@ -19,17 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Aveuglant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts et risque d'aveugler la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Aveuglant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts et risque d'aveugler la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 52
-|fx1pLvl = +52
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 145%
+|fx1pLvl = +10%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 145%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 52
+|fx2pLvl = +52
+|fx2card = +70
+
+|fx3desc = Durée
+|fx3magn = 1.5s
+|fx3pLvl = +0.5s
+|fx3card = +0.1s
+
+|fx4desc = Temps de recharge
+|fx4magn = 1min
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -71,18 +81,30 @@
 |11mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 52
-|2fx1 = 104
-|3fx1 = 156
-|4fx1 = 208
-|5fx1 = 260
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.45
-|2fx2 = 1.55
-|3fx2 = 1.65
-|4fx2 = 1.75
-|5fx2 = 1.85
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 145%
+|2fx1 = 155%
+|3fx1 = 165%
+|4fx1 = 175%
+|5fx1 = 185%
+|6fx1 = 195%
+|7fx1 = 205%
+|8fx1 = 215%
+|9fx1 = 225%
+|10fx1 = 235%
+|11fx1 = 245%
+|0fx2 = Dégâts de base
+|1fx2 = 52
+|2fx2 = 104
+|3fx2 = 156
+|4fx2 = 208
+|5fx2 = 260
+|6fx2 = 312
+|7fx2 = 364
+|8fx2 = 416
+|9fx2 = 468
+|10fx2 = 520
+|11fx2 = 572
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Tir Provocateur]] Lv1

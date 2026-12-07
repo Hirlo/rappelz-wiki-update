@@ -19,17 +19,27 @@
 |MPpLvl  = MP +82
 |MPcard  = MP -60
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Danse Funeste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Danse funeste qui lacère la cible à de multiples reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Danse Funeste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Danse funeste qui lacère la cible à de multiples reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 138
-|fx1pLvl = +18
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 118%
+|fx1pLvl = +56%
+|fx1card = +15.8%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 38.3%
-|fx2pLvl = +10%
-|fx2card = +6.5%
+|fx2desc = Dégâts de base
+|fx2magn = 262
+|fx2pLvl = +54
+|fx2card = +90
+
+|fx3desc = Nombre de coups
+|fx3magn = 9
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +78,39 @@
 |10mp = 1134
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 138
-|2fx1 = 156
-|3fx1 = 174
-|4fx1 = 192
-|5fx1 = 210
-|6fx1 = 228
-|7fx1 = 246
-|8fx1 = 264
-|9fx1 = 282
-|10fx1 = 300
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .383
-|2fx2 = .483
-|3fx2 = .583
-|4fx2 = .683
-|5fx2 = .783
-|6fx2 = .883
-|7fx2 = .983
-|8fx2 = 1.083
-|9fx2 = 1.183
-|10fx2 = 1.283
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 118%
+|2fx1 = 174%
+|3fx1 = 230%
+|4fx1 = 286%
+|5fx1 = 342%
+|6fx1 = 398%
+|7fx1 = 454%
+|8fx1 = 510%
+|9fx1 = 566%
+|10fx1 = 622%
+|0fx2 = Dégâts de base
+|1fx2 = 262
+|2fx2 = 316
+|3fx2 = 370
+|4fx2 = 424
+|5fx2 = 478
+|6fx2 = 532
+|7fx2 = 586
+|8fx2 = 640
+|9fx2 = 694
+|10fx2 = 748
+|0fx3 = Nombre de coups
+|1fx3 = 9
+|2fx3 = 9
+|3fx3 = 9
+|4fx3 = 9
+|5fx3 = 9
+|6fx3 = 9
+|7fx3 = 9
+|8fx3 = 9
+|9fx3 = 9
+|10fx3 = 9
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Fureur de l'Assassin]] Lv4

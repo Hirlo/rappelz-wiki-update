@@ -19,22 +19,27 @@
 |MPpLvl  = MP +17
 |MPcard  = MP -31
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague Perçante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige plusieurs coups à l'aide de votre arme tout en augmentant votre niveau de menace. Nécessite : Double Haches ou Arme à deux mains.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague Perçante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige plusieurs coups à l'aide de votre arme tout en augmentant votre niveau de menace. Nécessite : Double Haches ou Arme à deux mains.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 175
-|fx1pLvl = +60
-|fx1card = +140
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 170%
+|fx1pLvl = +20%
+|fx1card = +35%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 65%
-|fx2pLvl = +10%
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 290
+|fx2pLvl = +75
+|fx2card = +160
 
-|fx3desc = Augmente la menace de
-|fx3magn = 100%
+|fx3desc = Nombre de coups
+|fx3magn = 6
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 45s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,28 +108,69 @@
 |20mp = 620
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 175
-|2fx1 = 235
-|3fx1 = 295
-|4fx1 = 355
-|5fx1 = 415
-|6fx1 = 475
-|7fx1 = 535
-|8fx1 = 595
-|9fx1 = 655
-|10fx1 = 715
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .65
-|2fx2 = .75
-|3fx2 = .85
-|4fx2 = .95
-|5fx2 = 1.05
-|6fx2 = 1.15
-|7fx2 = 1.25
-|8fx2 = 1.35
-|9fx2 = 1.45
-|10fx2 = 1.55
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 170%
+|2fx1 = 190%
+|3fx1 = 210%
+|4fx1 = 230%
+|5fx1 = 250%
+|6fx1 = 270%
+|7fx1 = 290%
+|8fx1 = 310%
+|9fx1 = 330%
+|10fx1 = 350%
+|11fx1 = 370%
+|12fx1 = 390%
+|13fx1 = 410%
+|14fx1 = 430%
+|15fx1 = 450%
+|16fx1 = 470%
+|17fx1 = 490%
+|18fx1 = 510%
+|19fx1 = 530%
+|20fx1 = 550%
+|0fx2 = Dégâts de base
+|1fx2 = 290
+|2fx2 = 365
+|3fx2 = 440
+|4fx2 = 515
+|5fx2 = 590
+|6fx2 = 665
+|7fx2 = 740
+|8fx2 = 815
+|9fx2 = 890
+|10fx2 = 965
+|11fx2 = 1040
+|12fx2 = 1115
+|13fx2 = 1190
+|14fx2 = 1265
+|15fx2 = 1340
+|16fx2 = 1415
+|17fx2 = 1490
+|18fx2 = 1565
+|19fx2 = 1640
+|20fx2 = 1715
+|0fx3 = Nombre de coups
+|1fx3 = 6
+|2fx3 = 6
+|3fx3 = 6
+|4fx3 = 6
+|5fx3 = 6
+|6fx3 = 6
+|7fx3 = 6
+|8fx3 = 6
+|9fx3 = 6
+|10fx3 = 6
+|11fx3 = 6
+|12fx3 = 6
+|13fx3 = 6
+|14fx3 = 6
+|15fx3 = 6
+|16fx3 = 6
+|17fx3 = 6
+|18fx3 = 6
+|19fx3 = 6
+|20fx3 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Spiracle de Zeus]] Lv6

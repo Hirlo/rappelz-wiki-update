@@ -19,17 +19,22 @@
 |MPpLvl  = MP +4
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flash Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Aveugle la cible et lui inflige des dégâts.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme contondante<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flash Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Aveugle la cible et lui inflige des dégâts.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme contondante<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 52
-|fx1pLvl = +52
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 165%
+|fx1pLvl = +15%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 195%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 52
+|fx2pLvl = +52
+|fx2card = +70
+
+|fx3desc = Temps de recharge
+|fx3magn = 17s
+|fx3pLvl = +0
+|fx3card = -2.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +103,48 @@
 |20mp = 114
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 52
-|2fx1 = 104
-|3fx1 = 156
-|4fx1 = 208
-|5fx1 = 260
-|6fx1 = 312
-|7fx1 = 364
-|8fx1 = 416
-|9fx1 = 468
-|10fx1 = 520
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.95
-|2fx2 = 2.05
-|3fx2 = 2.15
-|4fx2 = 2.25
-|5fx2 = 2.35
-|6fx2 = 2.45
-|7fx2 = 2.55
-|8fx2 = 2.65
-|9fx2 = 2.75
-|10fx2 = 2.85
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 165%
+|2fx1 = 180%
+|3fx1 = 195%
+|4fx1 = 210%
+|5fx1 = 225%
+|6fx1 = 240%
+|7fx1 = 255%
+|8fx1 = 270%
+|9fx1 = 285%
+|10fx1 = 300%
+|11fx1 = 315%
+|12fx1 = 330%
+|13fx1 = 345%
+|14fx1 = 360%
+|15fx1 = 375%
+|16fx1 = 390%
+|17fx1 = 405%
+|18fx1 = 420%
+|19fx1 = 435%
+|20fx1 = 450%
+|0fx2 = Dégâts de base
+|1fx2 = 52
+|2fx2 = 104
+|3fx2 = 156
+|4fx2 = 208
+|5fx2 = 260
+|6fx2 = 312
+|7fx2 = 364
+|8fx2 = 416
+|9fx2 = 468
+|10fx2 = 520
+|11fx2 = 572
+|12fx2 = 624
+|13fx2 = 676
+|14fx2 = 728
+|15fx2 = 780
+|16fx2 = 832
+|17fx2 = 884
+|18fx2 = 936
+|19fx2 = 988
+|20fx2 = 1040
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Bénédiction]] Lv4

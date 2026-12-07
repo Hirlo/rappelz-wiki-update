@@ -223,6 +223,17 @@ def translate_fx_desc(text: str) -> str:
         ("[[Stats_%26_Ability#Max.HP|Max.MP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *", "Augmentation [[MP Max]] = Esquive ×"),
         ("[[Element|elem/non-elem]] resistance", "résistance élémentaire / non-élémentaire"),
         ("[[HP.Regen]]", "Régénération HP"),
+        ("[[HP.Recov]]", "Récupération HP"),
+        ("main-hand [[Att.Phys]]", "[[Att.Phys]] main principale"),
+        ("off-hand [[Att.Phys]]", "[[Att.Phys]] main secondaire"),
+        ("dual-wield Précision = Précision *", "Précision double arme = Précision ×"),
+        ("General attacks:", "Attaques normales :"),
+        ("[[Stats & Ability#Mov.Spd|Mov.Spd]]", "Vitesse de déplacement"),
+        ("[[Stats & Ability#Str|Str]]", "Force"),
+        ("[[Stats & Ability#Agi|Agi]]", "Agilité"),
+        ("[[Stats & Ability#Int|Int]]", "Intelligence"),
+        ("[[Stats & Ability#P.Acc|P.Acc]]", "Précision"),
+        ("[[Stats & Ability#M.Acc|M.Acc]]", "Précision Magique"),
         ("[[Grace Sliver]] cost", "Coût en Éclat de Grâce"),
         ("caster's [[HP]] increase = [[damage]] *", "Gain de [[HP]] du lanceur = Dégâts ×"),
         ("caster's [[HP]] increase = Dégâts *", "Gain de [[HP]] du lanceur = Dégâts ×"),
@@ -635,15 +646,33 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
     elif et == 10001 and (v[0] > 0 or v[1] > 0):
         add_block("Augmente l'[[Att.Phys]] de", v[0] + v[1], v[1])
 
-    # 3. Physical / Magical Attack skills
-    elif (101 <= et <= 152 or 30001 <= et <= 30017 or et == 32021) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+    # 3. Physical / Magical Attack skills (exact C++ StructSkill.cpp formulas)
+    elif (30001 <= et <= 30022) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+        if et == 30006:
+            c_amp, c_base = v[4], v[5]
+        elif et in (30004,):
+            c_amp, c_base = 0.0, 0.0
+        else:
+            c_amp, c_base = v[10], v[11]
+        add_block("Dégâts = [[Att.Phys]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, c_amp * 100.0, is_pct=True)
+        if v[2] > 0 or v[3] > 0 or c_base > 0:
+            add_block("Dégâts de base", v[2] + v[3], v[3], c_base)
+        if et in (30009, 30016) and v[4] >= 2:
+            add_block("Nombre de coups", v[4] + v[5], v[5])
+        elif et == 30012 and v[7] >= 2:
+            add_block("Nombre de coups", v[7] + v[8], v[8])
+    elif et == 32021 and (v[0] > 0 or v[1] > 0) and v[0] < 50:
         add_block("Dégâts = [[Att.Phys]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
         if v[3] > 0 or v[4] > 0:
             add_block("Dégâts de base", v[3] + v[4], v[4], v[5])
-    elif (201 <= et <= 273 or et == 32022) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
+    elif (et in (231, 232, 235, 261, 262, 263, 271, 32022)) and (v[0] > 0 or v[1] > 0) and v[0] < 50:
         add_block("Dégâts = [[Att.Mag]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
-        if v[3] > 0 or v[4] > 0:
+        if v[3] > 0 or v[4] > 0 or v[5] > 0:
             add_block("Dégâts de base", v[3] + v[4], v[4], v[5])
+        if et in (232, 263) and v[6] >= 2:
+            add_block("Nombre de coups", v[6] + v[7], v[7])
+        if et == 235 and (v[6] > 0 or v[7] > 0):
+            add_block("Drain de [[HP]] (% des dégâts)", (v[6] + v[7]) * 100.0, v[7] * 100.0, v[8] * 100.0, is_pct=True)
     elif et == 32062 and v[0] > 0:
         stat_lbl = "[[Att.Mag]]" if skill["is_spell_act"] else "[[Att.Phys]]"
         add_block(f"Dégâts = {stat_lbl} ×", v[0] * 100.0, v[1] * 100.0, v[2] * 100.0, is_pct=True)
@@ -664,6 +693,26 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block("Soin de base", v[2] + v[3], v[3], v[6])
         if v[4] > 0 or v[5] > 0 or v[7] > 0:
             add_block("Soin = [[HP Max]] ×", (v[4] + v[5]) * 100.0, v[5] * 100.0, v[7] * 100.0, is_pct=True)
+    elif et == 32261:
+        if v[0] > 0:
+            add_block("Restauration [[HP]] de base", v[0], v[1])
+        if v[2] > 0:
+            add_block("Restauration [[HP Max]]", v[2] * 100.0, v[3] * 100.0, is_pct=True)
+        if v[4] > 0:
+            add_block("Restauration [[MP]] de base", v[4], v[5])
+        if v[6] > 0:
+            add_block("Restauration [[MP Max]]", v[6] * 100.0, v[7] * 100.0, is_pct=True)
+    elif et in (32262, 32263) and v[7] > 0:
+        add_block("Chances de charger un Spiracle", v[6] + v[7], v[7], is_pct=True)
+    elif et == 32264 and v[1] > 0:
+        add_block("Chances de ne pas consommer de Spiracle", v[0] + v[1], v[1], is_pct=True)
+    elif et == 10013 and v[4] > 0:
+        add_block("Réduction des dégâts reçus (Bêtes)", v[4] * 100.0, v[4] * 100.0, is_pct=True)
+    elif et == 32292:
+        for offset in (0, 3):
+            st_n = decode_stat_mask(v[offset])
+            if st_n and (abs(v[offset + 1]) > 1e-6 or abs(v[offset + 2]) > 1e-6):
+                add_block(f"Augmente {st_n} de", (v[offset + 1] + v[offset + 2]) * 100.0, v[offset + 2] * 100.0, is_pct=True)
 
     # 4. Toggle Aura upkeep (701, 702)
     if et in (701, 702) and v[0] > 0:
@@ -758,12 +807,14 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
         if abs(slv_mod) > 1e-6:
             add_block("Niveau d'effet", slv_mod, slv_mod)
         # Additional var[] bonus if present
-        for vi in (1, 4, 6, 8):
+        for vi in (1, 4, 6, 7, 8):
             vv = clean_f(v[vi])
             if abs(vv) > 1e-6 and abs(vv) < 2.0:
                 add_block("Bonus d'effet", vv * 100.0, vv * 100.0, is_pct=True)
             elif abs(vv) >= 2.0 and vi == 4:
                 add_block("Durée supplémentaire", vv, vv, unit="s")
+            elif abs(vv) >= 2.0 and vi == 7:
+                add_block("Chances de déclenchement supplémentaires", vv, vv, is_pct=True)
 
     # 5. State effects from db_tenacity.rdb (direct state, dual-state 300..399 in v[0]/v[5], or proc state in v[0])
     target_states: list[tuple[dict, bool, str]] = []  # (state_obj, use_skill_slv, suffix_label)
@@ -1043,28 +1094,58 @@ def build_skill_template(
         desc_note = "Requiert un bouclier"
 
     # Determine effect source:
-    # - For exact C++-verified healing skills (EF_ADD_HP = 501), always prefer live 2026 RDB over outdated Wiki US/FR.
-    # - Otherwise prefer US if updated post-2021, else US existing, else RDB inferred, else old FR wiki fallback.
+    # - Always prefer live 2026 RDB for C++-verified effect types (passives, physical/magic attacks, heals, spiracles, etc.)
+    # - For other types (exotic buffs/traps/utility), use Wiki US unless it contains '?' placeholders and RDB has decoded blocks.
+    # - Always sync any 'Temps de recharge' row with the live 2026 RDB delay_cooltime_cs and strip '?' placeholders.
+    RDB_FIRST_EFFECT_TYPES = {
+        3, 4, 10001, 10013, 10021, 10022,
+        231, 232, 235, 261, 262, 263, 271,
+        501,
+        *range(30001, 30023),
+        32011, 32021, 32022, 32062, 32251,
+        32261, 32262, 32263, 32264, 32292,
+        32301, 32302, 32303, 32304,
+    }
     fx_source = "rdb_only"
     inc_blocks, cum_params = [], {}
+    rdb_blocks, rdb_cum = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
 
-    if skill["effect_type"] == 501:
-        inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
-        if inc_blocks:
-            fx_source = "rdb_inferred"
+    if skill["effect_type"] in RDB_FIRST_EFFECT_TYPES and rdb_blocks:
+        inc_blocks, cum_params = rdb_blocks, rdb_cum
+        fx_source = "rdb_inferred"
 
     if not inc_blocks and us_existing:
-        inc_blocks, cum_params = extract_fx_blocks(us_existing["params"], translate=True)
-        if inc_blocks:
+        us_blocks, us_cum = extract_fx_blocks(us_existing["params"], translate=True)
+        us_has_q = any("?" in b["magn"] or "?" in b["pLvl"] or "?" in b["card"] for b in us_blocks)
+        if us_blocks and not (us_has_q and rdb_blocks):
+            inc_blocks, cum_params = us_blocks, us_cum
             fx_source = f"wiki_us_{us_existing['timestamp'][:10]}"
-    if not inc_blocks:
-        inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
-        if inc_blocks:
-            fx_source = "rdb_inferred"
+    if not inc_blocks and rdb_blocks:
+        inc_blocks, cum_params = rdb_blocks, rdb_cum
+        fx_source = "rdb_inferred"
     if not inc_blocks and fr_existing:
         inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=True)
         if inc_blocks:
             fx_source = "wiki_fr"
+
+    # Sanitize residual Wiki US artifacts: sync cooldown row with 2026 RDB header and drop '?' cells/rows
+    if inc_blocks and not fx_source.startswith("rdb"):
+        rdb_cd_str = fmt_time(skill["delay_cooltime_cs"])
+        cleaned_blocks = []
+        for b in inc_blocks:
+            # Drop completely unknown rows where Lv1 itself is '?'
+            if "?" in b["magn"]:
+                continue
+            if "?" in b["pLvl"]:
+                b["pLvl"] = "+0"
+            if "?" in b["card"] or b["card"].strip().lower() == "nc":
+                b["card"] = ""
+            if b["desc"].lower() in ("temps de recharge", "cooldown") and rdb_cd_str and not b["magn"].startswith("-"):
+                b["magn"] = rdb_cd_str
+            cleaned_blocks.append(b)
+        for new_idx, b in enumerate(cleaned_blocks, 1):
+            b["idx"] = new_idx
+        inc_blocks = cleaned_blocks
 
     mp_lv1 = skill["cost_mp"] + skill["cost_mp_per_skl"]
     mp_inc = skill["cost_mp_per_skl"]

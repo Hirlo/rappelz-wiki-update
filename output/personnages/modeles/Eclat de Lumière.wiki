@@ -19,17 +19,17 @@
 |MPpLvl  = MP +4
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclat de Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sortilège de base qui attaque la cible à l'aide d'une énergie non-élémentaire.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclat de Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sortilège de base qui attaque la cible à l'aide d'une énergie non-élémentaire.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 15
-|fx1pLvl = +15
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 95%
+|fx1pLvl = +5%
+|fx1card = +5%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 95%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 15
+|fx2pLvl = +15
+|fx2card = +35
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,48 +98,48 @@
 |20mp = 88
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 15
-|2fx1 = 30
-|3fx1 = 45
-|4fx1 = 60
-|5fx1 = 75
-|6fx1 = 90
-|7fx1 = 105
-|8fx1 = 120
-|9fx1 = 135
-|10fx1 = 150
-|11fx1 = 165
-|12fx1 = 180
-|13fx1 = 195
-|14fx1 = 210
-|15fx1 = 225
-|16fx1 = 240
-|17fx1 = 255
-|18fx1 = 270
-|19fx1 = 285
-|20fx1 = 300
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = .95
-|2fx2 = 1.0
-|3fx2 = 1.05
-|4fx2 = 1.1
-|5fx2 = 1.15
-|6fx2 = 1.2
-|7fx2 = 1.25
-|8fx2 = 1.3
-|9fx2 = 1.35
-|10fx2 = 1.4
-|11fx2 = 1.45
-|12fx2 = 1.5
-|13fx2 = 1.55
-|14fx2 = 1.6
-|15fx2 = 1.65
-|16fx2 = 1.7
-|17fx2 = 1.75
-|18fx2 = 1.8
-|19fx2 = 1.85
-|20fx2 = 1.9
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 95%
+|2fx1 = 100%
+|3fx1 = 105%
+|4fx1 = 110%
+|5fx1 = 115%
+|6fx1 = 120%
+|7fx1 = 125%
+|8fx1 = 130%
+|9fx1 = 135%
+|10fx1 = 140%
+|11fx1 = 145%
+|12fx1 = 150%
+|13fx1 = 155%
+|14fx1 = 160%
+|15fx1 = 165%
+|16fx1 = 170%
+|17fx1 = 175%
+|18fx1 = 180%
+|19fx1 = 185%
+|20fx1 = 190%
+|0fx2 = Dégâts de base
+|1fx2 = 15
+|2fx2 = 30
+|3fx2 = 45
+|4fx2 = 60
+|5fx2 = 75
+|6fx2 = 90
+|7fx2 = 105
+|8fx2 = 120
+|9fx2 = 135
+|10fx2 = 150
+|11fx2 = 165
+|12fx2 = 180
+|13fx2 = 195
+|14fx2 = 210
+|15fx2 = 225
+|16fx2 = 240
+|17fx2 = 255
+|18fx2 = 270
+|19fx2 = 285
+|20fx2 = 300
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Premiers Soins]] Lv2

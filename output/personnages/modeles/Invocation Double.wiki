@@ -24,7 +24,7 @@
 |fx1desc = Délai de rappel auto du 2e familier
 |fx1magn = 17s
 |fx1pLvl = +7s
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

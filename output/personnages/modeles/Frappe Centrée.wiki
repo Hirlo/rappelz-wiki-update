@@ -19,17 +19,17 @@
 |MPpLvl  = MP +3
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Centrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre la force en un point pour infliger un coup plus puissant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe Centrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque de base qui concentre la force en un point pour infliger un coup plus puissant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 69
-|fx1pLvl = +69
-|fx1card = +21
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 61%
+|fx1pLvl = +8%
+|fx1card = +3%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 61%
-|fx2pLvl = +8%
-|fx2card = +3%
+|fx2desc = Dégâts de base
+|fx2magn = 69
+|fx2pLvl = +69
+|fx2card = +21
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -47,14 +47,14 @@
 | 3mp = 39
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 69
-|2fx1 = 138
-|3fx1 = 207
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 61%
-|2fx2 = 69%
-|3fx2 = 77%
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 61%
+|2fx1 = 69%
+|3fx1 = 77%
+|0fx2 = Dégâts de base
+|1fx2 = 69
+|2fx2 = 138
+|3fx2 = 207
 
 <!-- prérequis par classe -->
 |preSkill.Disciple = 

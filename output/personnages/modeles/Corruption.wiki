@@ -26,10 +26,10 @@
 |fx1pLvl = +34
 |fx1card = +15
 
-|fx3desc = Augmente la menace de
-|fx3magn = 300
-|fx3pLvl = +50
-|fx3card = +0
+|fx2desc = Augmente la menace de
+|fx2magn = 300
+|fx2pLvl = +50
+|fx2card = +0
 
 <!-- niveaux de compétence -->
 | 1lv = 1

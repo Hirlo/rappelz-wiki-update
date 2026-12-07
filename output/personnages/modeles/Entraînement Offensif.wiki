@@ -19,12 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement Offensif Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement Offensif Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente l'[[Att.Phys]] de
 |fx1magn = 3
 |fx1pLvl = +3
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

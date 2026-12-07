@@ -19,17 +19,27 @@
 |MPpLvl  = MP +147
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apocalypse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Fait appel aux forces du feu pour terrasser tous les ennemis qui vous entourent..<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Apocalypse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Fait appel aux forces du feu pour terrasser tous les ennemis qui vous entourent..<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 210
-|fx1pLvl = +70
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 130%
+|fx1pLvl = +35%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 31%
-|fx2pLvl = +10%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 310
+|fx2pLvl = +90
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 12
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,18 +63,24 @@
 | 5mp = 969
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 210
-|2fx1 = 280
-|3fx1 = 350
-|4fx1 = 420
-|5fx1 = 490
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .31
-|2fx2 = .41
-|3fx2 = .51
-|4fx2 = .61
-|5fx2 = .71
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 130%
+|2fx1 = 165%
+|3fx1 = 200%
+|4fx1 = 235%
+|5fx1 = 270%
+|0fx2 = Dégâts de base
+|1fx2 = 310
+|2fx2 = 400
+|3fx2 = 490
+|4fx2 = 580
+|5fx2 = 670
+|0fx3 = Nombre de coups
+|1fx3 = 12
+|2fx3 = 12
+|3fx3 = 12
+|4fx3 = 12
+|5fx3 = 12
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Croisé Sonique]] Lv1

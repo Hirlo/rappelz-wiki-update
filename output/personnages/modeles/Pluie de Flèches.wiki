@@ -19,27 +19,22 @@
 |MPpLvl  = MP +34
 |MPcard  = MP -33
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie de Flèches Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie de flèches qui inflige des dégâts à la cible et les ennemis qui l'entourent. Vous ne pourrez pas bouger pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie de Flèches Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie de flèches qui inflige des dégâts à la cible et les ennemis qui l'entourent. Vous ne pourrez pas bouger pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Nombre d'attaques
-|fx1magn = 10
-|fx1pLvl = +0
-|fx1card = +0
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 65%
+|fx1pLvl = +15%
+|fx1card = +4%
 
-|fx2desc = Dégâts de base =
+|fx2desc = Dégâts de base
 |fx2magn = 20
 |fx2pLvl = +20
 |fx2card = +70
 
-|fx3desc = Dégâts = [[Att.Phys]] ×
-|fx3magn = 30%
-|fx3pLvl = +10%
-|fx3card = +4%
-
-|fx4desc = Durée d'immobilisation de l'Archer
-|fx4magn = 10s
-|fx4pLvl = +0s
-|fx4card = +0s
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,7 +103,28 @@
 |20mp = 984
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Dégâts de base =
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 65%
+|2fx1 = 80%
+|3fx1 = 95%
+|4fx1 = 110%
+|5fx1 = 125%
+|6fx1 = 140%
+|7fx1 = 155%
+|8fx1 = 170%
+|9fx1 = 185%
+|10fx1 = 200%
+|11fx1 = 215%
+|12fx1 = 230%
+|13fx1 = 245%
+|14fx1 = 260%
+|15fx1 = 275%
+|16fx1 = 290%
+|17fx1 = 305%
+|18fx1 = 320%
+|19fx1 = 335%
+|20fx1 = 350%
+|0fx2 = Dégâts de base
 |1fx2 = 20
 |2fx2 = 40
 |3fx2 = 60
@@ -119,17 +135,16 @@
 |8fx2 = 160
 |9fx2 = 180
 |10fx2 = 200
-|0fx3 = Dégâts = [[Att.Phys]] ×
-|1fx3 = 0.3
-|2fx3 = 0.4
-|3fx3 = 0.5
-|4fx3 = 0.6
-|5fx3 = 0.7
-|6fx3 = 0.8
-|7fx3 = 0.9
-|8fx3 = 1.0
-|9fx3 = 1.1
-|10fx3 = 1.2
+|11fx2 = 220
+|12fx2 = 240
+|13fx2 = 260
+|14fx2 = 280
+|15fx2 = 300
+|16fx2 = 320
+|17fx2 = 340
+|18fx2 = 360
+|19fx2 = 380
+|20fx2 = 400
 
 <!-- prérequis par classe -->
 |preSkill.Sagittaire = [[Flèche de Spiracle Givré]] Lv6

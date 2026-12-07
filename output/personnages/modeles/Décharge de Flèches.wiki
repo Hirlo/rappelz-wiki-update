@@ -19,17 +19,22 @@
 |MPpLvl  = MP +60
 |MPcard  = MP -36
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Décharge de Flèches  Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette plusieurs flèches d'électricité sur la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue Portée<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Décharge de Flèches  Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette plusieurs flèches d'électricité sur la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue Portée<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base =
-|fx1magn = 160
-|fx1pLvl = +180
-|fx1card = +140
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 209%
+|fx1pLvl = +10%
+|fx1card = +104.71%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 210%
-|fx2pLvl = +10%
-|fx2card = +0%
+|fx2desc = Dégâts de base
+|fx2magn = 180
+|fx2pLvl = +180
+|fx2card = +140
+
+|fx3desc = Temps de recharge
+|fx3magn = 9s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,18 +58,18 @@
 | 5mp = 600
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base =
-|1fx1 = 160
-|2fx1 = 340
-|3fx1 = 520
-|4fx1 = 700
-|5fx1 = 880
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.1
-|2fx2 = 2.2
-|3fx2 = 2.3
-|4fx2 = 2.4
-|5fx2 = 2.5
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 209%
+|2fx1 = 219%
+|3fx1 = 229%
+|4fx1 = 239%
+|5fx1 = 249%
+|0fx2 = Dégâts de base
+|1fx2 = 180
+|2fx2 = 360
+|3fx2 = 540
+|4fx2 = 720
+|5fx2 = 900
 
 <!-- prérequis par classe -->
 |preSkill.Sagittaire = [[Echo d'Onde de Choc]] Lv1

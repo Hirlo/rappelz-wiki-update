@@ -19,17 +19,17 @@
 |MPpLvl  = MP +12
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-09-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible par le sol en y joignant les forces de la Lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque la cible par le sol en y joignant les forces de la Lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 50
-|fx1pLvl = +50
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 115%
+|fx1pLvl = +20%
+|fx1card = +40%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 115%
-|fx2pLvl = +20%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 50
+|fx2pLvl = +50
+|fx2card = +45
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,48 +98,48 @@
 |20mp = 250
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 50
-|2fx1 = 100
-|3fx1 = 150
-|4fx1 = 200
-|5fx1 = 250
-|6fx1 = 300
-|7fx1 = 350
-|8fx1 = 400
-|9fx1 = 450
-|10fx1 = 500
-|11fx1 = 550
-|12fx1 = 600
-|13fx1 = 650
-|14fx1 = 700
-|15fx1 = 750
-|16fx1 = 800
-|17fx1 = 850
-|18fx1 = 900
-|19fx1 = 950
-|20fx1 = 1000
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.15
-|2fx2 = 1.35
-|3fx2 = 1.55
-|4fx2 = 1.75
-|5fx2 = 1.95
-|6fx2 = 2.15
-|7fx2 = 2.35
-|8fx2 = 2.55
-|9fx2 = 2.75
-|10fx2 = 2.95
-|11fx2 = 3.15
-|12fx2 = 3.35
-|13fx2 = 3.55
-|14fx2 = 3.75
-|15fx2 = 3.95
-|16fx2 = 4.15
-|17fx2 = 4.35
-|18fx2 = 4.55
-|19fx2 = 4.75
-|20fx2 = 4.95
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 115%
+|2fx1 = 135%
+|3fx1 = 155%
+|4fx1 = 175%
+|5fx1 = 195%
+|6fx1 = 215%
+|7fx1 = 235%
+|8fx1 = 255%
+|9fx1 = 275%
+|10fx1 = 295%
+|11fx1 = 315%
+|12fx1 = 335%
+|13fx1 = 355%
+|14fx1 = 375%
+|15fx1 = 395%
+|16fx1 = 415%
+|17fx1 = 435%
+|18fx1 = 455%
+|19fx1 = 475%
+|20fx1 = 495%
+|0fx2 = Dégâts de base
+|1fx2 = 50
+|2fx2 = 100
+|3fx2 = 150
+|4fx2 = 200
+|5fx2 = 250
+|6fx2 = 300
+|7fx2 = 350
+|8fx2 = 400
+|9fx2 = 450
+|10fx2 = 500
+|11fx2 = 550
+|12fx2 = 600
+|13fx2 = 650
+|14fx2 = 700
+|15fx2 = 750
+|16fx2 = 800
+|17fx2 = 850
+|18fx2 = 900
+|19fx2 = 950
+|20fx2 = 1000
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = 

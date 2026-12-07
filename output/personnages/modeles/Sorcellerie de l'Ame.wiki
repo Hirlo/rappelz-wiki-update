@@ -27,7 +27,7 @@
 |fx1card = -0.5s
 
 |fx2desc = Temps de recharge
-|fx2magn = 3600s
+|fx2magn = 1h
 |fx2pLvl = NA
 |fx2card = -108s
 

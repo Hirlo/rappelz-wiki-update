@@ -19,27 +19,12 @@
 |MPpLvl  = MP +18
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Bouclier Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque<br>Portée : 2/10m#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à la cible selon la distance initiale, et permet de repousser l'ennemi tout en l'étourdissant.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Charge de Bouclier Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque<br>Portée : 2/10m#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à la cible selon la distance initiale, et permet de repousser l'ennemi tout en l'étourdissant.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = +80
-|fx1pLvl = +80
-|fx1card = +0
-
-|fx2desc = Dégâts = (initial distance) *
-|fx2magn = ?
-|fx2pLvl = +?
-|fx2card = +?
-
-|fx3desc = Durée d'immobilisation
-|fx3magn = 3s
-|fx3pLvl = +0s
-|fx3card = +0.2s
-
-|fx5desc = Augmente la menace de
-|fx5magn = 150%
-|fx5pLvl = +0
-|fx5card = +0
+|fx1desc = Durée
+|fx1magn = 1.1s
+|fx1pLvl = +0.1s
+|fx1card = +0.1s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -106,21 +91,6 @@
 |18mp = 354
 |19mp = 372
 |20mp = 390
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 80
-|2fx1 = 160
-|3fx1 = 240
-|4fx1 = 320
-|5fx1 = 400
-|6fx1 = 480
-|7fx1 = 560
-|8fx1 = 640
-|9fx1 = 720
-|10fx1 = 800
-|0fx2 = Dégâts = (initial distance) *
-|1fx2 = ?
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Garde Active]] Lv1

@@ -19,27 +19,32 @@
 |MPpLvl  = MP +9
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coupure du Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque puissante utilisant les forces du vent pour infliger des plaies à l'ennemi.<#ffffff><BR><size:6><BR><size:10>Nécessite : Lance ~ Epée à deux mains ~ Hache à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coupure du Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque puissante utilisant les forces du vent pour infliger des plaies à l'ennemi.<#ffffff><BR><size:6><BR><size:10>Nécessite : Lance ~ Epée à deux mains ~ Hache à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 20
-|fx1pLvl = +20
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 105%
+|fx1pLvl = +10%
+|fx1card = +5%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 100%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 20
+|fx2pLvl = +20
+|fx2card = +35
 
-|fx3desc = Dégâts par tick
-|fx3magn = 8
-|fx3pLvl = +8
-|fx3card = +7
+|fx3desc = Dégâts périodiques / 2s (×)
+|fx3magn = 8%
+|fx3pLvl = +8%
+|fx3card = +7%
 
-|fx4desc = Augmente la menace de
-|fx4magn = 20%
-|fx4pLvl = +0
-|fx4card = +0
+|fx4desc = Dégâts périodiques fixes / 2s
+|fx4magn = 8
+|fx4pLvl = +8
+|fx4card = +7
+
+|fx5desc = Temps de recharge
+|fx5magn = 30s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,69 +113,90 @@
 |20mp = 190
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 20
-|2fx1 = 40
-|3fx1 = 60
-|4fx1 = 80
-|5fx1 = 100
-|6fx1 = 120
-|7fx1 = 140
-|8fx1 = 160
-|9fx1 = 180
-|10fx1 = 200
-|11fx1 = 220
-|12fx1 = 240
-|13fx1 = 260
-|14fx1 = 280
-|15fx1 = 300
-|16fx1 = 320
-|17fx1 = 340
-|18fx1 = 360
-|19fx1 = 380
-|20fx1 = 400
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.0
-|2fx2 = 1.05
-|3fx2 = 1.1
-|4fx2 = 1.15
-|5fx2 = 1.2
-|6fx2 = 1.25
-|7fx2 = 1.3
-|8fx2 = 1.35
-|9fx2 = 1.4
-|10fx2 = 1.45
-|11fx2 = 1.5
-|12fx2 = 1.55
-|13fx2 = 1.6
-|14fx2 = 1.65
-|15fx2 = 1.7
-|16fx2 = 1.75
-|17fx2 = 1.8
-|18fx2 = 1.85
-|19fx2 = 1.9
-|20fx2 = 1.95
-|0fx3 = Dégâts par tick
-|1fx3 = 8
-|2fx3 = 16
-|3fx3 = 24
-|4fx3 = 32
-|5fx3 = 40
-|6fx3 = 48
-|7fx3 = 56
-|8fx3 = 64
-|9fx3 = 72
-|10fx3 = 80
-|11fx3 = 88
-|12fx3 = 96
-|13fx3 = 104
-|14fx3 = 112
-|15fx3 = 120
-|16fx3 = 128
-|17fx3 = 136
-|18fx3 = 144
-|19fx3 = 152
-|20fx3 = 160
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 105%
+|2fx1 = 115%
+|3fx1 = 125%
+|4fx1 = 135%
+|5fx1 = 145%
+|6fx1 = 155%
+|7fx1 = 165%
+|8fx1 = 175%
+|9fx1 = 185%
+|10fx1 = 195%
+|11fx1 = 205%
+|12fx1 = 215%
+|13fx1 = 225%
+|14fx1 = 235%
+|15fx1 = 245%
+|16fx1 = 255%
+|17fx1 = 265%
+|18fx1 = 275%
+|19fx1 = 285%
+|20fx1 = 295%
+|0fx2 = Dégâts de base
+|1fx2 = 20
+|2fx2 = 40
+|3fx2 = 60
+|4fx2 = 80
+|5fx2 = 100
+|6fx2 = 120
+|7fx2 = 140
+|8fx2 = 160
+|9fx2 = 180
+|10fx2 = 200
+|11fx2 = 220
+|12fx2 = 240
+|13fx2 = 260
+|14fx2 = 280
+|15fx2 = 300
+|16fx2 = 320
+|17fx2 = 340
+|18fx2 = 360
+|19fx2 = 380
+|20fx2 = 400
+|0fx3 = Dégâts périodiques / 2s (×)
+|1fx3 = 8%
+|2fx3 = 16%
+|3fx3 = 24%
+|4fx3 = 32%
+|5fx3 = 40%
+|6fx3 = 48%
+|7fx3 = 56%
+|8fx3 = 64%
+|9fx3 = 72%
+|10fx3 = 80%
+|11fx3 = 88%
+|12fx3 = 96%
+|13fx3 = 104%
+|14fx3 = 112%
+|15fx3 = 120%
+|16fx3 = 128%
+|17fx3 = 136%
+|18fx3 = 144%
+|19fx3 = 152%
+|20fx3 = 160%
+|0fx4 = Dégâts périodiques fixes / 2s
+|1fx4 = 8
+|2fx4 = 16
+|3fx4 = 24
+|4fx4 = 32
+|5fx4 = 40
+|6fx4 = 48
+|7fx4 = 56
+|8fx4 = 64
+|9fx4 = 72
+|10fx4 = 80
+|11fx4 = 88
+|12fx4 = 96
+|13fx4 = 104
+|14fx4 = 112
+|15fx4 = 120
+|16fx4 = 128
+|17fx4 = 136
+|18fx4 = 144
+|19fx4 = 152
+|20fx4 = 160
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Pourfendeur]] Lv1

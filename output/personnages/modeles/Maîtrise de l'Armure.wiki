@@ -19,17 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de l'Armure Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense lorsque vous portez une armure.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de l'Armure Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense lorsque vous portez une armure.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente [[HP Max]] de
 |fx1magn = 5.5%
 |fx1pLvl = +0.5%
-|fx1card = nc
+|fx1card = 
 
-|fx2desc = Augmente [[Stats & Ability#P.Def|P.Def]] de
+|fx2desc = Augmente [[Déf.Phys]] de
 |fx2magn = 3.3%
 |fx2pLvl = +0.3%
-|fx2card = nc
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -133,7 +133,25 @@
 |18fx1 = 14%
 |19fx1 = 14.5%
 |20fx1 = 15%
-|0fx2 = Augmente [[Stats & Ability#P.Def|P.Def]] de
+|21fx1 = 15.5%
+|22fx1 = 16%
+|23fx1 = 16.5%
+|24fx1 = 17%
+|25fx1 = 17.5%
+|26fx1 = 18%
+|27fx1 = 18.5%
+|28fx1 = 19%
+|29fx1 = 19.5%
+|30fx1 = 20%
+|31fx1 = 20.5%
+|32fx1 = 21%
+|33fx1 = 21.5%
+|34fx1 = 22%
+|35fx1 = 22.5%
+|36fx1 = 23%
+|37fx1 = 23.5%
+|38fx1 = 24%
+|0fx2 = Augmente [[Déf.Phys]] de
 |1fx2 = 3.3%
 |2fx2 = 3.6%
 |3fx2 = 3.9%
@@ -154,6 +172,24 @@
 |18fx2 = 8.4%
 |19fx2 = 8.7%
 |20fx2 = 9%
+|21fx2 = 9.3%
+|22fx2 = 9.6%
+|23fx2 = 9.9%
+|24fx2 = 10.2%
+|25fx2 = 10.5%
+|26fx2 = 10.8%
+|27fx2 = 11.1%
+|28fx2 = 11.4%
+|29fx2 = 11.7%
+|30fx2 = 12%
+|31fx2 = 12.3%
+|32fx2 = 12.6%
+|33fx2 = 12.9%
+|34fx2 = 13.2%
+|35fx2 = 13.5%
+|36fx2 = 13.8%
+|37fx2 = 14.1%
+|38fx2 = 14.4%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = 

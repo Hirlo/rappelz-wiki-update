@@ -24,17 +24,22 @@
 |fx1desc = Dégâts = [[Att.Phys]] ×
 |fx1magn = 55%
 |fx1pLvl = +5%
-|fx1card = 
+|fx1card = +1.25%
 
 |fx2desc = Dégâts de base
-|fx2magn = 11
-|fx2pLvl = +2
-|fx2card = +0.6
+|fx2magn = 9
+|fx2pLvl = +9
+|fx2card = +17
 
-|fx3desc = Temps de recharge
-|fx3magn = 30s
-|fx3pLvl = +0
-|fx3card = -3.0%
+|fx3desc = Nombre de coups
+|fx3magn = 2.6
+|fx3pLvl = +0.6
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -85,16 +90,27 @@
 |9fx1 = 95%
 |10fx1 = 100%
 |0fx2 = Dégâts de base
-|1fx2 = 11
-|2fx2 = 13
-|3fx2 = 15
-|4fx2 = 17
-|5fx2 = 19
-|6fx2 = 21
-|7fx2 = 23
-|8fx2 = 25
-|9fx2 = 27
-|10fx2 = 29
+|1fx2 = 9
+|2fx2 = 18
+|3fx2 = 27
+|4fx2 = 36
+|5fx2 = 45
+|6fx2 = 54
+|7fx2 = 63
+|8fx2 = 72
+|9fx2 = 81
+|10fx2 = 90
+|0fx3 = Nombre de coups
+|1fx3 = 2.6
+|2fx3 = 3.2
+|3fx3 = 3.8
+|4fx3 = 4.4
+|5fx3 = 5
+|6fx3 = 5.6
+|7fx3 = 6.2
+|8fx3 = 6.8
+|9fx3 = 7.4
+|10fx3 = 8
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = [[Double Impact Eclair]] Lv1

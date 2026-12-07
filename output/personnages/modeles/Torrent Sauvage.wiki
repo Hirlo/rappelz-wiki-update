@@ -19,22 +19,27 @@
 |MPpLvl  = MP +25
 |MPcard  = MP -20
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Torrent Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette l'arme contre les ennemis pour causer des dégâts d'eau sur le temps.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme à deux Mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Torrent Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette l'arme contre les ennemis pour causer des dégâts d'eau sur le temps.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme à deux Mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 90
-|fx1pLvl = +90
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 182%
+|fx1pLvl = +12%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 190%
-|fx2pLvl = +10
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 90
+|fx2pLvl = +90
+|fx2card = +70
 
-|fx3desc = Dégâts par tick
-|fx3magn = 110
-|fx3pLvl = +10
-|fx3card = +9
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 20%
+|fx3pLvl = +20%
+|fx3card = +10%
+
+|fx4desc = Réduit Vitesse d'attaque de
+|fx4magn = 5%
+|fx4pLvl = +0
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,39 +108,90 @@
 |20mp = 603
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 90
-|2fx1 = 180
-|3fx1 = 270
-|4fx1 = 360
-|5fx1 = 450
-|6fx1 = 540
-|7fx1 = 630
-|8fx1 = 720
-|9fx1 = 810
-|10fx1 = 900
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.9
-|2fx2 = 2.0
-|3fx2 = 2.1
-|4fx2 = 2.2
-|5fx2 = 2.3
-|6fx2 = 2.4
-|7fx2 = 2.5
-|8fx2 = 2.6
-|9fx2 = 2.7
-|10fx2 = 2.8
-|0fx3 = Dégâts par tick
-|1fx3 = 110
-|2fx3 = 120
-|3fx3 = 130
-|4fx3 = 140
-|5fx3 = 150
-|6fx3 = 160
-|7fx3 = 170
-|8fx3 = 180
-|9fx3 = 190
-|10fx3 = 200
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 182%
+|2fx1 = 194%
+|3fx1 = 206%
+|4fx1 = 218%
+|5fx1 = 230%
+|6fx1 = 242%
+|7fx1 = 254%
+|8fx1 = 266%
+|9fx1 = 278%
+|10fx1 = 290%
+|11fx1 = 302%
+|12fx1 = 314%
+|13fx1 = 326%
+|14fx1 = 338%
+|15fx1 = 350%
+|16fx1 = 362%
+|17fx1 = 374%
+|18fx1 = 386%
+|19fx1 = 398%
+|20fx1 = 410%
+|0fx2 = Dégâts de base
+|1fx2 = 90
+|2fx2 = 180
+|3fx2 = 270
+|4fx2 = 360
+|5fx2 = 450
+|6fx2 = 540
+|7fx2 = 630
+|8fx2 = 720
+|9fx2 = 810
+|10fx2 = 900
+|11fx2 = 990
+|12fx2 = 1080
+|13fx2 = 1170
+|14fx2 = 1260
+|15fx2 = 1350
+|16fx2 = 1440
+|17fx2 = 1530
+|18fx2 = 1620
+|19fx2 = 1710
+|20fx2 = 1800
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 20%
+|2fx3 = 40%
+|3fx3 = 60%
+|4fx3 = 80%
+|5fx3 = 100%
+|6fx3 = 120%
+|7fx3 = 140%
+|8fx3 = 160%
+|9fx3 = 180%
+|10fx3 = 200%
+|11fx3 = 220%
+|12fx3 = 240%
+|13fx3 = 260%
+|14fx3 = 280%
+|15fx3 = 300%
+|16fx3 = 320%
+|17fx3 = 340%
+|18fx3 = 360%
+|19fx3 = 380%
+|20fx3 = 400%
+|0fx4 = Réduit Vitesse d'attaque de
+|1fx4 = 5%
+|2fx4 = 5%
+|3fx4 = 5%
+|4fx4 = 5%
+|5fx4 = 5%
+|6fx4 = 5%
+|7fx4 = 5%
+|8fx4 = 5%
+|9fx4 = 5%
+|10fx4 = 5%
+|11fx4 = 5%
+|12fx4 = 5%
+|13fx4 = 5%
+|14fx4 = 5%
+|15fx4 = 5%
+|16fx4 = 5%
+|17fx4 = 5%
+|18fx4 = 5%
+|19fx4 = 5%
+|20fx4 = 5%
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Briseur de Défense]] Lv6

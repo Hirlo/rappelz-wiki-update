@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rythme Accéléré Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Stats & Ability#Mov.Spd|Mov.Spd]] de
+|fx1desc = Augmente Vitesse de déplacement de
 |fx1magn = 9
 |fx1pLvl = +4
 |fx1card = +1
@@ -53,7 +53,7 @@
 | 5mp = 40
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Stats & Ability#Mov.Spd|Mov.Spd]] de
+|0fx1 = Augmente Vitesse de déplacement de
 |1fx1 = 9
 |2fx1 = 13
 |3fx1 = 17

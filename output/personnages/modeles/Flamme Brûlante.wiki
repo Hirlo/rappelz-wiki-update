@@ -19,22 +19,27 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Brûlante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation :#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flamme condensée sur la cible en lui infligeant des dégâts de feu et des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flamme Brûlante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation :#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flamme condensée sur la cible en lui infligeant des dégâts de feu et des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 205%
+|fx1pLvl = +25%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 120%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +35
 
-|fx3desc = Dégâts par tick
-|fx3magn = 5
-|fx3pLvl = +5
-|fx3card = +0
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 75%
+|fx3pLvl = +25%
+|fx3card = +15%
+
+|fx4desc = Dégâts périodiques fixes / 1s
+|fx4magn = 25
+|fx4pLvl = +25
+|fx4card = +15
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,69 +108,90 @@
 |20mp = 315
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|11fx1 = 440
-|12fx1 = 480
-|13fx1 = 520
-|14fx1 = 560
-|15fx1 = 600
-|16fx1 = 640
-|17fx1 = 680
-|18fx1 = 720
-|19fx1 = 760
-|20fx1 = 800
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 1.2
-|2fx2 = 1.25
-|3fx2 = 1.3
-|4fx2 = 1.35
-|5fx2 = 1.4
-|6fx2 = 1.45
-|7fx2 = 1.5
-|8fx2 = 1.55
-|9fx2 = 1.6
-|10fx2 = 1.65
-|11fx2 = 1.7
-|12fx2 = 1.75
-|13fx2 = 1.8
-|14fx2 = 1.85
-|15fx2 = 1.9
-|16fx2 = 1.95
-|17fx2 = 2.0
-|18fx2 = 2.05
-|19fx2 = 2.1
-|20fx2 = 2.15
-|0fx3 = Dégâts par tick
-|1fx3 = 5
-|2fx3 = 10
-|3fx3 = 15
-|4fx3 = 20
-|5fx3 = 25
-|6fx3 = 30
-|7fx3 = 35
-|8fx3 = 40
-|9fx3 = 45
-|10fx3 = 50
-|11fx3 = 55
-|12fx3 = 60
-|13fx3 = 65
-|14fx3 = 70
-|15fx3 = 75
-|16fx3 = 80
-|17fx3 = 85
-|18fx3 = 90
-|19fx3 = 95
-|20fx3 = 100
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 205%
+|2fx1 = 230%
+|3fx1 = 255%
+|4fx1 = 280%
+|5fx1 = 305%
+|6fx1 = 330%
+|7fx1 = 355%
+|8fx1 = 380%
+|9fx1 = 405%
+|10fx1 = 430%
+|11fx1 = 455%
+|12fx1 = 480%
+|13fx1 = 505%
+|14fx1 = 530%
+|15fx1 = 555%
+|16fx1 = 580%
+|17fx1 = 605%
+|18fx1 = 630%
+|19fx1 = 655%
+|20fx1 = 680%
+|0fx2 = Dégâts de base
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
+|11fx2 = 440
+|12fx2 = 480
+|13fx2 = 520
+|14fx2 = 560
+|15fx2 = 600
+|16fx2 = 640
+|17fx2 = 680
+|18fx2 = 720
+|19fx2 = 760
+|20fx2 = 800
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 75%
+|2fx3 = 100%
+|3fx3 = 125%
+|4fx3 = 150%
+|5fx3 = 175%
+|6fx3 = 200%
+|7fx3 = 225%
+|8fx3 = 250%
+|9fx3 = 275%
+|10fx3 = 300%
+|11fx3 = 325%
+|12fx3 = 350%
+|13fx3 = 375%
+|14fx3 = 400%
+|15fx3 = 425%
+|16fx3 = 450%
+|17fx3 = 475%
+|18fx3 = 500%
+|19fx3 = 525%
+|20fx3 = 550%
+|0fx4 = Dégâts périodiques fixes / 1s
+|1fx4 = 25
+|2fx4 = 50
+|3fx4 = 75
+|4fx4 = 100
+|5fx4 = 125
+|6fx4 = 150
+|7fx4 = 175
+|8fx4 = 200
+|9fx4 = 225
+|10fx4 = 250
+|11fx4 = 275
+|12fx4 = 300
+|13fx4 = 325
+|14fx4 = 350
+|15fx4 = 375
+|16fx4 = 400
+|17fx4 = 425
+|18fx4 = 450
+|19fx4 = 475
+|20fx4 = 500
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Boule de Feu]] Lv1

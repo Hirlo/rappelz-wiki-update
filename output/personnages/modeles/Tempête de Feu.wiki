@@ -19,17 +19,32 @@
 |MPpLvl  = MP +90
 |MPcard  = MP -18
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tempête de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une tempête de feu qui inflige une grande quantité de dégâts à la cible et des dégâts sur le temps aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tempête de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une tempête de feu qui inflige une grande quantité de dégâts à la cible et des dégâts sur le temps aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = initial Dégâts = 25% * [[Att.Mag]] +
-|fx1magn = 255
-|fx1pLvl = +120
-|fx1card = +30
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 83%
+|fx1pLvl = +8%
+|fx1card = +4%
 
-|fx3desc = Dégâts par tick
-|fx3magn = 30
-|fx3pLvl = +30
-|fx3card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 255
+|fx2pLvl = +120
+|fx2card = +30
+
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 38%
+|fx3pLvl = +8%
+|fx3card = +4%
+
+|fx4desc = Dégâts périodiques fixes / 1s
+|fx4magn = 60
+|fx4pLvl = +60
+|fx4card = +30
+
+|fx5desc = Temps de recharge
+|fx5magn = 1min
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +83,50 @@
 |10mp = 990
 
 <!-- effets cumulés par niveau -->
-|0fx1 = initial Dégâts = 25% * [[Att.Mag]] +
-|1fx1 = 255
-|2fx1 = 375
-|3fx1 = 495
-|4fx1 = 615
-|5fx1 = 735
-|6fx1 = 855
-|7fx1 = 975
-|8fx1 = 1095
-|9fx1 = 1215
-|10fx1 = 1335
-|0fx3 = Dégâts par tick
-|1fx3 = 30
-|2fx3 = 60
-|3fx3 = 90
-|4fx3 = 120
-|5fx3 = 150
-|6fx3 = 180
-|7fx3 = 210
-|8fx3 = 240
-|9fx3 = 270
-|10fx3 = 300
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 83%
+|2fx1 = 91%
+|3fx1 = 99%
+|4fx1 = 107%
+|5fx1 = 115%
+|6fx1 = 123%
+|7fx1 = 131%
+|8fx1 = 139%
+|9fx1 = 147%
+|10fx1 = 155%
+|0fx2 = Dégâts de base
+|1fx2 = 255
+|2fx2 = 375
+|3fx2 = 495
+|4fx2 = 615
+|5fx2 = 735
+|6fx2 = 855
+|7fx2 = 975
+|8fx2 = 1095
+|9fx2 = 1215
+|10fx2 = 1335
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 38%
+|2fx3 = 46%
+|3fx3 = 54%
+|4fx3 = 62%
+|5fx3 = 70%
+|6fx3 = 78%
+|7fx3 = 86%
+|8fx3 = 94%
+|9fx3 = 102%
+|10fx3 = 110%
+|0fx4 = Dégâts périodiques fixes / 1s
+|1fx4 = 60
+|2fx4 = 120
+|3fx4 = 180
+|4fx4 = 240
+|5fx4 = 300
+|6fx4 = 360
+|7fx4 = 420
+|8fx4 = 480
+|9fx4 = 540
+|10fx4 = 600
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Esprit du Feu]] Lv1

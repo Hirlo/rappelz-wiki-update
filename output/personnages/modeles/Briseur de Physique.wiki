@@ -19,32 +19,32 @@
 |MPpLvl  = MP +7
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Briseur de Physique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue l'Attaque et la Défense de la cible mais augmente grandement le niveau de menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Briseur de Physique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue l'Attaque et la Défense de la cible mais augmente grandement le niveau de menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 52
-|fx1pLvl = +52
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 160%
+|fx1pLvl = +10%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 160%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 52
+|fx2pLvl = +52
+|fx2card = +70
 
-|fx3desc = Réduit l'[[Att.Phys]] de la cible de
-|fx3magn = 35
-|fx3pLvl = +35
-|fx3card = +0
+|fx3desc = Réduit [[Att.Phys]] / [[Déf.Phys]] de
+|fx3magn = 3%
+|fx3pLvl = +1%
+|fx3card = 
 
-|fx4desc = Réduit la [[Déf.Phys]] de la cible de
-|fx4magn = 35
-|fx4pLvl = +35
-|fx4card = +0
+|fx4desc = Durée
+|fx4magn = 3s
+|fx4pLvl = +2s
+|fx4card = 
 
-|fx5desc = Augmente la menace de
-|fx5magn = 230%
+|fx5desc = Temps de recharge
+|fx5magn = 12s
 |fx5pLvl = +0
-|fx5card = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -86,30 +86,42 @@
 |11mp = 111
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 52
-|2fx1 = 104
-|3fx1 = 156
-|4fx1 = 208
-|5fx1 = 260
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.6
-|2fx2 = 1.7
-|3fx2 = 1.8
-|4fx2 = 1.9
-|5fx2 = 2
-|0fx3 = Réduit l'[[Att.Phys]] de la cible de
-|1fx3 = 35
-|2fx3 = 70
-|3fx3 = 105
-|4fx3 = 140
-|5fx3 = 175
-|0fx4 = Réduit la [[Déf.Phys]] de la cible de
-|1fx4 = 35
-|2fx4 = 70
-|3fx4 = 105
-|4fx4 = 140
-|5fx4 = 175
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 160%
+|2fx1 = 170%
+|3fx1 = 180%
+|4fx1 = 190%
+|5fx1 = 200%
+|6fx1 = 210%
+|7fx1 = 220%
+|8fx1 = 230%
+|9fx1 = 240%
+|10fx1 = 250%
+|11fx1 = 260%
+|0fx2 = Dégâts de base
+|1fx2 = 52
+|2fx2 = 104
+|3fx2 = 156
+|4fx2 = 208
+|5fx2 = 260
+|6fx2 = 312
+|7fx2 = 364
+|8fx2 = 416
+|9fx2 = 468
+|10fx2 = 520
+|11fx2 = 572
+|0fx3 = Réduit [[Att.Phys]] / [[Déf.Phys]] de
+|1fx3 = 3%
+|2fx3 = 4%
+|3fx3 = 5%
+|4fx3 = 6%
+|5fx3 = 7%
+|6fx3 = 8%
+|7fx3 = 9%
+|8fx3 = 10%
+|9fx3 = 11%
+|10fx3 = 12%
+|11fx3 = 13%
 
 <!-- prérequis par classe -->
 |preSkill.Paladin = [[Briseur de Mental]] Lv6

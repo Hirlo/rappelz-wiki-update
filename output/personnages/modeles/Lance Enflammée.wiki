@@ -19,17 +19,22 @@
 |MPpLvl  = MP +51
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance Enflammée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une lance tournoyante de flammes qui inflige des dégâts à la cible et aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lance Enflammée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une lance tournoyante de flammes qui inflige des dégâts à la cible et aux ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 243
-|fx1pLvl = +68
-|fx1card = +0
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 238%
+|fx1pLvl = +38%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 205%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 365
+|fx2pLvl = +110
+|fx2card = +1
+
+|fx3desc = Temps de recharge
+|fx3magn = 20s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,28 @@
 |10mp = 965
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 243
-|2fx1 = 311
-|3fx1 = 379
-|4fx1 = 447
-|5fx1 = 515
-|6fx1 = 583
-|7fx1 = 651
-|8fx1 = 719
-|9fx1 = 787
-|10fx1 = 855
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 2.05
-|2fx2 = 2.15
-|3fx2 = 2.25
-|4fx2 = 2.35
-|5fx2 = 2.45
-|6fx2 = 2.55
-|7fx2 = 2.65
-|8fx2 = 2.75
-|9fx2 = 2.85
-|10fx2 = 2.95
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 238%
+|2fx1 = 276%
+|3fx1 = 314%
+|4fx1 = 352%
+|5fx1 = 390%
+|6fx1 = 428%
+|7fx1 = 466%
+|8fx1 = 504%
+|9fx1 = 542%
+|10fx1 = 580%
+|0fx2 = Dégâts de base
+|1fx2 = 365
+|2fx2 = 475
+|3fx2 = 585
+|4fx2 = 695
+|5fx2 = 805
+|6fx2 = 915
+|7fx2 = 1025
+|8fx2 = 1135
+|9fx2 = 1245
+|10fx2 = 1355
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Bouclier de Feu]] Lv11

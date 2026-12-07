@@ -19,12 +19,17 @@
 |MPpLvl  = MP +225
 |MPcard  = MP -278
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître de l'Infini<Master Summoner(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Le décompte de Double Invocation se fige lorsque l'effet est actif. Une fois l'effet arrêté, le temps restant de Double Invocation tombe à 15 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maître de l'Infini<Master Summoner(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Le décompte de Double Invocation se fige lorsque l'effet est actif. Une fois l'effet arrêté, le temps restant de Double Invocation tombe à 15 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 520
-|fx1pLvl = -440
-|fx1card = -?
+|fx1magn = 980 MP
+|fx1pLvl = -450 MP
+|fx1card = -7.84 MP
+
+|fx2desc = Bonus
+|fx2magn = 15
+|fx2pLvl = +0
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -40,6 +45,16 @@
 | 1mp = 2700
 | 2mp = 2925
 | 3mp = 3150
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 980 MP
+|2fx1 = 530 MP
+|3fx1 = 80 MP
+|0fx2 = Bonus
+|1fx2 = 15
+|2fx2 = 15
+|3fx2 = 15
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = 

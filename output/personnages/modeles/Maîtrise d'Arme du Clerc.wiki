@@ -19,17 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Clerc Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque magique et la vitesse d'incantation des armes contondantes et des bâtons équipés.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Clerc Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque magique et la vitesse d'incantation des armes contondantes et des bâtons équipés.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = 13.5
-|fx1pLvl = +4.5
-|fx1card = nc
+|fx1desc = Augmente [[Att.Mag]] de
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = 
 
-|fx2desc = Augmente la vitesse d'attaque de
-|fx2magn = 5
+|fx2desc = Augmente Vitesse d'incantation de
+|fx2magn = 2%
 |fx2pLvl = +0
-|fx2card = nc
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -96,27 +96,68 @@
 |30jp = 817000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Phys]] de
-|1fx1 = 13.5
-|2fx1 = 18
-|3fx1 = 22.5
-|4fx1 = 27
-|5fx1 = 31.5
-|6fx1 = 36
-|7fx1 = 40.5
-|8fx1 = 45
-|9fx1 = 49.5
-|10fx1 = 54
-|11fx1 = 58.5
-|12fx1 = 63
-|13fx1 = 67.5
-|14fx1 = 72
-|15fx1 = 76.5
-|16fx1 = 81
-|17fx1 = 85.5
-|18fx1 = 90
-|19fx1 = 94.5
-|20fx1 = 99
+|0fx1 = Augmente [[Att.Mag]] de
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+|7fx1 = 14%
+|8fx1 = 16%
+|9fx1 = 18%
+|10fx1 = 20%
+|11fx1 = 22%
+|12fx1 = 24%
+|13fx1 = 26%
+|14fx1 = 28%
+|15fx1 = 30%
+|16fx1 = 32%
+|17fx1 = 34%
+|18fx1 = 36%
+|19fx1 = 38%
+|20fx1 = 40%
+|21fx1 = 42%
+|22fx1 = 44%
+|23fx1 = 46%
+|24fx1 = 48%
+|25fx1 = 50%
+|26fx1 = 52%
+|27fx1 = 54%
+|28fx1 = 56%
+|29fx1 = 58%
+|30fx1 = 60%
+|0fx2 = Augmente Vitesse d'incantation de
+|1fx2 = 2%
+|2fx2 = 2%
+|3fx2 = 2%
+|4fx2 = 2%
+|5fx2 = 2%
+|6fx2 = 2%
+|7fx2 = 2%
+|8fx2 = 2%
+|9fx2 = 2%
+|10fx2 = 2%
+|11fx2 = 2%
+|12fx2 = 2%
+|13fx2 = 2%
+|14fx2 = 2%
+|15fx2 = 2%
+|16fx2 = 2%
+|17fx2 = 2%
+|18fx2 = 2%
+|19fx2 = 2%
+|20fx2 = 2%
+|21fx2 = 2%
+|22fx2 = 2%
+|23fx2 = 2%
+|24fx2 = 2%
+|25fx2 = 2%
+|26fx2 = 2%
+|27fx2 = 2%
+|28fx2 = 2%
+|29fx2 = 2%
+|30fx2 = 2%
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = 

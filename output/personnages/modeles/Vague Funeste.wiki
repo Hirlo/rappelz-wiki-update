@@ -19,17 +19,22 @@
 |MPpLvl  = MP +115
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague Funeste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une puissante vague d'énergie qui attaque les ennemis qui vous entourent.<#ffffff><BR><size:6><BR><size:10>Nécessite : Poignard ~ Epée<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vague Funeste Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une puissante vague d'énergie qui attaque les ennemis qui vous entourent.<#ffffff><BR><size:6><BR><size:10>Nécessite : Poignard ~ Epée<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 180
-|fx1pLvl = +180
-|fx1card = +140
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 290%
+|fx1pLvl = +65%
+|fx1card = +300%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 204%
-|fx2pLvl = +10%
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 450
+|fx2pLvl = +450
+|fx2card = +210
+
+|fx3desc = Temps de recharge
+|fx3magn = 40s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -71,18 +76,30 @@
 |11mp = 1500
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 180
-|2fx1 = 360
-|3fx1 = 540
-|4fx1 = 720
-|5fx1 = 900
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.04
-|2fx2 = 2.14
-|3fx2 = 2.24
-|4fx2 = 2.34
-|5fx2 = 2.44
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 290%
+|2fx1 = 355%
+|3fx1 = 420%
+|4fx1 = 485%
+|5fx1 = 550%
+|6fx1 = 615%
+|7fx1 = 680%
+|8fx1 = 745%
+|9fx1 = 810%
+|10fx1 = 875%
+|11fx1 = 940%
+|0fx2 = Dégâts de base
+|1fx2 = 450
+|2fx2 = 900
+|3fx2 = 1350
+|4fx2 = 1800
+|5fx2 = 2250
+|6fx2 = 2700
+|7fx2 = 3150
+|8fx2 = 3600
+|9fx2 = 4050
+|10fx2 = 4500
+|11fx2 = 4950
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Tranchant Sonique]] Lv1

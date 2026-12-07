@@ -19,22 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Grâce de Gaïa<common additional skill(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Expérience et le Taux de Butin de votre personnage ainsi que l'Expérience de vos créatures lorsque vous tuez un monstre.<br>Consomme des Eclats d'Aurore pouvant être achetés à un Marchand<br><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Grâce de Gaïa<common additional skill(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Expérience et le Taux de Butin de votre personnage ainsi que l'Expérience de vos créatures lorsque vous tuez un monstre.<br>Consomme des Eclats d'Aurore pouvant être achetés à un Marchand<br><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
-|fx1magn = 30m 22.5s
-|fx1pLvl = +22.5s
-|fx1card = +33.8s
-
-|fx2desc = Coût en Éclat de Grâce
-|fx2magn = 1
-|fx2pLvl = ?
-|fx2card = ?
-
-|fx3desc = Required Char level
-|fx3magn = 1
-|fx3pLvl = 10
-|fx3card = 
+|fx1magn = 2730s
+|fx1pLvl = +30s
+|fx1card = +49.5s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -44,65 +34,6 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 30m 22.5s
-|2fx1 = 30m 45s
-|3fx1 = 31m 7.5s
-|4fx1 = 31m 30s
-|5fx1 = 31m 52.5s
-|6fx1 = 32m 15s
-|7fx1 = 32m 37.5s
-|8fx1 = 33m 0s
-|9fx1 = 33m 22.5s
-|10fx1 = 33m 45s
-|11fx1 = 34m 7.5s
-|12fx1 = 34m 30s
-|13fx1 = 34m 52.5s
-|14fx1 = 35m 15s
-|15fx1 = 35m 37.5s
-|16fx1 = 36m 0s
-|17fx1 = 36m 22.5s
-|18fx1 = 36m 45s
-|0fx2 = Coût en Éclat de Grâce
-|1fx2 = 1
-|2fx2 = 1
-|3fx2 = 1
-|4fx2 = 1
-|5fx2 = 1
-|6fx2 = 2
-|7fx2 = 2
-|8fx2 = 2
-|9fx2 = 8
-|10fx2 = 12
-|11fx2 = 23
-|12fx2 = 37
-|13fx2 = 55
-|14fx2 = 76
-|15fx2 = 107
-|16fx2 = 129
-|17fx2 = 206
-|18fx2 = 330
-|0fx3 = Required Char level
-|1fx3 = 1
-|2fx3 = 10
-|3fx3 = 20
-|4fx3 = 30
-|5fx3 = 40
-|6fx3 = 50
-|7fx3 = 60
-|8fx3 = 70
-|9fx3 = 80
-|10fx3 = 90
-|11fx3 = 100
-|12fx3 = 110
-|13fx3 = 120
-|14fx3 = 130
-|15fx3 = 140
-|16fx3 = 150
-|17fx3 = 160
-|18fx3 = 170
 
 <!-- prérequis par classe -->
 |preSkill.Disciple = 

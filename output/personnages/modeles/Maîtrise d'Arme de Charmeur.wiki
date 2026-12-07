@@ -19,17 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de Charmeur Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des armes contondantes et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5  <#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de Charmeur Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des armes contondantes et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée de 5  <#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente l'[[Att.Phys]] de
 |fx1magn = 15
 |fx1pLvl = +5
-|fx1card = nc
-
-|fx2desc = Augmente la vitesse d'attaque de
-|fx2magn = 5
-|fx2pLvl = +0
-|fx2card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

@@ -19,17 +19,22 @@
 |MPpLvl  = MP +75
 |MPcard  = MP -14
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'ombre sur la cible de façon consécutive.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches d'ombre sur la cible de façon consécutive.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 146
-|fx1pLvl = +56
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 85%
+|fx1pLvl = +25%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 29%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 146
+|fx2pLvl = +56
+|fx2card = +35
+
+|fx3desc = Nombre de coups
+|fx3magn = 4.2
+|fx3pLvl = +0.2
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +103,69 @@
 |20mp = 1570
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 146
-|2fx1 = 202
-|3fx1 = 258
-|4fx1 = 314
-|5fx1 = 370
-|6fx1 = 426
-|7fx1 = 482
-|8fx1 = 538
-|9fx1 = 594
-|10fx1 = 650
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = .29
-|2fx2 = .34
-|3fx2 = .39
-|4fx2 = .44
-|5fx2 = .49
-|6fx2 = .54
-|7fx2 = .59
-|8fx2 = .64
-|9fx2 = .69
-|10fx2 = .74
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 85%
+|2fx1 = 110%
+|3fx1 = 135%
+|4fx1 = 160%
+|5fx1 = 185%
+|6fx1 = 210%
+|7fx1 = 235%
+|8fx1 = 260%
+|9fx1 = 285%
+|10fx1 = 310%
+|11fx1 = 335%
+|12fx1 = 360%
+|13fx1 = 385%
+|14fx1 = 410%
+|15fx1 = 435%
+|16fx1 = 460%
+|17fx1 = 485%
+|18fx1 = 510%
+|19fx1 = 535%
+|20fx1 = 560%
+|0fx2 = Dégâts de base
+|1fx2 = 146
+|2fx2 = 202
+|3fx2 = 258
+|4fx2 = 314
+|5fx2 = 370
+|6fx2 = 426
+|7fx2 = 482
+|8fx2 = 538
+|9fx2 = 594
+|10fx2 = 650
+|11fx2 = 706
+|12fx2 = 762
+|13fx2 = 818
+|14fx2 = 874
+|15fx2 = 930
+|16fx2 = 986
+|17fx2 = 1042
+|18fx2 = 1098
+|19fx2 = 1154
+|20fx2 = 1210
+|0fx3 = Nombre de coups
+|1fx3 = 4.2
+|2fx3 = 4.4
+|3fx3 = 4.6
+|4fx3 = 4.8
+|5fx3 = 5
+|6fx3 = 5.2
+|7fx3 = 5.4
+|8fx3 = 5.6
+|9fx3 = 5.8
+|10fx3 = 6
+|11fx3 = 6.2
+|12fx3 = 6.4
+|13fx3 = 6.6
+|14fx3 = 6.8
+|15fx3 = 7
+|16fx3 = 7.2
+|17fx3 = 7.4
+|18fx3 = 7.6
+|19fx3 = 7.8
+|20fx3 = 8
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Absorption de Vie]] Lv1

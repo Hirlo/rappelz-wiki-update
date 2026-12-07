@@ -19,27 +19,27 @@
 |MPpLvl  = MP +16
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact de Spiracle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts, étourdi et repousse la cible à l'aide d'un spiracle.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact de Spiracle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts, étourdi et repousse la cible à l'aide d'un spiracle.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 45
-|fx1pLvl = +45
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 148%
+|fx1pLvl = +38%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 115%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 44
+|fx2pLvl = +44
+|fx2card = +35
 
-|fx3desc = Spiracles consommés
-|fx3magn = 1
-|fx3pLvl = +0
-|fx3card = +0
+|fx3desc = Durée
+|fx3magn = 2.1s
+|fx3pLvl = +0.1s
+|fx3card = 
 
-|fx4desc = Augmente la menace de
-|fx4magn = 100%
+|fx4desc = Temps de recharge
+|fx4magn = 30s
 |fx4pLvl = +0
-|fx4card = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,28 +108,48 @@
 |20mp = 345
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 45
-|2fx1 = 90
-|3fx1 = 135
-|4fx1 = 180
-|5fx1 = 225
-|6fx1 = 270
-|7fx1 = 315
-|8fx1 = 360
-|9fx1 = 405
-|10fx1 = 450
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.15
-|2fx2 = 1.2
-|3fx2 = 1.25
-|4fx2 = 1.3
-|5fx2 = 1.35
-|6fx2 = 1.4
-|7fx2 = 1.45
-|8fx2 = 1.5
-|9fx2 = 1.55
-|10fx2 = 1.6
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 148%
+|2fx1 = 186%
+|3fx1 = 224%
+|4fx1 = 262%
+|5fx1 = 300%
+|6fx1 = 338%
+|7fx1 = 376%
+|8fx1 = 414%
+|9fx1 = 452%
+|10fx1 = 490%
+|11fx1 = 528%
+|12fx1 = 566%
+|13fx1 = 604%
+|14fx1 = 642%
+|15fx1 = 680%
+|16fx1 = 718%
+|17fx1 = 756%
+|18fx1 = 794%
+|19fx1 = 832%
+|20fx1 = 870%
+|0fx2 = Dégâts de base
+|1fx2 = 44
+|2fx2 = 88
+|3fx2 = 132
+|4fx2 = 176
+|5fx2 = 220
+|6fx2 = 264
+|7fx2 = 308
+|8fx2 = 352
+|9fx2 = 396
+|10fx2 = 440
+|11fx2 = 484
+|12fx2 = 528
+|13fx2 = 572
+|14fx2 = 616
+|15fx2 = 660
+|16fx2 = 704
+|17fx2 = 748
+|18fx2 = 792
+|19fx2 = 836
+|20fx2 = 880
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Flèche Ardente]] Lv1

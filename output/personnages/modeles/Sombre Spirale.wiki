@@ -19,22 +19,27 @@
 |MPpLvl  = MP +80
 |MPcard  = MP -68
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sombre Spirale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige d'importants dégâts à la cible et aux ennemis qui l'entourent et leurs infligent des dégâts d'ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sombre Spirale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige d'importants dégâts à la cible et aux ennemis qui l'entourent et leurs infligent des dégâts d'ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 230
-|fx1pLvl = +60
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 90%
+|fx1pLvl = +15%
+|fx1card = +7.5%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 78%
-|fx2pLvl = +10%
-|fx2card = +3%
+|fx2desc = Dégâts de base
+|fx2magn = 230
+|fx2pLvl = +60
+|fx2card = +70
 
-|fx3desc = Nombre d'attaques
-|fx3magn = 4
-|fx3pLvl = +1
-|fx3card = +0
+|fx3desc = Nombre de coups
+|fx3magn = 5.5
+|fx3pLvl = +0.5
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 90s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,39 +78,39 @@
 |10mp = 1400
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 230
-|2fx1 = 290
-|3fx1 = 350
-|4fx1 = 410
-|5fx1 = 470
-|6fx1 = 530
-|7fx1 = 590
-|8fx1 = 650
-|9fx1 = 710
-|10fx1 = 770
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = .78
-|2fx2 = .88
-|3fx2 = .98
-|4fx2 = 1.08
-|5fx2 = 1.18
-|6fx2 = 1.28
-|7fx2 = 1.38
-|8fx2 = 1.48
-|9fx2 = 1.58
-|10fx2 = 1.68
-|0fx3 = Nombre d'attaques
-|1fx3 = 4
-|2fx3 = 5
-|3fx3 = 6
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 90%
+|2fx1 = 105%
+|3fx1 = 120%
+|4fx1 = 135%
+|5fx1 = 150%
+|6fx1 = 165%
+|7fx1 = 180%
+|8fx1 = 195%
+|9fx1 = 210%
+|10fx1 = 225%
+|0fx2 = Dégâts de base
+|1fx2 = 230
+|2fx2 = 290
+|3fx2 = 350
+|4fx2 = 410
+|5fx2 = 470
+|6fx2 = 530
+|7fx2 = 590
+|8fx2 = 650
+|9fx2 = 710
+|10fx2 = 770
+|0fx3 = Nombre de coups
+|1fx3 = 5.5
+|2fx3 = 6
+|3fx3 = 6.5
 |4fx3 = 7
-|5fx3 = 8
-|6fx3 = 9
-|7fx3 = 10
-|8fx3 = 11
-|9fx3 = 12
-|10fx3 = 13
+|5fx3 = 7.5
+|6fx3 = 8
+|7fx3 = 8.5
+|8fx3 = 9
+|9fx3 = 9.5
+|10fx3 = 10
 
 <!-- prérequis par classe -->
 |preSkill.Elémentaliste = [[Force des Ténèbres]] Lv6

@@ -19,22 +19,22 @@
 |MPpLvl  = MP +8
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches Perforantes Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches puissantes sur la cible qui lui infligent des dégâts et la repoussent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches Perforantes Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches puissantes sur la cible qui lui infligent des dégâts et la repoussent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 20
-|fx1pLvl = +20
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 205%
+|fx1pLvl = +30%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 205%
-|fx2pLvl = +30%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 20
+|fx2pLvl = +20
+|fx2card = +35
 
-|fx3desc = Augmente la menace de
-|fx3magn = 100%
+|fx3desc = Temps de recharge
+|fx3magn = 30s
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,48 +103,48 @@
 |20mp = 170
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 20
-|2fx1 = 40
-|3fx1 = 60
-|4fx1 = 80
-|5fx1 = 100
-|6fx1 = 120
-|7fx1 = 140
-|8fx1 = 160
-|9fx1 = 180
-|10fx1 = 200
-|11fx1 = 220
-|12fx1 = 240
-|13fx1 = 260
-|14fx1 = 280
-|15fx1 = 300
-|16fx1 = 320
-|17fx1 = 340
-|18fx1 = 360
-|19fx1 = 380
-|20fx1 = 400
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.05
-|2fx2 = 2.35
-|3fx2 = 2.65
-|4fx2 = 2.95
-|5fx2 = 3.25
-|6fx2 = 3.55
-|7fx2 = 3.85
-|8fx2 = 4.15
-|9fx2 = 4.45
-|10fx2 = 4.75
-|11fx2 = 5.05
-|12fx2 = 5.35
-|13fx2 = 5.65
-|14fx2 = 5.95
-|15fx2 = 6.25
-|16fx2 = 6.55
-|17fx2 = 6.85
-|18fx2 = 7.15
-|19fx2 = 7.45
-|20fx2 = 7.75
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 205%
+|2fx1 = 235%
+|3fx1 = 265%
+|4fx1 = 295%
+|5fx1 = 325%
+|6fx1 = 355%
+|7fx1 = 385%
+|8fx1 = 415%
+|9fx1 = 445%
+|10fx1 = 475%
+|11fx1 = 505%
+|12fx1 = 535%
+|13fx1 = 565%
+|14fx1 = 595%
+|15fx1 = 625%
+|16fx1 = 655%
+|17fx1 = 685%
+|18fx1 = 715%
+|19fx1 = 745%
+|20fx1 = 775%
+|0fx2 = Dégâts de base
+|1fx2 = 20
+|2fx2 = 40
+|3fx2 = 60
+|4fx2 = 80
+|5fx2 = 100
+|6fx2 = 120
+|7fx2 = 140
+|8fx2 = 160
+|9fx2 = 180
+|10fx2 = 200
+|11fx2 = 220
+|12fx2 = 240
+|13fx2 = 260
+|14fx2 = 280
+|15fx2 = 300
+|16fx2 = 320
+|17fx2 = 340
+|18fx2 = 360
+|19fx2 = 380
+|20fx2 = 400
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Coup Double]] Lv1

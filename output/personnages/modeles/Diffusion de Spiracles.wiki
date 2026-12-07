@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Diffusion de Spiracles<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Confère une chance de ne consommer aucun Spiracle lorsque vous utilisez des compétences nécessitant un ou plusieurs Spiracles.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Diffusion de Spiracles<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Confère une chance de ne consommer aucun Spiracle lorsque vous utilisez des compétences nécessitant un ou plusieurs Spiracles.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de ne pas consommer de Spiracle
+|fx1magn = 1%
+|fx1pLvl = +1%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de ne pas consommer de Spiracle
+|1fx1 = 1%
+|2fx1 = 2%
+|3fx1 = 3%
+|4fx1 = 4%
+|5fx1 = 5%
+|6fx1 = 6%
+|7fx1 = 7%
+|8fx1 = 8%
+|9fx1 = 9%
+|10fx1 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = [[Second Souffle]] Lv1

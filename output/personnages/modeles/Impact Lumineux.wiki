@@ -19,17 +19,17 @@
 |MPpLvl  = MP +11
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-09-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact Lumineux Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute une force divine à l'arme et attaque la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact Lumineux Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute une force divine à l'arme et attaque la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +42
-|fx1card = +40
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 107%
+|fx1pLvl = +9%
+|fx1card = +6%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 107.2%
-|fx2pLvl = +8.8%
-|fx2card = +6%
+|fx2desc = Dégâts de base
+|fx2magn = 41
+|fx2pLvl = +41
+|fx2card = +40
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +68,28 @@
 |10mp = 177
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 82
-|3fx1 = 124
-|4fx1 = 166
-|5fx1 = 208
-|6fx1 = 250
-|7fx1 = 292
-|8fx1 = 334
-|9fx1 = 376
-|10fx1 = 418
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.072
-|2fx2 = 1.160
-|3fx2 = 1.248
-|4fx2 = 1.336
-|5fx2 = 1.424
-|6fx2 = 1.512
-|7fx2 = 1.600
-|8fx2 = 1.688
-|9fx2 = 1.776
-|10fx2 = 1.864
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 107%
+|2fx1 = 116%
+|3fx1 = 125%
+|4fx1 = 134%
+|5fx1 = 143%
+|6fx1 = 152%
+|7fx1 = 161%
+|8fx1 = 170%
+|9fx1 = 179%
+|10fx1 = 188%
+|0fx2 = Dégâts de base
+|1fx2 = 41
+|2fx2 = 82
+|3fx2 = 123
+|4fx2 = 164
+|5fx2 = 205
+|6fx2 = 246
+|7fx2 = 287
+|8fx2 = 328
+|9fx2 = 369
+|10fx2 = 410
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Maîtrise d'Arme du Mercenaire]] Lv1

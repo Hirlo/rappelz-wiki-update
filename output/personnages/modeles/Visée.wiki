@@ -19,17 +19,22 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -9
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Visée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques lors de vos attaques de base.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Visée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances de coups critiques lors de vos attaques de base.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente taux critique de
-|fx1magn = 0.2
-|fx1pLvl = +0.15
-|fx1card = +?
+|fx1desc = Augmente Taux régénération MP de
+|fx1magn = 0.5%
+|fx1pLvl = +0.5%
+|fx1card = 
 
 |fx2desc = Durée
-|fx2magn = 15s
-|fx2pLvl = +0
-|fx2card = +.5s
+|fx2magn = 31s
+|fx2pLvl = +1s
+|fx2card = +1.5s
+
+|fx3desc = Temps de recharge
+|fx3magn = 3min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,17 +73,17 @@
 |10mp = 180
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente taux critique de
-|1fx1 = 2%
-|2fx1 = 3%
-|3fx1 = 5%
-|4fx1 = 6%
-|5fx1 = 8%
-|6fx1 = 9%
-|7fx1 = 11%
-|8fx1 = 12%
-|9fx1 = 14%
-|10fx1 = 15%
+|0fx1 = Augmente Taux régénération MP de
+|1fx1 = 0.5%
+|2fx1 = 1%
+|3fx1 = 1.5%
+|4fx1 = 2%
+|5fx1 = 2.5%
+|6fx1 = 3%
+|7fx1 = 3.5%
+|8fx1 = 4%
+|9fx1 = 4.5%
+|10fx1 = 5%
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Flèches de Destruction]] Lv1

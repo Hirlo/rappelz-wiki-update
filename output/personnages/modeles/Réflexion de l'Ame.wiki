@@ -19,17 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion de l'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts physiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion de l'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts physiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts magiques renvoyés
-|fx1magn = 22%
-|fx1pLvl = +2%
-|fx1card = +1%
+|fx1desc = Niveau d'effet
+|fx1magn = 5
+|fx1pLvl = +5
+|fx1card = 
 
-|fx2desc = Durée
-|fx2magn = 30s
-|fx2pLvl = +0
-|fx2card = +1s
+|fx2desc = Bonus d'effet
+|fx2magn = 5%
+|fx2pLvl = +5%
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -46,12 +46,18 @@
 | 5jp = 216000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts magiques renvoyés
-|1fx1 = 22%
-|2fx1 = 24%
-|3fx1 = 26%
-|4fx1 = 28%
-|5fx1 = 30%
+|0fx1 = Niveau d'effet
+|1fx1 = 5
+|2fx1 = 10
+|3fx1 = 15
+|4fx1 = 20
+|5fx1 = 25
+|0fx2 = Bonus d'effet
+|1fx2 = 5%
+|2fx2 = 10%
+|3fx2 = 15%
+|4fx2 = 20%
+|5fx2 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Réflexion du Corps]] Lv1

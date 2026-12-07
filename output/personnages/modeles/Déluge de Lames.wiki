@@ -19,22 +19,37 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -16
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Déluge de Lames Niv. #@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Votre personnage inflige plusieurs frappes consécutives à la cible, en y joignant les forces de la lumière qui causeront des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffcc> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Déluge de Lames Niv. #@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Votre personnage inflige plusieurs frappes consécutives à la cible, en y joignant les forces de la lumière qui causeront des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffcc> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 150
-|fx1pLvl = +?
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 82.5%
+|fx1pLvl = +22.5%
+|fx1card = +22.5%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 56.4%
-|fx2pLvl = +?
-|fx2card = +7.7%
+|fx2desc = Dégâts de base
+|fx2magn = 210
+|fx2pLvl = +80
+|fx2card = +70
 
-|fx3desc = Dégâts par tick
-|fx3magn = 56
-|fx3pLvl = +8
-|fx3card = +?
+|fx3desc = Nombre de coups
+|fx3magn = 2.2
+|fx3pLvl = +0.2
+|fx3card = 
+
+|fx4desc = Dégâts périodiques / 2s (×)
+|fx4magn = 256%
+|fx4pLvl = +8%
+|fx4card = +6%
+
+|fx5desc = Dégâts périodiques fixes / 2s
+|fx5magn = 56
+|fx5pLvl = +8
+|fx5card = +6
+
+|fx6desc = Temps de recharge
+|fx6magn = 15s
+|fx6pLvl = +0
+|fx6card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,10 +88,61 @@
 |10mp = 297
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = ?
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = ?
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 82.5%
+|2fx1 = 105%
+|3fx1 = 127.5%
+|4fx1 = 150%
+|5fx1 = 172.5%
+|6fx1 = 195%
+|7fx1 = 217.5%
+|8fx1 = 240%
+|9fx1 = 262.5%
+|10fx1 = 285%
+|0fx2 = Dégâts de base
+|1fx2 = 210
+|2fx2 = 290
+|3fx2 = 370
+|4fx2 = 450
+|5fx2 = 530
+|6fx2 = 610
+|7fx2 = 690
+|8fx2 = 770
+|9fx2 = 850
+|10fx2 = 930
+|0fx3 = Nombre de coups
+|1fx3 = 2.2
+|2fx3 = 2.4
+|3fx3 = 2.6
+|4fx3 = 2.8
+|5fx3 = 3
+|6fx3 = 3.2
+|7fx3 = 3.4
+|8fx3 = 3.6
+|9fx3 = 3.8
+|10fx3 = 4
+|0fx4 = Dégâts périodiques / 2s (×)
+|1fx4 = 256%
+|2fx4 = 264%
+|3fx4 = 272%
+|4fx4 = 280%
+|5fx4 = 288%
+|6fx4 = 296%
+|7fx4 = 304%
+|8fx4 = 312%
+|9fx4 = 320%
+|10fx4 = 328%
+|0fx5 = Dégâts périodiques fixes / 2s
+|1fx5 = 56
+|2fx5 = 64
+|3fx5 = 72
+|4fx5 = 80
+|5fx5 = 88
+|6fx5 = 96
+|7fx5 = 104
+|8fx5 = 112
+|9fx5 = 120
+|10fx5 = 128
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Briseur d'Attaque]] Lv6

@@ -24,12 +24,12 @@
 |fx1desc = Dégâts = [[Att.Phys]] ×
 |fx1magn = 380%
 |fx1pLvl = +0
-|fx1card = +130000%
+|fx1card = +11.4%
 
 |fx2desc = Dégâts de base
-|fx2magn = 8
-|fx2pLvl = +8
-|fx2card = +4
+|fx2magn = 1300
+|fx2pLvl = +0
+|fx2card = +39
 
 |fx3desc = Dégâts périodiques / 1s (×)
 |fx3magn = 350%
@@ -54,7 +54,7 @@
 |0fx1 = Dégâts = [[Att.Phys]] ×
 |1fx1 = 380%
 |0fx2 = Dégâts de base
-|1fx2 = 8
+|1fx2 = 1300
 |0fx3 = Dégâts périodiques / 1s (×)
 |1fx3 = 350%
 

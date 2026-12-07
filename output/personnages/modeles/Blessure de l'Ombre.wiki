@@ -19,27 +19,17 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Blessure de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les dagues et les épées à une et à deux mains. Diminue la Précision de la cible et cause une plaie ouverte. Vous devez être camouflé mais perdrez votre Cape de l'Ombre 60 secondes après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Blessure de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pour les dagues et les épées à une et à deux mains. Diminue la Précision de la cible et cause une plaie ouverte. Vous devez être camouflé mais perdrez votre Cape de l'Ombre 60 secondes après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 54
-|fx1pLvl = +?
-|fx1card = +112
+|fx1desc = Dégâts périodiques / 1s (×)
+|fx1magn = 10%
+|fx1pLvl = +10%
+|fx1card = 
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 190%
-|fx2pLvl = +?
-|fx2card = +10%
-
-|fx3desc = [[DOT]] par tick
-|fx3magn = 80
-|fx3pLvl = +?
-|fx3card = +0
-
-|fx4desc = Réduit Précision de la cible de
-|fx4magn = 13
-|fx4pLvl = +3
-|fx4card = +0
+|fx2desc = Réduit Précision de
+|fx2magn = 23
+|fx2pLvl = +3
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,8 +98,48 @@
 |20mp = 290
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = ?
+|0fx1 = Dégâts périodiques / 1s (×)
+|1fx1 = 10%
+|2fx1 = 20%
+|3fx1 = 30%
+|4fx1 = 40%
+|5fx1 = 50%
+|6fx1 = 60%
+|7fx1 = 70%
+|8fx1 = 80%
+|9fx1 = 90%
+|10fx1 = 100%
+|11fx1 = 110%
+|12fx1 = 120%
+|13fx1 = 130%
+|14fx1 = 140%
+|15fx1 = 150%
+|16fx1 = 160%
+|17fx1 = 170%
+|18fx1 = 180%
+|19fx1 = 190%
+|20fx1 = 200%
+|0fx2 = Réduit Précision de
+|1fx2 = 23
+|2fx2 = 26
+|3fx2 = 29
+|4fx2 = 32
+|5fx2 = 35
+|6fx2 = 38
+|7fx2 = 41
+|8fx2 = 44
+|9fx2 = 47
+|10fx2 = 50
+|11fx2 = 53
+|12fx2 = 56
+|13fx2 = 59
+|14fx2 = 62
+|15fx2 = 65
+|16fx2 = 68
+|17fx2 = 71
+|18fx2 = 74
+|19fx2 = 77
+|20fx2 = 80
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Charge de l'Ombre]] Lv1

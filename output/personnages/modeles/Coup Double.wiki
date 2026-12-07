@@ -19,17 +19,27 @@
 |MPpLvl  = MP +24
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-20 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coup Double Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette deux flèches consécutives<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Coup Double Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette deux flèches consécutives<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base par tir
-|fx1magn = 117
-|fx1pLvl = +32
-|fx1card = +34
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 235%
+|fx1pLvl = +35%
+|fx1card = +3.8%
 
-|fx2desc = Dégâts par tir = [[Att.Phys]] ×
-|fx2magn = 2.35
-|fx2pLvl = +0.35
-|fx2card = +0.04
+|fx2desc = Dégâts de base
+|fx2magn = 117
+|fx2pLvl = +32
+|fx2card = +35
+
+|fx3desc = Nombre de coups
+|fx3magn = 2
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 9s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +78,39 @@
 |10mp = 262
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base par tir
-|1fx1 = 117
-|2fx1 = 149
-|3fx1 = 181
-|4fx1 = 213
-|5fx1 = 245
-|6fx1 = 277
-|7fx1 = 309
-|8fx1 = 341
-|9fx1 = 373
-|10fx1 = 405
-|0fx2 = Dégâts par tir = [[Att.Phys]] ×
-|1fx2 = 2.35
-|2fx2 = 2.70
-|3fx2 = 3.05
-|4fx2 = 3.40
-|5fx2 = 3.75
-|6fx2 = 4.1
-|7fx2 = 4.45
-|8fx2 = 4.80
-|9fx2 = 5.15
-|10fx2 = 5.50
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 235%
+|2fx1 = 270%
+|3fx1 = 305%
+|4fx1 = 340%
+|5fx1 = 375%
+|6fx1 = 410%
+|7fx1 = 445%
+|8fx1 = 480%
+|9fx1 = 515%
+|10fx1 = 550%
+|0fx2 = Dégâts de base
+|1fx2 = 117
+|2fx2 = 149
+|3fx2 = 181
+|4fx2 = 213
+|5fx2 = 245
+|6fx2 = 277
+|7fx2 = 309
+|8fx2 = 341
+|9fx2 = 373
+|10fx2 = 405
+|0fx3 = Nombre de coups
+|1fx3 = 2
+|2fx3 = 2
+|3fx3 = 2
+|4fx3 = 2
+|5fx3 = 2
+|6fx3 = 2
+|7fx3 = 2
+|8fx3 = 2
+|9fx3 = 2
+|10fx3 = 2
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Maîtrise de l'Arbalète]] Lv1

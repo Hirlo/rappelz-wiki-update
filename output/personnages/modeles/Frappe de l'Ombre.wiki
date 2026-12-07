@@ -19,17 +19,22 @@
 |MPpLvl  = MP +45
 |MPcard  = MP -20
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque surprise à haut taux critique. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Frappe de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque surprise à haut taux critique. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 52
-|fx1pLvl = +52
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 565%
+|fx1pLvl = +170%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 165%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 278
+|fx2pLvl = +125
+|fx2card = +90
+
+|fx3desc = Temps de recharge
+|fx3magn = 61s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -71,18 +76,30 @@
 |11mp = 570
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 52
-|2fx1 = 104
-|3fx1 = 156
-|4fx1 = 208
-|5fx1 = 260
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.65
-|2fx2 = 1.75
-|3fx2 = 1.85
-|4fx2 = 1.95
-|5fx2 = 2.05
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 565%
+|2fx1 = 735%
+|3fx1 = 905%
+|4fx1 = 1075%
+|5fx1 = 1245%
+|6fx1 = 1415%
+|7fx1 = 1585%
+|8fx1 = 1755%
+|9fx1 = 1925%
+|10fx1 = 2095%
+|11fx1 = 2265%
+|0fx2 = Dégâts de base
+|1fx2 = 278
+|2fx2 = 403
+|3fx2 = 528
+|4fx2 = 653
+|5fx2 = 778
+|6fx2 = 903
+|7fx2 = 1028
+|8fx2 = 1153
+|9fx2 = 1278
+|10fx2 = 1403
+|11fx2 = 1528
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Cape de l'Ombre]] Lv1

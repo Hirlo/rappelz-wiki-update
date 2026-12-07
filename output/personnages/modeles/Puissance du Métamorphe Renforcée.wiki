@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Puissance du Métamorphe Renforcée<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'activation de la compétence Puissance du Métamorphe.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Puissance du Métamorphe Renforcée<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'activation de la compétence Puissance du Métamorphe.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Chances de déclenchement supplémentaires
+|fx1magn = 3%
+|fx1pLvl = +3%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +47,18 @@
 | 7jp = 2147483647
 | 8jp = 0
 | 9jp = 0
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Chances de déclenchement supplémentaires
+|1fx1 = 3%
+|2fx1 = 6%
+|3fx1 = 9%
+|4fx1 = 12%
+|5fx1 = 15%
+|6fx1 = 18%
+|7fx1 = 21%
+|8fx1 = 24%
+|9fx1 = 27%
 
 <!-- prérequis par classe -->
 |preSkill.Métamorphe = [[Puissance du Métamorphe]] Lv1

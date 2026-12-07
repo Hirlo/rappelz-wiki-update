@@ -19,27 +19,22 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -20
 
-<!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lame Sanglante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque tranchante qui draine des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lame Sanglante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque tranchante qui draine des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 35
-|fx1pLvl = +40
-|fx1card = +77
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 100%
+|fx1pLvl = +15%
+|fx1card = +5%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 100%
-|fx2pLvl = +15%
-|fx2card = +0%
+|fx2desc = Dégâts de base
+|fx2magn = 35
+|fx2pLvl = +50
+|fx2card = +35
 
-|fx3desc = [[HP]] Soined = Dégâts *
-|fx3magn = 7%
-|fx3pLvl = +0%
-|fx3card = +0%
-
-|fx4desc = Réduction du temps de recharge
-|fx4magn = 0%
-|fx4pLvl = +0%
-|fx4card = +2.95%
+|fx3desc = Temps de recharge
+|fx3magn = 61s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,48 +103,48 @@
 |20mp = 565
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 35
-|2fx1 = 85
-|3fx1 = 135
-|4fx1 = 185
-|5fx1 = 235
-|6fx1 = 285
-|7fx1 = 335
-|8fx1 = 385
-|9fx1 = 435
-|10fx1 = 485
-|11fx1 = 535
-|12fx1 = 585
-|13fx1 = 635
-|14fx1 = 685
-|15fx1 = 735
-|16fx1 = 785
-|17fx1 = 835
-|18fx1 = 885
-|19fx1 = 935
-|20fx1 = 985
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.0
-|2fx2 = 1.15
-|3fx2 = 1.3
-|4fx2 = 1.45
-|5fx2 = 1.6
-|6fx2 = 1.75
-|7fx2 = 1.9
-|8fx2 = 2.05
-|9fx2 = 2.2
-|10fx2 = 2.35
-|11fx2 = 2.5
-|12fx2 = 2.65
-|13fx2 = 2.8
-|14fx2 = 2.95
-|15fx2 = 3.1
-|16fx2 = 3.25
-|17fx2 = 3.4
-|18fx2 = 3.55
-|19fx2 = 3.7
-|20fx2 = 3.85
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 100%
+|2fx1 = 115%
+|3fx1 = 130%
+|4fx1 = 145%
+|5fx1 = 160%
+|6fx1 = 175%
+|7fx1 = 190%
+|8fx1 = 205%
+|9fx1 = 220%
+|10fx1 = 235%
+|11fx1 = 250%
+|12fx1 = 265%
+|13fx1 = 280%
+|14fx1 = 295%
+|15fx1 = 310%
+|16fx1 = 325%
+|17fx1 = 340%
+|18fx1 = 355%
+|19fx1 = 370%
+|20fx1 = 385%
+|0fx2 = Dégâts de base
+|1fx2 = 35
+|2fx2 = 85
+|3fx2 = 135
+|4fx2 = 185
+|5fx2 = 235
+|6fx2 = 285
+|7fx2 = 335
+|8fx2 = 385
+|9fx2 = 435
+|10fx2 = 485
+|11fx2 = 535
+|12fx2 = 585
+|13fx2 = 635
+|14fx2 = 685
+|15fx2 = 735
+|16fx2 = 785
+|17fx2 = 835
+|18fx2 = 885
+|19fx2 = 935
+|20fx2 = 985
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Triple Assaut]] Lv1

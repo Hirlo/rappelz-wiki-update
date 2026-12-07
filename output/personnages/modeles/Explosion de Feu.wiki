@@ -19,17 +19,22 @@
 |MPpLvl  = MP +50
 |MPcard  = MP -53
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des boules de feu à répétition.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion de Feu Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des boules de feu à répétition.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 201
-|fx1pLvl = +36
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 245%
+|fx1pLvl = +45%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 49%
-|fx2pLvl = 10%
-|fx2card = +7%
+|fx2desc = Dégâts de base
+|fx2magn = 201
+|fx2pLvl = +36
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 5
+|fx3pLvl = +0
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,39 @@
 |10mp = 980
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 201
-|2fx1 = 237
-|3fx1 = 273
-|4fx1 = 309
-|5fx1 = 345
-|6fx1 = 381
-|7fx1 = 417
-|8fx1 = 453
-|9fx1 = 489
-|10fx1 = 525
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = .49
-|2fx2 = .59
-|3fx2 = .69
-|4fx2 = .79
-|5fx2 = .89
-|6fx2 = .99
-|7fx2 = 1.09
-|8fx2 = 1.19
-|9fx2 = 1.29
-|10fx2 = 1.39
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 245%
+|2fx1 = 290%
+|3fx1 = 335%
+|4fx1 = 380%
+|5fx1 = 425%
+|6fx1 = 470%
+|7fx1 = 515%
+|8fx1 = 560%
+|9fx1 = 605%
+|10fx1 = 650%
+|0fx2 = Dégâts de base
+|1fx2 = 201
+|2fx2 = 237
+|3fx2 = 273
+|4fx2 = 309
+|5fx2 = 345
+|6fx2 = 381
+|7fx2 = 417
+|8fx2 = 453
+|9fx2 = 489
+|10fx2 = 525
+|0fx3 = Nombre de coups
+|1fx3 = 5
+|2fx3 = 5
+|3fx3 = 5
+|4fx3 = 5
+|5fx3 = 5
+|6fx3 = 5
+|7fx3 = 5
+|8fx3 = 5
+|9fx3 = 5
+|10fx3 = 5
 
 <!-- prérequis par classe -->
 |preSkill.Elémentaliste = [[Boule de Feu]] Lv11

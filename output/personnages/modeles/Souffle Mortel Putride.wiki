@@ -24,12 +24,12 @@
 |fx1desc = Dégâts = [[Att.Phys]] ×
 |fx1magn = 450%
 |fx1pLvl = +0
-|fx1card = 
+|fx1card = +25%
 
 |fx2desc = Dégâts de base
-|fx2magn = 6505
-|fx2pLvl = +5
-|fx2card = +1
+|fx2magn = 6500
+|fx2pLvl = +6500
+|fx2card = +195
 
 |fx3desc = Réduit [[Att.Phys]] de
 |fx3magn = 20%
@@ -59,7 +59,7 @@
 |0fx1 = Dégâts = [[Att.Phys]] ×
 |1fx1 = 450%
 |0fx2 = Dégâts de base
-|1fx2 = 6505
+|1fx2 = 6500
 |0fx3 = Réduit [[Att.Phys]] de
 |1fx3 = 20%
 

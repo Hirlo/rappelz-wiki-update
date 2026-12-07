@@ -19,22 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Onde de Choc Animale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une onde de choc étourdissante qui inflige des dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Onde de Choc Animale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une onde de choc étourdissante qui inflige des dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 176
-|fx1pLvl = +26
-|fx1card = +40
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 100%
+|fx1pLvl = +0
+|fx1card = 
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 100%
-|fx2pLvl = +0%
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 176
+|fx2pLvl = +26
+|fx2card = +40
 
-|fx3desc = Chances d'étourdissement
-|fx3magn = ?%
-|fx3pLvl = +?%
-|fx3card = +0%
+|fx3desc = Durée
+|fx3magn = 1.3s
+|fx3pLvl = +0.3s
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 50s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -70,20 +75,26 @@
 | 9mp = 280
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 176
-|2fx1 = 202
-|3fx1 = 228
-|4fx1 = 254
-|5fx1 = 280
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.0
-|2fx2 = 1.0
-|3fx2 = 1.0
-|4fx2 = 1.0
-|5fx2 = 1.0
-|0fx3 = Chances d'étourdissement
-|1fx3 = ?
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 100%
+|2fx1 = 100%
+|3fx1 = 100%
+|4fx1 = 100%
+|5fx1 = 100%
+|6fx1 = 100%
+|7fx1 = 100%
+|8fx1 = 100%
+|9fx1 = 100%
+|0fx2 = Dégâts de base
+|1fx2 = 176
+|2fx2 = 202
+|3fx2 = 228
+|4fx2 = 254
+|5fx2 = 280
+|6fx2 = 306
+|7fx2 = 332
+|8fx2 = 358
+|9fx2 = 384
 
 <!-- prérequis par classe -->
 |preSkill.Animiste = [[Déguisement de la Bête]] Lv6

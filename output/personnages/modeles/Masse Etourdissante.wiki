@@ -19,37 +19,27 @@
 |MPpLvl  = MP +4
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Masse Etourdissante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible avec des chances de l'étourdir  durant 4 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Masse Etourdissante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible avec des chances de l'étourdir  durant 4 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts magiques de base
-|fx1magn = 120
-|fx1pLvl = +120
-|fx1card = +?
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 215%
+|fx1pLvl = +15%
+|fx1card = +7.5%
 
-|fx2desc = Dégâts magiques = [[Att.Mag]] ×
-|fx2magn = 215%
-|fx2pLvl = +15%
-|fx2card = +?%
+|fx2desc = Dégâts de base
+|fx2magn = 120
+|fx2pLvl = +120
+|fx2card = +36
 
-|fx3desc = Dégâts physiques de base
-|fx3magn = 40
-|fx3pLvl = +40
-|fx3card = +?
+|fx3desc = Durée
+|fx3magn = 2.2s
+|fx3pLvl = +0.2s
+|fx3card = +0.2s
 
-|fx4desc = Dégâts physiques = [[Att.Phys]] ×
-|fx4magn = 73.1%
-|fx4pLvl = +5.1%
-|fx4card = +?%
-
-|fx5desc = Durée d'étourdissement
-|fx5magn = 2s
-|fx5pLvl = +0.2s
-|fx5card = +0.2s
-
-|fx6desc = Temps de recharge
-|fx6magn = 29s
-|fx6pLvl = -1s
-|fx6card = -?s
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -118,72 +108,48 @@
 |20mp = 85
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts magiques de base
-|1fx1 = 120
-|2fx1 = 240
-|3fx1 = 360
-|4fx1 = 480
-|5fx1 = 600
-|6fx1 = 720
-|7fx1 = 840
-|8fx1 = 960
-|9fx1 = 1080
-|10fx1 = 1200
-|0fx2 = Dégâts magiques = [[Att.Mag]] ×
-|1fx2 = 2.15
-|2fx2 = 2.30
-|3fx2 = 2.45
-|4fx2 = 2.60
-|5fx2 = 2.75
-|6fx2 = 2.90
-|7fx2 = 3.05
-|8fx2 = 3.20
-|9fx2 = 3.35
-|10fx2 = 3.50
-|0fx3 = Dégâts physiques de base
-|1fx3 = 40
-|2fx3 = 80
-|3fx3 = 120
-|4fx3 = 160
-|5fx3 = 200
-|6fx3 = 240
-|7fx3 = 280
-|8fx3 = 320
-|9fx3 = 360
-|10fx3 = 400
-|0fx4 = Dégâts physiques = [[Att.Phys]] ×
-|1fx4 = 0.731
-|2fx4 = 0.782
-|3fx4 = 0.833
-|4fx4 = 0.884
-|5fx4 = 0.935
-|6fx4 = 0.986
-|7fx4 = 1.037
-|8fx4 = 1.088
-|9fx4 = 1.139
-|10fx4 = 1.190
-|0fx5 = Durée d'étourdissement
-|1fx5 = 2.0
-|2fx5 = 2.2
-|3fx5 = 2.4
-|4fx5 = 2.6
-|5fx5 = 2.8
-|6fx5 = 3.0
-|7fx5 = 3.2
-|8fx5 = 3.4
-|9fx5 = 3.6
-|10fx5 = 3.8
-|0fx6 = Temps de recharge
-|1fx6 = 29
-|2fx6 = 28
-|3fx6 = 27
-|4fx6 = 26
-|5fx6 = 25
-|6fx6 = 24
-|7fx6 = 23
-|8fx6 = 22
-|9fx6 = 21
-|10fx6 = 20
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 215%
+|2fx1 = 230%
+|3fx1 = 245%
+|4fx1 = 260%
+|5fx1 = 275%
+|6fx1 = 290%
+|7fx1 = 305%
+|8fx1 = 320%
+|9fx1 = 335%
+|10fx1 = 350%
+|11fx1 = 365%
+|12fx1 = 380%
+|13fx1 = 395%
+|14fx1 = 410%
+|15fx1 = 425%
+|16fx1 = 440%
+|17fx1 = 455%
+|18fx1 = 470%
+|19fx1 = 485%
+|20fx1 = 500%
+|0fx2 = Dégâts de base
+|1fx2 = 120
+|2fx2 = 240
+|3fx2 = 360
+|4fx2 = 480
+|5fx2 = 600
+|6fx2 = 720
+|7fx2 = 840
+|8fx2 = 960
+|9fx2 = 1080
+|10fx2 = 1200
+|11fx2 = 1320
+|12fx2 = 1440
+|13fx2 = 1560
+|14fx2 = 1680
+|15fx2 = 1800
+|16fx2 = 1920
+|17fx2 = 2040
+|18fx2 = 2160
+|19fx2 = 2280
+|20fx2 = 2400
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Croix Divine]] Lv1

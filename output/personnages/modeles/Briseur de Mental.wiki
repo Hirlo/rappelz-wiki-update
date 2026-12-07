@@ -19,37 +19,27 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Briseur de Mental Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque qui réduit la défense magique de la cible tout en infligeant de faibles dégâts.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée à une main ~ Poignard ~ Dague ~ Lance ~ Hache ~ Masse<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Briseur de Mental Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque qui réduit la défense magique de la cible tout en infligeant de faibles dégâts.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée à une main ~ Poignard ~ Dague ~ Lance ~ Hache ~ Masse<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la [[Déf.Mag]] du lanceur et de la cible de
-|fx1magn = 20
-|fx1pLvl = +20
-|fx1card = +0
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 87.5%
+|fx1pLvl = +7.5%
+|fx1card = +7.5%
 
 |fx2desc = Dégâts de base
 |fx2magn = 20
 |fx2pLvl = +20
 |fx2card = +35
 
-|fx3desc = Dégâts = [[Att.Phys]] ×
-|fx3magn = 85%
-|fx3pLvl = +5%
-|fx3card = +5%
+|fx3desc = Réduit [[Déf.Mag]] de
+|fx3magn = 0.4%
+|fx3pLvl = +0.4%
+|fx3card = 
 
-|fx4desc = Gain de [[MP]] du lanceur = Dégâts ×
-|fx4magn = 5%
-|fx4pLvl = +0%
-|fx4card = +0%
-
-|fx5desc = Augmente la menace de
-|fx5magn = 130%
-|fx5pLvl = +0
-|fx5card = +0
-
-|fx6desc = Temps de recharge
-|fx6magn = 20s
-|fx6pLvl = -0
-|fx6card = -0.4s
+|fx4desc = Temps de recharge
+|fx4magn = 20s
+|fx4pLvl = +0
+|fx4card = -2.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -106,39 +96,57 @@
 |16mp = 180
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit la [[Déf.Mag]] du lanceur et de la cible de
-|1fx1 = 20
-|2fx1 = 40
-|3fx1 = 60
-|4fx1 = 80
-|5fx1 = 100
-|6fx1 = 120
-|7fx1 = 140
-|8fx1 = 160
-|9fx1 = 180
-|10fx1 = 200
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 87.5%
+|2fx1 = 95%
+|3fx1 = 102.5%
+|4fx1 = 110%
+|5fx1 = 117.5%
+|6fx1 = 125%
+|7fx1 = 132.5%
+|8fx1 = 140%
+|9fx1 = 147.5%
+|10fx1 = 155%
+|11fx1 = 162.5%
+|12fx1 = 170%
+|13fx1 = 177.5%
+|14fx1 = 185%
+|15fx1 = 192.5%
+|16fx1 = 200%
 |0fx2 = Dégâts de base
 |1fx2 = 20
-|2fx2 = 30
-|3fx2 = 40
-|4fx2 = 50
-|5fx2 = 60
-|6fx2 = 70
-|7fx2 = 80
-|8fx2 = 90
-|9fx2 = 100
-|10fx2 = 110
-|0fx3 = Dégâts = [[Att.Phys]] ×
-|1fx3 = .85
-|2fx3 = .90
-|3fx3 = .95
-|4fx3 = 1.0
-|5fx3 = 1.05
-|6fx3 = 1.1
-|7fx3 = 1.15
-|8fx3 = 1.2
-|9fx3 = 1.25
-|10fx3 = 1.3
+|2fx2 = 40
+|3fx2 = 60
+|4fx2 = 80
+|5fx2 = 100
+|6fx2 = 120
+|7fx2 = 140
+|8fx2 = 160
+|9fx2 = 180
+|10fx2 = 200
+|11fx2 = 220
+|12fx2 = 240
+|13fx2 = 260
+|14fx2 = 280
+|15fx2 = 300
+|16fx2 = 320
+|0fx3 = Réduit [[Déf.Mag]] de
+|1fx3 = 0.4%
+|2fx3 = 0.8%
+|3fx3 = 1.2%
+|4fx3 = 1.6%
+|5fx3 = 2%
+|6fx3 = 2.4%
+|7fx3 = 2.8%
+|8fx3 = 3.2%
+|9fx3 = 3.6%
+|10fx3 = 4%
+|11fx3 = 4.4%
+|12fx3 = 4.8%
+|13fx3 = 5.2%
+|14fx3 = 5.6%
+|15fx3 = 6%
+|16fx3 = 6.4%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Restriction]] Lv1

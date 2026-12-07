@@ -19,22 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echo d'Onde de Choc Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches étourdissantes sur la cible et les ennemis qui l'entourent. Consomme 2 Spiracles.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Echo d'Onde de Choc Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette des flèches étourdissantes sur la cible et les ennemis qui l'entourent. Consomme 2 Spiracles.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base =
-|fx1magn = 160
-|fx1pLvl = +180
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 234%
+|fx1pLvl = +40%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 205%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 180
+|fx2pLvl = +180
+|fx2card = +70
 
-|fx3desc = Spiracles consommés
-|fx3magn = 2
+|fx3desc = Temps de recharge
+|fx3magn = 15s
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -70,18 +70,26 @@
 | 9mp = 330
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base =
-|1fx1 = 160
-|2fx1 = 340
-|3fx1 = 520
-|4fx1 = 700
-|5fx1 = 880
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.05
-|2fx2 = 2.15
-|3fx2 = 2.25
-|4fx2 = 2.35
-|5fx2 = 2.45
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 234%
+|2fx1 = 274%
+|3fx1 = 314%
+|4fx1 = 354%
+|5fx1 = 394%
+|6fx1 = 434%
+|7fx1 = 474%
+|8fx1 = 514%
+|9fx1 = 554%
+|0fx2 = Dégâts de base
+|1fx2 = 180
+|2fx2 = 360
+|3fx2 = 540
+|4fx2 = 720
+|5fx2 = 900
+|6fx2 = 1080
+|7fx2 = 1260
+|8fx2 = 1440
+|9fx2 = 1620
 
 <!-- prérequis par classe -->
 |preSkill.Sagittaire = [[Pilier de Feu]] Lv1

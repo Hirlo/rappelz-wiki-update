@@ -19,32 +19,32 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-05-29 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Maudite Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige à la cible des dégâts et des dégâts d'ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Maudite Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige à la cible des dégâts et des dégâts d'ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = initial Dégâts (base)
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = ?
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 220%
+|fx1pLvl = +45%
+|fx1card = +30%
 
-|fx2desc = Dégâts initiaux = [[Att.Phys]] ×
-|fx2magn = 220%
-|fx2pLvl = +45%
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +35
 
-|fx3desc = Dégâts par tick (base)
-|fx3magn = 20
-|fx3pLvl = +20
-|fx3card = +9?
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 100%
+|fx3pLvl = +0
+|fx3card = 
 
-|fx4desc = Augmente la menace de
-|fx4magn = 20%
-|fx4pLvl = +0
-|fx4card = +0
+|fx4desc = Dégâts périodiques fixes / 1s
+|fx4magn = 20
+|fx4pLvl = +20
+|fx4card = +9
 
 |fx5desc = Temps de recharge
 |fx5magn = 30s
 |fx5pLvl = +0
-|fx5card = -0.9s
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -83,50 +83,50 @@
 |10mp = 230
 
 <!-- effets cumulés par niveau -->
-|0fx1 = initial Dégâts (base)
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|0fx2 = Dégâts initiaux = [[Att.Phys]] ×
-|1fx2 = 2.2
-|2fx2 = 2.65
-|3fx2 = 3.1
-|4fx2 = 3.55
-|5fx2 = 4.0
-|6fx2 = 4.45
-|7fx2 = 4.9
-|8fx2 = 5.35
-|9fx2 = 5.8
-|10fx2 = 6.25
-|0fx3 = Dégâts par tick (base)
-|1fx3 = 20
-|2fx3 = 40
-|3fx3 = 60
-|4fx3 = 80
-|5fx3 = 100
-|6fx3 = 120
-|7fx3 = 140
-|8fx3 = 160
-|9fx3 = 180
-|10fx3 = 200
-|0fx4 = Augmente la menace de
-|1fx4 = 1
-|2fx4 = 1
-|3fx4 = 1
-|4fx4 = 1
-|5fx4 = 1
-|6fx4 = 1
-|7fx4 = 1
-|8fx4 = 1
-|9fx4 = 1
-|10fx4 = 1
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 220%
+|2fx1 = 265%
+|3fx1 = 310%
+|4fx1 = 355%
+|5fx1 = 400%
+|6fx1 = 445%
+|7fx1 = 490%
+|8fx1 = 535%
+|9fx1 = 580%
+|10fx1 = 625%
+|0fx2 = Dégâts de base
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 100%
+|2fx3 = 100%
+|3fx3 = 100%
+|4fx3 = 100%
+|5fx3 = 100%
+|6fx3 = 100%
+|7fx3 = 100%
+|8fx3 = 100%
+|9fx3 = 100%
+|10fx3 = 100%
+|0fx4 = Dégâts périodiques fixes / 1s
+|1fx4 = 20
+|2fx4 = 40
+|3fx4 = 60
+|4fx4 = 80
+|5fx4 = 100
+|6fx4 = 120
+|7fx4 = 140
+|8fx4 = 160
+|9fx4 = 180
+|10fx4 = 200
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Flèches Perçantes]] Lv1

@@ -19,17 +19,22 @@
 |MPpLvl  = MP +67
 |MPcard  = MP -40
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact Vengeur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette instantanément plusieurs flèches d'ombre sur les ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Impact Vengeur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Longue portée#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette instantanément plusieurs flèches d'ombre sur les ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 180
-|fx1pLvl = +180
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 201%
+|fx1pLvl = +10%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 201%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 180
+|fx2pLvl = +180
+|fx2card = +70
+
+|fx3desc = Temps de recharge
+|fx3magn = 50s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,18 +58,18 @@
 | 5mp = 669
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 180
-|2fx1 = 360
-|3fx1 = 540
-|4fx1 = 720
-|5fx1 = 900
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.01
-|2fx2 = 2.11
-|3fx2 = 2.21
-|4fx2 = 2.31
-|5fx2 = 2.41
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 201%
+|2fx1 = 211%
+|3fx1 = 221%
+|4fx1 = 231%
+|5fx1 = 241%
+|0fx2 = Dégâts de base
+|1fx2 = 180
+|2fx2 = 360
+|3fx2 = 540
+|4fx2 = 720
+|5fx2 = 900
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Camouflage d'Hostilité]] Lv1

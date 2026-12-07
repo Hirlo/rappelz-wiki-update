@@ -24,7 +24,7 @@
 |fx1desc = Réduit le nombre de familiers invoqués de
 |fx1magn = 1
 |fx1pLvl = NA
-|fx1card = NC
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

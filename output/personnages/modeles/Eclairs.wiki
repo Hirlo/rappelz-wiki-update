@@ -19,27 +19,17 @@
 |MPpLvl  = MP +13
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclairs Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Envoie des éclairs sur la cible et risque de l'étourdir en lui infligeant des dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclairs Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Envoie des éclairs sur la cible et risque de l'étourdir en lui infligeant des dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 115%
+|fx1pLvl = +5%
+|fx1card = +5%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 115%
-|fx2pLvl = +5%
-|fx2card = +5%
-
-|fx3desc = Chances d'étourdissement
-|fx3magn = ?%
-|fx3pLvl = +?%
-|fx3card = +?%
-
-|fx4desc = Augmente la menace de
-|fx4magn = 100%
-|fx4pLvl = +0%
-|fx4card = +0%
+|fx2desc = Dégâts de base
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +35
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -108,50 +98,48 @@
 |20mp = 272
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|11fx1 = 440
-|12fx1 = 480
-|13fx1 = 520
-|14fx1 = 560
-|15fx1 = 600
-|16fx1 = 640
-|17fx1 = 680
-|18fx1 = 720
-|19fx1 = 760
-|20fx1 = 800
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 1.15
-|2fx2 = 1.2
-|3fx2 = 1.25
-|4fx2 = 1.3
-|5fx2 = 1.35
-|6fx2 = 1.4
-|7fx2 = 1.45
-|8fx2 = 1.5
-|9fx2 = 1.55
-|10fx2 = 1.6
-|11fx2 = 1.65
-|12fx2 = 1.7
-|13fx2 = 1.75
-|14fx2 = 1.8
-|15fx2 = 1.85
-|16fx2 = 1.9
-|17fx2 = 1.95
-|18fx2 = 2.0
-|19fx2 = 2.05
-|20fx2 = 2.1
-|0fx3 = Chances d'étourdissement
-|1fx3 = ?
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 115%
+|2fx1 = 120%
+|3fx1 = 125%
+|4fx1 = 130%
+|5fx1 = 135%
+|6fx1 = 140%
+|7fx1 = 145%
+|8fx1 = 150%
+|9fx1 = 155%
+|10fx1 = 160%
+|11fx1 = 165%
+|12fx1 = 170%
+|13fx1 = 175%
+|14fx1 = 180%
+|15fx1 = 185%
+|16fx1 = 190%
+|17fx1 = 195%
+|18fx1 = 200%
+|19fx1 = 205%
+|20fx1 = 210%
+|0fx2 = Dégâts de base
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
+|11fx2 = 440
+|12fx2 = 480
+|13fx2 = 520
+|14fx2 = 560
+|15fx2 = 600
+|16fx2 = 640
+|17fx2 = 680
+|18fx2 = 720
+|19fx2 = 760
+|20fx2 = 800
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Eclair Foudroyant]] Lv1

@@ -19,17 +19,27 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -28
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Rapide Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une série de flèches sur la cible et les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue Portée<BR><#ffffff>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tir Rapide Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une série de flèches sur la cible et les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue Portée<BR><#ffffff>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 15
-|fx1pLvl = +15
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 235%
+|fx1pLvl = +25%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 68%
-|fx2pLvl = +10%
-|fx2card = +8.2%
+|fx2desc = Dégâts de base
+|fx2magn = 14
+|fx2pLvl = +14
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 6
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 25s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +78,39 @@
 |10mp = 550
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 15
-|2fx1 = 30
-|3fx1 = 45
-|4fx1 = 60
-|5fx1 = 75
-|6fx1 = 90
-|7fx1 = 105
-|8fx1 = 120
-|9fx1 = 135
-|10fx1 = 150
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = .68
-|2fx2 = .78
-|3fx2 = .88
-|4fx2 = .98
-|5fx2 = 1.08
-|6fx2 = 1.18
-|7fx2 = 1.28
-|8fx2 = 1.38
-|9fx2 = 1.48
-|10fx2 = 1.58
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 235%
+|2fx1 = 260%
+|3fx1 = 285%
+|4fx1 = 310%
+|5fx1 = 335%
+|6fx1 = 360%
+|7fx1 = 385%
+|8fx1 = 410%
+|9fx1 = 435%
+|10fx1 = 460%
+|0fx2 = Dégâts de base
+|1fx2 = 14
+|2fx2 = 28
+|3fx2 = 42
+|4fx2 = 56
+|5fx2 = 70
+|6fx2 = 84
+|7fx2 = 98
+|8fx2 = 112
+|9fx2 = 126
+|10fx2 = 140
+|0fx3 = Nombre de coups
+|1fx3 = 6
+|2fx3 = 6
+|3fx3 = 6
+|4fx3 = 6
+|5fx3 = 6
+|6fx3 = 6
+|7fx3 = 6
+|8fx3 = 6
+|9fx3 = 6
+|10fx3 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Style du Crépuscule]] Lv1

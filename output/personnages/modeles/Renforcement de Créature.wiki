@@ -24,7 +24,7 @@
 |fx1desc = Augmente les [[HP Max]] du familier de
 |fx1magn = 6%
 |fx1pLvl = +6%
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

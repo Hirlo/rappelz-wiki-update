@@ -24,7 +24,7 @@
 |fx1desc = Augmente la régénération MP de
 |fx1magn = 20%
 |fx1pLvl = +20%
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

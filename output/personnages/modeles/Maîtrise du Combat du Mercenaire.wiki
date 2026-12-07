@@ -19,17 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise du Combat du Mercenaire Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'attaque des épées et haches équipées. Lorsqu'un niveau est gagné, la rapidité d'attaque est augmentée de 5.<Increases Level of skill><#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise du Combat du Mercenaire Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'attaque des épées et haches équipées. Lorsqu'un niveau est gagné, la rapidité d'attaque est augmentée de 5.<Increases Level of skill><#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = +18
-|fx1pLvl = +6
-|fx1card = nc
+|fx1desc = Augmente [[Att.Phys]] de
+|fx1magn = 6.5%
+|fx1pLvl = +1.5%
+|fx1card = 
 
-|fx2desc = Augmente la vitesse d'attaque de
-|fx2magn = +5
-|fx2pLvl = 0
-|fx2card = nc
+|fx2desc = Augmente Vitesse d'attaque de
+|fx2magn = 2.5%
+|fx2pLvl = +0
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -96,27 +96,68 @@
 |30jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Phys]] de
-|1fx1 = 18
-|2fx1 = 24
-|3fx1 = 30
-|4fx1 = 36
-|5fx1 = 42
-|6fx1 = 48
-|7fx1 = 54
-|8fx1 = 60
-|9fx1 = 66
-|10fx1 = 72
-|11fx1 = 78
-|12fx1 = 84
-|13fx1 = 90
-|14fx1 = 96
-|15fx1 = 102
-|16fx1 = 108
-|17fx1 = 114
-|18fx1 = 120
-|19fx1 = 126
-|20fx1 = 132
+|0fx1 = Augmente [[Att.Phys]] de
+|1fx1 = 6.5%
+|2fx1 = 8%
+|3fx1 = 9.5%
+|4fx1 = 11%
+|5fx1 = 12.5%
+|6fx1 = 14%
+|7fx1 = 15.5%
+|8fx1 = 17%
+|9fx1 = 18.5%
+|10fx1 = 20%
+|11fx1 = 21.5%
+|12fx1 = 23%
+|13fx1 = 24.5%
+|14fx1 = 26%
+|15fx1 = 27.5%
+|16fx1 = 29%
+|17fx1 = 30.5%
+|18fx1 = 32%
+|19fx1 = 33.5%
+|20fx1 = 35%
+|21fx1 = 36.5%
+|22fx1 = 38%
+|23fx1 = 39.5%
+|24fx1 = 41%
+|25fx1 = 42.5%
+|26fx1 = 44%
+|27fx1 = 45.5%
+|28fx1 = 47%
+|29fx1 = 48.5%
+|30fx1 = 50%
+|0fx2 = Augmente Vitesse d'attaque de
+|1fx2 = 2.5%
+|2fx2 = 2.5%
+|3fx2 = 2.5%
+|4fx2 = 2.5%
+|5fx2 = 2.5%
+|6fx2 = 2.5%
+|7fx2 = 2.5%
+|8fx2 = 2.5%
+|9fx2 = 2.5%
+|10fx2 = 2.5%
+|11fx2 = 2.5%
+|12fx2 = 2.5%
+|13fx2 = 2.5%
+|14fx2 = 2.5%
+|15fx2 = 2.5%
+|16fx2 = 2.5%
+|17fx2 = 2.5%
+|18fx2 = 2.5%
+|19fx2 = 2.5%
+|20fx2 = 2.5%
+|21fx2 = 2.5%
+|22fx2 = 2.5%
+|23fx2 = 2.5%
+|24fx2 = 2.5%
+|25fx2 = 2.5%
+|26fx2 = 2.5%
+|27fx2 = 2.5%
+|28fx2 = 2.5%
+|29fx2 = 2.5%
+|30fx2 = 2.5%
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = 

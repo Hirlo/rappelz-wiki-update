@@ -19,17 +19,27 @@
 |MPpLvl  = MP +40
 |MPcard  = MP -34
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fissure Spatiale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Tourbillonne avec la hache pour frapper tous les ennemis à proximité à de multiples reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fissure Spatiale Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Tourbillonne avec la hache pour frapper tous les ennemis à proximité à de multiples reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 200
-|fx1pLvl = +?
-|fx1card = +214
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 150%
+|fx1pLvl = +30%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 75%
-|fx2pLvl = +?
-|fx2card = +8.2%
+|fx2desc = Dégâts de base
+|fx2magn = 340
+|fx2pLvl = +60
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 6
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 1min
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,8 +108,69 @@
 |20mp = 1100
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = ?
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 150%
+|2fx1 = 180%
+|3fx1 = 210%
+|4fx1 = 240%
+|5fx1 = 270%
+|6fx1 = 300%
+|7fx1 = 330%
+|8fx1 = 360%
+|9fx1 = 390%
+|10fx1 = 420%
+|11fx1 = 450%
+|12fx1 = 480%
+|13fx1 = 510%
+|14fx1 = 540%
+|15fx1 = 570%
+|16fx1 = 600%
+|17fx1 = 630%
+|18fx1 = 660%
+|19fx1 = 690%
+|20fx1 = 720%
+|0fx2 = Dégâts de base
+|1fx2 = 340
+|2fx2 = 400
+|3fx2 = 460
+|4fx2 = 520
+|5fx2 = 580
+|6fx2 = 640
+|7fx2 = 700
+|8fx2 = 760
+|9fx2 = 820
+|10fx2 = 880
+|11fx2 = 940
+|12fx2 = 1000
+|13fx2 = 1060
+|14fx2 = 1120
+|15fx2 = 1180
+|16fx2 = 1240
+|17fx2 = 1300
+|18fx2 = 1360
+|19fx2 = 1420
+|20fx2 = 1480
+|0fx3 = Nombre de coups
+|1fx3 = 6
+|2fx3 = 6
+|3fx3 = 6
+|4fx3 = 6
+|5fx3 = 6
+|6fx3 = 6
+|7fx3 = 6
+|8fx3 = 6
+|9fx3 = 6
+|10fx3 = 6
+|11fx3 = 6
+|12fx3 = 6
+|13fx3 = 6
+|14fx3 = 6
+|15fx3 = 6
+|16fx3 = 6
+|17fx3 = 6
+|18fx3 = 6
+|19fx3 = 6
+|20fx3 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Vent Electrisant]] Lv1

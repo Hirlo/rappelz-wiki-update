@@ -19,22 +19,27 @@
 |MPpLvl  = MP +67
 |MPcard  = MP -40
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bombe de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette 5 Spiracles sur une cible distante, infligeant de multiples dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bombe de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette 5 Spiracles sur une cible distante, infligeant de multiples dégâts.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 12
-|fx1pLvl = +12
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 150%
+|fx1pLvl = +25%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 48.5%
-|fx2pLvl = +10%
-|fx2card = +7%
+|fx2desc = Dégâts de base
+|fx2magn = 80
+|fx2pLvl = +80
+|fx2card = +70
 
-|fx3desc = Spiracles consommés
-|fx3magn = 5
-|fx3pLvl = +0
-|fx3card = -0
+|fx3desc = Nombre de coups
+|fx3magn = 2.3
+|fx3pLvl = +0.3
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 40s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,28 +108,69 @@
 |20mp = 1674
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 12
-|2fx1 = 24
-|3fx1 = 36
-|4fx1 = 48
-|5fx1 = 60
-|6fx1 = 72
-|7fx1 = 84
-|8fx1 = 96
-|9fx1 = 108
-|10fx1 = 120
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 48.5%
-|2fx2 = 58.5%
-|3fx2 = 68.5%
-|4fx2 = 78.5%
-|5fx2 = 88.5%
-|6fx2 = 98.5%
-|7fx2 = 108.5%
-|8fx2 = 118.5%
-|9fx2 = 128.5%
-|10fx2 = 138.5%
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 150%
+|2fx1 = 175%
+|3fx1 = 200%
+|4fx1 = 225%
+|5fx1 = 250%
+|6fx1 = 275%
+|7fx1 = 300%
+|8fx1 = 325%
+|9fx1 = 350%
+|10fx1 = 375%
+|11fx1 = 400%
+|12fx1 = 425%
+|13fx1 = 450%
+|14fx1 = 475%
+|15fx1 = 500%
+|16fx1 = 525%
+|17fx1 = 550%
+|18fx1 = 575%
+|19fx1 = 600%
+|20fx1 = 625%
+|0fx2 = Dégâts de base
+|1fx2 = 80
+|2fx2 = 160
+|3fx2 = 240
+|4fx2 = 320
+|5fx2 = 400
+|6fx2 = 480
+|7fx2 = 560
+|8fx2 = 640
+|9fx2 = 720
+|10fx2 = 800
+|11fx2 = 880
+|12fx2 = 960
+|13fx2 = 1040
+|14fx2 = 1120
+|15fx2 = 1200
+|16fx2 = 1280
+|17fx2 = 1360
+|18fx2 = 1440
+|19fx2 = 1520
+|20fx2 = 1600
+|0fx3 = Nombre de coups
+|1fx3 = 2.3
+|2fx3 = 2.6
+|3fx3 = 2.9
+|4fx3 = 3.2
+|5fx3 = 3.5
+|6fx3 = 3.8
+|7fx3 = 4.1
+|8fx3 = 4.4
+|9fx3 = 4.7
+|10fx3 = 5
+|11fx3 = 5.3
+|12fx3 = 5.6
+|13fx3 = 5.9
+|14fx3 = 6.2
+|15fx3 = 6.5
+|16fx3 = 6.8
+|17fx3 = 7.1
+|18fx3 = 7.4
+|19fx3 = 7.7
+|20fx3 = 8
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Spiracles de Vitalité]] Lv4

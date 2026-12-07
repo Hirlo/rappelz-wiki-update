@@ -19,22 +19,27 @@
 |MPpLvl  = MP +16
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche de Spiracle Givrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flèche de spiracle givrée qui inflige des dégâts et immobilise la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche de Spiracle Givrée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette une flèche de spiracle givrée qui inflige des dégâts et immobilise la cible.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 180%
+|fx1pLvl = +50%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 125%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +35
 
-|fx3desc = Augmente la menace de
-|fx3magn = 100%
+|fx3desc = Durée
+|fx3magn = 4s
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = +0.1s
+
+|fx4desc = Temps de recharge
+|fx4magn = 11s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,28 +108,48 @@
 |20mp = 340
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.25
-|2fx2 = 1.3
-|3fx2 = 1.35
-|4fx2 = 1.4
-|5fx2 = 1.45
-|6fx2 = 1.5
-|7fx2 = 1.55
-|8fx2 = 1.6
-|9fx2 = 1.65
-|10fx2 = 1.7
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 180%
+|2fx1 = 230%
+|3fx1 = 280%
+|4fx1 = 330%
+|5fx1 = 380%
+|6fx1 = 430%
+|7fx1 = 480%
+|8fx1 = 530%
+|9fx1 = 580%
+|10fx1 = 630%
+|11fx1 = 680%
+|12fx1 = 730%
+|13fx1 = 780%
+|14fx1 = 830%
+|15fx1 = 880%
+|16fx1 = 930%
+|17fx1 = 980%
+|18fx1 = 1030%
+|19fx1 = 1080%
+|20fx1 = 1130%
+|0fx2 = Dégâts de base
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
+|11fx2 = 440
+|12fx2 = 480
+|13fx2 = 520
+|14fx2 = 560
+|15fx2 = 600
+|16fx2 = 640
+|17fx2 = 680
+|18fx2 = 720
+|19fx2 = 760
+|20fx2 = 800
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Impact de Spiracle]] Lv1

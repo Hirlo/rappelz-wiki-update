@@ -19,32 +19,32 @@
 |MPpLvl  = MP +12
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rafale de Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation : #@casting_time@# <BR><size:6><BR><size:10><#ffffcc>Cause des dégâts de vent et réduit la rapidité de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rafale de Vent Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation : #@casting_time@# <BR><size:6><BR><size:10><#ffffcc>Cause des dégâts de vent et réduit la rapidité de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit la vitesse d'attaque de la cible de
-|fx1magn = 15%
-|fx1pLvl = +0%
-|fx1card = +0%
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 640%
+|fx1pLvl = +50%
+|fx1card = +40%
 
-|fx2desc = Réduit la vitesse de déplacement de la cible de
-|fx2magn = 30%
-|fx2pLvl = +0
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 80
+|fx2pLvl = +80
+|fx2card = +35
 
-|fx3desc = Dégâts de base
-|fx3magn = 40
-|fx3pLvl = +40
-|fx3card = +35
+|fx3desc = Réduit Vitesse d'attaque de
+|fx3magn = 15%
+|fx3pLvl = +0
+|fx3card = 
 
-|fx4desc = Dégâts = [[Att.Mag]] ×
-|fx4magn = 95%
-|fx4pLvl = +5%
-|fx4card = +5%
+|fx4desc = Réduit Vitesse de déplacement de
+|fx4magn = 30%
+|fx4pLvl = +0
+|fx4card = 
 
-|fx5desc = Augmente la menace de
-|fx5magn = 30%
+|fx5desc = Temps de recharge
+|fx5magn = 30s
 |fx5pLvl = +0
-|fx5card = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -113,48 +113,90 @@
 |20mp = 255
 
 <!-- effets cumulés par niveau -->
-|0fx3 = Dégâts de base
-|1fx3 = 40
-|2fx3 = 80
-|3fx3 = 120
-|4fx3 = 160
-|5fx3 = 200
-|6fx3 = 240
-|7fx3 = 280
-|8fx3 = 320
-|9fx3 = 360
-|10fx3 = 400
-|11fx3 = 440
-|12fx3 = 480
-|13fx3 = 520
-|14fx3 = 560
-|15fx3 = 600
-|16fx3 = 640
-|17fx3 = 680
-|18fx3 = 720
-|19fx3 = 760
-|20fx3 = 800
-|0fx4 = Dégâts = [[Att.Mag]] ×
-|1fx4 = .95
-|2fx4 = 1.0
-|3fx4 = 1.05
-|4fx4 = 1.1
-|5fx4 = 1.15
-|6fx4 = 1.2
-|7fx4 = 1.25
-|8fx4 = 1.3
-|9fx4 = 1.35
-|10fx4 = 1.4
-|11fx4 = 1.45
-|12fx4 = 1.5
-|13fx4 = 1.55
-|14fx4 = 1.6
-|15fx4 = 1.65
-|16fx4 = 1.7
-|17fx4 = 1.75
-|18fx4 = 1.8
-|19fx4 = 1.85
-|20fx4 = 1.9
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 640%
+|2fx1 = 690%
+|3fx1 = 740%
+|4fx1 = 790%
+|5fx1 = 840%
+|6fx1 = 890%
+|7fx1 = 940%
+|8fx1 = 990%
+|9fx1 = 1040%
+|10fx1 = 1090%
+|11fx1 = 1140%
+|12fx1 = 1190%
+|13fx1 = 1240%
+|14fx1 = 1290%
+|15fx1 = 1340%
+|16fx1 = 1390%
+|17fx1 = 1440%
+|18fx1 = 1490%
+|19fx1 = 1540%
+|20fx1 = 1590%
+|0fx2 = Dégâts de base
+|1fx2 = 80
+|2fx2 = 160
+|3fx2 = 240
+|4fx2 = 320
+|5fx2 = 400
+|6fx2 = 480
+|7fx2 = 560
+|8fx2 = 640
+|9fx2 = 720
+|10fx2 = 800
+|11fx2 = 880
+|12fx2 = 960
+|13fx2 = 1040
+|14fx2 = 1120
+|15fx2 = 1200
+|16fx2 = 1280
+|17fx2 = 1360
+|18fx2 = 1440
+|19fx2 = 1520
+|20fx2 = 1600
+|0fx3 = Réduit Vitesse d'attaque de
+|1fx3 = 15%
+|2fx3 = 15%
+|3fx3 = 15%
+|4fx3 = 15%
+|5fx3 = 15%
+|6fx3 = 15%
+|7fx3 = 15%
+|8fx3 = 15%
+|9fx3 = 15%
+|10fx3 = 15%
+|11fx3 = 15%
+|12fx3 = 15%
+|13fx3 = 15%
+|14fx3 = 15%
+|15fx3 = 15%
+|16fx3 = 15%
+|17fx3 = 15%
+|18fx3 = 15%
+|19fx3 = 15%
+|20fx3 = 15%
+|0fx4 = Réduit Vitesse de déplacement de
+|1fx4 = 30%
+|2fx4 = 30%
+|3fx4 = 30%
+|4fx4 = 30%
+|5fx4 = 30%
+|6fx4 = 30%
+|7fx4 = 30%
+|8fx4 = 30%
+|9fx4 = 30%
+|10fx4 = 30%
+|11fx4 = 30%
+|12fx4 = 30%
+|13fx4 = 30%
+|14fx4 = 30%
+|15fx4 = 30%
+|16fx4 = 30%
+|17fx4 = 30%
+|18fx4 = 30%
+|19fx4 = 30%
+|20fx4 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Enchantement d'Arme : Electricité]] Lv1

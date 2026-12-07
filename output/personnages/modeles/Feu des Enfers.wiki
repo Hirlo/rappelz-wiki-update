@@ -19,17 +19,22 @@
 |MPpLvl  = MP +34
 |MPcard  = MP -33
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Feu des Enfers Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque les flammes de l'enfer pour brûler tous les ennemis qui se trouvent aux alentours.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Feu des Enfers Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque les flammes de l'enfer pour brûler tous les ennemis qui se trouvent aux alentours.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 90
-|fx1pLvl = +90
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 249%
+|fx1pLvl = +20%
+|fx1card = +122.17%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 200%
-|fx2pLvl = +10%
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 190
+|fx2pLvl = +190
+|fx2card = +70
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,28 @@
 |10mp = 644
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 90
-|2fx1 = 180
-|3fx1 = 270
-|4fx1 = 360
-|5fx1 = 450
-|6fx1 = 540
-|7fx1 = 630
-|8fx1 = 720
-|9fx1 = 810
-|10fx1 = 900
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2
-|2fx2 = 2.1
-|3fx2 = 2.2
-|4fx2 = 2.3
-|5fx2 = 2.4
-|6fx2 = 2.5
-|7fx2 = 2.6
-|8fx2 = 2.7
-|9fx2 = 2.8
-|10fx2 = 2.9
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 249%
+|2fx1 = 269%
+|3fx1 = 289%
+|4fx1 = 309%
+|5fx1 = 329%
+|6fx1 = 349%
+|7fx1 = 369%
+|8fx1 = 389%
+|9fx1 = 409%
+|10fx1 = 429%
+|0fx2 = Dégâts de base
+|1fx2 = 190
+|2fx2 = 380
+|3fx2 = 570
+|4fx2 = 760
+|5fx2 = 950
+|6fx2 = 1140
+|7fx2 = 1330
+|8fx2 = 1520
+|9fx2 = 1710
+|10fx2 = 1900
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Spiracles Brûlants]] Lv1

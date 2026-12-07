@@ -24,7 +24,7 @@
 |fx1desc = Applique les statistiques de créature à
 |fx1magn = 63%
 |fx1pLvl = +3%
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

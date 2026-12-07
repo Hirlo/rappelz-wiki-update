@@ -19,17 +19,27 @@
 |MPpLvl  = MP +34
 |MPcard  = MP -33
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Convulsion Terrestre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe violemment le sol pour étourdir les ennemis qui vous entourent. Nécessite : Hache à deux mains.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Convulsion Terrestre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe violemment le sol pour étourdir les ennemis qui vous entourent. Nécessite : Hache à deux mains.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 90
-|fx1pLvl = +90
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 197%
+|fx1pLvl = +7%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 200%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 132
+|fx2pLvl = +132
+|fx2card = +90
+
+|fx3desc = Durée
+|fx3magn = 2.1s
+|fx3pLvl = +0.1s
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 40s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +108,48 @@
 |20mp = 984
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 90
-|2fx1 = 180
-|3fx1 = 270
-|4fx1 = 360
-|5fx1 = 450
-|6fx1 = 540
-|7fx1 = 630
-|8fx1 = 720
-|9fx1 = 810
-|10fx1 = 900
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2
-|2fx2 = 2.1
-|3fx2 = 2.2
-|4fx2 = 2.3
-|5fx2 = 2.4
-|6fx2 = 2.5
-|7fx2 = 2.6
-|8fx2 = 2.7
-|9fx2 = 2.8
-|10fx2 = 2.9
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 197%
+|2fx1 = 204%
+|3fx1 = 211%
+|4fx1 = 218%
+|5fx1 = 225%
+|6fx1 = 232%
+|7fx1 = 239%
+|8fx1 = 246%
+|9fx1 = 253%
+|10fx1 = 260%
+|11fx1 = 267%
+|12fx1 = 274%
+|13fx1 = 281%
+|14fx1 = 288%
+|15fx1 = 295%
+|16fx1 = 302%
+|17fx1 = 309%
+|18fx1 = 316%
+|19fx1 = 323%
+|20fx1 = 330%
+|0fx2 = Dégâts de base
+|1fx2 = 132
+|2fx2 = 264
+|3fx2 = 396
+|4fx2 = 528
+|5fx2 = 660
+|6fx2 = 792
+|7fx2 = 924
+|8fx2 = 1056
+|9fx2 = 1188
+|10fx2 = 1320
+|11fx2 = 1452
+|12fx2 = 1584
+|13fx2 = 1716
+|14fx2 = 1848
+|15fx2 = 1980
+|16fx2 = 2112
+|17fx2 = 2244
+|18fx2 = 2376
+|19fx2 = 2508
+|20fx2 = 2640
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Feu des Enfers]] Lv1

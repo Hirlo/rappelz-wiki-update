@@ -24,12 +24,12 @@
 |fx1desc = Augmente le gain d'[[EXP]] du familier invoqué de
 |fx1magn = 5%
 |fx1pLvl = +5%
-|fx1card = nc
+|fx1card = 
 
 |fx2desc = Augmente le gain d'[[EXP]] du familier rappelé de
 |fx2magn = 1%
 |fx2pLvl = +1%
-|fx2card = nc
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

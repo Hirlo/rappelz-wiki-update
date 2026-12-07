@@ -19,17 +19,22 @@
 |MPpLvl  = MP +147
 |MPcard  = MP -40
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Turbulence Pourpre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts à l'ennemi en risquant de l'étourdir. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Turbulence Pourpre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause des dégâts à l'ennemi en risquant de l'étourdir. Vous devez être camouflé mais perdrez votre Cape de l'Ombre après l'attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 180
-|fx1pLvl = +?
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 280%
+|fx1pLvl = +40%
+|fx1card = +20%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 200%
-|fx2pLvl = +?
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 460
+|fx2pLvl = +340
+|fx2card = +70
+
+|fx3desc = Temps de recharge
+|fx3magn = 170s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,10 +58,18 @@
 | 5mp = 959
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 180
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 200%
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 280%
+|2fx1 = 320%
+|3fx1 = 360%
+|4fx1 = 400%
+|5fx1 = 440%
+|0fx2 = Dégâts de base
+|1fx2 = 460
+|2fx2 = 800
+|3fx2 = 1140
+|4fx2 = 1480
+|5fx2 = 1820
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Blessure de l'Ombre]] Lv1

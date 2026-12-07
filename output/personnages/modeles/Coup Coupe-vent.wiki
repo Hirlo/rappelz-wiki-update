@@ -24,27 +24,22 @@
 |fx1desc = Dégâts = [[Att.Phys]] ×
 |fx1magn = 230%
 |fx1pLvl = +30%
-|fx1card = 
+|fx1card = +15%
 
-|fx2desc = Dégâts de base
-|fx2magn = 7
-|fx2pLvl = +7
+|fx2desc = Dégâts périodiques / 1s (×)
+|fx2magn = 50%
+|fx2pLvl = +0
 |fx2card = 
 
-|fx3desc = Dégâts périodiques / 1s (×)
-|fx3magn = 50%
-|fx3pLvl = +0
-|fx3card = 
+|fx3desc = Durée
+|fx3magn = 5s
+|fx3pLvl = +1s
+|fx3card = +0.4s
 
-|fx4desc = Durée
+|fx4desc = Temps de recharge
 |fx4magn = 5s
-|fx4pLvl = +1s
-|fx4card = +0.4s
-
-|fx5desc = Temps de recharge
-|fx5magn = 5s
-|fx5pLvl = +nans
-|fx5card = -3.0%
+|fx4pLvl = +nans
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -94,28 +89,17 @@
 |8fx1 = 440%
 |9fx1 = 470%
 |10fx1 = 500%
-|0fx2 = Dégâts de base
-|1fx2 = 7
-|2fx2 = 14
-|3fx2 = 21
-|4fx2 = 28
-|5fx2 = 35
-|6fx2 = 42
-|7fx2 = 49
-|8fx2 = 56
-|9fx2 = 63
-|10fx2 = 70
-|0fx3 = Dégâts périodiques / 1s (×)
-|1fx3 = 50%
-|2fx3 = 50%
-|3fx3 = 50%
-|4fx3 = 50%
-|5fx3 = 50%
-|6fx3 = 50%
-|7fx3 = 50%
-|8fx3 = 50%
-|9fx3 = 50%
-|10fx3 = 50%
+|0fx2 = Dégâts périodiques / 1s (×)
+|1fx2 = 50%
+|2fx2 = 50%
+|3fx2 = 50%
+|4fx2 = 50%
+|5fx2 = 50%
+|6fx2 = 50%
+|7fx2 = 50%
+|8fx2 = 50%
+|9fx2 = 50%
+|10fx2 = 50%
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = [[Garde Défensive]] Lv1

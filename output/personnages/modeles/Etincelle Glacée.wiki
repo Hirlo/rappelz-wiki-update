@@ -19,27 +19,32 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Etincelle Glacée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige à la cible des dégâts sur le temps et réduit sa rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Etincelle Glacée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige à la cible des dégâts sur le temps et réduit sa rapidité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 196
-|fx1pLvl = +26
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 475%
+|fx1pLvl = +25%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 185%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 500
+|fx2pLvl = +50
+|fx2card = +140
 
-|fx3desc = Water Dégâts par tick
+|fx3desc = Dégâts périodiques fixes / 1s
 |fx3magn = 35
 |fx3pLvl = +5
-|fx3card = +0
+|fx3card = 
 
-|fx4desc = Réduction de la vitesse de déplacement
-|fx4magn = -30%
+|fx4desc = Réduit Vitesse de déplacement de
+|fx4magn = 30%
 |fx4pLvl = +0
-|fx4card = +0
+|fx4card = 
+
+|fx5desc = Temps de recharge
+|fx5magn = 40s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -78,29 +83,29 @@
 |10mp = 287
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 196
-|2fx1 = 222
-|3fx1 = 248
-|4fx1 = 274
-|5fx1 = 300
-|6fx1 = 326
-|7fx1 = 352
-|8fx1 = 378
-|9fx1 = 404
-|10fx1 = 430
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 1.85
-|2fx2 = 1.95
-|3fx2 = 2.05
-|4fx2 = 2.15
-|5fx2 = 2.25
-|6fx2 = 2.35
-|7fx2 = 2.45
-|8fx2 = 2.55
-|9fx2 = 2.65
-|10fx2 = 2.75
-|0fx3 = Water Dégâts par tick
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 475%
+|2fx1 = 500%
+|3fx1 = 525%
+|4fx1 = 550%
+|5fx1 = 575%
+|6fx1 = 600%
+|7fx1 = 625%
+|8fx1 = 650%
+|9fx1 = 675%
+|10fx1 = 700%
+|0fx2 = Dégâts de base
+|1fx2 = 500
+|2fx2 = 550
+|3fx2 = 600
+|4fx2 = 650
+|5fx2 = 700
+|6fx2 = 750
+|7fx2 = 800
+|8fx2 = 850
+|9fx2 = 900
+|10fx2 = 950
+|0fx3 = Dégâts périodiques fixes / 1s
 |1fx3 = 35
 |2fx3 = 40
 |3fx3 = 45
@@ -111,6 +116,17 @@
 |8fx3 = 70
 |9fx3 = 75
 |10fx3 = 80
+|0fx4 = Réduit Vitesse de déplacement de
+|1fx4 = 30%
+|2fx4 = 30%
+|3fx4 = 30%
+|4fx4 = 30%
+|5fx4 = 30%
+|6fx4 = 30%
+|7fx4 = 30%
+|8fx4 = 30%
+|9fx4 = 30%
+|10fx4 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Sage = [[Impact Glacial]] Lv6

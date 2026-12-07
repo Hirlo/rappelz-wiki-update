@@ -19,17 +19,17 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Masse Assommante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige une lourde frappe à la cible, avec des chances de l'étourdir durant 6 secondes.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme contondante<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Masse Assommante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige une lourde frappe à la cible, avec des chances de l'étourdir durant 6 secondes.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme contondante<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 150%
+|fx1pLvl = +30%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 125%
-|fx2pLvl = +5%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 40
+|fx2pLvl = +40
+|fx2card = +35
 
 |fx3desc = Durée
 |fx3magn = 4s
@@ -73,28 +73,28 @@
 |10mp = 170
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.25
-|2fx2 = 1.3
-|3fx2 = 1.35
-|4fx2 = 1.4
-|5fx2 = 1.45
-|6fx2 = 1.5
-|7fx2 = 1.55
-|8fx2 = 1.6
-|9fx2 = 1.65
-|10fx2 = 1.7
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 150%
+|2fx1 = 180%
+|3fx1 = 210%
+|4fx1 = 240%
+|5fx1 = 270%
+|6fx1 = 300%
+|7fx1 = 330%
+|8fx1 = 360%
+|9fx1 = 390%
+|10fx1 = 420%
+|0fx2 = Dégâts de base
+|1fx2 = 40
+|2fx2 = 80
+|3fx2 = 120
+|4fx2 = 160
+|5fx2 = 200
+|6fx2 = 240
+|7fx2 = 280
+|8fx2 = 320
+|9fx2 = 360
+|10fx2 = 400
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Briseur de Mental]] Lv1

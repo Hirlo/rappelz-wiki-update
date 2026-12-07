@@ -19,17 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entrainement d'Archer Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'attaque des arcs équipés. Lorsqu'un niveau est gagné, la rapidité d'attaque est augmentée de 15.<Extend the Level of skill, can be changed later again><#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entrainement d'Archer Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'attaque des arcs équipés. Lorsqu'un niveau est gagné, la rapidité d'attaque est augmentée de 15.<Extend the Level of skill, can be changed later again><#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = +21
+|fx1magn = 21
 |fx1pLvl = +7
-|fx1card = nc
-
-|fx2desc = Augmente la vitesse d'attaque de
-|fx2magn = +15
-|fx2pLvl = 0
-|fx2card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -117,6 +112,16 @@
 |18fx1 = 140
 |19fx1 = 147
 |20fx1 = 154
+|21fx1 = 161
+|22fx1 = 168
+|23fx1 = 175
+|24fx1 = 182
+|25fx1 = 189
+|26fx1 = 196
+|27fx1 = 203
+|28fx1 = 210
+|29fx1 = 217
+|30fx1 = 224
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = 

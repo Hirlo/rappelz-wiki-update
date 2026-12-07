@@ -19,17 +19,12 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -8
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Faiblesse Enfumée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Incantation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Explose le cadavre ciblé pour diminuer la défense des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Faiblesse Enfumée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Incantation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Explose le cadavre ciblé pour diminuer la défense des ennemis à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts
-|fx1magn = 9
-|fx1pLvl = +4
-|fx1card = +?
-
-|fx2desc = Réduit [[Déf.Phys]] de la cible de
-|fx2magn = 165
-|fx2pLvl = +35
-|fx2card = +30
+|fx1desc = Réduit [[Déf.Phys]] de
+|fx1magn = 165
+|fx1pLvl = +35
+|fx1card = +30
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -47,14 +42,10 @@
 | 3mp = 140
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts
-|1fx1 = 9
-|2fx1 = 13
-|3fx1 = 17
-|0fx2 = Réduit [[Déf.Phys]] de la cible de
-|1fx2 = 165
-|2fx2 = 200
-|3fx2 = 235
+|0fx1 = Réduit [[Déf.Phys]] de
+|1fx1 = 165
+|2fx1 = 200
+|3fx1 = 235
 
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Absorption des MP d'un Cadavre]] Lv6

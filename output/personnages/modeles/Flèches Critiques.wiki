@@ -19,22 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches Critiques Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette consécutivement des flèches sur le point faible de la cible causant des dégâts critiques.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèches Critiques Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Projette consécutivement des flèches sur le point faible de la cible causant des dégâts critiques.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète ~ Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = (pre-crit) Dégâts de base
-|fx1magn = 35
-|fx1pLvl = +35
-|fx1card = +0
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 265%
+|fx1pLvl = +15%
+|fx1card = 
 
-|fx2desc = (pre-crit) Dégâts = [[Att.Phys]] ×
-|fx2magn = 2.65
-|fx2pLvl = +0.15
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 35
+|fx2pLvl = +35
+|fx2card = +0.1
 
-|fx3desc = Immobilisation pendant
-|fx3magn = 0.1s
-|fx3pLvl = +0.1s
-|fx3card = +0
+|fx3desc = Temps de recharge
+|fx3magn = 5s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,39 +103,48 @@
 |20mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = (pre-crit) Dégâts de base
-|1fx1 = 35
-|2fx1 = 70
-|3fx1 = 105
-|4fx1 = 140
-|5fx1 = 175
-|6fx1 = 210
-|7fx1 = 245
-|8fx1 = 280
-|9fx1 = 315
-|10fx1 = 350
-|0fx2 = (pre-crit) Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.65
-|2fx2 = 2.8
-|3fx2 = 2.95
-|4fx2 = 3.1
-|5fx2 = 3.25
-|6fx2 = 3.4
-|7fx2 = 3.55
-|8fx2 = 3.7
-|9fx2 = 3.85
-|10fx2 = 4.0
-|0fx3 = Immobilisation pendant
-|1fx3 = 0.1s
-|2fx3 = 0.2s
-|3fx3 = 0.3s
-|4fx3 = 0.4s
-|5fx3 = 0.5s
-|6fx3 = 0.6s
-|7fx3 = 0.7s
-|8fx3 = 0.8s
-|9fx3 = 0.9s
-|10fx3 = 1.0s
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 265%
+|2fx1 = 280%
+|3fx1 = 295%
+|4fx1 = 310%
+|5fx1 = 325%
+|6fx1 = 340%
+|7fx1 = 355%
+|8fx1 = 370%
+|9fx1 = 385%
+|10fx1 = 400%
+|11fx1 = 415%
+|12fx1 = 430%
+|13fx1 = 445%
+|14fx1 = 460%
+|15fx1 = 475%
+|16fx1 = 490%
+|17fx1 = 505%
+|18fx1 = 520%
+|19fx1 = 535%
+|20fx1 = 550%
+|0fx2 = Dégâts de base
+|1fx2 = 35
+|2fx2 = 70
+|3fx2 = 105
+|4fx2 = 140
+|5fx2 = 175
+|6fx2 = 210
+|7fx2 = 245
+|8fx2 = 280
+|9fx2 = 315
+|10fx2 = 350
+|11fx2 = 385
+|12fx2 = 420
+|13fx2 = 455
+|14fx2 = 490
+|15fx2 = 525
+|16fx2 = 560
+|17fx2 = 595
+|18fx2 = 630
+|19fx2 = 665
+|20fx2 = 700
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Flèche Maudite]] Lv1

@@ -19,17 +19,22 @@
 |MPpLvl  = MP +100
 |MPcard  = MP -60
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Paradis Perturbé Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une tempête électrique qui inflige des dégâts massifs à la cible et étourdi les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Paradis Perturbé Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une tempête électrique qui inflige des dégâts massifs à la cible et étourdi les ennemis qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 325
-|fx1pLvl = +135
-|fx1card = +30
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 220%
+|fx1pLvl = +10%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 220%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 325
+|fx2pLvl = +135
+|fx2card = +30
+
+|fx3desc = Temps de recharge
+|fx3magn = 4min
+|fx3pLvl = +nans
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -53,10 +58,18 @@
 | 5mp = 1000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = ?
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = ?
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 220%
+|2fx1 = 230%
+|3fx1 = 240%
+|4fx1 = 250%
+|5fx1 = 260%
+|0fx2 = Dégâts de base
+|1fx2 = 325
+|2fx2 = 460
+|3fx2 = 595
+|4fx2 = 730
+|5fx2 = 865
 
 <!-- prérequis par classe -->
 |preSkill.Elémentaliste = [[Eclaboussure d'Eclairs]] Lv6

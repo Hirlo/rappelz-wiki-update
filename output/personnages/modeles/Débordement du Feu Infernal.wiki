@@ -42,7 +42,7 @@
 |fx4card = +1s
 
 |fx5desc = Temps de recharge
-|fx5magn = 15min
+|fx5magn = 2min
 |fx5pLvl = -0
 |fx5card = -18s
 

@@ -19,17 +19,17 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-10-20 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclat Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante votre arme avec une puissante énergie lumineuse, infligeant des dégâts supplémentaires.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclat Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante votre arme avec une puissante énergie lumineuse, infligeant des dégâts supplémentaires.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Attaques phys./mag. : augmente les dégâts de
-|fx1magn = 10%
-|fx1pLvl = +10%
-|fx1card = +?
+|fx1desc = Multiplicateur d'attaque
+|fx1magn = 5%
+|fx1pLvl = +5%
+|fx1card = 
 
-|fx2desc = General attacks: Augmente les dégâts de
-|fx2magn = 5%
-|fx2pLvl = +5%
-|fx2card = +?
+|fx2desc = Multiplicateur d'attaque
+|fx2magn = 2.5%
+|fx2pLvl = +2.5%
+|fx2card = 
 
 |fx3desc = Durée
 |fx3magn = 10min
@@ -73,28 +73,28 @@
 |10mp = 230
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Attaques phys./mag. : augmente les dégâts de
-|1fx1 = 10%
-|2fx1 = 20%
-|3fx1 = 30%
-|4fx1 = 40%
-|5fx1 = 50%
-|6fx1 = 60%
-|7fx1 = 70%
-|8fx1 = 80%
-|9fx1 = 90%
-|10fx1 = 100%
-|0fx2 = General attacks: Augmente les dégâts de
-|1fx2 = 5%
-|2fx2 = 10%
-|3fx2 = 15%
-|4fx2 = 20%
-|5fx2 = 25%
-|6fx2 = 30%
-|7fx2 = 35%
-|8fx2 = 40%
-|9fx2 = 45%
-|10fx2 = 50%
+|0fx1 = Multiplicateur d'attaque
+|1fx1 = 5%
+|2fx1 = 10%
+|3fx1 = 15%
+|4fx1 = 20%
+|5fx1 = 25%
+|6fx1 = 30%
+|7fx1 = 35%
+|8fx1 = 40%
+|9fx1 = 45%
+|10fx1 = 50%
+|0fx2 = Multiplicateur d'attaque
+|1fx2 = 2.5%
+|2fx2 = 5%
+|3fx2 = 7.5%
+|4fx2 = 10%
+|5fx2 = 12.5%
+|6fx2 = 15%
+|7fx2 = 17.5%
+|8fx2 = 20%
+|9fx2 = 22.5%
+|10fx2 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Flamme Divine]] Lv1

@@ -19,12 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-06-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie Naturelle<Kahuna> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'attaque magique.<BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie Naturelle<Kahuna> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'attaque magique.<BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Mag]] de
-|fx1magn = 15
-|fx1pLvl = +5
-|fx1card = nc
+|fx1desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -91,27 +91,37 @@
 |30jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Mag]] de
-|1fx1 = 15
-|2fx1 = 20
-|3fx1 = 25
-|4fx1 = 30
-|5fx1 = 35
-|6fx1 = 40
-|7fx1 = 45
-|8fx1 = 50
-|9fx1 = 55
-|10fx1 = 60
-|11fx1 = 65
-|12fx1 = 70
-|13fx1 = 75
-|14fx1 = 80
-|15fx1 = 85
-|16fx1 = 90
-|17fx1 = 95
-|18fx1 = 100
-|19fx1 = 105
-|20fx1 = 110
+|0fx1 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+|7fx1 = 14%
+|8fx1 = 16%
+|9fx1 = 18%
+|10fx1 = 20%
+|11fx1 = 22%
+|12fx1 = 24%
+|13fx1 = 26%
+|14fx1 = 28%
+|15fx1 = 30%
+|16fx1 = 32%
+|17fx1 = 34%
+|18fx1 = 36%
+|19fx1 = 38%
+|20fx1 = 40%
+|21fx1 = 42%
+|22fx1 = 44%
+|23fx1 = 46%
+|24fx1 = 48%
+|25fx1 = 50%
+|26fx1 = 52%
+|27fx1 = 54%
+|28fx1 = 56%
+|29fx1 = 58%
+|30fx1 = 60%
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = 

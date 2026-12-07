@@ -19,27 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ecrasement Puissant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible avec une attaque dévastatrice qui lui inflige des dégâts et une poussée arrière.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ecrasement Puissant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible avec une attaque dévastatrice qui lui inflige des dégâts et une poussée arrière.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 202
-|fx1pLvl = +52
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 200%
+|fx1pLvl = +10%
+|fx1card = +10%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 200%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 202
+|fx2pLvl = +52
+|fx2card = +70
 
-|fx3desc = Durée d'immobilisation
-|fx3magn = 0.3s
-|fx3pLvl = +0
-|fx3card = +0
-
-|fx4desc = Repousse la cible de
-|fx4magn = 5m
-|fx4pLvl = +0
-|fx4card = +0
+|fx3desc = Temps de recharge
+|fx3magn = 40s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -81,18 +76,30 @@
 |11mp = 320
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = 152
-|2fx1 = 204
-|3fx1 = 256
-|4fx1 = 308
-|5fx1 = 360
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 2.0
-|2fx2 = 2.1
-|3fx2 = 2.2
-|4fx2 = 2.3
-|5fx2 = 2.4
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 200%
+|2fx1 = 210%
+|3fx1 = 220%
+|4fx1 = 230%
+|5fx1 = 240%
+|6fx1 = 250%
+|7fx1 = 260%
+|8fx1 = 270%
+|9fx1 = 280%
+|10fx1 = 290%
+|11fx1 = 300%
+|0fx2 = Dégâts de base
+|1fx2 = 202
+|2fx2 = 254
+|3fx2 = 306
+|4fx2 = 358
+|5fx2 = 410
+|6fx2 = 462
+|7fx2 = 514
+|8fx2 = 566
+|9fx2 = 618
+|10fx2 = 670
+|11fx2 = 722
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Torrent Sauvage]] Lv1

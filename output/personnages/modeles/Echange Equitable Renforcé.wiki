@@ -26,6 +26,11 @@
 |fx1pLvl = +1.5%
 |fx1card = 
 
+|fx2desc = Bonus d'effet
+|fx2magn = 0.99%
+|fx2pLvl = +0.99%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -59,6 +64,16 @@
 |7fx1 = 10.5%
 |8fx1 = 12%
 |9fx1 = 13.5%
+|0fx2 = Bonus d'effet
+|1fx2 = 0.99%
+|2fx2 = 1.98%
+|3fx2 = 2.97%
+|4fx2 = 3.96%
+|5fx2 = 4.95%
+|6fx2 = 5.94%
+|7fx2 = 6.93%
+|8fx2 = 7.92%
+|9fx2 = 8.91%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Echange Equitable]] Lv1

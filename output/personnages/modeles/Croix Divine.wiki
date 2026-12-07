@@ -19,17 +19,22 @@
 |MPpLvl  = MP +12
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-10-20 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croix Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible à deux reprises en formant un signe de croix.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Croix Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible à deux reprises en formant un signe de croix.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 106
-|fx1pLvl = +16
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 140%
+|fx1pLvl = +40%
+|fx1card = +5%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 140%
-|fx2pLvl = +4%
-|fx2card = +5%
+|fx2desc = Dégâts de base
+|fx2magn = 106
+|fx2pLvl = +16
+|fx2card = +35
+
+|fx3desc = Nombre de coups
+|fx3magn = 2
+|fx3pLvl = +0
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,48 +103,69 @@
 |20mp = 251
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 106
-|2fx1 = 122
-|3fx1 = 138
-|4fx1 = 154
-|5fx1 = 170
-|6fx1 = 186
-|7fx1 = 202
-|8fx1 = 218
-|9fx1 = 234
-|10fx1 = 250
-|11fx1 = 266
-|12fx1 = 282
-|13fx1 = 298
-|14fx1 = 314
-|15fx1 = 330
-|16fx1 = 346
-|17fx1 = 362
-|18fx1 = 378
-|19fx1 = 394
-|20fx1 = 410
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 1.40
-|2fx2 = 1.44
-|3fx2 = 1.48
-|4fx2 = 1.52
-|5fx2 = 1.56
-|6fx2 = 1.60
-|7fx2 = 1.64
-|8fx2 = 1.68
-|9fx2 = 1.72
-|10fx2 = 1.76
-|11fx2 = 1.80
-|12fx2 = 1.84
-|13fx2 = 1.88
-|14fx2 = 1.92
-|15fx2 = 1.96
-|16fx2 = 2.00
-|17fx2 = 2.04
-|18fx2 = 2.08
-|19fx2 = 2.12
-|20fx2 = 2.16
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 140%
+|2fx1 = 180%
+|3fx1 = 220%
+|4fx1 = 260%
+|5fx1 = 300%
+|6fx1 = 340%
+|7fx1 = 380%
+|8fx1 = 420%
+|9fx1 = 460%
+|10fx1 = 500%
+|11fx1 = 540%
+|12fx1 = 580%
+|13fx1 = 620%
+|14fx1 = 660%
+|15fx1 = 700%
+|16fx1 = 740%
+|17fx1 = 780%
+|18fx1 = 820%
+|19fx1 = 860%
+|20fx1 = 900%
+|0fx2 = Dégâts de base
+|1fx2 = 106
+|2fx2 = 122
+|3fx2 = 138
+|4fx2 = 154
+|5fx2 = 170
+|6fx2 = 186
+|7fx2 = 202
+|8fx2 = 218
+|9fx2 = 234
+|10fx2 = 250
+|11fx2 = 266
+|12fx2 = 282
+|13fx2 = 298
+|14fx2 = 314
+|15fx2 = 330
+|16fx2 = 346
+|17fx2 = 362
+|18fx2 = 378
+|19fx2 = 394
+|20fx2 = 410
+|0fx3 = Nombre de coups
+|1fx3 = 2
+|2fx3 = 2
+|3fx3 = 2
+|4fx3 = 2
+|5fx3 = 2
+|6fx3 = 2
+|7fx3 = 2
+|8fx3 = 2
+|9fx3 = 2
+|10fx3 = 2
+|11fx3 = 2
+|12fx3 = 2
+|13fx3 = 2
+|14fx3 = 2
+|15fx3 = 2
+|16fx3 = 2
+|17fx3 = 2
+|18fx3 = 2
+|19fx3 = 2
+|20fx3 = 2
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = [[Impact Lumineux]] Lv1

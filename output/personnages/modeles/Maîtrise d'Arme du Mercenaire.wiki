@@ -19,17 +19,17 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-09-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Mercenaire Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque des épées, armes contondantes et lances équipées. Niv. 1 augmente également la vit. d'atq. phy. de 5%.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme du Mercenaire Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque des épées, armes contondantes et lances équipées. Niv. 1 augmente également la vit. d'atq. phy. de 5%.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente l'[[Att.Phys]] de
-|fx1magn = +4%
+|fx1desc = Augmente [[Att.Phys]] de
+|fx1magn = 4%
 |fx1pLvl = +4%
-|fx1card = nc
+|fx1card = 
 
-|fx2desc = Augmente la vitesse d'attaque de
-|fx2magn = +5
+|fx2desc = Augmente Vitesse d'attaque de
+|fx2magn = 5%
 |fx2pLvl = +0
-|fx2card = nc
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -76,7 +76,7 @@
 |20jp = 337000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente l'[[Att.Phys]] de
+|0fx1 = Augmente [[Att.Phys]] de
 |1fx1 = 4%
 |2fx1 = 8%
 |3fx1 = 12%
@@ -97,6 +97,27 @@
 |18fx1 = 72%
 |19fx1 = 76%
 |20fx1 = 80%
+|0fx2 = Augmente Vitesse d'attaque de
+|1fx2 = 5%
+|2fx2 = 5%
+|3fx2 = 5%
+|4fx2 = 5%
+|5fx2 = 5%
+|6fx2 = 5%
+|7fx2 = 5%
+|8fx2 = 5%
+|9fx2 = 5%
+|10fx2 = 5%
+|11fx2 = 5%
+|12fx2 = 5%
+|13fx2 = 5%
+|14fx2 = 5%
+|15fx2 = 5%
+|16fx2 = 5%
+|17fx2 = 5%
+|18fx2 = 5%
+|19fx2 = 5%
+|20fx2 = 5%
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = 

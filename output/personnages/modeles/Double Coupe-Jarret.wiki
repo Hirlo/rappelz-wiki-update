@@ -19,22 +19,32 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -16
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Double Coupe-Jarret Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige deux coups rapides qui ralentissent votre cible et augmente votre niveau de menace.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Double Coupe-Jarret Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige deux coups rapides qui ralentissent votre cible et augmente votre niveau de menace.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 160
-|fx1pLvl = +?
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 220%
+|fx1pLvl = +20%
+|fx1card = +15%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 105%
-|fx2pLvl = +?%
-|fx2card = +8.8%
+|fx2desc = Dégâts de base
+|fx2magn = 220
+|fx2pLvl = +80
+|fx2card = +70
 
-|fx3desc = Durée d'immobilisation
-|fx3magn = 5s
-|fx3pLvl = +0s
-|fx3card = +0s
+|fx3desc = Nombre de coups
+|fx3magn = 2
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Réduit Vitesse de déplacement de
+|fx4magn = 55%
+|fx4pLvl = +0
+|fx4card = 
+
+|fx5desc = Temps de recharge
+|fx5magn = 5s
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,10 +83,50 @@
 |10mp = 297
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = ?
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = ?
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 220%
+|2fx1 = 240%
+|3fx1 = 260%
+|4fx1 = 280%
+|5fx1 = 300%
+|6fx1 = 320%
+|7fx1 = 340%
+|8fx1 = 360%
+|9fx1 = 380%
+|10fx1 = 400%
+|0fx2 = Dégâts de base
+|1fx2 = 220
+|2fx2 = 300
+|3fx2 = 380
+|4fx2 = 460
+|5fx2 = 540
+|6fx2 = 620
+|7fx2 = 700
+|8fx2 = 780
+|9fx2 = 860
+|10fx2 = 940
+|0fx3 = Nombre de coups
+|1fx3 = 2
+|2fx3 = 2
+|3fx3 = 2
+|4fx3 = 2
+|5fx3 = 2
+|6fx3 = 2
+|7fx3 = 2
+|8fx3 = 2
+|9fx3 = 2
+|10fx3 = 2
+|0fx4 = Réduit Vitesse de déplacement de
+|1fx4 = 55%
+|2fx4 = 55%
+|3fx4 = 55%
+|4fx4 = 55%
+|5fx4 = 55%
+|6fx4 = 55%
+|7fx4 = 55%
+|8fx4 = 55%
+|9fx4 = 55%
+|10fx4 = 55%
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Déluge de Lames]] Lv1

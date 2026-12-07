@@ -19,17 +19,22 @@
 |MPpLvl  = MP +40
 |MPcard  = MP -42
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tempête Electrique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Taillade les ennemis à proximité à répétition avec des lames de vent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tempête Electrique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Taillade les ennemis à proximité à répétition avec des lames de vent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 210
-|fx1pLvl = +18
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 345%
+|fx1pLvl = +45%
+|fx1card = +12.5%
 
-|fx2desc = Dégâts = [[Att.Mag]]*
-|fx2magn = 31%
-|fx2pLvl = +10%
-|fx2card = +7.6%
+|fx2desc = Dégâts de base
+|fx2magn = 210
+|fx2pLvl = +18
+|fx2card = +70
+
+|fx3desc = Nombre de coups
+|fx3magn = 4.2
+|fx3pLvl = +0.2
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,39 @@
 |10mp = 784
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 210
-|2fx1 = 228
-|3fx1 = 246
-|4fx1 = 264
-|5fx1 = 282
-|6fx1 = 300
-|7fx1 = 318
-|8fx1 = 336
-|9fx1 = 354
-|10fx1 = 372
-|0fx2 = Dégâts = [[Att.Mag]]*
-|1fx2 = 0.31
-|2fx2 = 0.41
-|3fx2 = 0.51
-|4fx2 = 0.61
-|5fx2 = 0.71
-|6fx2 = 0.81
-|7fx2 = 0.91
-|8fx2 = 1.01
-|9fx2 = 1.11
-|10fx2 = 1.21
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 345%
+|2fx1 = 390%
+|3fx1 = 435%
+|4fx1 = 480%
+|5fx1 = 525%
+|6fx1 = 570%
+|7fx1 = 615%
+|8fx1 = 660%
+|9fx1 = 705%
+|10fx1 = 750%
+|0fx2 = Dégâts de base
+|1fx2 = 210
+|2fx2 = 228
+|3fx2 = 246
+|4fx2 = 264
+|5fx2 = 282
+|6fx2 = 300
+|7fx2 = 318
+|8fx2 = 336
+|9fx2 = 354
+|10fx2 = 372
+|0fx3 = Nombre de coups
+|1fx3 = 4.2
+|2fx3 = 4.4
+|3fx3 = 4.6
+|4fx3 = 4.8
+|5fx3 = 5
+|6fx3 = 5.2
+|7fx3 = 5.4
+|8fx3 = 5.6
+|9fx3 = 5.8
+|10fx3 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Chaman = [[Soutien des Vents]] Lv6

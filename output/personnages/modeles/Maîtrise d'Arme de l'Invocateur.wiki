@@ -19,17 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de l'Invocateur Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Dagues et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise d'Arme de l'Invocateur Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque des Dagues et Bâtons lorsqu'ils sont équipés. Lorsqu'un niveau est gagné, la Rapidité d'Attaque est augmentée.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
 |fx1desc = Augmente l'[[Att.Phys]] de
 |fx1magn = 13.5
-|fx1pLvl = 4.5
-|fx1card = nc
-
-|fx2desc = Augmente la vitesse d'attaque de
-|fx2magn = 5
-|fx2pLvl = +0
-|fx2card = nc
+|fx1pLvl = +13.5
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,25 +93,35 @@
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente l'[[Att.Phys]] de
 |1fx1 = 13.5
-|2fx1 = 18.0
-|3fx1 = 22.5
-|4fx1 = 27.0
-|5fx1 = 31.5
-|6fx1 = 36.0
-|7fx1 = 40.5
-|8fx1 = 45.0
-|9fx1 = 49.5
-|10fx1 = 54.0
-|11fx1 = 58.5
-|12fx1 = 63.0
-|13fx1 = 67.5
-|14fx1 = 72.0
-|15fx1 = 76.5
-|16fx1 = 81.0
-|17fx1 = 85.5
-|18fx1 = 90.0
-|19fx1 = 94.5
-|20fx1 = 99.0
+|2fx1 = 27
+|3fx1 = 40.5
+|4fx1 = 54
+|5fx1 = 67.5
+|6fx1 = 81
+|7fx1 = 94.5
+|8fx1 = 108
+|9fx1 = 121.5
+|10fx1 = 135
+|11fx1 = 148.5
+|12fx1 = 162
+|13fx1 = 175.5
+|14fx1 = 189
+|15fx1 = 202.5
+|16fx1 = 216
+|17fx1 = 229.5
+|18fx1 = 243
+|19fx1 = 256.5
+|20fx1 = 270
+|21fx1 = 283.5
+|22fx1 = 297
+|23fx1 = 310.5
+|24fx1 = 324
+|25fx1 = 337.5
+|26fx1 = 351
+|27fx1 = 364.5
+|28fx1 = 378
+|29fx1 = 391.5
+|30fx1 = 405
 
 <!-- prérequis par classe -->
 |preSkill.Invocateur = 

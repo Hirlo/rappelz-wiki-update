@@ -19,17 +19,22 @@
 |MPpLvl  = MP +42
 |MPcard  = MP -42
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tornade de Poignards Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>les forces du vent pour se déplacer aussi vite qu'une tornade et attaquer la cible à de nombreuses reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Poignard ~ Dague<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Tornade de Poignards Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>les forces du vent pour se déplacer aussi vite qu'une tornade et attaquer la cible à de nombreuses reprises.<#ffffff><BR><size:6><BR><size:10>Nécessite : Poignard ~ Dague<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 14
-|fx1pLvl = +17.5
-|fx1card = +35
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 29.2%
+|fx1pLvl = +10%
+|fx1card = +2.5%
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 30%
-|fx2pLvl = +10%
-|fx2card = +2.5%
+|fx2desc = Dégâts de base
+|fx2magn = 18
+|fx2pLvl = +18
+|fx2card = +35
+
+|fx3desc = Nombre de coups
+|fx3magn = 6
+|fx3pLvl = +0
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,39 @@
 |10mp = 804
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 14.0
-|2fx1 = 31.5
-|3fx1 = 49.0
-|4fx1 = 66.5
-|5fx1 = 84.0
-|6fx1 = 101.5
-|7fx1 = 119.0
-|8fx1 = 136.5
-|9fx1 = 154.0
-|10fx1 = 171.5
-|0fx2 = Dégâts = [[Att.Phys]] ×
-|1fx2 = 30%
-|2fx2 = 40%
-|3fx2 = 50%
-|4fx2 = 60%
-|5fx2 = 70%
-|6fx2 = 80%
-|7fx2 = 90%
-|8fx2 = 100%
-|9fx2 = 110%
-|10fx2 = 120%
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 29.2%
+|2fx1 = 39.2%
+|3fx1 = 49.2%
+|4fx1 = 59.2%
+|5fx1 = 69.2%
+|6fx1 = 79.2%
+|7fx1 = 89.2%
+|8fx1 = 99.2%
+|9fx1 = 109.2%
+|10fx1 = 119.2%
+|0fx2 = Dégâts de base
+|1fx2 = 18
+|2fx2 = 36
+|3fx2 = 54
+|4fx2 = 72
+|5fx2 = 90
+|6fx2 = 108
+|7fx2 = 126
+|8fx2 = 144
+|9fx2 = 162
+|10fx2 = 180
+|0fx3 = Nombre de coups
+|1fx3 = 6
+|2fx3 = 6
+|3fx3 = 6
+|4fx3 = 6
+|5fx3 = 6
+|6fx3 = 6
+|7fx3 = 6
+|8fx3 = 6
+|9fx3 = 6
+|10fx3 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Cabaliste = [[Frappe Précise]] Lv6

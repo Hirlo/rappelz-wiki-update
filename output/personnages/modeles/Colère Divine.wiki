@@ -19,17 +19,17 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Colère Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Colère Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = cool down
-|fx1magn = 5min
-|fx1pLvl = +0
-|fx1card = -9s
+|fx1desc = Durée
+|fx1magn = 6s
+|fx1pLvl = +1s
+|fx1card = 
 
-|fx2desc = Chances de dissiper les bienfaits de la créature
-|fx2magn = ?
-|fx2pLvl = +?
-|fx2card = +?
+|fx2desc = Temps de recharge
+|fx2magn = 5min
+|fx2pLvl = +0
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -51,10 +51,6 @@
 | 3mp = 237
 | 4mp = 266
 | 5mp = 295
-
-<!-- effets cumulés par niveau -->
-|0fx1 = cool down
-|1fx1 = ?
 
 <!-- prérequis par classe -->
 |preSkill.Belluaire = [[Résistance Élémentaire]] Lv6

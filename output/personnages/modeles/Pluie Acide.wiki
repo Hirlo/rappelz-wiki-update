@@ -26,10 +26,10 @@
 |fx1pLvl = +13
 |fx1card = +7
 
-|fx3desc = Réduit la [[Déf.Phys]] de la cible de
-|fx3magn = 39
-|fx3pLvl = +39
-|fx3card = +21
+|fx2desc = Réduit la [[Déf.Phys]] de la cible de
+|fx2magn = 39
+|fx2pLvl = +39
+|fx2card = +21
 
 <!-- niveaux de compétence -->
 | 1lv = 1

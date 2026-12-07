@@ -19,22 +19,22 @@
 |MPpLvl  = MP +51
 |MPcard  = MP -50
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Choc Aspirant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts aux ennemis à proximité avec des chances de les rendre muets.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Choc Aspirant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts aux ennemis à proximité avec des chances de les rendre muets.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 258
-|fx1pLvl = +68
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 300%
+|fx1pLvl = +50%
+|fx1card = +25%
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = 205%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts de base
+|fx2magn = 478
+|fx2pLvl = +88
+|fx2card = +90
 
-|fx3desc = Augmente la menace de
-|fx3magn = 100%
+|fx3desc = Temps de recharge
+|fx3magn = 30s
 |fx3pLvl = +0
-|fx3card = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,28 +73,28 @@
 |10mp = 965
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 258
-|2fx1 = 326
-|3fx1 = 394
-|4fx1 = 462
-|5fx1 = 530
-|6fx1 = 598
-|7fx1 = 666
-|8fx1 = 734
-|9fx1 = 802
-|10fx1 = 870
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = 2.05
-|2fx2 = 2.15
-|3fx2 = 2.25
-|4fx2 = 2.35
-|5fx2 = 2.45
-|6fx2 = 2.55
-|7fx2 = 2.65
-|8fx2 = 2.75
-|9fx2 = 2.85
-|10fx2 = 2.95
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 300%
+|2fx1 = 350%
+|3fx1 = 400%
+|4fx1 = 450%
+|5fx1 = 500%
+|6fx1 = 550%
+|7fx1 = 600%
+|8fx1 = 650%
+|9fx1 = 700%
+|10fx1 = 750%
+|0fx2 = Dégâts de base
+|1fx2 = 478
+|2fx2 = 566
+|3fx2 = 654
+|4fx2 = 742
+|5fx2 = 830
+|6fx2 = 918
+|7fx2 = 1006
+|8fx2 = 1094
+|9fx2 = 1182
+|10fx2 = 1270
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Réflexion de l'Ame]] Lv1

@@ -19,22 +19,22 @@
 |MPpLvl  = MP +100
 |MPcard  = MP -60
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie Météorique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une pluie continue de petites météorites qui inflige une grande peur à la cible et aux ennemis de la zone qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie Météorique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Cause une pluie continue de petites météorites qui inflige une grande peur à la cible et aux ennemis de la zone qui l'entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base
-|fx1magn = 72
-|fx1pLvl = +22
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 200%
+|fx1pLvl = +0
+|fx1card = 
 
-|fx2desc = Dégâts = [[Att.Mag]] ×
-|fx2magn = ?%
-|fx2pLvl = +?%
-|fx2card = +0%
+|fx2desc = Dégâts de base
+|fx2magn = 72
+|fx2pLvl = +22
+|fx2card = +70
 
-|fx3desc = Dégâts par tick
-|fx3magn = ?
-|fx3pLvl = +?
-|fx3card = +?
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = +nans
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -76,14 +76,30 @@
 |11mp = 1600
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base
-|1fx1 = 72
-|2fx1 = 94
-|3fx1 = 116
-|4fx1 = 138
-|5fx1 = 150
-|0fx2 = Dégâts = [[Att.Mag]] ×
-|1fx2 = ?
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 200%
+|2fx1 = 200%
+|3fx1 = 200%
+|4fx1 = 200%
+|5fx1 = 200%
+|6fx1 = 200%
+|7fx1 = 200%
+|8fx1 = 200%
+|9fx1 = 200%
+|10fx1 = 200%
+|11fx1 = 200%
+|0fx2 = Dégâts de base
+|1fx2 = 72
+|2fx2 = 94
+|3fx2 = 116
+|4fx2 = 138
+|5fx2 = 160
+|6fx2 = 182
+|7fx2 = 204
+|8fx2 = 226
+|9fx2 = 248
+|10fx2 = 270
+|11fx2 = 292
 
 <!-- prérequis par classe -->
 |preSkill.Elémentaliste = [[Tempête de Feu]] Lv6

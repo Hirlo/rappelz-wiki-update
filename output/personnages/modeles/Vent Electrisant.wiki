@@ -19,22 +19,37 @@
 |MPpLvl  = MP +67
 |MPcard  = MP -40
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vent Electrisant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige plusieurs coupures à l'ennemi à l'aide de lames de vent électrique.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vent Electrisant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige plusieurs coupures à l'ennemi à l'aide de lames de vent électrique.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Hache, Hache à une main, Hache à deux mains<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts fixes
-|fx1magn = 160
-|fx1pLvl = +?
-|fx1card = +70
+|fx1desc = Dégâts = [[Att.Phys]] ×
+|fx1magn = 295%
+|fx1pLvl = +50%
+|fx1card = 
 
-|fx2desc = Dégâts = [[Att.Phys]] ×
-|fx2magn = 190%
-|fx2pLvl = +?
-|fx2card = +0
+|fx2desc = Dégâts de base
+|fx2magn = 180
+|fx2pLvl = +180
+|fx2card = +70
 
-|fx3desc = [[DOT]] par tick
-|fx3magn = 90
-|fx3pLvl = +?
-|fx3card = +?
+|fx3desc = Nombre de coups
+|fx3magn = 3
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Dégâts périodiques / 2s (×)
+|fx4magn = 30%
+|fx4pLvl = +30%
+|fx4card = +10%
+
+|fx5desc = Durée
+|fx5magn = 16.2s
+|fx5pLvl = +0.2s
+|fx5card = +0.3s
+
+|fx6desc = Temps de recharge
+|fx6magn = 10s
+|fx6pLvl = +0
+|fx6card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -70,8 +85,46 @@
 | 9mp = 937
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts fixes
-|1fx1 = ?
+|0fx1 = Dégâts = [[Att.Phys]] ×
+|1fx1 = 295%
+|2fx1 = 345%
+|3fx1 = 395%
+|4fx1 = 445%
+|5fx1 = 495%
+|6fx1 = 545%
+|7fx1 = 595%
+|8fx1 = 645%
+|9fx1 = 695%
+|0fx2 = Dégâts de base
+|1fx2 = 180
+|2fx2 = 360
+|3fx2 = 540
+|4fx2 = 720
+|5fx2 = 900
+|6fx2 = 1080
+|7fx2 = 1260
+|8fx2 = 1440
+|9fx2 = 1620
+|0fx3 = Nombre de coups
+|1fx3 = 3
+|2fx3 = 3
+|3fx3 = 3
+|4fx3 = 3
+|5fx3 = 3
+|6fx3 = 3
+|7fx3 = 3
+|8fx3 = 3
+|9fx3 = 3
+|0fx4 = Dégâts périodiques / 2s (×)
+|1fx4 = 30%
+|2fx4 = 60%
+|3fx4 = 90%
+|4fx4 = 120%
+|5fx4 = 150%
+|6fx4 = 180%
+|7fx4 = 210%
+|8fx4 = 240%
+|9fx4 = 270%
 
 <!-- prérequis par classe -->
 |preSkill.Gladiateur = [[Foudre de Spiracles]] Lv1

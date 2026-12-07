@@ -24,7 +24,7 @@
 |fx1desc = Augmente les [[HP Max]] de
 |fx1magn = 30
 |fx1pLvl = NA
-|fx1card = nc
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1

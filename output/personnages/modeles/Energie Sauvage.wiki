@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Sauvage<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit de façon permanente tous les dégâts reçus par toutes les créatures de type Bête.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Sauvage<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit de façon permanente tous les dégâts reçus par toutes les créatures de type Bête.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduction des dégâts reçus (Bêtes)
+|fx1magn = 3%
+|fx1pLvl = +3%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction des dégâts reçus (Bêtes)
+|1fx1 = 3%
+|2fx1 = 6%
+|3fx1 = 9%
+|4fx1 = 12%
+|5fx1 = 15%
+|6fx1 = 18%
+|7fx1 = 21%
+|8fx1 = 24%
+|9fx1 = 27%
+|10fx1 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Métamorphe = [[Maître de l'Infini]] Lv1
