@@ -41,7 +41,7 @@
 |fx4pLvl = -0
 |fx4card = -0.2s
 
-|fx5desc = increases menace by
+|fx5desc = Augmente menace de
 |fx5magn = 130%
 |fx5pLvl = +0
 |fx5card = +0

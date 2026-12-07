@@ -26,22 +26,22 @@
 |fx1pLvl = +2
 |fx1card = -0
 
-|fx2desc = increases Vitesse d'incantation by
+|fx2desc = Augmente Vitesse d'incantation de
 |fx2magn = 5%
 |fx2pLvl = +2%
 |fx2card = +0
 
-|fx3desc = increases Précision by
+|fx3desc = Augmente Précision de
 |fx3magn = 6%
 |fx3pLvl = +1%
 |fx3card = +0
 
-|fx4desc = decreases menace by
+|fx4desc = Réduit menace de
 |fx4magn = 30%
 |fx4pLvl = +30%
 |fx4card = +0
 
-|fx5desc = decreases [[HP Max]] by
+|fx5desc = Réduit [[HP Max]] de
 |fx5magn = 2.5%
 |fx5pLvl = -0.5%
 |fx5card = -0
@@ -91,25 +91,25 @@
 |3fx1 = 17
 |4fx1 = 19
 |5fx1 = 21
-|0fx2 = increases Vitesse d'incantation by
+|0fx2 = Augmente Vitesse d'incantation de
 |1fx2 = 5%
 |2fx2 = 7%
 |3fx2 = 9%
 |4fx2 = 11%
 |5fx2 = 13%
-|0fx3 = increases Précision by
+|0fx3 = Augmente Précision de
 |1fx3 = 6%
 |2fx3 = 7%
 |3fx3 = 8%
 |4fx3 = 9%
 |5fx3 = 10%
-|0fx4 = decreases menace by
+|0fx4 = Réduit menace de
 |1fx4 = 30%
 |2fx4 = 60%
 |3fx4 = 90%
 |4fx4 = 120%
 |5fx4 = 150%
-|0fx5 = decreases [[HP Max]] by
+|0fx5 = Réduit [[HP Max]] de
 |1fx5 = 2.5%
 |2fx5 = 2.0%
 |3fx5 = 1.5%

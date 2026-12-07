@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance d'attaque et d'incantation de vos créatures ainsi que votre résistance aux dégâts critiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Att.Phys]] and [[Att.Mag]] de
+|fx1desc = Augmente [[Att.Phys]] et [[Att.Mag]] de
 |fx1magn = 26%
 |fx1pLvl = +1%
 |fx1card = +0
@@ -108,7 +108,7 @@
 |20mp = 120
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Att.Phys]] and [[Att.Mag]] de
+|0fx1 = Augmente [[Att.Phys]] et [[Att.Mag]] de
 |1fx1 = 26%
 |2fx1 = 27%
 |3fx1 = 28%

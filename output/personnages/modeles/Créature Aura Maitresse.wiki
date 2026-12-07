@@ -26,12 +26,12 @@
 |fx1pLvl = +3
 |fx1card = -0
 
-|fx2desc = pet's [[Str]],[[Vit]],[[Agi]] increase by
+|fx2desc = Augmente Force,Vitalité,Agilité du familier de
 |fx2magn = 22
 |fx2pLvl = +2
 |fx2card = +2
 
-|fx3desc = pet's [[Int]],[[Wis]],[[Dex]] increase by
+|fx3desc = Augmente Intelligence,Sagesse,Dextérité du familier de
 |fx3magn = 22
 |fx3pLvl = +2
 |fx3card = +2
@@ -61,11 +61,11 @@
 |1fx1 = 14
 |2fx1 = 17
 |3fx1 = 20
-|0fx2 = pet's [[Str]],[[Vit]],[[Agi]] increase by
+|0fx2 = Augmente Force,Vitalité,Agilité du familier de
 |1fx2 = 22
 |2fx2 = 24
 |3fx2 = 26
-|0fx3 = pet's [[Int]],[[Wis]],[[Dex]] increase by
+|0fx3 = Augmente Intelligence,Sagesse,Dextérité du familier de
 |1fx3 = 22
 |2fx3 = 24
 |3fx3 = 26

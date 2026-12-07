@@ -36,7 +36,7 @@
 |fx4pLvl = +0
 |fx4card = +0
 
-|fx5desc = caster's menace increases by
+|fx5desc = Augmente menace du lanceur de
 |fx5magn = 250%
 |fx5pLvl = +0
 |fx5card = +0

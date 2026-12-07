@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de l'Armure Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense lorsque vous portez une armure.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Stats & Ability#Max.HP|Max.HP]] de
+|fx1desc = Augmente [[HP Max]] de
 |fx1magn = 5.5%
 |fx1pLvl = +0.5%
 |fx1card = nc
@@ -112,7 +112,7 @@
 |38jp = 1201000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Stats & Ability#Max.HP|Max.HP]] de
+|0fx1 = Augmente [[HP Max]] de
 |1fx1 = 5.5%
 |2fx1 = 6%
 |3fx1 = 6.5%

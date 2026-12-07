@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise des spiracles pour augmenter la Vitalité. Le nombre de spiracles requis dépend du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Vit]] de
+|fx1desc = Augmente Vitalité de
 |fx1magn = 4
 |fx1pLvl = +4
 |fx1card = +1
@@ -61,7 +61,7 @@
 |10jp = 56940000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Vit]] de
+|0fx1 = Augmente Vitalité de
 |1fx1 = 4
 |2fx1 = 8
 |3fx1 = 12

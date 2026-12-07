@@ -26,7 +26,7 @@
 |fx1pLvl = +1%
 |fx1card = +1%
 
-|fx2desc = skill Dégâts reduced by
+|fx2desc = Réduit skill Dégâts de
 |fx2magn = +31%
 |fx2pLvl = +1%
 |fx2card = +1%
@@ -84,7 +84,7 @@
 |8fx1 = 38%
 |9fx1 = 39%
 |10fx1 = 40%
-|0fx2 = skill Dégâts reduced by
+|0fx2 = Réduit skill Dégâts de
 |1fx2 = 31%
 |2fx2 = 32%
 |3fx2 = 33%

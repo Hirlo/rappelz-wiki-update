@@ -31,7 +31,7 @@
 |fx2pLvl = +0%
 |fx2card = +0%
 
-|fx3desc = ally's [[HP]] increases by
+|fx3desc = Augmente ally's [[HP]] de
 |fx3magn = 440
 |fx3pLvl = +40
 |fx3card = +70

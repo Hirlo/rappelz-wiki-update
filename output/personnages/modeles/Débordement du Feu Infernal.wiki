@@ -31,7 +31,7 @@
 |fx2pLvl = +0.5%
 |fx2card = -0%
 
-|fx3desc = Dégâts (to caster) par tick
+|fx3desc = Dégâts (au lanceur) par tick
 |fx3magn = 10
 |fx3pLvl = +10
 |fx3card = +0
@@ -123,7 +123,7 @@
 |8fx2 = 24%
 |9fx2 = 24.5%
 |10fx2 = 25%
-|0fx3 = Dégâts (to caster) par tick
+|0fx3 = Dégâts (au lanceur) par tick
 |1fx3 = 10
 |2fx3 = 20
 |3fx3 = 30

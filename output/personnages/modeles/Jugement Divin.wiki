@@ -31,7 +31,7 @@
 |fx2pLvl = +10%
 |fx2card = +10%
 
-|fx3desc = menace increased by
+|fx3desc = Augmente menace de
 |fx3magn = 100%
 |fx3pLvl = +0
 |fx3card = +0

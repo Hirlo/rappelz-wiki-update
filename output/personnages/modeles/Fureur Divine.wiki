@@ -31,12 +31,12 @@
 |fx2pLvl = +10%
 |fx2card = +10%
 
-|fx3desc = temporary menace increased by
+|fx3desc = Augmente temporary menace de
 |fx3magn = 110000
 |fx3pLvl = +10000
 |fx3card = +0
 
-|fx4desc = permanent menace increased by
+|fx4desc = Augmente permanent menace de
 |fx4magn = 100%
 |fx4pLvl = +0
 |fx4card = +0

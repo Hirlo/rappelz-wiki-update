@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esquive Ultime Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente grandement l'esquive pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Stats & Ability#Eva|Evasion]] de
+|fx1desc = Augmente Esquive de
 |fx1magn = 18
 |fx1pLvl = +3
 |fx1card = +1
@@ -67,7 +67,7 @@
 | 8mp = 800
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Stats & Ability#Eva|Evasion]] de
+|0fx1 = Augmente Esquive de
 |1fx1 = 18
 |2fx1 = 21
 |3fx1 = 24

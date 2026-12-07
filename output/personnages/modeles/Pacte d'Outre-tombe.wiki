@@ -26,12 +26,12 @@
 |fx1pLvl = +3
 |fx1card = -0
 
-|fx2desc = caster's [[Str]] and [[Vit]] increase by
+|fx2desc = Augmente Force et Vitalité du lanceur de
 |fx2magn = 21%
 |fx2pLvl = +1%
 |fx2card = +1%
 
-|fx3desc = pet's [[Str]] and [[Vit]] decrease by
+|fx3desc = Réduit Force et Vitalité du familier de
 |fx3magn = 21%
 |fx3pLvl = +1%
 |fx3card = +1%
@@ -76,13 +76,13 @@
 |3fx1 = 14
 |4fx1 = 17
 |5fx1 = 20
-|0fx2 = caster's [[Str]] and [[Vit]] increase by
+|0fx2 = Augmente Force et Vitalité du lanceur de
 |1fx2 = 21%
 |2fx2 = 22%
 |3fx2 = 23%
 |4fx2 = 24%
 |5fx2 = 25%
-|0fx3 = pet's [[Str]] and [[Vit]] decrease by
+|0fx3 = Réduit Force et Vitalité du familier de
 |1fx3 = 21%
 |2fx3 = 22%
 |3fx3 = 23%

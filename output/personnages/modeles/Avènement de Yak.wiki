@@ -26,7 +26,7 @@
 |fx1pLvl = +0s
 |fx1card = +0s
 
-|fx2desc = decreases [[Att.Phys]] and [[Att.Mag]] by
+|fx2desc = Réduit [[Att.Phys]] et [[Att.Mag]] de
 |fx2magn = 6%
 |fx2pLvl = +1%
 |fx2card = +0

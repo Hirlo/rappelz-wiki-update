@@ -26,7 +26,7 @@
 |fx1pLvl = +2
 |fx1card = -0
 
-|fx2desc = caster & pet [[Vit]] increases by
+|fx2desc = Augmente caster & pet Vitalité de
 |fx2magn = 4
 |fx2pLvl = +4
 |fx2card = +2
@@ -79,7 +79,7 @@
 |8fx1 = 18
 |9fx1 = 20
 |10fx1 = 22
-|0fx2 = caster & pet [[Vit]] increases by
+|0fx2 = Augmente caster & pet Vitalité de
 |1fx2 = 4
 |2fx2 = 8
 |3fx2 = 12

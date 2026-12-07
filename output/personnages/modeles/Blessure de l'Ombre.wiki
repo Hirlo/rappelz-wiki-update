@@ -36,7 +36,7 @@
 |fx3pLvl = +?
 |fx3card = +0
 
-|fx4desc = target's Précision decreased by
+|fx4desc = Réduit Précision de la cible de
 |fx4magn = 13
 |fx4pLvl = +3
 |fx4card = +0

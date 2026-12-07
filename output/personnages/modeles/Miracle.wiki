@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Miracle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure les HP de tous les membres du groupe et consomme la totalité des MP de leur créature. Réduit de 5% la consommation de MP lorsque la compétence monte de niveau.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = party's [[HP]] increases by
+|fx1desc = Augmente [[HP]] du groupe de
 |fx1magn = 100%
 |fx1pLvl = +0
 |fx1card = +0
@@ -51,7 +51,7 @@
 | 5jp = 216000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = party's [[HP]] increases by
+|0fx1 = Augmente [[HP]] du groupe de
 |1fx1 = Max HP
 |2fx1 = Max HP
 |3fx1 = Max HP

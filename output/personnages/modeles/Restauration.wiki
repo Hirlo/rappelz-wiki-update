@@ -31,7 +31,7 @@
 |fx2pLvl = +28
 |fx2card = +13
 
-|fx3desc = caster's menace increases by
+|fx3desc = Augmente menace du lanceur de
 |fx3magn = 300
 |fx3pLvl = +300
 |fx3card = +0
@@ -125,7 +125,7 @@
 |8fx2 = 238
 |9fx2 = 266
 |10fx2 = 294
-|0fx3 = caster's menace increases by
+|0fx3 = Augmente menace du lanceur de
 |1fx3 = 300
 |2fx3 = 600
 |3fx3 = 900

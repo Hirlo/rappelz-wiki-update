@@ -26,7 +26,7 @@
 |fx1pLvl = +2
 |fx1card = -0
 
-|fx2desc = party's [[HP.Regen]] increases by
+|fx2desc = Augmente [[HP.Regen]] du groupe de
 |fx2magn = 97
 |fx2pLvl = +7
 |fx2card = +7
@@ -79,7 +79,7 @@
 |8fx1 = 26
 |9fx1 = 28
 |10fx1 = 30
-|0fx2 = party's [[HP.Regen]] increases by
+|0fx2 = Augmente [[HP.Regen]] du groupe de
 |1fx2 = 97
 |2fx2 = 104
 |3fx2 = 111

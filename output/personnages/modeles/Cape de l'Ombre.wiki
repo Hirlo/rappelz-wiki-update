@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cape de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Un camouflage qui rend presque invisible. La rapidité augmente relativement au niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Vitesse de déplacement decreased by
+|fx1desc = Réduit Vitesse de déplacement de
 |fx1magn = 50%
 |fx1pLvl = -2%
 |fx1card = -2%
@@ -48,7 +48,7 @@
 | 5mp = 100
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Vitesse de déplacement decreased by
+|0fx1 = Réduit Vitesse de déplacement de
 |1fx1 = 50%
 |2fx1 = 48%
 |3fx1 = 46%

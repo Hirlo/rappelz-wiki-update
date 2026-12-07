@@ -26,7 +26,7 @@
 |fx1pLvl = +370
 |fx1card = +0
 
-|fx2desc = Durée enemy is immobile
+|fx2desc = Durée d'immobilisation
 |fx2magn = 10s
 |fx2pLvl = +0
 |fx2card = +0

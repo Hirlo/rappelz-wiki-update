@@ -31,7 +31,7 @@
 |fx2pLvl = +10%
 |fx2card = +20%
 
-|fx3desc = temporary menace increase
+|fx3desc = Augmentation temporaire de la menace
 |fx3magn = 110k
 |fx3pLvl = +10k
 |fx3card = +0
@@ -41,7 +41,7 @@
 |fx4pLvl = +0
 |fx4card = +0.2s
 
-|fx5desc = permanent menace increase
+|fx5desc = Augmentation permanente de la menace
 |fx5magn = 150%
 |fx5pLvl = +0
 |fx5card = +0
@@ -155,7 +155,7 @@
 |18fx2 = 2.8
 |19fx2 = 2.9
 |20fx2 = 3.0
-|0fx3 = temporary menace increase
+|0fx3 = Augmentation temporaire de la menace
 |1fx3 = 110k
 |2fx3 = 120k
 |3fx3 = 130k

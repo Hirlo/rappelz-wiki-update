@@ -36,7 +36,7 @@
 |fx3pLvl = +0
 |fx3card = +0
 
-|fx4desc = push target back by
+|fx4desc = Repousse la cible de
 |fx4magn = 5m
 |fx4pLvl = +0
 |fx4card = +0

@@ -36,7 +36,7 @@
 |fx3pLvl = +0%
 |fx3card = +0%
 
-|fx4desc = caster's [[MP]] increases by
+|fx4desc = Augmente [[MP]] du lanceur de
 |fx4magn = 15
 |fx4pLvl = +15
 |fx4card = +0
@@ -118,7 +118,7 @@
 |8fx2 = 86
 |9fx2 = 96
 |10fx2 = 106
-|0fx4 = caster's [[MP]] increases by
+|0fx4 = Augmente [[MP]] du lanceur de
 |1fx4 = 15
 |2fx4 = 30
 |3fx4 = 45

@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Protection Eternelle Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet à votre créature principale de ressusciter automatiquement en cas de mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[HP]] and [[MP]] de
+|fx1desc = Augmente [[HP]] et [[MP]] de
 |fx1magn = 12%
 |fx1pLvl = +2%
 |fx1card = +1%
@@ -73,7 +73,7 @@
 |10mp = 80
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[HP]] and [[MP]] de
+|0fx1 = Augmente [[HP]] et [[MP]] de
 |1fx1 = 12%
 |2fx1 = 14%
 |3fx1 = 16%

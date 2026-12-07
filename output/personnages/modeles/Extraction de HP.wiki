@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de HP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe une partie des HP de la créature ciblée pour restaurer vos HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = caster's [[HP]] increases by
+|fx1desc = Augmente [[HP]] du lanceur de
 |fx1magn = 88
 |fx1pLvl = +56
 |fx1card = +35
@@ -68,7 +68,7 @@
 |10mp = 592
 
 <!-- effets cumulés par niveau -->
-|0fx1 = caster's [[HP]] increases by
+|0fx1 = Augmente [[HP]] du lanceur de
 |1fx1 = 88
 |2fx1 = 144
 |3fx1 = 200

@@ -26,7 +26,7 @@
 |fx1pLvl = +2
 |fx1card = -0
 
-|fx2desc = party's agility and dexterity increase by
+|fx2desc = Augmente Agilité et Dextérité du groupe de
 |fx2magn = 4
 |fx2pLvl = +4
 |fx2card = +1
@@ -103,7 +103,7 @@
 |14fx1 = 38
 |15fx1 = 40
 |16fx1 = 42
-|0fx2 = party's agility and dexterity increase by
+|0fx2 = Augmente Agilité et Dextérité du groupe de
 |1fx2 = 4
 |2fx2 = 8
 |3fx2 = 12

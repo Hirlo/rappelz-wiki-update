@@ -31,7 +31,7 @@
 |fx2pLvl = +0
 |fx2card = +0
 
-|fx3desc = Durée enemy is immobile
+|fx3desc = Durée d'immobilisation
 |fx3magn = 15s
 |fx3pLvl = +0s
 |fx3card = +0s
@@ -89,7 +89,7 @@
 |5fx1 = 15s
 |0fx2 = Dégâts = [[Att.Mag]] ×
 |1fx2 = ?
-|0fx3 = Durée enemy is immobile
+|0fx3 = Durée d'immobilisation
 |1fx3 = 325
 |2fx3 = 460
 |3fx3 = 595
