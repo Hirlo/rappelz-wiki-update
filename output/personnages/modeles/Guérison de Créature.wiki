@@ -6,7 +6,7 @@
 |cool = 5s
 |durn = 16s
 
-|tick = 
+|tick = 3s
 |rnge = 20
 |desc = Régénère les HP de votre créature. Draine continuellement vos MP pour la durée du bienfait.
 

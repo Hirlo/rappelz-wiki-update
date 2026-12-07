@@ -6,7 +6,7 @@
 |cool = 90s
 |durn = 11s
 
-|tick = 
+|tick = 1s
 |rnge = 
 |desc = Invoque un piège immatériel qui s'active à l'approche d'un ennemi et inflige des dégâts et des dégâts sur le temps à l'intrus et aux ennemis qui l'entourent.
 

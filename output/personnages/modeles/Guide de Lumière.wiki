@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guide de Lumière<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts infligés aux adversaires et réduit progressivement leur Rapidité d'Attaque.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guide de Lumière<Hero(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts infligés aux adversaires et réduit progressivement leur Rapidité d'Attaque.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Réduit Vitesse de déplacement de
+|fx1magn = 47%
+|fx1pLvl = +2%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -43,6 +49,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit Vitesse de déplacement de
+|1fx1 = 47%
+|2fx1 = 49%
+|3fx1 = 51%
+|4fx1 = 53%
+|5fx1 = 55%
+|6fx1 = 57%
+|7fx1 = 59%
+|8fx1 = 61%
+|9fx1 = 63%
+|10fx1 = 65%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Duo Fatal]] Lv1

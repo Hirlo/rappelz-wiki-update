@@ -26,6 +26,11 @@
 |fx1pLvl = +1 MP
 |fx1card = 
 
+|fx2desc = Augmente Dextérité de
+|fx2magn = 3%
+|fx2pLvl = +3%
+|fx2card = +1%
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -74,6 +79,17 @@
 |8fx1 = 8 MP
 |9fx1 = 9 MP
 |10fx1 = 10 MP
+|0fx2 = Augmente Dextérité de
+|1fx2 = 3%
+|2fx2 = 6%
+|3fx2 = 9%
+|4fx2 = 12%
+|5fx2 = 15%
+|6fx2 = 18%
+|7fx2 = 21%
+|8fx2 = 24%
+|9fx2 = 27%
+|10fx2 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Dresseur = [[Union de Dextérité]] Lv1

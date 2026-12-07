@@ -26,6 +26,11 @@
 |fx1pLvl = +2%
 |fx1card = 
 
+|fx2desc = Augmente Précision Magique de
+|fx2magn = 12%
+|fx2pLvl = +2%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -44,6 +49,11 @@
 |2fx1 = 14%
 |3fx1 = 16%
 |4fx1 = 18%
+|0fx2 = Augmente Précision Magique de
+|1fx2 = 12%
+|2fx2 = 14%
+|3fx2 = 16%
+|4fx2 = 18%
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Créature Magique]] Lv1

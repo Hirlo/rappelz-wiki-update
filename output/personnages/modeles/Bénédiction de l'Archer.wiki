@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction de l'Archer<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Dextérité et l'Agilité des membres et créatures du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
+|fx1desc = Augmente Dextérité / Agilité de
+|fx1magn = 96
 |fx1pLvl = +0
-|fx1card = +3min
+|fx1card = +3
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0
+|fx2card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +39,10 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 680
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Dextérité / Agilité de
+|1fx1 = 96
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = [[Energie de Mana]] Lv2

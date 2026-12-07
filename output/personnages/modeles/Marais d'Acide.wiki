@@ -6,7 +6,7 @@
 |cool = 25s
 |durn = 5s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = [[Debuff]] attack spell that deals [[Earth]] [[DOT]] [[damage]] to the target and decreases their [[MovSpd]].
 

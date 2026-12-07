@@ -26,6 +26,11 @@
 |fx1pLvl = +0.5%
 |fx1card = 
 
+|fx2desc = Augmente [[Déf.Phys]] de
+|fx2magn = 0.75%
+|fx2pLvl = +0.75%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 4%
 |9fx1 = 4.5%
 |10fx1 = 5%
+|0fx2 = Augmente [[Déf.Phys]] de
+|1fx2 = 0.75%
+|2fx2 = 1.5%
+|3fx2 = 2.25%
+|4fx2 = 3%
+|5fx2 = 3.75%
+|6fx2 = 4.5%
+|7fx2 = 5.25%
+|8fx2 = 6%
+|9fx2 = 6.75%
+|10fx2 = 7.5%
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1

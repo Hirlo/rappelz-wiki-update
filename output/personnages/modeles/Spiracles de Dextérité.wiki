@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles de Dextérité<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Dextérité à l'aide de Spiracles. Le nombre de Spiracles requis dépend du niveau de la compétence.<br>Note : partage le temps de Recharge avec Spiracles d'Agilité et Spiracles de Vitalité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
-|fx1pLvl = +0
-|fx1card = +3min
+|fx1desc = Augmente Agilité de
+|fx1magn = 15
+|fx1pLvl = +15
+|fx1card = +5
+
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0
+|fx2card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -49,6 +54,19 @@
 | 8jp = 10419000
 | 9jp = 19461000
 |10jp = 36348000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Agilité de
+|1fx1 = 15
+|2fx1 = 30
+|3fx1 = 45
+|4fx1 = 60
+|5fx1 = 75
+|6fx1 = 90
+|7fx1 = 105
+|8fx1 = 120
+|9fx1 = 135
+|10fx1 = 150
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = [[Spiracle Fatal]] Lv1

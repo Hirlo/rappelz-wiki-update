@@ -26,6 +26,11 @@
 |fx1pLvl = -1 MP
 |fx1card = -0.5 MP
 
+|fx2desc = Augmente [[HP Max]] de
+|fx2magn = 140%
+|fx2pLvl = +40%
+|fx2card = +10%
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -74,6 +79,17 @@
 |8fx1 = 23 MP
 |9fx1 = 22 MP
 |10fx1 = 21 MP
+|0fx2 = Augmente [[HP Max]] de
+|1fx2 = 140%
+|2fx2 = 180%
+|3fx2 = 220%
+|4fx2 = 260%
+|5fx2 = 300%
+|6fx2 = 340%
+|7fx2 = 380%
+|8fx2 = 420%
+|9fx2 = 460%
+|10fx2 = 500%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv1

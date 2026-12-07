@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 8s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = Inflige des dégâts sur le temps et augmente les dégâts magiques reçus par la cible.
 
@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lumière Débordante<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts sur le temps et augmente les dégâts magiques reçus par la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 8s
+|fx1desc = Dégâts périodiques / 1s (×)
+|fx1magn = 640%
 |fx1pLvl = +0
-|fx1card = +0.5s
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 8s
+|fx2pLvl = +0
+|fx2card = +0.5s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +39,10 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1760
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts périodiques / 1s (×)
+|1fx1 = 640%
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Malice d'Ange]] Lv2

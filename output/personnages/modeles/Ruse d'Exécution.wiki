@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Réduit Précision / Précision Magique de
+|fx3magn = 1%
+|fx3pLvl = +0.5%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,13 @@
 |4fx2 = 30s
 |5fx2 = 30s
 |6fx2 = 30s
+|0fx3 = Réduit Précision / Précision Magique de
+|1fx3 = 1%
+|2fx3 = 1.5%
+|3fx3 = 2%
+|4fx3 = 2.5%
+|5fx3 = 3%
+|6fx3 = 3.5%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Attaque de l'Ombre Avancée]] Lv1

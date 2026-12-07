@@ -6,7 +6,7 @@
 |cool = 35s
 |durn = 7s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = [[AOE]] hold effect and earth [[DOT]]
 

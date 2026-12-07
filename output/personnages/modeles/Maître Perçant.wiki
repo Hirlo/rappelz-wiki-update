@@ -26,6 +26,16 @@
 |fx1pLvl = +0
 |fx1card = -7.5 MP
 
+|fx2desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx2magn = 4.5%
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|fx3magn = 1.5%
+|fx3pLvl = +0
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -38,6 +48,10 @@
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
 |1fx1 = 250 MP
+|0fx2 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx2 = 4.5%
+|0fx3 = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|1fx3 = 1.5%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Lame Mystérieuse]] Lv2

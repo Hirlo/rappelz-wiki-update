@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 13s
 
-|tick = 
+|tick = 1s
 |rnge = 
 |desc = Pour les arcs et les arbalètes. Projette des flèches affilées sur la cibleCumulable 3 fois Cette compétence peut être affectée par des objets et d'autres compétences.
 

@@ -6,7 +6,7 @@
 |cool = 30s
 |durn = 3s
 
-|tick = 
+|tick = 3s
 |rnge = 14
 |desc = earth [[DOT]] & petrification
 

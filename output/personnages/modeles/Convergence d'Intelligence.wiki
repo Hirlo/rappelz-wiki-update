@@ -26,6 +26,11 @@
 |fx1pLvl = +10%
 |fx1card = 
 
+|fx2desc = Augmente [[Att.Mag]] de
+|fx2magn = 22.5%
+|fx2pLvl = +7.5%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +46,10 @@
 |1fx1 = 25%
 |2fx1 = 35%
 |3fx1 = 45%
+|0fx2 = Augmente [[Att.Mag]] de
+|1fx2 = 22.5%
+|2fx2 = 30%
+|3fx2 = 37.5%
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = 

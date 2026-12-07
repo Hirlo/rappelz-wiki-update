@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flambeur <Magus> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts infligés aux cibles affectées par Flamme Ecorchante.<BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flambeur <Magus> Lv#@level@#<BR><size:6><BR><size:10>Passive#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts infligés aux cibles affectées par Flamme Ecorchante.<BR> -->
+<!-- effets incrémentaux -->
+|fx1desc = Dégâts périodiques / 3s (×)
+|fx1magn = 90%
+|fx1pLvl = +5%
+|fx1card = 
+
+|fx2desc = Dégâts périodiques fixes / 3s
+|fx2magn = 85
+|fx2pLvl = +40
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -29,6 +40,16 @@
 | 1jp = 1 PT
 | 2jp = 1 PT
 | 3jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts périodiques / 3s (×)
+|1fx1 = 90%
+|2fx1 = 95%
+|3fx1 = 100%
+|0fx2 = Dégâts périodiques fixes / 3s
+|1fx2 = 85
+|2fx2 = 125
+|3fx2 = 165
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = 

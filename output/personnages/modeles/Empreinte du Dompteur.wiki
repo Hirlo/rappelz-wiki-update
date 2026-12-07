@@ -26,6 +26,11 @@
 |fx1pLvl = +3.5%
 |fx1card = 
 
+|fx2desc = Augmente Vitalité de
+|fx2magn = 3.5%
+|fx2pLvl = +3.5%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 28%
 |9fx1 = 31.5%
 |10fx1 = 35%
+|0fx2 = Augmente Vitalité de
+|1fx2 = 3.5%
+|2fx2 = 7%
+|3fx2 = 10.5%
+|4fx2 = 14%
+|5fx2 = 17.5%
+|6fx2 = 21%
+|7fx2 = 24.5%
+|8fx2 = 28%
+|9fx2 = 31.5%
+|10fx2 = 35%
 
 <!-- prérequis par classe -->
 |preSkill.Métamorphe = [[Rapidité de la Bête]] Lv1

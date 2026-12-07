@@ -26,6 +26,11 @@
 |fx1pLvl = +40%
 |fx1card = 
 
+|fx2desc = Augmente [[HP Max]] de
+|fx2magn = 75%
+|fx2pLvl = +75%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 420%
 |9fx1 = 460%
 |10fx1 = 500%
+|0fx2 = Augmente [[HP Max]] de
+|1fx2 = 75%
+|2fx2 = 150%
+|3fx2 = 225%
+|4fx2 = 300%
+|5fx2 = 375%
+|6fx2 = 450%
+|7fx2 = 525%
+|8fx2 = 600%
+|9fx2 = 675%
+|10fx2 = 750%
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Magie Noire]] Lv1

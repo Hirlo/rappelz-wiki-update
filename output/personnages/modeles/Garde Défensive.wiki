@@ -26,6 +26,16 @@
 |fx1pLvl = +1 MP
 |fx1card = 
 
+|fx2desc = Augmente [[HP Max]] de
+|fx2magn = 40%
+|fx2pLvl = +30%
+|fx2card = +6%
+
+|fx3desc = Augmente Vitalité de
+|fx3magn = 25%
+|fx3pLvl = +20%
+|fx3card = +4%
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -46,6 +56,14 @@
 |1fx1 = 1 MP
 |2fx1 = 2 MP
 |3fx1 = 3 MP
+|0fx2 = Augmente [[HP Max]] de
+|1fx2 = 40%
+|2fx2 = 70%
+|3fx2 = 100%
+|0fx3 = Augmente Vitalité de
+|1fx3 = 25%
+|2fx3 = 45%
+|3fx3 = 65%
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = 

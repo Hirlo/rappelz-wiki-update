@@ -6,7 +6,7 @@
 |cool = 90s
 |durn = 30s
 
-|tick = 
+|tick = 2s
 |rnge = 30
 |desc = Restaure les HP et MP des créatures du groupe.
 

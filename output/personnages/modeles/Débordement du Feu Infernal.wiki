@@ -6,7 +6,7 @@
 |cool = 2min
 |durn = 10s
 
-|tick = 
+|tick = 3s
 |rnge = 1
 |desc = Augmente la puissance d'attaque mais diminue la défense. Draine continuellement vos [[HP]] pour la durée du bienfait.
 

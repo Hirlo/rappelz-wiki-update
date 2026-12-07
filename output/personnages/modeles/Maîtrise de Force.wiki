@@ -26,6 +26,11 @@
 |fx1pLvl = +4%
 |fx1card = 
 
+|fx2desc = Augmente Vitalité de
+|fx2magn = 2%
+|fx2pLvl = +2%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -44,6 +49,11 @@
 |2fx1 = 8%
 |3fx1 = 12%
 |4fx1 = 16%
+|0fx2 = Augmente Vitalité de
+|1fx2 = 2%
+|2fx2 = 4%
+|3fx2 = 6%
+|4fx2 = 8%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Lame Mystérieuse]] Lv1

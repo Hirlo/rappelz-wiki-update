@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 21s
 
-|tick = 
+|tick = 2s
 |rnge = 22
 |desc = Pour les arcs et les arbalètes. Inflige des dégâts et empoisonne la cible.Cumulable 5 fois Cette compétence peut être affectée par des objets et d'autres compétences.
 

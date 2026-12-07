@@ -6,7 +6,7 @@
 |cool = 30s
 |durn = 15s
 
-|tick = 
+|tick = 1s
 |rnge = 
 |desc = Inflige à la cible des dégâts et des dégâts d'ombre sur le temps.
 

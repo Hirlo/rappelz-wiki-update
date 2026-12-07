@@ -6,7 +6,7 @@
 |cool = 6s
 |durn = 10s
 
-|tick = 
+|tick = 2s
 |rnge = 
 |desc = requires longbow
 

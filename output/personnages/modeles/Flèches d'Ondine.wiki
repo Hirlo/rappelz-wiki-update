@@ -6,7 +6,7 @@
 |cool = 15s
 |durn = 14s
 
-|tick = 
+|tick = 1s
 |rnge = 20
 |desc = Projette des flèches d'eau diminuant la Vitesse de Déplacement et infligeant des dégâts sur le temps à la cible et aux ennemis à proximité.Cumulable 3 fois. Cette compétence est affectée par les objets et autres compétences.
 
@@ -31,15 +31,25 @@
 |fx2pLvl = +0
 |fx2card = +120
 
-|fx3desc = Durée
-|fx3magn = 14s
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 55%
 |fx3pLvl = +0
-|fx3card = +0.8s
+|fx3card = 
 
-|fx4desc = Temps de recharge
-|fx4magn = 15s
+|fx4desc = Dégâts périodiques fixes / 1s
+|fx4magn = 180
 |fx4pLvl = +0
-|fx4card = -3.0%
+|fx4card = 
+
+|fx5desc = Réduit Vitesse de déplacement de
+|fx5magn = 10%
+|fx5pLvl = +0
+|fx5card = 
+
+|fx6desc = Durée
+|fx6magn = 14s
+|fx6pLvl = +0
+|fx6card = +0.8s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -55,6 +65,12 @@
 |1fx1 = 500%
 |0fx2 = Dégâts de base
 |1fx2 = 3600
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 55%
+|0fx4 = Dégâts périodiques fixes / 1s
+|1fx4 = 180
+|0fx5 = Réduit Vitesse de déplacement de
+|1fx5 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Trou Noir]] Lv2

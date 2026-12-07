@@ -26,6 +26,21 @@
 |fx1pLvl = +0
 |fx1card = -7.5 MP
 
+|fx2desc = Augmente [[HP Max]] de
+|fx2magn = 12%
+|fx2pLvl = +0
+|fx2card = +2%
+
+|fx3desc = Réduit [[Att.Phys]] / [[Att.Mag]] de
+|fx3magn = 198%
+|fx3pLvl = +0
+|fx3card = -2%
+
+|fx4desc = Réduit Taux régénération MP de
+|fx4magn = 20%
+|fx4pLvl = +0
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -38,6 +53,12 @@
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
 |1fx1 = 250 MP
+|0fx2 = Augmente [[HP Max]] de
+|1fx2 = 12%
+|0fx3 = Réduit [[Att.Phys]] / [[Att.Mag]] de
+|1fx3 = 198%
+|0fx4 = Réduit Taux régénération MP de
+|1fx4 = 20%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Charge de Bouclier Avancée]] Lv2

@@ -6,7 +6,7 @@
 |cool = 40s
 |durn = 30s
 
-|tick = 
+|tick = 3s
 |rnge = 30
 |desc = Restaure un certain pourcentage des [[HP]] des joueurs à proximité et régénère leurs HP sur le temps.
 

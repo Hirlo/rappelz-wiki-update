@@ -26,6 +26,16 @@
 |fx1pLvl = +10.5%
 |fx1card = 
 
+|fx2desc = Augmente Force / Intelligence de
+|fx2magn = 15.5%
+|fx2pLvl = +10.5%
+|fx2card = 
+
+|fx3desc = Augmente [[Déf.Mag]] / Vitesse d'attaque de
+|fx3magn = 15%
+|fx3pLvl = +5%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +51,14 @@
 |1fx1 = 25.5%
 |2fx1 = 36%
 |3fx1 = 46.5%
+|0fx2 = Augmente Force / Intelligence de
+|1fx2 = 15.5%
+|2fx2 = 26%
+|3fx2 = 36.5%
+|0fx3 = Augmente [[Déf.Mag]] / Vitesse d'attaque de
+|1fx3 = 15%
+|2fx3 = 20%
+|3fx3 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = 

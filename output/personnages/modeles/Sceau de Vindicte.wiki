@@ -6,7 +6,7 @@
 |cool = 1min
 |durn = 20s
 
-|tick = 
+|tick = 1s
 |rnge = 20
 |desc = Place un sceau divin à terre diminuant la Défense de tous les ennemis s'y trouvant tout en leur infligeant des dégâts sur le temps.Cumulable jusqu'à 3 fois.
 
@@ -31,6 +31,21 @@
 |fx2pLvl = +0
 |fx2card = +1.6
 
+|fx3desc = Dégâts périodiques / 1s (×)
+|fx3magn = 80%
+|fx3pLvl = +80%
+|fx3card = 
+
+|fx4desc = Réduit [[Att.Phys]] / [[Att.Mag]] / [[Déf.Phys]] / [[Déf.Mag]] de
+|fx4magn = 5%
+|fx4pLvl = +5%
+|fx4card = 
+
+|fx5desc = Réduit Vitesse de déplacement de
+|fx5magn = 10%
+|fx5pLvl = +10%
+|fx5card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -45,6 +60,12 @@
 |1fx1 = 10%
 |0fx2 = Dégâts de base
 |1fx2 = 20
+|0fx3 = Dégâts périodiques / 1s (×)
+|1fx3 = 80%
+|0fx4 = Réduit [[Att.Phys]] / [[Att.Mag]] / [[Déf.Phys]] / [[Déf.Mag]] de
+|1fx4 = 5%
+|0fx5 = Réduit Vitesse de déplacement de
+|1fx5 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Cœur de Prière]] Lv2

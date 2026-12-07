@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 16s
 
-|tick = 
+|tick = 3s
 |rnge = 16
 |desc = Rayon de lumière brûlant infligeant des dégâts sur le temps à votre cible.
 

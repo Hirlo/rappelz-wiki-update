@@ -19,7 +19,18 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Défense<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Blocage et le pourcentage de Blocage Parfait.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Défense<Gods Knight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Blocage et le pourcentage de Blocage Parfait.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Défense de blocage de
+|fx1magn = 90
+|fx1pLvl = +90
+|fx1card = 
+
+|fx2desc = Augmente [[Déf.Phys]] de
+|fx2magn = 1
+|fx2pLvl = +1
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -31,6 +42,18 @@
 | 2jp = 4279000
 | 3jp = 15609000
 | 4jp = 56940000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Défense de blocage de
+|1fx1 = 90
+|2fx1 = 180
+|3fx1 = 270
+|4fx1 = 360
+|0fx2 = Augmente [[Déf.Phys]] de
+|1fx2 = 1
+|2fx2 = 2
+|3fx2 = 3
+|4fx2 = 4
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Charge de Bouclier Avancée]] Lv1

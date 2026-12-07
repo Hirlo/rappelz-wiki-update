@@ -6,7 +6,7 @@
 |cool = 8s
 |durn = 11s
 
-|tick = 
+|tick = 1s
 |rnge = 
 |desc = affects enemies within [[AOE]] range of caster
 

@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Souffle Faucheur<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts à la fois physiques et magiques à la cible. Donne une chance de réduire la Vitesse de déplacement de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 3s
-|fx1pLvl = +1s
-|fx1card = +0.4s
+|fx1desc = Réduit Vitesse de déplacement de
+|fx1magn = 30%
+|fx1pLvl = +0
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 3s
+|fx2pLvl = +1s
+|fx2card = +0.4s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,6 +66,19 @@
 | 8mp = 135
 | 9mp = 150
 |10mp = 165
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduit Vitesse de déplacement de
+|1fx1 = 30%
+|2fx1 = 30%
+|3fx1 = 30%
+|4fx1 = 30%
+|5fx1 = 30%
+|6fx1 = 30%
+|7fx1 = 30%
+|8fx1 = 30%
+|9fx1 = 30%
+|10fx1 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv1

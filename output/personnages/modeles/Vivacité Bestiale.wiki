@@ -19,7 +19,13 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -6
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vivacité Bestiale<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Précision et la Précision Magique des créatures du groupe.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vivacité Bestiale<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Précision et la Précision Magique des créatures du groupe.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><#ffffff> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Précision / Précision Magique de
+|fx1magn = 10
+|fx1pLvl = +10
+|fx1card = +2
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -55,6 +61,19 @@
 | 8mp = 165
 | 9mp = 180
 |10mp = 195
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Précision / Précision Magique de
+|1fx1 = 10
+|2fx1 = 20
+|3fx1 = 30
+|4fx1 = 40
+|5fx1 = 50
+|6fx1 = 60
+|7fx1 = 70
+|8fx1 = 80
+|9fx1 = 90
+|10fx1 = 100
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = [[Double Impact Eclair]] Lv1

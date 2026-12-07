@@ -31,6 +31,16 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Réduit [[Déf.Mag]] de
+|fx3magn = 12%
+|fx3pLvl = +12%
+|fx3card = 
+
+|fx4desc = Réduit Vitesse de déplacement de
+|fx4magn = 10%
+|fx4pLvl = +10%
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -42,6 +52,10 @@
 |1fx1 = 100%
 |0fx2 = Durée de l'effet
 |1fx2 = 7s
+|0fx3 = Réduit [[Déf.Mag]] de
+|1fx3 = 12%
+|0fx4 = Réduit Vitesse de déplacement de
+|1fx4 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.MagicienduChaos = [[Ombre des Apôtres]] Lv2

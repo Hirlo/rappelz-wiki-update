@@ -6,7 +6,7 @@
 |cool = 90s
 |durn = 90s
 
-|tick = 
+|tick = 1s
 |rnge = 
 |desc = Pour les dagues et les épées à une et à deux mains. Diminue la Précision de la cible et cause une plaie ouverte. Vous devez être camouflé mais perdrez votre Cape de l'Ombre 60 secondes après l'attaque. Cette compétence peut être affectée par des objets et d'autres compétences.
 

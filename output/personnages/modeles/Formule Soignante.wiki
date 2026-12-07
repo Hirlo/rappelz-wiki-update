@@ -6,7 +6,7 @@
 |cool = 30s
 |durn = 31s
 
-|tick = 
+|tick = 3s
 |rnge = 30
 |desc = Régénère périodiquement les HP des membres du groupe ainsi que ceux de leurs créatures pendant la durée de l'effet.
 
@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Formule Soignante<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère périodiquement les HP des membres du groupe ainsi que ceux de leurs créatures pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 31s
+|fx1desc = Soin HP / 3s ([[Att.Mag]] ×)
+|fx1magn = 12%
 |fx1pLvl = +0
-|fx1card = +0.9s
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 30s
-|fx2pLvl = +0
-|fx2card = -3.0%
+|fx2desc = Soin HP fixe / 3s
+|fx2magn = 70 HP
+|fx2pLvl = +56 HP
+|fx2card = +4 HP
+
+|fx3desc = Durée
+|fx3magn = 31s
+|fx3pLvl = +0
+|fx3card = +0.9s
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -45,6 +55,16 @@
 | 1mp = 995
 | 2mp = 1040
 | 3mp = 1085
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Soin HP / 3s ([[Att.Mag]] ×)
+|1fx1 = 12%
+|2fx1 = 12%
+|3fx1 = 12%
+|0fx2 = Soin HP fixe / 3s
+|1fx2 = 70 HP
+|2fx2 = 126 HP
+|3fx2 = 182 HP
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = 

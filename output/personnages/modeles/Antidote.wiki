@@ -6,7 +6,7 @@
 |cool = 5s
 |durn = 1s
 
-|tick = 
+|tick = 1s
 |rnge = 30
 |desc = Soigne le poison dont la cible est atteinte a l'aide d'une eau purifiée.
 

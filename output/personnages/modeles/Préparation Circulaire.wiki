@@ -6,7 +6,7 @@
 |cool = 90s
 |durn = 10s
 
-|tick = 
+|tick = 1s
 |rnge = 
 |desc = Restaure la Mana progressivement. La restauration s'interrompt lorsque vous êtes attaqué. Cette compétence peut être affectée par des objets et d'autres compétences.
 
@@ -21,15 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Préparation Circulaire<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure la Mana progressivement. La restauration s'interrompt lorsque vous êtes attaqué.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 10s
-|fx1pLvl = +0
-|fx1card = +0.3s
+|fx1desc = Soin MP fixe / 1s
+|fx1magn = 200 MP
+|fx1pLvl = +200 MP
+|fx1card = +60 MP
 
-|fx2desc = Temps de recharge
-|fx2magn = 90s
-|fx2pLvl = +nans
-|fx2card = 
+|fx2desc = Durée
+|fx2magn = 10s
+|fx2pLvl = +0
+|fx2card = +0.3s
+
+|fx3desc = Temps de recharge
+|fx3magn = 90s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +71,19 @@
 | 8mp = 3900
 | 9mp = 3950
 |10mp = 4000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Soin MP fixe / 1s
+|1fx1 = 200 MP
+|2fx1 = 400 MP
+|3fx1 = 600 MP
+|4fx1 = 800 MP
+|5fx1 = 1000 MP
+|6fx1 = 1200 MP
+|7fx1 = 1400 MP
+|8fx1 = 1600 MP
+|9fx1 = 1800 MP
+|10fx1 = 2000 MP
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Bénédiction d'Eau Pure]] Lv1

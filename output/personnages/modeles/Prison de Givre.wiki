@@ -6,7 +6,7 @@
 |cool = 35s
 |durn = 5s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = Emprisonne la cible et lui inflige des dégâts sur le temps.
 

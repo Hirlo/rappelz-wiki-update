@@ -6,7 +6,7 @@
 |cool = 1min
 |durn = 20s
 
-|tick = 
+|tick = 3s
 |rnge = 30
 |desc = instant heal & [[HOT]] for the target
 

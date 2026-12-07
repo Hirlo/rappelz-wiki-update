@@ -31,6 +31,16 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Augmente Intelligence / Sagesse de
+|fx3magn = 50
+|fx3pLvl = +50
+|fx3card = 
+
+|fx4desc = Augmente Vitesse d'incantation de
+|fx4magn = 5
+|fx4pLvl = +5
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -78,6 +88,28 @@
 |8fx2 = 10s
 |9fx2 = 10s
 |10fx2 = 10s
+|0fx3 = Augmente Intelligence / Sagesse de
+|1fx3 = 50
+|2fx3 = 100
+|3fx3 = 150
+|4fx3 = 200
+|5fx3 = 250
+|6fx3 = 300
+|7fx3 = 350
+|8fx3 = 400
+|9fx3 = 450
+|10fx3 = 500
+|0fx4 = Augmente Vitesse d'incantation de
+|1fx4 = 5
+|2fx4 = 10
+|3fx4 = 15
+|4fx4 = 20
+|5fx4 = 25
+|6fx4 = 30
+|7fx4 = 35
+|8fx4 = 40
+|9fx4 = 45
+|10fx4 = 50
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Mana Vampirique]] Lv1

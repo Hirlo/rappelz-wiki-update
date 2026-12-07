@@ -26,6 +26,11 @@
 |fx1pLvl = +2.5%
 |fx1card = 
 
+|fx2desc = Augmente Intelligence de
+|fx2magn = 2.5%
+|fx2pLvl = +2.5%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 20%
 |9fx1 = 22.5%
 |10fx1 = 25%
+|0fx2 = Augmente Intelligence de
+|1fx2 = 2.5%
+|2fx2 = 5%
+|3fx2 = 7.5%
+|4fx2 = 10%
+|5fx2 = 12.5%
+|6fx2 = 15%
+|7fx2 = 17.5%
+|8fx2 = 20%
+|9fx2 = 22.5%
+|10fx2 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Créature Eclair]] Lv1

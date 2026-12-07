@@ -26,6 +26,11 @@
 |fx1pLvl = +150%
 |fx1card = 
 
+|fx2desc = Augmente Vitesse d'attaque de
+|fx2magn = 50%
+|fx2pLvl = +50%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 1200%
 |9fx1 = 1350%
 |10fx1 = 1500%
+|0fx2 = Augmente Vitesse d'attaque de
+|1fx2 = 50%
+|2fx2 = 100%
+|3fx2 = 150%
+|4fx2 = 200%
+|5fx2 = 250%
+|6fx2 = 300%
+|7fx2 = 350%
+|8fx2 = 400%
+|9fx2 = 450%
+|10fx2 = 500%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Prière de Surate]] Lv1

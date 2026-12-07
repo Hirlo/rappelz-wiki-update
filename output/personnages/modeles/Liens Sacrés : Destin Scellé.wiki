@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Augmente Vitalité de
+|fx3magn = 3%
+|fx3pLvl = +3%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -78,6 +83,17 @@
 |8fx2 = 60s
 |9fx2 = 60s
 |10fx2 = 60s
+|0fx3 = Augmente Vitalité de
+|1fx3 = 3%
+|2fx3 = 6%
+|3fx3 = 9%
+|4fx3 = 12%
+|5fx3 = 15%
+|6fx3 = 18%
+|7fx3 = 21%
+|8fx3 = 24%
+|9fx3 = 27%
+|10fx3 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv1

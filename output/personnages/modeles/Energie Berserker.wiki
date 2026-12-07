@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Augmente Force / Vitalité de
+|fx3magn = 100
+|fx3pLvl = +100
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -50,6 +55,10 @@
 |1fx2 = 120s
 |2fx2 = 120s
 |3fx2 = 120s
+|0fx3 = Augmente Force / Vitalité de
+|1fx3 = 100
+|2fx3 = 200
+|3fx3 = 300
 
 <!-- prérequis par classe -->
 |preSkill.Berserker = 

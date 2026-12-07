@@ -6,7 +6,7 @@
 |cool = 58s
 |durn = 22s
 
-|tick = 
+|tick = 3s
 |rnge = 30
 |desc = Soigne tous les membres et créatures du groupe.Les bonds réduiront l'efficacité des soins. Chaque membre ou créature du groupe ne peut être touché que par un bond.
 
@@ -31,6 +31,16 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Soin HP / 3s ([[Att.Mag]] ×)
+|fx3magn = 6%
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Soin HP fixe / 3s
+|fx4magn = 60 HP
+|fx4pLvl = +0
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -45,6 +55,10 @@
 |1fx1 = 15%
 |0fx2 = Nombre de cibles
 |1fx2 = 8
+|0fx3 = Soin HP / 3s ([[Att.Mag]] ×)
+|1fx3 = 6%
+|0fx4 = Soin HP fixe / 3s
+|1fx4 = 60 HP
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Cérémonie Magique]] Lv2

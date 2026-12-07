@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 16s
 
-|tick = 
+|tick = 2s
 |rnge = 
 |desc = requires dual axes
 

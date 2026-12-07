@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 20s
 
-|tick = 
+|tick = 3s
 |rnge = 16
 |desc = Brûle la cible et lui inflige des dégâts sur le temps.
 

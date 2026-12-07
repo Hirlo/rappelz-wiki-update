@@ -6,7 +6,7 @@
 |cool = 45s
 |durn = 18s
 
-|tick = 
+|tick = 3s
 |rnge = 16
 |desc = Diminue la défense et défense magique de l'ennemi. Inflige des dégâts sur le temps.
 

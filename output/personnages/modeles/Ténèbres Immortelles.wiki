@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 5s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = Inflige des dégâts d'Ombre sur le temps.
 
@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Ténèbres Immortelles<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts d'Ombre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 5s
+|fx1desc = Dégâts périodiques / 1s (×)
+|fx1magn = 360%
 |fx1pLvl = +0
-|fx1card = +0.2s
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 10s
+|fx2desc = Dégâts périodiques fixes / 1s
+|fx2magn = 1600
 |fx2pLvl = +0
-|fx2card = -3.0%
+|fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 5s
+|fx3pLvl = +0
+|fx3card = +0.2s
+
+|fx4desc = Temps de recharge
+|fx4magn = 10s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -39,6 +49,12 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1480
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts périodiques / 1s (×)
+|1fx1 = 360%
+|0fx2 = Dégâts périodiques fixes / 1s
+|1fx2 = 1600
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Frayeur Eternelle]] Lv2

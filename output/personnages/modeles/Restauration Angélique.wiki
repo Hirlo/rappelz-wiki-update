@@ -6,7 +6,7 @@
 |cool = 10min
 |durn = 17s
 
-|tick = 
+|tick = 3s
 |rnge = 30
 |desc = Régénère périodiquement des HP.
 

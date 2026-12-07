@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Augmente Intelligence / [[Att.Mag]] de
+|fx3magn = 3%
+|fx3pLvl = +3%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -50,6 +55,10 @@
 |1fx2 = 30s
 |2fx2 = 30s
 |3fx2 = 30s
+|0fx3 = Augmente Intelligence / [[Att.Mag]] de
+|1fx3 = 3%
+|2fx3 = 6%
+|3fx3 = 9%
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = 

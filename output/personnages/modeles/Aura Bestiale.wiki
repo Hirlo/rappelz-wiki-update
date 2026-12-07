@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura Bestiale<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente considérablement les statistiques des créatures se trouvant dans l'aura (Atq., Atq. Mag., HP/MP Max.).<BR><#ffffff><size:6><BR><size:10><#ffffcc><#ffffff><BR><size:6><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
-|fx1pLvl = +0
-|fx1card = +3min
+|fx1desc = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse de
+|fx1magn = 7
+|fx1pLvl = +4
+|fx1card = +2
+
+|fx2desc = Augmente Chance de
+|fx2magn = 0.6
+|fx2pLvl = +0.6
+|fx2card = +0.3
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0
+|fx3card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -61,6 +71,30 @@
 | 8mp = 1640
 | 9mp = 1670
 |10mp = 1700
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse de
+|1fx1 = 7
+|2fx1 = 11
+|3fx1 = 15
+|4fx1 = 19
+|5fx1 = 23
+|6fx1 = 27
+|7fx1 = 31
+|8fx1 = 35
+|9fx1 = 39
+|10fx1 = 43
+|0fx2 = Augmente Chance de
+|1fx2 = 0.6
+|2fx2 = 1.2
+|3fx2 = 1.8
+|4fx2 = 2.4
+|5fx2 = 3
+|6fx2 = 3.6
+|7fx2 = 4.2
+|8fx2 = 4.8
+|9fx2 = 5.4
+|10fx2 = 6
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = [[Convergence d'Intelligence]] Lv1

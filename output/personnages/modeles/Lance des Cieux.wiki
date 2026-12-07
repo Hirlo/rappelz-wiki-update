@@ -6,7 +6,7 @@
 |cool = 25s
 |durn = 10s
 
-|tick = 
+|tick = 2s
 |rnge = 20
 |desc = Frappe la cible à l'aide d'une lance de lumière.
 

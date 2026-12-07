@@ -26,6 +26,11 @@
 |fx1pLvl = +2%
 |fx1card = 
 
+|fx2desc = Augmente Vitalité de
+|fx2magn = 6%
+|fx2pLvl = +1%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 96%
 |9fx1 = 98%
 |10fx1 = 100%
+|0fx2 = Augmente Vitalité de
+|1fx2 = 6%
+|2fx2 = 7%
+|3fx2 = 8%
+|4fx2 = 9%
+|5fx2 = 10%
+|6fx2 = 11%
+|7fx2 = 12%
+|8fx2 = 13%
+|9fx2 = 14%
+|10fx2 = 15%
 
 <!-- prérequis par classe -->
 |preSkill.Sentinelle = [[Energie de Mana]] Lv1

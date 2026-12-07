@@ -6,7 +6,7 @@
 |cool = 30s
 |durn = 12s
 
-|tick = 
+|tick = 2s
 |rnge = 30
 |desc = Rétablit périodiquement les HP de toutes les créatures à portée.
 
@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Noble Rétablissement<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Rétablit périodiquement les HP de toutes les créatures à portée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 12s
+|fx1desc = Soin HP / 2s ([[Att.Mag]] ×)
+|fx1magn = 30%
 |fx1pLvl = +0
-|fx1card = +0.7s
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 30s
-|fx2pLvl = +nans
+|fx2desc = Soin HP fixe / 2s
+|fx2magn = 28 HP
+|fx2pLvl = +28 HP
 |fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 12s
+|fx3pLvl = +0
+|fx3card = +0.7s
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +76,30 @@
 | 8mp = 1260
 | 9mp = 1280
 |10mp = 1300
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Soin HP / 2s ([[Att.Mag]] ×)
+|1fx1 = 30%
+|2fx1 = 30%
+|3fx1 = 30%
+|4fx1 = 30%
+|5fx1 = 30%
+|6fx1 = 30%
+|7fx1 = 30%
+|8fx1 = 30%
+|9fx1 = 30%
+|10fx1 = 30%
+|0fx2 = Soin HP fixe / 2s
+|1fx2 = 28 HP
+|2fx2 = 56 HP
+|3fx2 = 84 HP
+|4fx2 = 112 HP
+|5fx2 = 140 HP
+|6fx2 = 168 HP
+|7fx2 = 196 HP
+|8fx2 = 224 HP
+|9fx2 = 252 HP
+|10fx2 = 280 HP
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Maître de l'Infini]] Lv1

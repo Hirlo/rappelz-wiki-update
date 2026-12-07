@@ -6,7 +6,7 @@
 |cool = 1min
 |durn = 9s
 
-|tick = 
+|tick = 1s
 |rnge = 20
 |desc = Invoque une tempête de feu qui inflige une grande quantité de dégâts à la cible et des dégâts sur le temps aux ennemis qui l'entourent.
 

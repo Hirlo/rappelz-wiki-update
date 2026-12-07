@@ -6,7 +6,7 @@
 |cool = 15s
 |durn = 10s
 
-|tick = 
+|tick = 2s
 |rnge = 
 |desc = requires dual swords;4 strikes
 

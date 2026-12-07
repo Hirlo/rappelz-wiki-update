@@ -26,6 +26,11 @@
 |fx1pLvl = +60%
 |fx1card = 
 
+|fx2desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx2magn = 10.5%
+|fx2pLvl = +3.5%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +46,10 @@
 |1fx1 = 220%
 |2fx1 = 280%
 |3fx1 = 340%
+|0fx2 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx2 = 10.5%
+|2fx2 = 14%
+|3fx2 = 17.5%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = 

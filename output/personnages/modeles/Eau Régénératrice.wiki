@@ -6,7 +6,7 @@
 |cool = 1.5s
 |durn = 22s
 
-|tick = 
+|tick = 3s
 |rnge = 20
 |desc = [[HOT]] for target
 

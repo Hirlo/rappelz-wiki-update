@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Bénédiction<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Force, la Vitalité, l'Intelligence, la Sagesse, l'Attaque, l'Attaque Magique, la Défense et la Défense Magique de la créature ciblée et celles à proximité. Ne se cumule pas avec d'autres capacité de stimulation. <#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30min
-|fx1pLvl = +0
-|fx1card = +3min
+|fx1desc = Augmente Force / Vitalité / Intelligence / Sagesse de
+|fx1magn = 11
+|fx1pLvl = +1
+|fx1card = +0.5
+
+|fx2desc = Augmente [[Att.Phys]] / [[Att.Mag]] / [[Déf.Phys]] / [[Déf.Mag]] de
+|fx2magn = 55
+|fx2pLvl = +5
+|fx2card = +2.5
+
+|fx3desc = Durée
+|fx3magn = 30min
+|fx3pLvl = +0
+|fx3card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -46,6 +56,20 @@
 | 3mp = 1490
 | 4mp = 1520
 | 5mp = 1550
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Force / Vitalité / Intelligence / Sagesse de
+|1fx1 = 11
+|2fx1 = 12
+|3fx1 = 13
+|4fx1 = 14
+|5fx1 = 15
+|0fx2 = Augmente [[Att.Phys]] / [[Att.Mag]] / [[Déf.Phys]] / [[Déf.Mag]] de
+|1fx2 = 55
+|2fx2 = 60
+|3fx2 = 65
+|4fx2 = 70
+|5fx2 = 75
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Créature Eclair]] Lv1

@@ -31,6 +31,16 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Soin MP / 2s ([[Att.Mag]] ×)
+|fx3magn = 3%
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Soin MP fixe / 2s
+|fx4magn = 10 MP
+|fx4pLvl = +10 MP
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 
@@ -42,6 +52,10 @@
 |1fx1 = 100%
 |0fx2 = Durée de l'effet
 |1fx2 = 10s
+|0fx3 = Soin MP / 2s ([[Att.Mag]] ×)
+|1fx3 = 3%
+|0fx4 = Soin MP fixe / 2s
+|1fx4 = 10 MP
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Masque Magique]] Lv2

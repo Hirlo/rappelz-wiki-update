@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magie Perforante<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-bienfait d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la pénétration des dégâts et des dégâts magiques lorsque vous utilisez des attaques magiques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 30s
+|fx1desc = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|fx1magn = 30%
 |fx1pLvl = +0
-|fx1card = +1s
+|fx1card = 
+
+|fx2desc = Durée
+|fx2magn = 30s
+|fx2pLvl = +0
+|fx2card = +1s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +39,10 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1310
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Vitesse d'incantation / Vitesse de déplacement de
+|1fx1 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Créature Magique]] Lv2

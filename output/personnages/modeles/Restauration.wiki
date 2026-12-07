@@ -6,7 +6,7 @@
 |cool = 1s
 |durn = 31s
 
-|tick = 
+|tick = 3s
 |rnge = 30
 |desc = Restaure instantanément un certain pourcentage des [[HP]] de la cible et lui permet de se régénérer sur le temps.
 

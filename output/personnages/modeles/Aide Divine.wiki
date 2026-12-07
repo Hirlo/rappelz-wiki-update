@@ -26,6 +26,11 @@
 |fx1pLvl = +1.5%
 |fx1card = 
 
+|fx2desc = Augmente [[Att.Mag]] de
+|fx2magn = 15%
+|fx2pLvl = +10%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 17%
 |9fx1 = 18.5%
 |10fx1 = 20%
+|0fx2 = Augmente [[Att.Mag]] de
+|1fx2 = 15%
+|2fx2 = 25%
+|3fx2 = 35%
+|4fx2 = 45%
+|5fx2 = 55%
+|6fx2 = 65%
+|7fx2 = 75%
+|8fx2 = 85%
+|9fx2 = 95%
+|10fx2 = 105%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv1

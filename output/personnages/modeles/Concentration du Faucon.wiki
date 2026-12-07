@@ -26,6 +26,11 @@
 |fx1pLvl = +2
 |fx1card = 
 
+|fx2desc = Augmente Taux critique de
+|fx2magn = 130%
+|fx2pLvl = +30%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 16
 |9fx1 = 18
 |10fx1 = 20
+|0fx2 = Augmente Taux critique de
+|1fx2 = 130%
+|2fx2 = 160%
+|3fx2 = 190%
+|4fx2 = 220%
+|5fx2 = 250%
+|6fx2 = 280%
+|7fx2 = 310%
+|8fx2 = 340%
+|9fx2 = 370%
+|10fx2 = 400%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = [[Instinct Sauvage]] Lv1

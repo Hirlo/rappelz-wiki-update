@@ -26,6 +26,16 @@
 |fx1pLvl = +13.5%
 |fx1card = 
 
+|fx2desc = Augmente Régénération MP de
+|fx2magn = 30%
+|fx2pLvl = +30%
+|fx2card = 
+
+|fx3desc = Augmente Vitesse de déplacement de
+|fx3magn = 7.5%
+|fx3pLvl = +7.5%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -41,6 +51,14 @@
 |1fx1 = 13.5%
 |2fx1 = 27%
 |3fx1 = 40.5%
+|0fx2 = Augmente Régénération MP de
+|1fx2 = 30%
+|2fx2 = 60%
+|3fx2 = 90%
+|0fx3 = Augmente Vitesse de déplacement de
+|1fx3 = 7.5%
+|2fx3 = 15%
+|3fx3 = 22.5%
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = 

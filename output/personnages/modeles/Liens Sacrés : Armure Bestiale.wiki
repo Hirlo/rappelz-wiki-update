@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Augmente [[Déf.Phys]] de
+|fx3magn = 6%
+|fx3pLvl = +6%
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -78,6 +83,17 @@
 |8fx2 = 60s
 |9fx2 = 60s
 |10fx2 = 60s
+|0fx3 = Augmente [[Déf.Phys]] de
+|1fx3 = 6%
+|2fx3 = 12%
+|3fx3 = 18%
+|4fx3 = 24%
+|5fx3 = 30%
+|6fx3 = 36%
+|7fx3 = 42%
+|8fx3 = 48%
+|9fx3 = 54%
+|10fx3 = 60%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = [[Unité Séculaire]] Lv1

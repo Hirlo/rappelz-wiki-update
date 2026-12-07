@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Acuité<Shadow stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque, l'Agilité et la Dextérité. Affecte l'ensemble du groupe et les créatures.<#ffffff><BR><size:10><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 1h
-|fx1pLvl = +0
-|fx1card = +1min
+|fx1desc = Augmente [[Att.Phys]] de
+|fx1magn = 3%
+|fx1pLvl = +1%
+|fx1card = 
+
+|fx2desc = Augmente Dextérité / Agilité de
+|fx2magn = 12%
+|fx2pLvl = +1%
+|fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 1h
+|fx3pLvl = +0
+|fx3card = +1min
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +44,12 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 670
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[Att.Phys]] de
+|1fx1 = 3%
+|0fx2 = Augmente Dextérité / Agilité de
+|1fx2 = 12%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = [[Volonté d'Acier]] Lv2

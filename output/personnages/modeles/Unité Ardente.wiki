@@ -6,7 +6,7 @@
 |cool = 10s
 |durn = 10s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = Inflige d'importants dégâts de Feu et de Terre sur le temps.
 
@@ -21,10 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité de Terre et de Feu<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige d'importants dégâts de Feu et de Terre sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 10s
+|fx1desc = Dégâts périodiques / 1s (×)
+|fx1magn = 340%
 |fx1pLvl = +0
-|fx1card = +0.3s
+|fx1card = 
+
+|fx2desc = Dégâts périodiques fixes / 1s
+|fx2magn = 200
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 10s
+|fx3pLvl = +0
+|fx3card = +0.3s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -34,6 +44,12 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1400
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts périodiques / 1s (×)
+|1fx1 = 340%
+|0fx2 = Dégâts périodiques fixes / 1s
+|1fx2 = 200
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Jugement Dernier]] Lv2

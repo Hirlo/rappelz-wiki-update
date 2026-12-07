@@ -4,7 +4,7 @@
 - **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
   - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **346**
   - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **30**
-  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **71**
+  - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **63**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
 |---:|---|---|---|---|---|
@@ -221,7 +221,7 @@
 | 3037 | Etincelle Glacée | Cold Bolt | existant_maj | wiki_us_2026-05-08 | `Etincelle Glacée.wiki` |
 | 1157 | Expert de l'Arbalète | Cross Bow Expert | existant_maj | rdb_only | `Expert de l'Arbalète.wiki` |
 | 31209 | Expert de l'Esquive | Lightning Reflexes | existant_maj | rdb_inferred | `Expert de l'Esquive.wiki` |
-| 31218 | Expert de la Chasse | Stopping Power | existant_maj | rdb_only | `Expert de la Chasse.wiki` |
+| 31218 | Expert de la Chasse | Stopping Power | existant_maj | rdb_inferred | `Expert de la Chasse.wiki` |
 | 1151 | Expert des Armes à Deux Mains | Two-Handed Sword Expert | existant_maj | wiki_us_2026-05-09 | `Expert des Armes à Deux Mains.wiki` |
 | 61010 | Expert des Doubles Armes | Dual Blade Expert | existant_maj | wiki_us_2026-05-30 | `Expert des Doubles Armes.wiki` |
 | 1181 | Expert des Doubles Epées | Dual Sword Expert | existant_maj | wiki_us_2026-05-09 | `Expert des Doubles Epées.wiki` |
@@ -305,7 +305,7 @@
 | 50401 | Grâce de Gaïa | Grace | existant_maj | wiki_us_2026-05-09 | `Grâce de Gaïa.wiki` |
 | 31324 | Guerrier du Temps | Chrono Shift | existant_maj | rdb_inferred | `Guerrier du Temps.wiki` |
 | 31325 | Guerrier du Temps Renforcé | Temporal Mastery | existant_maj | rdb_only | `Guerrier du Temps Renforcé.wiki` |
-| 21216 | Guide de Lumière | Guiding Light | existant_maj | rdb_only | `Guide de Lumière.wiki` |
+| 21216 | Guide de Lumière | Guiding Light | existant_maj | rdb_inferred | `Guide de Lumière.wiki` |
 | 63204 | Guérison Massive | Mass Healing | existant_maj | wiki_us_2026-05-09 | `Guérison Massive.wiki` |
 | 21502 | Guérison Néophyte | Rejuvenating Roar | existant_maj | rdb_inferred | `Guérison Néophyte.wiki` |
 | 21503 | Guérison Néophyte Renforcée | Feral Aspect | existant_maj | rdb_only | `Guérison Néophyte Renforcée.wiki` |
@@ -339,7 +339,7 @@
 | 31323 | Inversion du Temps | Time Lapse | existant_maj | rdb_inferred | `Inversion du Temps.wiki` |
 | 1881 | Invocation Double | Dual Summoning | existant_maj | wiki_us_2026-05-09 | `Invocation Double.wiki` |
 | 4001 | Invocation de Créature | Summon Creature | existant_maj | wiki_us_2026-05-09 | `Invocation de Créature.wiki` |
-| 41310 | Jugement Dernier | Flamemonger | existant_maj | rdb_only | `Jugement Dernier.wiki` |
+| 41310 | Jugement Dernier | Flamemonger | existant_maj | rdb_inferred | `Jugement Dernier.wiki` |
 | 2068 | Jugement Divin | Judgment of Heaven | existant_maj | wiki_us_2026-05-09 | `Jugement Divin.wiki` |
 | 63011 | Jugement de la Déesse | Judgment of the Goddess | existant_maj | wiki_us_2026-05-09 | `Jugement de la Déesse.wiki` |
 | 21111 | Lame Mystérieuse | Devout Fury | existant_maj | rdb_inferred | `Lame Mystérieuse.wiki` |
@@ -353,7 +353,7 @@
 | 63004 | Lance des Cieux | Heaven's Spear | existant_maj | wiki_us_2026-05-09 | `Lance des Cieux.wiki` |
 | 21402 | Libération Divine | Brilliant Harmony | existant_maj | rdb_inferred | `Libération Divine.wiki` |
 | 21403 | Libération Divine Renforcée | Dignity | existant_maj | rdb_only | `Libération Divine Renforcée.wiki` |
-| 21508 | Lien Sacré | Holy Link | existant_maj | rdb_only | `Lien Sacré.wiki` |
+| 21508 | Lien Sacré | Holy Link | existant_maj | rdb_inferred | `Lien Sacré.wiki` |
 | 21208 | Liens Sacrés : Armure Bestiale | Frantic Defense | existant_maj | rdb_inferred | `Liens Sacrés : Armure Bestiale.wiki` |
 | 21207 | Liens Sacrés : Croyance Ultime | Desperate Deflection | existant_maj | rdb_inferred | `Liens Sacrés : Croyance Ultime.wiki` |
 | 21209 | Liens Sacrés : Destin Scellé | Reckless Vivacity | existant_maj | rdb_inferred | `Liens Sacrés : Destin Scellé.wiki` |
@@ -395,7 +395,7 @@
 | 21525 | Maîtrise de Bénédiction | Trait Mastery | existant_maj | rdb_inferred | `Maîtrise de Bénédiction.wiki` |
 | 49015 | Maîtrise de Compétence Passive Aléatoire 1 | Master Random Passive Skill 1 | nouveau | rdb_only | `Maîtrise de Compétence Passive Aléatoire 1.wiki` |
 | 49000 | Maîtrise de Compétence Passive Aléatoire 2 | Master Random Passive Skill 2 | nouveau | rdb_only | `Maîtrise de Compétence Passive Aléatoire 2.wiki` |
-| 21109 | Maîtrise de Défense | Sacred Aegis | existant_maj | rdb_only | `Maîtrise de Défense.wiki` |
+| 21109 | Maîtrise de Défense | Sacred Aegis | existant_maj | rdb_inferred | `Maîtrise de Défense.wiki` |
 | 21126 | Maîtrise de Force | Stalwart | existant_maj | rdb_inferred | `Maîtrise de Force.wiki` |
 | 61017 | Maîtrise de Longue Portée Accélérée | Archery Training | existant_maj | wiki_us_2026-05-08 | `Maîtrise de Longue Portée Accélérée.wiki` |
 | 21524 | Maîtrise de Résistance | Defense Mastery | existant_maj | rdb_inferred | `Maîtrise de Résistance.wiki` |
@@ -424,7 +424,7 @@
 | 21506 | Noble Rétablissement | Mass Soothing | existant_maj | rdb_inferred | `Noble Rétablissement.wiki` |
 | 31408 | Nuage de Faiblesse | Void Swarm | existant_maj | rdb_only | `Nuage de Faiblesse.wiki` |
 | 63202 | Offrande Céleste | Celestial Offering | existant_maj | wiki_us_2026-05-08 | `Offrande Céleste.wiki` |
-| 31301 | Ombre des Apôtres | Apostle of Darkness | existant_maj | rdb_only | `Ombre des Apôtres.wiki` |
+| 31301 | Ombre des Apôtres | Apostle of Darkness | existant_maj | rdb_inferred | `Ombre des Apôtres.wiki` |
 | 62012 | Onde de Choc Animale | Beast Shockwave | existant_maj | wiki_us_2026-05-08 | `Onde de Choc Animale.wiki` |
 | 2624 | Oubli | Oblivion | existant_maj | wiki_us_2026-05-24 | `Oubli.wiki` |
 | 64805 | Pacte d'Outre-tombe | Might of the Underworld | existant_maj | wiki_us_2026-05-09 | `Pacte d'Outre-tombe.wiki` |
@@ -589,7 +589,7 @@
 | 3602 | Tremblements du Vent | Windy Shackle | existant_maj | wiki_us_2026-05-09 | `Tremblements du Vent.wiki` |
 | 3614 | Tremblements du Vent Puissant | Wide Windy Shackles | existant_maj | wiki_us_2026-05-09 | `Tremblements du Vent Puissant.wiki` |
 | 2032 | Triple Assaut | Dark Strike | existant_maj | wiki_us_2026-05-23 | `Triple Assaut.wiki` |
-| 21310 | Trou Noir | Vortex Magic | existant_maj | rdb_only | `Trou Noir.wiki` |
+| 21310 | Trou Noir | Vortex Magic | existant_maj | rdb_inferred | `Trou Noir.wiki` |
 | 2078 | Turbulence Pourpre | Crimson Turbulence | existant_maj | wiki_us_2026-05-08 | `Turbulence Pourpre.wiki` |
 | 41108 | Ténacité Naturelle | Final Defense | existant_maj | rdb_inferred | `Ténacité Naturelle.wiki` |
 | 31402 | Ténèbres Immortelles | Soul Plague | existant_maj | rdb_inferred | `Ténèbres Immortelles.wiki` |
@@ -610,7 +610,7 @@
 | 2620 | Visée | Defect Aiming | existant_maj | wiki_us_2026-05-08 | `Visée.wiki` |
 | 63432 | Vitesse de la Lumière | Light Speed | existant_maj | wiki_us_2026-05-09 | `Vitesse de la Lumière.wiki` |
 | 3423 | Vitesse du Vent | Speed of the Wind | existant_maj | wiki_us_2026-05-09 | `Vitesse du Vent.wiki` |
-| 31526 | Vivacité Bestiale | Order of Alacrity | existant_maj | rdb_only | `Vivacité Bestiale.wiki` |
+| 31526 | Vivacité Bestiale | Order of Alacrity | existant_maj | rdb_inferred | `Vivacité Bestiale.wiki` |
 | 50201 | Vivacité Sinistre | Asuran Haste | existant_maj | wiki_us_2026-05-16 | `Vivacité Sinistre.wiki` |
 | 21309 | Voie de l'Erudit | Refreshing Triumph | existant_maj | rdb_inferred | `Voie de l'Erudit.wiki` |
 | 21303 | Voie de l'Erudit Renforcée | Sustained Restoration | existant_maj | rdb_only | `Voie de l'Erudit Renforcée.wiki` |

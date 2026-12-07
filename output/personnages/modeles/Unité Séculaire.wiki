@@ -26,6 +26,21 @@
 |fx1pLvl = +0
 |fx1card = 
 
+|fx2desc = Augmente Force de
+|fx2magn = 36%
+|fx2pLvl = +6%
+|fx2card = +2%
+
+|fx3desc = Augmente [[Att.Phys]] de
+|fx3magn = 16%
+|fx3pLvl = +6%
+|fx3card = +2%
+
+|fx4desc = Augmente [[Déf.Mag]] de
+|fx4magn = 1.2%
+|fx4pLvl = +1.2%
+|fx4card = +0.4%
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -46,6 +61,18 @@
 |1fx1 = 5.5 MP
 |2fx1 = 5.5 MP
 |3fx1 = 5.5 MP
+|0fx2 = Augmente Force de
+|1fx2 = 36%
+|2fx2 = 42%
+|3fx2 = 48%
+|0fx3 = Augmente [[Att.Phys]] de
+|1fx3 = 16%
+|2fx3 = 22%
+|3fx3 = 28%
+|0fx4 = Augmente [[Déf.Mag]] de
+|1fx4 = 1.2%
+|2fx4 = 2.4%
+|3fx4 = 3.6%
 
 <!-- prérequis par classe -->
 |preSkill.Héros = 

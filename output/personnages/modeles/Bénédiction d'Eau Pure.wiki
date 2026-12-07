@@ -31,6 +31,16 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Soin HP / 3s ([[Att.Mag]] ×)
+|fx3magn = 0.1%
+|fx3pLvl = +0.1%
+|fx3card = 
+
+|fx4desc = Soin HP fixe / 3s
+|fx4magn = 1 HP
+|fx4pLvl = +1 HP
+|fx4card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -50,6 +60,14 @@
 |1fx2 = 16s
 |2fx2 = 16s
 |3fx2 = 16s
+|0fx3 = Soin HP / 3s ([[Att.Mag]] ×)
+|1fx3 = 0.1%
+|2fx3 = 0.2%
+|3fx3 = 0.3%
+|0fx4 = Soin HP fixe / 3s
+|1fx4 = 1 HP
+|2fx4 = 2 HP
+|3fx4 = 3 HP
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = 

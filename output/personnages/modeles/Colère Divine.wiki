@@ -6,7 +6,7 @@
 |cool = 5min
 |durn = 5s
 
-|tick = 
+|tick = 3s
 |rnge = 16
 |desc = Annule les bienfaits de la créature ciblée et des créatures qui l'entourent.
 

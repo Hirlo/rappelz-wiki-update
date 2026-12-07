@@ -6,7 +6,7 @@
 |cool = 20s
 |durn = 10s
 
-|tick = 
+|tick = 1s
 |rnge = 20
 |desc = affects enemies within [[AOE]] range of ''?target?''
 

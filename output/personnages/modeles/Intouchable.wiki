@@ -26,6 +26,16 @@
 |fx1pLvl = +0
 |fx1card = -10 MP
 
+|fx2desc = Augmente [[HP Max]] de
+|fx2magn = 320%
+|fx2pLvl = +20%
+|fx2card = +10%
+
+|fx3desc = Augmente Esquive de
+|fx3magn = 14%
+|fx3pLvl = +4%
+|fx3card = +2%
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -50,6 +60,16 @@
 |2fx1 = 250 MP
 |3fx1 = 250 MP
 |4fx1 = 250 MP
+|0fx2 = Augmente [[HP Max]] de
+|1fx2 = 320%
+|2fx2 = 340%
+|3fx2 = 360%
+|4fx2 = 380%
+|0fx3 = Augmente Esquive de
+|1fx3 = 14%
+|2fx3 = 18%
+|3fx3 = 22%
+|4fx3 = 26%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Prière de Surate]] Lv1

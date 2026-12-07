@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pénitence<Slayer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Esquive et le max HP pour une courte durée. Activable uniquement lorsque l'effet Prière de Surate est cumulé 7 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 15min
-|fx1pLvl = +100s
-|fx1card = +1min
+|fx1desc = Augmente [[HP Max]] de
+|fx1magn = 29.5%
+|fx1pLvl = +0
+|fx1card = +0.5%
 
-|fx2desc = Temps de recharge
-|fx2magn = 110s
-|fx2pLvl = +nans
-|fx2card = 
+|fx2desc = Augmente Esquive de
+|fx2magn = 19.5%
+|fx2pLvl = +0
+|fx2card = +0.5%
+
+|fx3desc = Durée
+|fx3magn = 15min
+|fx3pLvl = +100s
+|fx3card = +1min
+
+|fx4desc = Temps de recharge
+|fx4magn = 110s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +76,30 @@
 | 8mp = 690
 | 9mp = 720
 |10mp = 750
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente [[HP Max]] de
+|1fx1 = 29.5%
+|2fx1 = 29.5%
+|3fx1 = 29.5%
+|4fx1 = 29.5%
+|5fx1 = 29.5%
+|6fx1 = 29.5%
+|7fx1 = 29.5%
+|8fx1 = 29.5%
+|9fx1 = 29.5%
+|10fx1 = 29.5%
+|0fx2 = Augmente Esquive de
+|1fx2 = 19.5%
+|2fx2 = 19.5%
+|3fx2 = 19.5%
+|4fx2 = 19.5%
+|5fx2 = 19.5%
+|6fx2 = 19.5%
+|7fx2 = 19.5%
+|8fx2 = 19.5%
+|9fx2 = 19.5%
+|10fx2 = 19.5%
 
 <!-- prérequis par classe -->
 |preSkill.Exécuteur = [[Prière de Surate]] Lv1

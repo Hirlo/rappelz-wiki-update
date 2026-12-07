@@ -31,6 +31,11 @@
 |fx2pLvl = +0
 |fx2card = 
 
+|fx3desc = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|fx3magn = 360
+|fx3pLvl = +360
+|fx3card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -78,6 +83,17 @@
 |8fx2 = 8s
 |9fx2 = 8s
 |10fx2 = 8s
+|0fx3 = Augmente [[Att.Phys]] / [[Att.Mag]] de
+|1fx3 = 360
+|2fx3 = 720
+|3fx3 = 1080
+|4fx3 = 1440
+|5fx3 = 1800
+|6fx3 = 2160
+|7fx3 = 2520
+|8fx3 = 2880
+|9fx3 = 3240
+|10fx3 = 3600
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Créature Magique]] Lv1

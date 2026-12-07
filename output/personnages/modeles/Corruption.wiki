@@ -6,7 +6,7 @@
 |cool = 30s
 |durn = 13s
 
-|tick = 
+|tick = 2s
 |rnge = 16
 |desc = Attack spell that deals [[Shade]] [[DOT]] [[damage]] to the target.
 

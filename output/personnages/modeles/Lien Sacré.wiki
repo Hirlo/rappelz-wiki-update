@@ -19,7 +19,13 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: rdb_only | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lien Sacré<Maestro 9.6> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Force Critique de la créature en fonction de celle de son maître.<BR><size:6><BR><size:10><#ffffcc> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lien Sacré<Maestro 9.6> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Force Critique de la créature en fonction de celle de son maître.<BR><size:6><BR><size:10><#ffffcc> -->
+<!-- effets incrémentaux -->
+|fx1desc = Augmente Taux régénération MP de
+|fx1magn = 15%
+|fx1pLvl = +5%
+|fx1card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -31,6 +37,13 @@
 | 2jp = 1314000
 | 3jp = 4586000
 | 4jp = 15997000
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Augmente Taux régénération MP de
+|1fx1 = 15%
+|2fx1 = 20%
+|3fx1 = 25%
+|4fx1 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Créature Eclair]] Lv1

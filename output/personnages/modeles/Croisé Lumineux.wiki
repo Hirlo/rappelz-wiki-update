@@ -6,7 +6,7 @@
 |cool = 15s
 |durn = 10s
 
-|tick = 
+|tick = 1s
 |rnge = 20
 |desc = Projette une croix lumineuse sur la cible et les ennemis qui l'entourent.
 

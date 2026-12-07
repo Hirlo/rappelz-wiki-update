@@ -6,7 +6,7 @@
 |cool = 2s
 |durn = 12s
 
-|tick = 
+|tick = 2s
 |rnge = 16
 |desc = Inflige des dégâts d'Ombre sur le temps. La Vitesse d'Incantation de la compétence diminue en fonction de son niveau.Peut être cumulé jusqu'à 5 fois.
 
@@ -21,15 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force de l'Ombre<Fiend(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts d'Ombre sur le temps. La Vitesse d'Incantation de la compétence diminue en fonction de son niveau.<br>Peut être cumulé jusqu'à 5 fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 12s
+|fx1desc = Dégâts périodiques / 2s (×)
+|fx1magn = 160%
 |fx1pLvl = +0
-|fx1card = +0.4s
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 2s
+|fx2desc = Dégâts périodiques fixes / 2s
+|fx2magn = 300
 |fx2pLvl = +0
-|fx2card = -3.0%
+|fx2card = 
+
+|fx3desc = Durée
+|fx3magn = 12s
+|fx3pLvl = +0
+|fx3card = +0.4s
+
+|fx4desc = Temps de recharge
+|fx4magn = 2s
+|fx4pLvl = +0
+|fx4card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -66,6 +76,30 @@
 | 8mp = 136
 | 9mp = 153
 |10mp = 170
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts périodiques / 2s (×)
+|1fx1 = 160%
+|2fx1 = 160%
+|3fx1 = 160%
+|4fx1 = 160%
+|5fx1 = 160%
+|6fx1 = 160%
+|7fx1 = 160%
+|8fx1 = 160%
+|9fx1 = 160%
+|10fx1 = 160%
+|0fx2 = Dégâts périodiques fixes / 2s
+|1fx2 = 300
+|2fx2 = 300
+|3fx2 = 300
+|4fx2 = 300
+|5fx2 = 300
+|6fx2 = 300
+|7fx2 = 300
+|8fx2 = 300
+|9fx2 = 300
+|10fx2 = 300
 
 <!-- prérequis par classe -->
 |preSkill.Nécromancien = [[Frayeur Eternelle]] Lv1

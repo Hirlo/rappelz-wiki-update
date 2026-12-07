@@ -67,30 +67,29 @@ def parse_tenacity_rdb(path: Path) -> dict[int, dict]:
     # Let's check: 80 + 160 = 240, 240 + 316 = 556 (too big by 4).
     # So StateInfo is 236 bytes => double is at offset 76 (4-byte aligned, #pragma pack(4)!) -> 76 + 160 = 236!
     # 236 + 316 = 552!
-    fmt = "<iiib3xiiiibbbxhiiiffiii20di256s14i"
-    # Verify exact size
-    if struct.calcsize(fmt) != 552:
-        # Check exact alignment: 12 + 1+3 + 20 + 3+1+2 + 2 + 32 + 160 + 4 + 256 + 56 = 552
-        fmt = "<iiib3xiiiiibbbxh2xiiiffiii20di256s14i"
-    assert struct.calcsize(fmt) == 552, f"tenacity fmt size {struct.calcsize(fmt)} != 552"
-
     states = {}
     for i in range(count):
-        vals = struct.unpack_from(fmt, body, i * 552)
-        sid = vals[0]
-        name_id = vals[1]
-        tooltip_id = vals[2]
-        is_harmful = vals[3]
-        fire_interval = vals[14]
-        effect_type = vals[20]
-        fvalues = [round(v, 4) for v in vals[21:41]]
-        icon_file = vals[42].split(b"\x00", 1)[0].decode("latin1", errors="replace")
+        rec = body[i * 552:(i + 1) * 552]
+        sid, name_id, tooltip_id = struct.unpack_from("<3i", rec, 0)
+        is_harmful = rec[12]
+        base_effect_id, fire_interval_s, elemental_type = struct.unpack_from("<3i", rec, 44)
+        amp_base, amp_per = struct.unpack_from("<2f", rec, 56)
+        add_base, add_per = struct.unpack_from("<2i", rec, 64)
+        effect_type = struct.unpack_from("<i", rec, 72)[0]
+        fvalues = [round(v, 5) for v in struct.unpack_from("<20d", rec, 80)]
+        icon_file = rec[244:500].split(b"\x00", 1)[0].decode("latin1", errors="replace")
         states[sid] = {
             "id": sid,
             "name_id": name_id,
             "tooltip_id": tooltip_id,
             "is_harmful": is_harmful,
-            "fire_interval_cs": fire_interval,
+            "base_effect_id": base_effect_id,
+            "fire_interval_cs": fire_interval_s * 100,
+            "elemental_type": elemental_type,
+            "amp_base": amp_base,
+            "amp_per": amp_per,
+            "add_base": add_base,
+            "add_per": add_per,
             "effect_type": effect_type,
             "fvalue": fvalues,
             "icon_file": icon_file,
@@ -307,7 +306,7 @@ def fmt_num(x: float) -> str:
     return str(int(round(x))) if abs(x - round(x)) < 1e-3 else f"{x:.2f}".rstrip("0").rstrip(".")
 
 
-def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int) -> tuple[list[dict], dict[str, str]]:
+def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_id: dict | None = None) -> tuple[list[dict], dict[str, str]]:
     """
     Infer fx1..fx6 incremental blocks + 0fx1..Nfx6 cumulative values directly from
     db_skill.rdb (effect_type, var[0..19], delays) and db_tenacity.rdb (state fvalue[0..19]).
@@ -331,16 +330,19 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int) -> tuple[l
             val = lv1_val + per_lv * (lv - 1)
             cum[f"{lv}fx{idx}"] = f"{fmt_num(val)}{suf}"
 
-    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022, 32301, 32302)
+    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022, 32301, 32302) — all slots (0, 3, 6, 9)
     if et in (3, 4, 10021, 10022, 32301, 32302):
-        stat_name = decode_stat_mask(v[0])
-        if stat_name and (abs(v[1]) > 1e-6 or abs(v[2]) > 1e-6):
-            is_amp = et in (4, 10022) or (abs(v[1]) < 5 and abs(v[2]) < 2 and (v[1] != int(v[1]) or v[2] != int(v[2])))
-            mult = 100.0 if is_amp else 1.0
-            lv1 = (v[1] + v[2]) * mult
-            plv = v[2] * mult
-            verb = "Augmente" if lv1 >= 0 else "Réduit"
-            add_block(f"{verb} {stat_name} de", abs(lv1), abs(plv), is_pct=is_amp)
+        for offset in (0, 3, 6, 9):
+            if offset + 2 >= len(v):
+                break
+            stat_name = decode_stat_mask(v[offset])
+            if stat_name and (abs(v[offset + 1]) > 1e-6 or abs(v[offset + 2]) > 1e-6):
+                is_amp = et in (4, 10022) or (abs(v[offset + 1]) < 5 and abs(v[offset + 2]) < 2 and (v[offset + 1] != int(v[offset + 1]) or v[offset + 2] != int(v[offset + 2])))
+                mult = 100.0 if is_amp else 1.0
+                lv1 = (v[offset + 1] + v[offset + 2]) * mult
+                plv = v[offset + 2] * mult
+                verb = "Augmente" if lv1 >= 0 else "Réduit"
+                add_block(f"{verb} {stat_name} de", abs(lv1), abs(plv), is_pct=is_amp)
 
     # 2. Weapon Mastery (10001)
     elif et == 10001 and (v[0] > 0 or v[1] > 0):
@@ -396,28 +398,85 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int) -> tuple[l
         elif v[4] > 0:
             add_block("Bonus principal", v[4] * 100.0, 0.0, is_pct=True)
 
-    # 5. State effects from db_tenacity.rdb (STATE_PARAMETER_INCREASE=1, STATE_PARAMETER_AMPLIFY=2)
-    if state and state["effect_type"] in (1, 2):
-        is_amp = (state["effect_type"] == 2)
-        mult = 100.0 if is_amp else 1.0
-        fv = state["fvalue"]
+    # 5. State effects from db_tenacity.rdb (direct state or proc state in v[0])
+    target_state = state
+    if not target_state and states_by_id and et in (10048, 10049, 10050, 10051, 10052, 10054, 10056, 32032) and v[0] > 0:
+        target_state = states_by_id.get(int(round(v[0])))
+
+    if target_state:
         slv_base = skill["state_level_base"]
         slv_per = skill["state_level_per_skl"]
         slv_card = skill["state_level_per_enhance"]
-        for offset in (0, 3, 6):
-            stat_name = decode_stat_mask(fv[offset])
-            if not stat_name:
-                continue
-            s_base = fv[offset + 1]
-            s_inc = fv[offset + 2]
-            if abs(s_base) < 1e-6 and abs(s_inc) < 1e-6:
-                continue
+        if not state:
+            # Proc state: state level usually scales with skill level (v[2] or 1)
+            slv_base = 0
+            slv_per = v[2] if (0 < v[2] <= 10) else 1.0
+            slv_card = 0.0
+
+        # 5a. Periodic HoT / DoT (base_effect_id 11=HP HoT, 12=MP HoT, 1..10=DoT)
+        beff = target_state.get("base_effect_id", 0)
+        tick_s = target_state.get("fire_interval_cs", 0) // 100
+        tick_lbl = f" / {tick_s}s" if tick_s > 0 else " / tick"
+        if beff in (11, 12):
+            res_lbl = "HP" if beff == 11 else "MP"
+            ab, ap = target_state.get("amp_base", 0.0), target_state.get("amp_per", 0.0)
+            db, dp = target_state.get("add_base", 0), target_state.get("add_per", 0)
             lv1_slv = slv_base + slv_per
-            lv1_val = (s_base + s_inc * lv1_slv) * mult
-            per_lv_val = (s_inc * slv_per) * mult
-            per_card_val = (s_inc * slv_card) * mult
-            verb = "Augmente" if lv1_val >= 0 else "Réduit"
-            add_block(f"{verb} {stat_name} de", abs(lv1_val), per_lv_val if lv1_val >= 0 else -per_lv_val, per_card_val if lv1_val >= 0 else -per_card_val, is_pct=is_amp)
+            if abs(ab) > 1e-6 or abs(ap) > 1e-6:
+                add_block(
+                    f"Soin {res_lbl}{tick_lbl} ([[Att.Mag]] ×)",
+                    (ab + ap * lv1_slv) * 100.0,
+                    (ap * slv_per) * 100.0,
+                    (ap * slv_card) * 100.0,
+                    is_pct=True,
+                )
+            if db != 0 or dp != 0:
+                add_block(
+                    f"Soin {res_lbl} fixe{tick_lbl}",
+                    db + dp * lv1_slv,
+                    dp * slv_per,
+                    dp * slv_card,
+                    unit=f" {res_lbl}",
+                )
+        elif 1 <= beff <= 10:
+            ab, ap = target_state.get("amp_base", 0.0), target_state.get("amp_per", 0.0)
+            db, dp = target_state.get("add_base", 0), target_state.get("add_per", 0)
+            lv1_slv = slv_base + slv_per
+            if abs(ab) > 1e-6 or abs(ap) > 1e-6:
+                add_block(
+                    f"Dégâts périodiques{tick_lbl} (×)",
+                    (ab + ap * lv1_slv) * 100.0,
+                    (ap * slv_per) * 100.0,
+                    (ap * slv_card) * 100.0,
+                    is_pct=True,
+                )
+            if db != 0 or dp != 0:
+                add_block(
+                    f"Dégâts périodiques fixes{tick_lbl}",
+                    db + dp * lv1_slv,
+                    dp * slv_per,
+                    dp * slv_card,
+                )
+
+        # 5b. Stat increase / amplify (STATE_PARAMETER_INCREASE=1, STATE_PARAMETER_AMPLIFY=2)
+        if target_state["effect_type"] in (1, 2):
+            is_amp = (target_state["effect_type"] == 2)
+            mult = 100.0 if is_amp else 1.0
+            fv = target_state["fvalue"]
+            for offset in (0, 3, 6):
+                stat_name = decode_stat_mask(fv[offset])
+                if not stat_name:
+                    continue
+                s_base = fv[offset + 1]
+                s_inc = fv[offset + 2]
+                if abs(s_base) < 1e-6 and abs(s_inc) < 1e-6:
+                    continue
+                lv1_slv = slv_base + slv_per
+                lv1_val = (s_base + s_inc * lv1_slv) * mult
+                per_lv_val = (s_inc * slv_per) * mult
+                per_card_val = (s_inc * slv_card) * mult
+                verb = "Augmente" if lv1_val >= 0 else "Réduit"
+                add_block(f"{verb} {stat_name} de", abs(lv1_val), per_lv_val if lv1_val >= 0 else -per_lv_val, per_card_val if lv1_val >= 0 else -per_card_val, is_pct=is_amp)
 
     # 6. Duration / Cooldown / Cast time scaling or card bonus
     if skill["state_second_cs"] > 0 and (skill["state_second_per_skl_cs"] != 0 or skill["state_second_per_enhance_cs"] != 0):
@@ -565,7 +624,7 @@ def build_skill_template(
         if inc_blocks:
             fx_source = "wiki_fr"
     if not inc_blocks:
-        inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv)
+        inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
         if inc_blocks:
             fx_source = "rdb_inferred"
 

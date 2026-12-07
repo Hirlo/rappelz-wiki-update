@@ -6,7 +6,7 @@
 |cool = 2min
 |durn = 10s
 
-|tick = 
+|tick = 1s
 |rnge = 16
 |desc = Fait exploser le cadavre ciblé pour interrompre les compétences d'attaque des ennemis environnants.
 

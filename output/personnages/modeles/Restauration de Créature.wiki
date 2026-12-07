@@ -6,7 +6,7 @@
 |cool = 30s
 |durn = 12s
 
-|tick = 
+|tick = 2s
 |rnge = 30
 |desc = Restaure les HP de la créature et accélère sa régénération.
 

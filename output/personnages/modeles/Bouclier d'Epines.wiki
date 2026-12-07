@@ -26,6 +26,11 @@
 |fx1pLvl = +2%
 |fx1card = 
 
+|fx2desc = Augmente Vitesse d'attaque de
+|fx2magn = 10%
+|fx2pLvl = +10%
+|fx2card = 
+
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2
@@ -62,6 +67,17 @@
 |8fx1 = 16%
 |9fx1 = 18%
 |10fx1 = 20%
+|0fx2 = Augmente Vitesse d'attaque de
+|1fx2 = 10%
+|2fx2 = 20%
+|3fx2 = 30%
+|4fx2 = 40%
+|5fx2 = 50%
+|6fx2 = 60%
+|7fx2 = 70%
+|8fx2 = 80%
+|9fx2 = 90%
+|10fx2 = 100%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = [[Charge de Bouclier Avancée]] Lv1
