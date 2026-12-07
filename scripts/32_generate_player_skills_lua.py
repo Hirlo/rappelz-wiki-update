@@ -309,10 +309,27 @@ local function computeCard10(cardStr)
     return pre .. sign .. fmt .. suf
 end
 
-local function renderCard(name, s, withLink)
+local function getClassMaxLv(s, classCtx)
+    if not classCtx or classCtx == "" then return nil end
+    local target = mw.ustring.lower(fixClassName(classCtx))
+    for _, j in ipairs(s.jb) do
+        if mw.ustring.lower(fixClassName(j.j)) == target then
+            local maxL = 0
+            for lv, v in ipairs(j.l) do
+                if v and v ~= "" then maxL = lv end
+            end
+            if maxL > 0 then return maxL end
+        end
+    end
+    return nil
+end
+
+local function renderCard(name, s, withLink, classCtx)
     local titleHtml = withLink and ("[[" .. name .. "]]") or name
     local icHtml = (s.ic ~= "") and ("[[Fichier:" .. s.ic .. "|36px|link=" .. name .. "]] ") or ""
-    local ml = s.ml or 1
+    local globalMl = s.ml or 1
+    local classMl = getClassMaxLv(s, classCtx)
+    local ml = classMl or globalMl
     local out = {
         '<div id="' .. name .. '"></div>',
         '{| class="wikitable" style="width:100%; margin-bottom:10px;"',
@@ -321,7 +338,11 @@ local function renderCard(name, s, withLink)
     }
 
     -- Timing, max level & range row
-    local infos = { "'''Niveau max :''' " .. ml }
+    local lvLabel = "'''Niveau max :''' " .. ml
+    if classMl and classMl ~= globalMl then
+        lvLabel = "'''Niveau max (" .. fixClassName(classCtx) .. ") :''' " .. classMl .. " ''(global : " .. globalMl .. ")''"
+    end
+    local infos = { lvLabel }
     if s.ta ~= "passif" then
         if s.ca ~= "" then table.insert(infos, "'''Incantation :''' " .. s.ca) end
         if s.co ~= "" then table.insert(infos, "'''Recharge :''' " .. s.co) end
@@ -488,7 +509,7 @@ function p.arbre(frame)
         local sk = cell[3]
         local s = data[sk]
         if s then
-            table.insert(out, renderCard(sk, s, true))
+            table.insert(out, renderCard(sk, s, true, cname))
         end
     end
 
