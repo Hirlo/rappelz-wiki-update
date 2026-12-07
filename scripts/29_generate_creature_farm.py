@@ -51,7 +51,7 @@ def build_wikitext() -> str:
     }
 
     lines = [
-        "La '''Ferme aux créatures''' permet de confier vos [[Familiers|familiers]] à un PNJ afin qu'ils gagnent passivement de l'expérience sans être invoqués en combat (données issues de <code>db_creaturefarm.rdb</code>).",
+        "La '''Ferme aux créatures''' permet de confier vos [[Familiers|familiers]] à un PNJ afin qu'ils gagnent passivement de l'expérience sans être invoqués en combat.",
         "",
         "* Voir aussi : [[Familiers]] • [[Table d'expérience des familiers]] • [[Combinaisons de familiers]] • [[Familiers ramasseurs]]",
         "",

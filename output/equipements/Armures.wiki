@@ -1,4 +1,4 @@
-Cette page recense l'ensemble des '''armures et pièces de défense''' de Rappelz (armures, boucliers, casques, gants, bottes, ceintures et capes), généré dynamiquement via [[Module:Équipements]].
+Cette page recense l'ensemble des '''armures et pièces de défense''' de Rappelz (armures, boucliers, casques, gants, bottes, ceintures et capes).
 
 * Voir aussi : [[Équipements]] • [[Armes]] • [[Accessoires]] • [[Décorations]] • [[Sets d'équipements]] • [[Améliorations]]
 * Par catégorie : [[Casques]] • [[Boucliers]] • [[Gants]] • [[Bottes]] • [[Ceintures]] • [[Capes]]

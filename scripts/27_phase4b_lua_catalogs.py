@@ -146,7 +146,7 @@ return p
 """
     total = sum(len(r) for _, r in sections)
     page_wiki = f"""== Présentation ==
-Les '''consommables''' permettent de restaurer des PV/MP, d'augmenter temporairement les statistiques du personnage ou de ses créatures, ou d'accélérer la progression. Cette page recense les '''{total} consommables''' principaux du jeu (généré dynamiquement via [[Module:Consommables]]).
+Les '''consommables''' permettent de restaurer des PV/MP, d'augmenter temporairement les statistiques du personnage ou de ses créatures, ou d'accélérer la progression. Cette page recense les '''{total} consommables''' principaux du jeu.
 
 * Voir aussi : [[Équipements]] • [[Améliorations]] • [[Les Cartes de Boss]]
 
@@ -183,7 +183,7 @@ end
 
 return p
 """
-    page_wiki = f"""Cette page recense les '''{len(rows)} décorations et costumes''' disponibles dans Rappelz (généré dynamiquement via [[Module:Décorations]]).
+    page_wiki = f"""Cette page recense les '''{len(rows)} décorations et costumes''' disponibles dans Rappelz.
 
 * Voir aussi : [[Équipements]] • [[Armures]] • [[Accessoires]] • [[Sets d'équipements]]
 
@@ -229,7 +229,7 @@ end
 return p
 """
     total = sum(len(r) for _, r in sections)
-    page_wiki = f"""Cette page recense les '''{total} recettes de combinaison''' disponibles dans la fenêtre de combinaison de Rappelz, classées par catégorie (généré dynamiquement via [[Module:Combinaisons]]).
+    page_wiki = f"""Cette page recense les '''{total} recettes de combinaison''' disponibles dans la fenêtre de combinaison de Rappelz, classées par catégorie.
 
 * Voir aussi : [[Améliorations]] • [[Enchantement de l'équipement]] • [[Démontage]]
 

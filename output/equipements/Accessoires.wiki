@@ -1,4 +1,4 @@
-Cette page recense l'ensemble des '''accessoires''' (bagues, boucles d'oreilles, colliers) de Rappelz, généré dynamiquement via [[Module:Équipements]].
+Cette page recense l'ensemble des '''accessoires''' (bagues, boucles d'oreilles, colliers) de Rappelz.
 
 * Voir aussi : [[Équipements]] • [[Armes]] • [[Armures]] • [[Décorations]] • [[Sets d'équipements]] • [[Les Cartes de Boss]]
 * Par catégorie : [[Bagues]] • [[Boucles d'Oreilles]] • [[Colliers]]

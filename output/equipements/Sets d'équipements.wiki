@@ -1,4 +1,4 @@
-Cette page recense l'ensemble des '''sets d'équipements''' (armures, armes et bijoux) et leurs bonus de panoplie, généré dynamiquement via [[Module:Équipements]].
+Cette page recense l'ensemble des '''sets d'équipements''' (armures, armes et bijoux) et leurs bonus de panoplie.
 
 * Voir aussi : [[Équipements]] • [[Armes]] • [[Armures]] • [[Accessoires]] • [[Améliorations]]
 

@@ -1,4 +1,4 @@
-Cette page recense l'ensemble des '''armes''' disponibles dans Rappelz, classées par rang, niveau requis et type d'arme (généré dynamiquement via [[Module:Équipements]]).
+Cette page recense l'ensemble des '''armes''' disponibles dans Rappelz, classées par rang, niveau requis et type d'arme.
 
 * Voir aussi : [[Équipements]] • [[Armures]] • [[Accessoires]] • [[Décorations]] • [[Sets d'équipements]] • [[Les armes légendaires]] • [[Améliorations]]
 * Par catégorie : [[Haches]] • [[Arcs]] • [[Arbalètes]] • [[Dagues]] • [[Masses]] • [[Lances]] • [[Batons|Bâtons]] • [[Épées]]

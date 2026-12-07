@@ -35,7 +35,7 @@ def load_env(env_path: Path) -> None:
 
 
 PAGES = {
-    "Armes": """Cette page recense l'ensemble des '''armes''' disponibles dans Rappelz, classées par rang, niveau requis et type d'arme (généré dynamiquement via [[Module:Équipements]]).
+    "Armes": """Cette page recense l'ensemble des '''armes''' disponibles dans Rappelz, classées par rang, niveau requis et type d'arme.
 
 * Voir aussi : [[Équipements]] • [[Armures]] • [[Accessoires]] • [[Décorations]] • [[Sets d'équipements]] • [[Les armes légendaires]] • [[Améliorations]]
 * Par catégorie : [[Haches]] • [[Arcs]] • [[Arbalètes]] • [[Dagues]] • [[Masses]] • [[Lances]] • [[Batons|Bâtons]] • [[Épées]]
@@ -44,7 +44,7 @@ PAGES = {
 
 [[Catégorie:Équipements]]
 """,
-    "Armures": """Cette page recense l'ensemble des '''armures et pièces de défense''' de Rappelz (armures, boucliers, casques, gants, bottes, ceintures et capes), généré dynamiquement via [[Module:Équipements]].
+    "Armures": """Cette page recense l'ensemble des '''armures et pièces de défense''' de Rappelz (armures, boucliers, casques, gants, bottes, ceintures et capes).
 
 * Voir aussi : [[Équipements]] • [[Armes]] • [[Accessoires]] • [[Décorations]] • [[Sets d'équipements]] • [[Améliorations]]
 * Par catégorie : [[Casques]] • [[Boucliers]] • [[Gants]] • [[Bottes]] • [[Ceintures]] • [[Capes]]
@@ -53,7 +53,7 @@ PAGES = {
 
 [[Catégorie:Équipements]]
 """,
-    "Accessoires": """Cette page recense l'ensemble des '''accessoires''' (bagues, boucles d'oreilles, colliers) de Rappelz, généré dynamiquement via [[Module:Équipements]].
+    "Accessoires": """Cette page recense l'ensemble des '''accessoires''' (bagues, boucles d'oreilles, colliers) de Rappelz.
 
 * Voir aussi : [[Équipements]] • [[Armes]] • [[Armures]] • [[Décorations]] • [[Sets d'équipements]] • [[Les Cartes de Boss]]
 * Par catégorie : [[Bagues]] • [[Boucles d'Oreilles]] • [[Colliers]]
@@ -62,7 +62,7 @@ PAGES = {
 
 [[Catégorie:Équipements]]
 """,
-    "Sets d'équipements": """Cette page recense l'ensemble des '''sets d'équipements''' (armures, armes et bijoux) et leurs bonus de panoplie, généré dynamiquement via [[Module:Équipements]].
+    "Sets d'équipements": """Cette page recense l'ensemble des '''sets d'équipements''' (armures, armes et bijoux) et leurs bonus de panoplie.
 
 * Voir aussi : [[Équipements]] • [[Armes]] • [[Armures]] • [[Accessoires]] • [[Améliorations]]
 
