@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = disables target from casting magic; silence
+|desc = Annule l'incantation de la cible.Nécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = cac
@@ -26,12 +26,12 @@
 |fx1pLvl = +0
 |fx1card = +?
 
-|fx2desc = Chances de disrupting cast
+|fx2desc = Chances d'interrompre l'incantation
 |fx2magn = 80%
 |fx2pLvl = +0
 |fx2card = +2%
 
-|fx3desc = Durée of [[silence]]
+|fx3desc = Durée du silence
 |fx3magn = 2s
 |fx3pLvl = +0
 |fx3card = +?

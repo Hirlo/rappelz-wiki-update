@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 3
-|desc = shield; provokes
+|desc = Provoque la cible afin d'augmenter votre niveau de menace.Nécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = cac

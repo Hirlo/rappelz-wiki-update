@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = affects enemies within [[AOE]] range of trap; 10s freeze
+|desc = Pose un piège qui s'active à l'approche d'un ennemi et gèle les alentours.
 
 |typeMagic = 
 |typeAttck = piège

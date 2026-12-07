@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Double Fureur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Epée à une main ~ Poignard<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de 2 hits
+|fx1desc = Chances de 2 coups
 |fx1magn = 15%
 |fx1pLvl = +5%
 |fx1card = +1%
@@ -58,7 +58,7 @@
 | 5mp = 150
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de 2 hits
+|0fx1 = Chances de 2 coups
 |1fx1 = 15%
 |2fx1 = 20%
 |3fx1 = 25%

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 30
-|desc = removes some [[DOT]] effects
+|desc = Soigne l'empoisonnement dont la cible est atteinte et restaure de ces HP.
 
 |typeMagic = eau
 |typeAttck = 
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison du Poison Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Soigne l'empoisonnement dont la cible est atteinte et restaure de ces HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = removes a [[poison]] debuff below level
+|fx1desc = Supprime un poison de niveau inférieur à
 |fx1magn = 5
 |fx1pLvl = +5
 |fx1card = 
@@ -48,7 +48,7 @@
 | 5mp = 155
 
 <!-- effets cumulés par niveau -->
-|0fx1 = removes a [[poison]] debuff below level
+|0fx1 = Supprime un poison de niveau inférieur à
 |1fx1 = 5
 |2fx1 = 10
 |3fx1 = 15

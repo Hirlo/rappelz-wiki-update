@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Vivacité Sinistre<Asura_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque et la Vitesse d'Incantation, ainsi que celles des alliés à proximité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Stats_%26_Ability#Atk.Spd|Atk.Spd]] &amp; [[Stats_%26_Ability#Cast Spd|Cast Spd]] de
+|fx1desc = Augmente Vitesse d'attaque & Vitesse d'incantation de
 |fx1magn = 1
 |fx1pLvl = +1.5
 |fx1card = 0?
@@ -54,7 +54,7 @@
 | 7mp = 385
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Stats_%26_Ability#Atk.Spd|Atk.Spd]] &amp; [[Stats_%26_Ability#Cast Spd|Cast Spd]] de
+|0fx1 = Augmente Vitesse d'attaque & Vitesse d'incantation de
 |1fx1 = 1
 |2fx1 = 2.5
 |3fx1 = 4

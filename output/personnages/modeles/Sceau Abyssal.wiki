@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = put target to sleep - ''does'' affect dungeon bosses
+|desc = Emprisonne la cible avec les forces de l'eau.La cible est libérée si elle reçoit une attaque.
 
 |typeMagic = eau
 |typeAttck = magie

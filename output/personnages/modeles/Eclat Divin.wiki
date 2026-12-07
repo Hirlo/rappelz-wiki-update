@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-10-20 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eclat Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante votre arme avec une puissante énergie lumineuse, infligeant des dégâts supplémentaires.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Phys/Magic attacks: Augmente les dégâts de
+|fx1desc = Attaques phys./mag. : augmente les dégâts de
 |fx1magn = 10%
 |fx1pLvl = +10%
 |fx1card = +?
@@ -73,7 +73,7 @@
 |10mp = 230
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Phys/Magic attacks: Augmente les dégâts de
+|0fx1 = Attaques phys./mag. : augmente les dégâts de
 |1fx1 = 10%
 |2fx1 = 20%
 |3fx1 = 30%

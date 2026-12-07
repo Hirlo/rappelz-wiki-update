@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires sword, axe, mace, dirk or spear
+|desc = Attaque de base qui concentre une force centrifuge et attaque la cible.
 
 |typeMagic = 
 |typeAttck = cac

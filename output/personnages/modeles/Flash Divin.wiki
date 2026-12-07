@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = Gives target [[blind]] effect.
+|desc = Aveugle la cible et lui inflige des dégâts.Nécessite : Arme contondante
 
 |typeMagic = 
 |typeAttck = cac

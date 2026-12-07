@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = may stun the target
+|desc = Projette trois sphère magiques sur la cible et peut l'étourdir pour infliger des dégâts supplémentaires.
 
 |typeMagic = eau
 |typeAttck = magie

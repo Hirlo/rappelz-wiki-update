@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Mystérieuse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Transforme 3 spiracles en HP si vous infligez un coup critique dans le délai imparti.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = [[HP]] increase par coup critique
+|fx1desc = Gain de [[HP]] par coup critique
 |fx1magn = 230
 |fx1pLvl = +30
 |fx1card = +0
@@ -70,7 +70,7 @@
 | 9mp = 110
 
 <!-- effets cumulés par niveau -->
-|0fx1 = [[HP]] increase par coup critique
+|0fx1 = Gain de [[HP]] par coup critique
 |1fx1 = 230
 |2fx1 = 260
 |3fx1 = 290

@@ -8,7 +8,7 @@
 
 |tick = 3s
 |rnge = 30
-|desc = instant heal & [[HOT]] for the target
+|desc = Récupère les PV de la cible et lui confère un buff qui continue à restaurer ses PV au fil du temps et augmente les PV récupérés grâce aux sorts de soin.
 
 |typeMagic = eau
 |typeAttck = 
@@ -21,17 +21,17 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Restauratrice Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Water Buff spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Récupère les PV de la cible et lui confère un buff qui continue à restaurer ses PV au fil du temps et augmente les PV récupérés grâce aux sorts de soin.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = target's [[HP]] increase = 30% * [[Att.Mag]] +
+|fx1desc = Soin de la cible = 30% × [[Att.Mag]] +
 |fx1magn = 550
 |fx1pLvl = +50
 |fx1card = +50
 
-|fx3desc = target's [[HP]] increase par tick (base)
+|fx3desc = Soin par tick de la cible (base)
 |fx3magn = 231
 |fx3pLvl = +21
 |fx3card = +21
 
-|fx4desc = target's [[HP]] increase par tick (scaled) = [[Att.Mag]] *
+|fx4desc = Soin par tick de la cible = [[Att.Mag]] ×
 |fx4magn = 6%
 |fx4pLvl = +0
 |fx4card = +0
@@ -78,7 +78,7 @@
 |10mp = 920
 
 <!-- effets cumulés par niveau -->
-|0fx1 = target's [[HP]] increase = 30% * [[Att.Mag]] +
+|0fx1 = Soin de la cible = 30% × [[Att.Mag]] +
 |1fx1 = 550
 |2fx1 = 600
 |3fx1 = 650
@@ -89,7 +89,7 @@
 |8fx1 = 900
 |9fx1 = 950
 |10fx1 = 1000
-|0fx3 = target's [[HP]] increase par tick (base)
+|0fx3 = Soin par tick de la cible (base)
 |1fx3 = 231
 |2fx3 = 252
 |3fx3 = 273

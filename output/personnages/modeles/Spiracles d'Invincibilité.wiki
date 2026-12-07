@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = protect caster from physical attack
+|desc = Utilise 5 spiracles pour vous protéger contre toutes les attaques physiques. La durée de l'effet varie en fonction du niveau de la compétence.
 
 |typeMagic = 
 |typeAttck = 

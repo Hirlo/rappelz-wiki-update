@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = uses weapon's range
+|desc = Inflige des dégâts et diminue la rapidité de la cible.
 
 |typeMagic = 
 |typeAttck = cac

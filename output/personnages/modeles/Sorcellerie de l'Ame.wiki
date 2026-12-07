@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = enables target to self-resurrect
+|desc = Ressuscite automatiquement le lanceur de sorts à sa mort, récupère les dépenses et rétablit les bienfaits.
 
 |typeMagic = eau
 |typeAttck = 
@@ -31,12 +31,12 @@
 |fx2pLvl = NA
 |fx2card = -108s
 
-|fx3desc = target's [[HP]] recovered
+|fx3desc = [[HP]] de la cible restaurés
 |fx3magn = 5%
 |fx3pLvl = NA
 |fx3card = +0
 
-|fx4desc = target's [[MP]] recovered
+|fx4desc = [[MP]] de la cible restaurés
 |fx4magn = 3%
 |fx4pLvl = NA
 |fx4card = +0

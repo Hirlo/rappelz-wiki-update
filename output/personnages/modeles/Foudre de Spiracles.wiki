@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = consume 5 [[spiracle]]s to add slow effect to basic attacks
+|desc = Utilise 5 Spiracles pour électriser votre arme, réduisant ainsi la rapidité d'attaque et de déplacement de la cible.
 
 |typeMagic = air
 |typeAttck = 
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Foudre de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise 5 Spiracles pour électriser votre arme, réduisant ainsi la rapidité d'attaque et de déplacement de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de slow effect
+|fx1desc = Chances de ralentissement
 |fx1magn = 5%
 |fx1pLvl = +1%
 |fx1card = +0
@@ -68,7 +68,7 @@
 | 5mp = 70
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de slow effect
+|0fx1 = Chances de ralentissement
 |1fx1 = 30%
 |0fx2 = Réduit la vitesse de déplacement de la cible de
 |1fx2 = 30%

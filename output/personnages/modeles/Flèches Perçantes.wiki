@@ -31,7 +31,7 @@
 |fx2pLvl = 0.5
 |fx2card = 0.06
 
-|fx3desc = Temps de recharge (seconds)
+|fx3desc = Temps de recharge (secondes)
 |fx3magn = 9.9
 |fx3pLvl = -0.1
 |fx3card = +0
@@ -180,7 +180,7 @@
 |18fx2 = 10.8
 |19fx2 = 11.3
 |20fx2 = 11.8
-|0fx3 = Temps de recharge (seconds)
+|0fx3 = Temps de recharge (secondes)
 |1fx3 = 9.9
 |2fx3 = 9.8
 |3fx3 = 9.7

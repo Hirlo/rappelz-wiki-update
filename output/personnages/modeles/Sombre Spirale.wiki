@@ -31,7 +31,7 @@
 |fx2pLvl = +10%
 |fx2card = +3%
 
-|fx3desc = number of attacks
+|fx3desc = Nombre d'attaques
 |fx3magn = 4
 |fx3pLvl = +1
 |fx3card = +0
@@ -95,7 +95,7 @@
 |8fx2 = 1.48
 |9fx2 = 1.58
 |10fx2 = 1.68
-|0fx3 = number of attacks
+|0fx3 = Nombre d'attaques
 |1fx3 = 4
 |2fx3 = 5
 |3fx3 = 6

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = two strikes at once
+|desc = Une attaque en croix qui inflige deux coups consécutifs à la cible.
 
 |typeMagic = 
 |typeAttck = cac

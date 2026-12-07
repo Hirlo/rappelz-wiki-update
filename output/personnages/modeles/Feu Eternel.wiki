@@ -8,7 +8,7 @@
 
 |tick = 1s
 |rnge = 20
-|desc = affects enemies within [[AOE]] range of ''?target?''
+|desc = Endommage la cible et les ennemis à proximité et continue de les endommager sur la durée à l'aide d'un énorme pilier de feu.
 
 |typeMagic = feu
 |typeAttck = magie

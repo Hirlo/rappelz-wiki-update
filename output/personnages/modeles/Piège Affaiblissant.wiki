@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = affects enemies within [[AOE]] range of trap
+|desc = Pose un piège qui s'active à l'approche d'un ennemi, infligeant des dégâts à tous les ennemis alentours et diminuant l'attaque et la défense des cibles.
 
 |typeMagic = 
 |typeAttck = piège

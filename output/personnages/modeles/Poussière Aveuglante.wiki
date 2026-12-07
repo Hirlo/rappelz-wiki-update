@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 4
-|desc = blind effect;basic attacks sealed
+|desc = Aveugle brièvement la cible.
 
 |typeMagic = ombre
 |typeAttck = magie

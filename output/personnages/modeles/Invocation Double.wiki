@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Invocation Double Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la durée d'invocation de votre deuxième créature.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = auto-recall timer for 2nd pet
+|fx1desc = Délai de rappel auto du 2e familier
 |fx1magn = 17s
 |fx1pLvl = +7s
 |fx1card = nc
@@ -51,7 +51,7 @@
 |10jp = 337000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = auto-recall timer for 2nd pet
+|0fx1 = Délai de rappel auto du 2e familier
 |1fx1 = 17s
 |2fx1 = 24s
 |3fx1 = 31s

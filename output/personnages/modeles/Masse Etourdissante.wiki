@@ -21,27 +21,27 @@
 
 <!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Masse Etourdissante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Frappe la cible avec des chances de l'étourdir  durant 4 secondes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = base magic Dégâts
+|fx1desc = Dégâts magiques de base
 |fx1magn = 120
 |fx1pLvl = +120
 |fx1card = +?
 
-|fx2desc = scaled magic Dégâts = [[Att.Mag]] *
+|fx2desc = Dégâts magiques = [[Att.Mag]] ×
 |fx2magn = 215%
 |fx2pLvl = +15%
 |fx2card = +?%
 
-|fx3desc = base physical Dégâts
+|fx3desc = Dégâts physiques de base
 |fx3magn = 40
 |fx3pLvl = +40
 |fx3card = +?
 
-|fx4desc = scaled physical Dégâts = [[Att.Phys]] *
+|fx4desc = Dégâts physiques = [[Att.Phys]] ×
 |fx4magn = 73.1%
 |fx4pLvl = +5.1%
 |fx4card = +?%
 
-|fx5desc = Durée of stun
+|fx5desc = Durée d'étourdissement
 |fx5magn = 2s
 |fx5pLvl = +0.2s
 |fx5card = +0.2s
@@ -118,7 +118,7 @@
 |20mp = 85
 
 <!-- effets cumulés par niveau -->
-|0fx1 = base magic Dégâts
+|0fx1 = Dégâts magiques de base
 |1fx1 = 120
 |2fx1 = 240
 |3fx1 = 360
@@ -129,7 +129,7 @@
 |8fx1 = 960
 |9fx1 = 1080
 |10fx1 = 1200
-|0fx2 = scaled magic Dégâts = [[Att.Mag]] *
+|0fx2 = Dégâts magiques = [[Att.Mag]] ×
 |1fx2 = 2.15
 |2fx2 = 2.30
 |3fx2 = 2.45
@@ -140,7 +140,7 @@
 |8fx2 = 3.20
 |9fx2 = 3.35
 |10fx2 = 3.50
-|0fx3 = base physical Dégâts
+|0fx3 = Dégâts physiques de base
 |1fx3 = 40
 |2fx3 = 80
 |3fx3 = 120
@@ -151,7 +151,7 @@
 |8fx3 = 320
 |9fx3 = 360
 |10fx3 = 400
-|0fx4 = scaled physical Dégâts = [[Att.Phys]] *
+|0fx4 = Dégâts physiques = [[Att.Phys]] ×
 |1fx4 = 0.731
 |2fx4 = 0.782
 |3fx4 = 0.833
@@ -162,7 +162,7 @@
 |8fx4 = 1.088
 |9fx4 = 1.139
 |10fx4 = 1.190
-|0fx5 = Durée of stun
+|0fx5 = Durée d'étourdissement
 |1fx5 = 2.0
 |2fx5 = 2.2
 |3fx5 = 2.4

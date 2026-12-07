@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 10
-|desc = [[AOE]] damage;gives provoke effect
+|desc = Attaque les ennemis à proximité à l'aide d'un champ d'énergie qui les poussent à vous attaquer.
 
 |typeMagic = 
 |typeAttck = cac

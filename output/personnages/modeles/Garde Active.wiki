@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires shield
+|desc = Augmente les chances de blocage.Nécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = 

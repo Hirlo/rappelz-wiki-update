@@ -26,7 +26,7 @@
 |fx1pLvl = +2%
 |fx1card = +1%
 
-|fx2desc = caster's [[MP]] decrease = Dégâts *
+|fx2desc = Perte de [[MP]] du lanceur = Dégâts ×
 |fx2magn = 17%
 |fx2pLvl = +2%
 |fx2card = +1%
@@ -70,7 +70,7 @@
 |3fx1 = 21%
 |4fx1 = 23%
 |5fx1 = 25%
-|0fx2 = caster's [[MP]] decrease = Dégâts *
+|0fx2 = Perte de [[MP]] du lanceur = Dégâts ×
 |1fx2 = .17
 |2fx2 = .19
 |3fx2 = .21

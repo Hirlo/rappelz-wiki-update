@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-29 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Vampirique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet à vos flèches de transformer en MP une partie du sang versé par l'ennemi.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = [[MP]] increase = Dégâts *
+|fx1desc = Gain de [[MP]] = Dégâts ×
 |fx1magn = 2%
 |fx1pLvl = +0.5%
 |fx1card = +0%
@@ -73,7 +73,7 @@
 |10mp = 105
 
 <!-- effets cumulés par niveau -->
-|0fx1 = [[MP]] increase = Dégâts *
+|0fx1 = Gain de [[MP]] = Dégâts ×
 |1fx1 = 2%
 |2fx1 = 2.5%
 |3fx1 = 3%

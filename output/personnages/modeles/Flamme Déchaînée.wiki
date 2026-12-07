@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires [[2H]] axe; 3 hit [[AOE]] [[damage]]
+|desc = Brandissez violemment votre hache enflammée à trois reprises pour atteindre plusieurs ennemis.Nécessite : Haches à deux mains
 
 |typeMagic = 
 |typeAttck = cac

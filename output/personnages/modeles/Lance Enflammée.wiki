@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 12
-|desc = affects enemies in line of fire with target for [[AOE]] range
+|desc = Projette une lance tournoyante de flammes qui inflige des dégâts à la cible et aux ennemis qui l'entourent.
 
 |typeMagic = feu
 |typeAttck = magie

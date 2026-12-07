@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 30
-|desc = increases [[P.Def]] of target ally and allies in a 4m range of target
+|desc = Augmente la défense de la cible.
 
 |typeMagic = terre
 |typeAttck = 

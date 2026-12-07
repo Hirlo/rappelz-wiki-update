@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = [[knockback | knocks back]] target
+|desc = Frappe la cible avec une attaque dévastatrice qui lui inflige des dégâts et une poussée arrière.Nécessite : Arme à deux mains
 
 |typeMagic = 
 |typeAttck = cac

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 20
-|desc = [[Pet#Base_rate|*base: common/uncommon/rare =]]<span title="estimates only - your experience may vary"> 45%/15%/5%</span>
+|desc = Permet d'apprivoiser une créature à l'aide d'une carte vide correspondante.
 
 |typeMagic = 
 |typeAttck = magie

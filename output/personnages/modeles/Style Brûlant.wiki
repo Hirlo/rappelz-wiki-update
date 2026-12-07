@@ -36,7 +36,7 @@
 |fx3pLvl = +0
 |fx3card = +0
 
-|fx4desc = Réduit [[Evasion]] & [[Déf.Phys]] de
+|fx4desc = Réduit Esquive & [[Déf.Phys]] de
 |fx4magn = 3.5%
 |fx4pLvl = +0.5%
 |fx4card = +0
@@ -103,7 +103,7 @@
 |3fx3 = 21%
 |4fx3 = 23%
 |5fx3 = 25%
-|0fx4 = Réduit [[Evasion]] & [[Déf.Phys]] de
+|0fx4 = Réduit Esquive & [[Déf.Phys]] de
 |1fx4 = 3.5%
 |2fx4 = 4.0%
 |3fx4 = 4.5%

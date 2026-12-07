@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = basic attacks may deliver [[poison]] DOT
+|desc = Ajoute des chances d'empoisonner la cible lors des attaques basiques.Nécessite : Arme Longue portée
 
 |typeMagic = terre
 |typeAttck = 
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Flèche Empoisonnée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des chances d'empoisonner la cible lors des attaques basiques.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arme Longue portée<BR><size:6><BR><size:10><#ffffff>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de poison [[DOT]]
+|fx1desc = Chances d'empoisonnement ([[DOT]])
 |fx1magn = 10%
 |fx1pLvl = +0
 |fx1card = +0
@@ -56,7 +56,7 @@
 | 6mp = 120
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de poison [[DOT]]
+|0fx1 = Chances d'empoisonnement ([[DOT]])
 |1fx1 = 120
 |2fx1 = 240
 |3fx1 = 360

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = longbow and [[spiracle]] used to knock target back 2m and stun
+|desc = Cause des dégâts, étourdi et repousse la cible à l'aide d'un spiracle.Nécessite : Arc
 
 |typeMagic = 
 |typeAttck = cac

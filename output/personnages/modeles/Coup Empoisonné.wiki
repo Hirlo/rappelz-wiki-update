@@ -31,7 +31,7 @@
 |fx2pLvl = +10%
 |fx2card = +10%
 
-|fx3desc = poison Dégâts par tick
+|fx3desc = Dégâts de poison par tick
 |fx3magn = 92
 |fx3pLvl = +12
 |fx3card = +6
@@ -93,7 +93,7 @@
 |3fx2 = 1.9
 |4fx2 = 2.0
 |5fx2 = 2.1
-|0fx3 = poison Dégâts par tick
+|0fx3 = Dégâts de poison par tick
 |1fx3 = 92
 |2fx3 = 104
 |3fx3 = 116

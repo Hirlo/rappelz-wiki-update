@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rappel de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Invocation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Rappelle la créature invoquée à l'intérieur de sa carte.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit number of summoned [[pet]]s de
+|fx1desc = Réduit le nombre de familiers invoqués de
 |fx1magn = 1
 |fx1pLvl = NA
 |fx1card = NC
@@ -36,7 +36,7 @@
 | 1mp = 5
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit number of summoned [[pet]]s de
+|0fx1 = Réduit le nombre de familiers invoqués de
 |1fx1 = 1
 
 <!-- prérequis par classe -->

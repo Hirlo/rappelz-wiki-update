@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 30
-|desc = affects enemies using [[P.Atk]] against caster
+|desc = Augmente le taux de dégâts magiques de Bouclier de Feu renvoyés aux adversaires. Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = air
 |typeAttck = passif
@@ -26,7 +26,7 @@
 |fx1pLvl = +2%
 |fx1card = +1%
 
-|fx2desc = incoming (physical) Dégâts reflected
+|fx2desc = Dégâts physiques reçus renvoyés
 |fx2magn = 22%
 |fx2pLvl = +2%
 |fx2card = +1%
@@ -51,7 +51,7 @@
 |1fx1 = 22%
 |2fx1 = 24%
 |3fx1 = 26%
-|0fx2 = incoming (physical) Dégâts reflected
+|0fx2 = Dégâts physiques reçus renvoyés
 |1fx2 = 22%
 |2fx2 = 24%
 |3fx2 = 26%

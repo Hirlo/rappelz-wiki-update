@@ -36,7 +36,7 @@
 |fx3pLvl = +0s
 |fx3card = +0s
 
-|fx4desc = Durée ally is immobile
+|fx4desc = Durée d'immobilisation de l'allié
 |fx4magn = 15s
 |fx4pLvl = +0s
 |fx4card = +0s
@@ -95,7 +95,7 @@
 |3fx3 = 595
 |4fx3 = 730
 |5fx3 = 865
-|0fx4 = Durée ally is immobile
+|0fx4 = Durée d'immobilisation de l'allié
 |1fx4 = 0.25
 |2fx4 = 0.25
 |3fx4 = 0.25

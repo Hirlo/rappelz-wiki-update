@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cri d'Outre-tombe Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Sacrifie la créature ciblée pour infliger des dégâts dévastateurs à la cible et aux ennemis qui l'entourent. La créature ne perd pas d'expérience suite à sa mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts = (pet's [[HP]]) *
+|fx1desc = Dégâts = [[HP]] du familier ×
 |fx1magn = 23%
 |fx1pLvl = +4%
 |fx1card = +1%
@@ -53,7 +53,7 @@
 | 5mp = 90
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts = (pet's [[HP]]) *
+|0fx1 = Dégâts = [[HP]] du familier ×
 |1fx1 = 23%
 |2fx1 = 27%
 |3fx1 = 31%

@@ -8,7 +8,7 @@
 
 |tick = 2s
 |rnge = 16
-|desc = Attack spell that deals [[Shade]] [[DOT]] [[damage]] to the target.
+|desc = Enveloppe la cible d'une énergie néfaste qui lui inflige des dégâts sur le temps.
 
 |typeMagic = ombre
 |typeAttck = magie

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = target is unable to use skills or basic attacks
+|desc = Changez l'apparence d'un groupe d'ennemis en un Yak, qui bloque les compétences et les attaques.
 
 |typeMagic = 
 |typeAttck = magie
@@ -31,7 +31,7 @@
 |fx2pLvl = +1%
 |fx2card = +0
 
-|fx3desc = accuracy correction
+|fx3desc = Correction de précision
 |fx3magn = +0
 |fx3pLvl = +0
 |fx3card = +1

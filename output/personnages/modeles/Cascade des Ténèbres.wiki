@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 22
-|desc = crossbow; [[AOE]] attack
+|desc = Attaque tous les ennemis à proximité de façon continue à l'aide d'une pluie de flèches.Nécessite : Arbalète ~ Arc
 
 |typeMagic = 
 |typeAttck = cac

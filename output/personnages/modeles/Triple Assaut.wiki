@@ -21,12 +21,12 @@
 
 <!-- Source effets: wiki_us_2026-05-23 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Triple Assaut Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque infligeant trois coups consécutifs, causant de lourds dégâts à la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base per hit
+|fx1desc = Dégâts de base par coup
 |fx1magn = 55
 |fx1pLvl = +10
 |fx1card = +35
 
-|fx2desc = Dégâts per hit = [[Att.Phys]]*
+|fx2desc = Dégâts par coup = [[Att.Phys]] ×
 |fx2magn = 88%
 |fx2pLvl = +15%
 |fx2card = +3.25%
@@ -128,7 +128,7 @@
 |30mp = 1038
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base per hit
+|0fx1 = Dégâts de base par coup
 |1fx1 = 55
 |2fx1 = 65
 |3fx1 = 75
@@ -149,7 +149,7 @@
 |18fx1 = 225
 |19fx1 = 235
 |20fx1 = 245
-|0fx2 = Dégâts per hit = [[Att.Phys]]*
+|0fx2 = Dégâts par coup = [[Att.Phys]] ×
 |1fx2 = 0.88
 |2fx2 = 1.03
 |3fx2 = 1.18

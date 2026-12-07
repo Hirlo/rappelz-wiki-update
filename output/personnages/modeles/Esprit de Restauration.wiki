@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = affects allies within [[AOE]] range of caster
+|desc = Invoque un esprit qui régénère continuellement vos HP et ceux des alliés qui vous entourent.
 
 |typeMagic = eau
 |typeAttck = 
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit de Restauration Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un esprit qui régénère continuellement vos HP et ceux des alliés qui vous entourent.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = ally's [[HP]] increase par tick
+|fx1desc = Soin de l'allié par tick
 |fx1magn = 205
 |fx1pLvl = +15
 |fx1card = +0
@@ -65,7 +65,7 @@
 | 9mp = 570
 
 <!-- effets cumulés par niveau -->
-|0fx1 = ally's [[HP]] increase par tick
+|0fx1 = Soin de l'allié par tick
 |1fx1 = 205
 |2fx1 = 220
 |3fx1 = 235

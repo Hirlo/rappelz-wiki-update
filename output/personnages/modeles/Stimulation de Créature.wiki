@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-07-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Stimulation de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente toutes les aptitudes des créatures invoquées (HP, Atq., Déf., Régén. HP). 60% de base et +3% par niveau.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = apply creature [[Stats_&_Ability|stats]] at
+|fx1desc = Applique les statistiques de créature à
 |fx1magn = 63%
 |fx1pLvl = +3%
 |fx1card = nc
@@ -163,7 +163,7 @@
 |66jp = 0
 
 <!-- effets cumulés par niveau -->
-|0fx1 = apply creature [[Stats_&_Ability|stats]] at
+|0fx1 = Applique les statistiques de créature à
 |1fx1 = 63
 |2fx1 = 66
 |3fx1 = 69

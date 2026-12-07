@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = Enhances basic attacks. Only one enchant weapon toggle may be active at any time.
+|desc = Imprègne l'arme du lanceur de sorts de la puissance de la terre, lui conférant une force d'âme accrue pour augmenter sa Vitalité et sa Défense physique. Permet aux attaques du lanceur de sorts d'infliger à la cible un poison qui devient de plus en plus mortel en s'accumulant jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.
 
 |typeMagic = terre
 |typeAttck = 
@@ -31,7 +31,7 @@
 |fx2pLvl = +10
 |fx2card = +0
 
-|fx3desc = Chances de poison [[DOT]]
+|fx3desc = Chances d'empoisonnement ([[DOT]])
 |fx3magn = 10%
 |fx3pLvl = +0
 |fx3card = +0

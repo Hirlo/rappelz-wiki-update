@@ -26,7 +26,7 @@
 |fx1pLvl = +1%
 |fx1card = +0
 
-|fx2desc = Augmente [[Element|elem/non-elem]] resistance de
+|fx2desc = Augmente résistance élémentaire / non-élémentaire de
 |fx2magn = 15%
 |fx2pLvl = +5%
 |fx2card = +0
@@ -119,7 +119,7 @@
 |8fx1 = 33%
 |9fx1 = 34%
 |10fx1 = 35%
-|0fx2 = Augmente [[Element|elem/non-elem]] resistance de
+|0fx2 = Augmente résistance élémentaire / non-élémentaire de
 |1fx2 = 15%
 |2fx2 = 20%
 |3fx2 = 25%

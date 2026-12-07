@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = Enhances basic attacks. Only one enchant weapon toggle may be active at any time.
+|desc = Enchantement d'Arme : Feu Lv MP Imprègne l'arme du lanceur de sorts de la puissance du feu, élevant son esprit combatif pour augmenter sa Force et sa Pénétration des Dégâts Physiques, permet aux attaques du lanceur de sorts d'infliger à sa cible une flamme enchantée qui inflige des dégâts sur la durée et devient de plus en plus féroce lorsqu'elle s'empile jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.
 
 |typeMagic = feu
 |typeAttck = 

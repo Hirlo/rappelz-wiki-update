@@ -8,7 +8,7 @@
 
 |tick = 2s
 |rnge = 16
-|desc = affects enemies within [[AOE]] range of ''?caster?''
+|desc = Cause une éruption volcanique qui inflige des dégâts sur le temps à la cible et aux ennemis de la zone qui l'entourent.
 
 |typeMagic = feu
 |typeAttck = magie

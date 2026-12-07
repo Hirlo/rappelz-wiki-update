@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = fires 5 spiracles at target
+|desc = Projette 5 Spiracles sur une cible distante, infligeant de multiples dégâts.
 
 |typeMagic = 
 |typeAttck = cac

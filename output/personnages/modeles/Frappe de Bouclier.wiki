@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires shield to stun target
+|desc = Projette le bouclier et étourdi la cible en augmentant le niveau de menaceNécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = cac
@@ -36,7 +36,7 @@
 |fx3pLvl = +0
 |fx3card = +0
 
-|fx4desc = stun Durée
+|fx4desc = Durée d'étourdissement
 |fx4magn = 3s
 |fx4pLvl = +0
 |fx4card = +0.1s

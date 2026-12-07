@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 10
-|desc = requires shield to stun and push target back 5m
+|desc = Inflige des dégâts à la cible selon la distance initiale, et permet de repousser l'ennemi tout en l'étourdissant.Nécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = cac

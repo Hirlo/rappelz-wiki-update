@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 20
-|desc = sacrifice a pet to restore caster's [[HP]] to 100% and apply a buff
+|desc = Sacrifie la créature ciblée pour restaurer tous vos HP. La créature ne perd pas d'expérience suite à sa mort.
 
 |typeMagic = ombre
 |typeAttck = 

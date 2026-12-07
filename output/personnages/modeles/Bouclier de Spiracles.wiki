@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = consume 5 [[spiracle]]s to apply buff
+|desc = Utilise 5 spiracles afin de brièvement réduire une partie des dégâts reçus.Nécessite : Bouclier
 
 |typeMagic = lumière
 |typeAttck = 

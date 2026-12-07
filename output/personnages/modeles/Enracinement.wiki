@@ -8,7 +8,7 @@
 
 |tick = 1s
 |rnge = 16
-|desc = immobilize the target & deliver [[DOT]]
+|desc = Saisit les pieds de la cible et lui cause des dégâts sur le temps en l'emprisonnant.
 
 |typeMagic = terre
 |typeAttck = magie

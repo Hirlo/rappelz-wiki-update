@@ -31,7 +31,7 @@
 |fx2pLvl = +0.15
 |fx2card = +0
 
-|fx3desc = cannot move for
+|fx3desc = Immobilisation pendant
 |fx3magn = 0.1s
 |fx3pLvl = +0.1s
 |fx3card = +0
@@ -125,7 +125,7 @@
 |8fx2 = 3.7
 |9fx2 = 3.85
 |10fx2 = 4.0
-|0fx3 = cannot move for
+|0fx3 = Immobilisation pendant
 |1fx3 = 0.1s
 |2fx3 = 0.2s
 |3fx3 = 0.3s

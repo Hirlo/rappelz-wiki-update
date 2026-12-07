@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires 2h axe
+|desc = Frappe violemment le sol pour étourdir les ennemis qui vous entourent. Nécessite : Hache à deux mains. Cette compétence peut être affectée par des objets et d'autres compétences.
 
 |typeMagic = 
 |typeAttck = cac

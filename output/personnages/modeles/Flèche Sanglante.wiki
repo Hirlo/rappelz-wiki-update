@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 20
-|desc = 4 hits at once
+|desc = Absorbe une partie des HP de vos créatures pour projeter un série de sphères d'ombre vers la cible.
 
 |typeMagic = ombre
 |typeAttck = magie

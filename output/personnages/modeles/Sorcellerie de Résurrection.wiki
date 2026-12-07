@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 30
-|desc = resurrect target & restore some [[EXP]]
+|desc = Ressuscite un membre du groupe en restituant une partie de l'expérience perdue.
 
 |typeMagic = eau
 |typeAttck = 

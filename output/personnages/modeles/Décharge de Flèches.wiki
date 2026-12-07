@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 10
-|desc = effective range is 11m
+|desc = Projette plusieurs flèches d'électricité sur la cible.Nécessite : Arme Longue Portée
 
 |typeMagic = 
 |typeAttck = cac

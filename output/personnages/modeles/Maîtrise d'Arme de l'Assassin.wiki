@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = enhance dagger and sword attacks
+|desc = Augmente l'Attaque des Epées et Dagues lorsqu'elles sont équipées.Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = passif

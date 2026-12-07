@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une partie des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = target's [[HP]] increase = 30%*[[Att.Mag]] +
+|fx1desc = Soin de la cible = 30% × [[Att.Mag]] +
 |fx1magn = 220
 |fx1pLvl = +140
 |fx1card = +140
@@ -128,7 +128,7 @@
 |30mp = 1715
 
 <!-- effets cumulés par niveau -->
-|0fx1 = target's [[HP]] increase = 30%*[[Att.Mag]] +
+|0fx1 = Soin de la cible = 30% × [[Att.Mag]] +
 |1fx1 = 220
 |2fx1 = 360
 |3fx1 = 500

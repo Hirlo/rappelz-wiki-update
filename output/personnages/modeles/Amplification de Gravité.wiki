@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = affecte les enemies dans la zone d'[[AOE]] du lanceur
+|desc = Réduit la Vitesse de déplacement et la Rapidité d'Attaque des ennemis à proximité. Cette compétence peut être affectée par des objets et d'autres compétences.
 
 |typeMagic = terre
 |typeAttck = magie

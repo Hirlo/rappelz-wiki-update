@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des HP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Extrait les HP d'un cadavre pour vous les restaurer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = recover [[HP]] by
+|fx1desc = Restaure les [[HP]] de
 |fx1magn = 60
 |fx1pLvl = +60
 |fx1card = +35
@@ -98,7 +98,7 @@
 |20mp = 140
 
 <!-- effets cumulés par niveau -->
-|0fx1 = recover [[HP]] by
+|0fx1 = Restaure les [[HP]] de
 |1fx1 = 60
 |2fx1 = 120
 |3fx1 = 180

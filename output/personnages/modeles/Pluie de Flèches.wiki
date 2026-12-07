@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires bow to hit enemies within [[AOE]] range of target
+|desc = Pluie de flèches qui inflige des dégâts à la cible et les ennemis qui l'entourent. Vous ne pourrez pas bouger pendant la durée de l'effet.Nécessite : Arc
 
 |typeMagic = 
 |typeAttck = cac
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie de Flèches Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pluie de flèches qui inflige des dégâts à la cible et les ennemis qui l'entourent. Vous ne pourrez pas bouger pendant la durée de l'effet.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arc<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = number of attacks
+|fx1desc = Nombre d'attaques
 |fx1magn = 10
 |fx1pLvl = +0
 |fx1card = +0
@@ -36,7 +36,7 @@
 |fx3pLvl = +10%
 |fx3card = +4%
 
-|fx4desc = Durée Archer is immobile
+|fx4desc = Durée d'immobilisation de l'Archer
 |fx4magn = 10s
 |fx4pLvl = +0s
 |fx4card = +0s

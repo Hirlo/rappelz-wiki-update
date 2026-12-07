@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires shield
+|desc = Renvoie une partie des dégâts reçus vers l'ennemi.Nécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = 

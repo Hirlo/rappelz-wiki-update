@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = affects enemies (and allies) within [[AOE]] range
+|desc = Invoque un nuage immatériel sur la zone désirée qui soigne les alliés et inflige des dégâts sur le temps aux ennemis.
 
 |typeMagic = eau
 |typeAttck = magie
@@ -21,17 +21,17 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pluie des Esprits Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque un nuage immatériel sur la zone désirée qui soigne les alliés et inflige des dégâts sur le temps aux ennemis.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base (to enemies only)
+|fx1desc = Dégâts de base (ennemis uniquement)
 |fx1magn = 750
 |fx1pLvl = +67
 |fx1card = +70
 
-|fx2desc = Dégâts (to enemies only)
+|fx2desc = Dégâts (ennemis uniquement)
 |fx2magn = 25%
 |fx2pLvl = +0%
 |fx2card = +0%
 
-|fx3desc = Augmente ally's [[HP]] de
+|fx3desc = Augmente les [[HP]] de l'allié de
 |fx3magn = 440
 |fx3pLvl = +40
 |fx3card = +70
@@ -73,7 +73,7 @@
 |10mp = 965
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base (to enemies only)
+|0fx1 = Dégâts de base (ennemis uniquement)
 |1fx1 = 750
 |2fx1 = 817
 |3fx1 = 884
@@ -84,7 +84,7 @@
 |8fx1 = 1219
 |9fx1 = 1286
 |10fx1 = 1353
-|0fx2 = Dégâts (to enemies only)
+|0fx2 = Dégâts (ennemis uniquement)
 |1fx2 = 440
 |2fx2 = 480
 |3fx2 = 520

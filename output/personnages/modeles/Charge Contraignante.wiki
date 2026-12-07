@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = longbow damages and holds the target
+|desc = Peut brièvement figer la cible sur placeNécessite : Arc Long
 
 |typeMagic = 
 |typeAttck = cac

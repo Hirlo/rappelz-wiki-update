@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 18
-|desc = launches spiracle at target
+|desc = Attaque une cible distante en lui projetant un spiracle. Augmente grandement votre niveau de menace.
 
 |typeMagic = 
 |typeAttck = cac

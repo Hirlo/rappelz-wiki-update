@@ -26,7 +26,7 @@
 |fx1pLvl = +60
 |fx1card = +0
 
-|fx2desc = target's [[HP]] increase par tick = 30%*[[Att.Mag]] +
+|fx2desc = Soin par tick de la cible = 30% × [[Att.Mag]] +
 |fx2magn = 28
 |fx2pLvl = +28
 |fx2card = +0
@@ -109,7 +109,7 @@
 |8fx1 = 480
 |9fx1 = 540
 |10fx1 = 600
-|0fx2 = target's [[HP]] increase par tick = 30%*[[Att.Mag]] +
+|0fx2 = Soin par tick de la cible = 30% × [[Att.Mag]] +
 |1fx2 = 28
 |2fx2 = 56
 |3fx2 = 84

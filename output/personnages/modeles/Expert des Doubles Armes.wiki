@@ -21,12 +21,12 @@
 
 <!-- Source effets: wiki_us_2026-05-30 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Expert des Doubles Armes Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet l'utilisation de Double Dagues et Double Épées, et augmente la précision ainsi que la rapidité d'attaque.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = sword Vitesse d'attaque
+|fx1desc = Vitesse d'attaque (épée)
 |fx1magn = 75.5
 |fx1pLvl = +0.5
 |fx1card = nc
 
-|fx2desc = dirk Vitesse d'attaque
+|fx2desc = Vitesse d'attaque (dague)
 |fx2magn = 83.5
 |fx2pLvl = +0.5
 |fx2card = nc
@@ -107,7 +107,7 @@
 |28jp = 2197000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = sword Vitesse d'attaque
+|0fx1 = Vitesse d'attaque (épée)
 |1fx1 = 75.5
 |2fx1 = 76.0
 |3fx1 = 76.5
@@ -118,7 +118,7 @@
 |8fx1 = 79.0
 |9fx1 = 79.5
 |10fx1 = 80.0
-|0fx2 = dirk Vitesse d'attaque
+|0fx2 = Vitesse d'attaque (dague)
 |1fx2 = 83.5
 |2fx2 = 84.0
 |3fx2 = 84.5

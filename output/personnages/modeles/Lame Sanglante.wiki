@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = damage;heals caster
+|desc = Attaque tranchante qui draine des HP de la cible.
 
 |typeMagic = 
 |typeAttck = cac
@@ -36,7 +36,7 @@
 |fx3pLvl = +0%
 |fx3card = +0%
 
-|fx4desc = Temps de recharge reduction
+|fx4desc = Réduction du temps de recharge
 |fx4magn = 0%
 |fx4pLvl = +0%
 |fx4card = +2.95%

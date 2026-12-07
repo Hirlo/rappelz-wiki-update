@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = affects caster and summoned pets
+|desc = Augmente votre puissance d'attaque et celle de vos créatures.
 
 |typeMagic = 
 |typeAttck = 

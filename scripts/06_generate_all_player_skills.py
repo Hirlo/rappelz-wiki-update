@@ -210,14 +210,202 @@ EN_TO_FR_FX = [
 
 
 def translate_fx_desc(text: str) -> str:
-    out = " ".join(text.replace("&nbsp;", " ").split())
+    out = " ".join(text.replace("&nbsp;", " ").replace("&amp;", "&").split())
+    # Exact / high-priority US wiki phrases first
+    exact_pairs = [
+        ("apply creature [[Stats_&_Ability|stats]] at", "Applique les statistiques de créature à"),
+        ("apply creature [[Stats_%26_Ability|stats]] at", "Applique les statistiques de créature à"),
+        ("apply creature stats at", "Applique les statistiques de créature à"),
+        ("2nd pet's autorecall timer", "Délai de rappel auto du 2e familier"),
+        ("auto-recall timer for 2nd pet", "Délai de rappel auto du 2e familier"),
+        ("[[Stats_%26_Ability#Atk.Spd|Atk.Spd]] & [[Stats_%26_Ability#Cast Spd|Cast Spd]]", "Vitesse d'attaque & Vitesse d'incantation"),
+        ("[[Stats_%26_Ability#Max.HP|Max.HP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *", "Augmentation [[HP Max]] = Esquive ×"),
+        ("[[Stats_%26_Ability#Max.HP|Max.MP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *", "Augmentation [[MP Max]] = Esquive ×"),
+        ("[[Element|elem/non-elem]] resistance", "résistance élémentaire / non-élémentaire"),
+        ("[[HP.Regen]]", "Régénération HP"),
+        ("[[Grace Sliver]] cost", "Coût en Éclat de Grâce"),
+        ("caster's [[HP]] increase = [[damage]] *", "Gain de [[HP]] du lanceur = Dégâts ×"),
+        ("caster's [[HP]] increase = Dégâts *", "Gain de [[HP]] du lanceur = Dégâts ×"),
+        ("caster's [[MP]] decrease = (magic damage) *", "Perte de [[MP]] du lanceur = Dégâts magiques ×"),
+        ("caster's [[MP]] decrease = (magic dégâts) *", "Perte de [[MP]] du lanceur = Dégâts magiques ×"),
+        ("caster's [[MP]] decrease = [[damage]] *", "Perte de [[MP]] du lanceur = Dégâts ×"),
+        ("caster's [[MP]] decrease = Dégâts *", "Perte de [[MP]] du lanceur = Dégâts ×"),
+        ("caster's [[MP]] increase = [[damage]] *", "Gain de [[MP]] du lanceur = Dégâts ×"),
+        ("caster's [[MP]] increase = Dégâts *", "Gain de [[MP]] du lanceur = Dégâts ×"),
+        ("[[MP]] increase = Dégâts *", "Gain de [[MP]] = Dégâts ×"),
+        ("[[MP]] increase = [[damage]] *", "Gain de [[MP]] = Dégâts ×"),
+        ("[[HP]] increase per critical hit", "Gain de [[HP]] par coup critique"),
+        ("[[HP]] increase par coup critique", "Gain de [[HP]] par coup critique"),
+        ("base [[HP]] recovered", "[[HP]] de base restaurés"),
+        ("base [[MP]] recovered", "[[MP]] de base restaurés"),
+        ("scaled [[HP]] recovered = [[MaxHP]] *", "[[HP]] restaurés = [[HP Max]] ×"),
+        ("scaled [[MP]] recovered = [[MaxMP]] *", "[[MP]] restaurés = [[MP Max]] ×"),
+        ("init. [[damage]] (scaled) = [[P.Atk]] *", "Dégâts initiaux = [[Att.Phys]] ×"),
+        ("targ.'s scaled [[HP]] inc.: [[M.Atk]]*", "Soin de la cible = [[Att.Mag]] ×"),
+        ("caster & pet [[Str]] increases by", "Augmente la Force du lanceur et du familier de"),
+        ("caster & pet [[Vit]] increases by", "Augmente la Vitalité du lanceur et du familier de"),
+        ("ally's [[HP]] increases by", "Augmente les [[HP]] de l'allié de"),
+        ("number of summoned [[pet]]s decreases by", "Réduit le nombre de familiers invoqués de"),
+        ("number of summoned [[pet]]s reduced by", "Réduit le nombre de familiers invoqués de"),
+        ("decrease number of summoned [[pet]]s by", "Réduit le nombre de familiers invoqués de"),
+        ("number of summoned [[pet]]s", "le nombre de familiers invoqués"),
+        ("caster's and target's [[M.Def]] decreases by", "Réduit la [[Déf.Mag]] du lanceur et de la cible de"),
+        ("caster's et Réduit la [[Déf.Mag]] de la cible de", "Réduit la [[Déf.Mag]] du lanceur et de la cible de"),
+        ("target's [[HP]] increase = 30% * [[M.Atk]] +", "Soin de la cible = 30% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase = 30%*[[M.Atk]] +", "Soin de la cible = 30% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase = 30% * [[Att.Mag]] +", "Soin de la cible = 30% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase = 30%*[[Att.Mag]] +", "Soin de la cible = 30% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase initially", "Soin initial de la cible"),
+        ("target's [[HP]] increase per tick (base)", "Soin par tick de la cible (base)"),
+        ("target's [[HP]] increase par tick (base)", "Soin par tick de la cible (base)"),
+        ("target's [[HP]] increase per tick (scaled) = [[M.Atk]] *", "Soin par tick de la cible = [[Att.Mag]] ×"),
+        ("target's [[HP]] increase par tick (scaled) = [[Att.Mag]] *", "Soin par tick de la cible = [[Att.Mag]] ×"),
+        ("target's [[HP]] increase per tick = 30%*[[M.Atk]] +", "Soin par tick de la cible = 30% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase par tick = 30%*[[Att.Mag]] +", "Soin par tick de la cible = 30% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase per tick = 6% * [[M.Atk]] +", "Soin par tick de la cible = 6% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase par tick = 6% * [[Att.Mag]] +", "Soin par tick de la cible = 6% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase per tick = 6%*[[M.Atk]] +", "Soin par tick de la cible = 6% × [[Att.Mag]] +"),
+        ("target's [[HP]] increase par tick = 6%*[[Att.Mag]] +", "Soin par tick de la cible = 6% × [[Att.Mag]] +"),
+        ("target's [[HP]] recovered", "[[HP]] de la cible restaurés"),
+        ("target's [[MP]] recovered", "[[MP]] de la cible restaurés"),
+        ("target's base [[HP]] increase:", "Soin de base de la cible"),
+        ("Targets HP increase = [[M.Atk]]*", "Soin de la cible = [[Att.Mag]] ×"),
+        ("Targets HP increase = [[Att.Mag]]*", "Soin de la cible = [[Att.Mag]] ×"),
+        ("party's [[HP]] increase per tick = 6%*[[M.Atk]] +", "Soin du groupe par tick = 6% × [[Att.Mag]] +"),
+        ("party's [[HP]] increase par tick = 6%*[[Att.Mag]] +", "Soin du groupe par tick = 6% × [[Att.Mag]] +"),
+        ("pet's [[HP]] increase = 30%*[[M.Atk]] +", "Soin du familier = 30% × [[Att.Mag]] +"),
+        ("pet's [[HP]] increase = 30%*[[Att.Mag]] +", "Soin du familier = 30% × [[Att.Mag]] +"),
+        ("pet's [[HP]] increase per tick", "Soin du familier par tick"),
+        ("pet's [[HP]] increase par tick", "Soin du familier par tick"),
+        ("ally's [[HP]] increase per tick", "Soin de l'allié par tick"),
+        ("ally's [[HP]] increase par tick", "Soin de l'allié par tick"),
+        ("[[damage]] = (pet's [[HP]]) *", "Dégâts = [[HP]] du familier ×"),
+        ("Dégâts = (pet's [[HP]]) *", "Dégâts = [[HP]] du familier ×"),
+        ("upkeep cost ([[HP]] & [[MP]]) per tick", "Coût d'entretien ([[HP]] & [[MP]]) par tick"),
+        ("upkeep cost ([[HP]] & [[MP]]) par tick", "Coût d'entretien ([[HP]] & [[MP]]) par tick"),
+        ("recalled pet's [[EXP]] rate increases by", "Augmente le gain d'[[EXP]] du familier rappelé de"),
+        ("summoned pet's [[EXP]] rate increases by", "Augmente le gain d'[[EXP]] du familier invoqué de"),
+        ("recalled Augmente [[EXP]] rate du familier de", "Augmente le gain d'[[EXP]] du familier rappelé de"),
+        ("summoned Augmente [[EXP]] rate du familier de", "Augmente le gain d'[[EXP]] du familier invoqué de"),
+        ("incoming (melee) [[damage]] reflected", "Dégâts de mêlée reçus renvoyés"),
+        ("incoming (melee) Dégâts reflected", "Dégâts de mêlée reçus renvoyés"),
+        ("incoming (physical) [[damage]] reflected", "Dégâts physiques reçus renvoyés"),
+        ("incoming (physical) Dégâts reflected", "Dégâts physiques reçus renvoyés"),
+        ("incoming [[damage]] transferred to pet", "Dégâts reçus transférés au familier"),
+        ("incoming Dégâts transferred to pet", "Dégâts reçus transférés au familier"),
+        ("magical [[damage]] reflected", "Dégâts magiques renvoyés"),
+        ("magical Dégâts reflected", "Dégâts magiques renvoyés"),
+        ("scaled magic [[damage]] = [[M.Atk]] *", "Dégâts magiques = [[Att.Mag]] ×"),
+        ("scaled magic Dégâts = [[Att.Mag]] *", "Dégâts magiques = [[Att.Mag]] ×"),
+        ("scaled physical [[damage]] = [[P.Atk]] *", "Dégâts physiques = [[Att.Phys]] ×"),
+        ("scaled physical Dégâts = [[Att.Phys]] *", "Dégâts physiques = [[Att.Phys]] ×"),
+        ("base magic [[damage]]", "Dégâts magiques de base"),
+        ("base magic Dégâts", "Dégâts magiques de base"),
+        ("base physical [[damage]]", "Dégâts physiques de base"),
+        ("base physical Dégâts", "Dégâts physiques de base"),
+        ("base [[damage]] per arrow =", "Dégâts de base par flèche ="),
+        ("Dégâts de base per arrow =", "Dégâts de base par flèche ="),
+        ("base [[damage]] per hit", "Dégâts de base par coup"),
+        ("Dégâts de base per hit", "Dégâts de base par coup"),
+        ("base [[damage]] per shot", "Dégâts de base par tir"),
+        ("Dégâts de base per shot", "Dégâts de base par tir"),
+        ("scaled [[damage]] per arrow = [[P.Atk]] *", "Dégâts par flèche = [[Att.Phys]] ×"),
+        ("Dégâts per arrow = [[Att.Phys]] *", "Dégâts par flèche = [[Att.Phys]] ×"),
+        ("scaled [[damage]] per hit = [[P.Atk]]*", "Dégâts par coup = [[Att.Phys]] ×"),
+        ("Dégâts per hit = [[Att.Phys]]*", "Dégâts par coup = [[Att.Phys]] ×"),
+        ("scaled [[damage]] per shot = [[P.Atk]]*", "Dégâts par tir = [[Att.Phys]] ×"),
+        ("Dégâts per shot = [[Att.Phys]]*", "Dégâts par tir = [[Att.Phys]] ×"),
+        ("base [[damage]] (to enemies only)", "Dégâts de base (ennemis uniquement)"),
+        ("Dégâts de base (to enemies only)", "Dégâts de base (ennemis uniquement)"),
+        ("scaled [[damage]] (to enemies only)", "Dégâts (ennemis uniquement)"),
+        ("Dégâts (to enemies only)", "Dégâts (ennemis uniquement)"),
+        ("Phys/Magic attacks: increase [[damage]] by", "Attaques phys./mag. : augmente les dégâts de"),
+        ("Phys/Magic attacks: Augmente les dégâts de", "Attaques phys./mag. : augmente les dégâts de"),
+        ("Possible increase in skill damage", "Augmentation des dégâts de compétence"),
+        ("Possible increase in skill dégâts", "Augmentation des dégâts de compétence"),
+        ("Bounces heal reduction", "Réduction du soin par rebond"),
+        ("Bounces Soin reduction", "Réduction du soin par rebond"),
+        ("Bounces", "Nombre de rebonds"),
+        ("[[damage]] reduction", "Réduction des dégâts"),
+        ("Dégâts reduction", "Réduction des dégâts"),
+        ("cool time reduction", "Réduction du temps de recharge"),
+        ("Temps de recharge reduction", "Réduction du temps de recharge"),
+        ("cool time (seconds)", "Temps de recharge (secondes)"),
+        ("Temps de recharge (seconds)", "Temps de recharge (secondes)"),
+        ("cool down time", "Temps de recharge"),
+        ("decrease [[Recast]] by", "Réduit le temps de recharge de"),
+        ("removes a [[poison]] debuff below level", "Supprime un poison de niveau inférieur à"),
+        ("recover [[HP]] by", "Restaure les [[HP]] de"),
+        ("Increase MP regain by", "Augmente la régénération MP de"),
+        ("Give [[MovSpd]] of", "Confère une vitesse de déplacement de"),
+        ("Give Vitesse de déplacement of", "Confère une vitesse de déplacement de"),
+        ("Move Speed Decrease", "Réduction de la vitesse de déplacement"),
+        ("Accuracy Correction", "Correction de précision"),
+        ("cannot move for", "Immobilisation pendant"),
+        ("duration Archer is immobile", "Durée d'immobilisation de l'Archer"),
+        ("Durée Archer is immobile", "Durée d'immobilisation de l'Archer"),
+        ("duration ally is immobile", "Durée d'immobilisation de l'allié"),
+        ("Durée ally is immobile", "Durée d'immobilisation de l'allié"),
+        ("duration of [[silence]]", "Durée du silence"),
+        ("Durée of [[silence]]", "Durée du silence"),
+        ("duration of stun", "Durée d'étourdissement"),
+        ("Durée of stun", "Durée d'étourdissement"),
+        ("stun duration", "Durée d'étourdissement"),
+        ("stun Durée", "Durée d'étourdissement"),
+        ("Seal duration", "Durée du sceau"),
+        ("Seal Durée", "Durée du sceau"),
+        ("poison [[damage]] per tick", "Dégâts de poison par tick"),
+        ("poison Dégâts par tick", "Dégâts de poison par tick"),
+        ("Magic [[damage]]", "Dégâts magiques"),
+        ("Magic Dégâts", "Dégâts magiques"),
+        ("number of attacks", "Nombre d'attaques"),
+        ("number of creature slots", "Nombre d'emplacements de créature"),
+        ("number of spiracles created", "Nombre de spiracles créés"),
+        ("reduce number of summoned [[pet]]s by", "Réduit le nombre de familiers invoqués de"),
+        ("Réduit number of summoned [[pet]]s de", "Réduit le nombre de familiers invoqués de"),
+        ("visible range", "Portée de détection"),
+        ("dirk [[AtkSpd]]", "Vitesse d'attaque (dague)"),
+        ("dirk Vitesse d'attaque", "Vitesse d'attaque (dague)"),
+        ("sword [[AtkSpd]]", "Vitesse d'attaque (épée)"),
+        ("sword Vitesse d'attaque", "Vitesse d'attaque (épée)"),
+        ("chance of 2 hits", "Chances de 2 coups"),
+        ("Chances de 2 hits", "Chances de 2 coups"),
+        ("chance of two hits =", "Chances de 2 coups ="),
+        ("Chances de two hits =", "Chances de 2 coups ="),
+        ("chance of two hits", "Chances de 2 coups"),
+        ("Chances de two hits", "Chances de 2 coups"),
+        ("chance of [[MP]] recovery", "Chances de récupération de [[MP]]"),
+        ("Chances de [[MP]] recovery", "Chances de récupération de [[MP]]"),
+        ("chance of [[stun]]", "Chances d'étourdissement"),
+        ("Chances de [[stun]]", "Chances d'étourdissement"),
+        ("chance of disrupting cast", "Chances d'interrompre l'incantation"),
+        ("Chances de disrupting cast", "Chances d'interrompre l'incantation"),
+        ("chance of immobilizing each enemy", "Chances d'immobiliser chaque ennemi"),
+        ("Chances de immobilizing each enemy", "Chances d'immobiliser chaque ennemi"),
+        ("chance of poison [[DOT]]", "Chances d'empoisonnement ([[DOT]])"),
+        ("Chances de poison [[DOT]]", "Chances d'empoisonnement ([[DOT]])"),
+        ("chance to remove creature´s buffs", "Chances de dissiper les bienfaits de la créature"),
+        ("Chances de remove creature´s buffs", "Chances de dissiper les bienfaits de la créature"),
+        ("chance of slow effect", "Chances de ralentissement"),
+        ("Chances de slow effect", "Chances de ralentissement"),
+        ("increase caster & pet [[Str]] by", "Augmente la Force du lanceur et du familier de"),
+        ("increase caster & pet [[Vit]] by", "Augmente la Vitalité du lanceur et du familier de"),
+        ("Augmente caster & pet Force de", "Augmente la Force du lanceur et du familier de"),
+        ("Augmente caster & pet Vitalité de", "Augmente la Vitalité du lanceur et du familier de"),
+        ("increase ally's [[HP]] by", "Augmente les [[HP]] de l'allié de"),
+        ("Augmente ally's [[HP]] de", "Augmente les [[HP]] de l'allié de"),
+    ]
+    for en, fr in exact_pairs:
+        out = re.sub(re.escape(en), fr, out, flags=re.IGNORECASE)
     for en, fr in EN_TO_FR_FX:
         out = re.sub(re.escape(en), fr, out, flags=re.IGNORECASE)
     # Generic structural EN -> FR patterns for remaining tail phrases
     out = re.sub(r"\b(target|enemy)'s\s+(.+?)\s+decreases\s+by\b", r"Réduit \2 de la cible de", out, flags=re.IGNORECASE)
     out = re.sub(r"\b(target|enemy)'s\s+(.+?)\s+increases\s+by\b", r"Augmente \2 de la cible de", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bpet's\s+(.+?)\s+increases?\s+by\b", r"Augmente \1 du familier de", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bpet's\s+(.+?)\s+decreases?\s+by\b", r"Réduit \1 du familier de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\b(?:pet|creature)'s\s+(.+?)\s+increases?\s+by\b", r"Augmente \1 du familier de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\b(?:pet|creature)'s\s+(.+?)\s+decreases?\s+by\b", r"Réduit \1 du familier de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bincreases?\s+creature's\s+(.+?)\s+by\b", r"Augmente \1 de la créature de", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bAugmente\s+creature's\s+(.+?)\s+de\b", r"Augmente \1 de la créature de", out, flags=re.IGNORECASE)
     out = re.sub(r"\bcaster's\s+(.+?)\s+increases?\s+by\b", r"Augmente \1 du lanceur de", out, flags=re.IGNORECASE)
     out = re.sub(r"\bcaster's\s+(.+?)\s+decreases?\s+by\b", r"Réduit \1 du lanceur de", out, flags=re.IGNORECASE)
     out = re.sub(r"\bparty's\s+(.+?)\s+increases?\s+by\b", r"Augmente \1 du groupe de", out, flags=re.IGNORECASE)
@@ -230,7 +418,7 @@ def translate_fx_desc(text: str) -> str:
     out = re.sub(r"\bincreases?\s+(.+?)\s+by\b", r"Augmente \1 de", out, flags=re.IGNORECASE)
     out = re.sub(r"\bdecreases?\s+(.+?)\s+by\b", r"Réduit \1 de", out, flags=re.IGNORECASE)
     out = re.sub(r"\breduces?\s+(.+?)\s+by\b", r"Réduit \1 de", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bapply creature\s+(?:\[\[)?stats(?:\]\])?\s+at\b", "Applique les statistiques de créature à", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bcooldown\b", "Temps de recharge", out, flags=re.IGNORECASE)
     out = re.sub(r"\bpermanent menace increase\b", "Augmentation permanente de la menace", out, flags=re.IGNORECASE)
     out = re.sub(r"\btemporary menace increase\b", "Augmentation temporaire de la menace", out, flags=re.IGNORECASE)
     out = re.sub(r"\bDurée enemy is immobile\b", "Durée d'immobilisation", out, flags=re.IGNORECASE)
@@ -242,11 +430,12 @@ def translate_fx_desc(text: str) -> str:
     out = re.sub(r"\bper critical hit\b", "par coup critique", out, flags=re.IGNORECASE)
     out = re.sub(r"\bto caster\b", "au lanceur", out, flags=re.IGNORECASE)
     out = re.sub(r"\bMP regain\b", "Régénération MP", out, flags=re.IGNORECASE)
-    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&) Ability#P\.Atk\|P\.Atk\]\]", "[[Att.Phys]]", out, flags=re.IGNORECASE)
-    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&) Ability#M\.Atk\|M\.Atk\]\]", "[[Att.Mag]]", out, flags=re.IGNORECASE)
-    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&) Ability#Max\.HP\|Max\.HP\]\]", "[[HP Max]]", out, flags=re.IGNORECASE)
-    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&) Ability#Max\.HP\|Max\.MP\]\]", "[[MP Max]]", out, flags=re.IGNORECASE)
-    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&) Ability#Eva\|Evasion\]\]", "Esquive", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&)(?:_| )Ability#P\.Atk\|P\.Atk\]\]", "[[Att.Phys]]", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&)(?:_| )Ability#M\.Atk\|M\.Atk\]\]", "[[Att.Mag]]", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&)(?:_| )Ability#Max\.HP\|Max\.HP\]\]", "[[HP Max]]", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&)(?:_| )Ability#Max\.HP\|Max\.MP\]\]", "[[MP Max]]", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Stats(?:_| )(?:%26|&)(?:_| )Ability#Eva\|Evasion\]\]", "Esquive", out, flags=re.IGNORECASE)
+    out = re.sub(r"\[\[Evasion\]\]", "Esquive", out, flags=re.IGNORECASE)
     out = re.sub(r"\[\[Str\]\]", "Force", out)
     out = re.sub(r"\[\[Vit\]\]", "Vitalité", out)
     out = re.sub(r"\[\[Int\]\]", "Intelligence", out)
@@ -259,6 +448,30 @@ def translate_fx_desc(text: str) -> str:
     out = re.sub(r"\[\[CriRatio\]\]", "taux critique", out, flags=re.IGNORECASE)
     out = re.sub(r"\[\[Acc\]\]", "Précision", out, flags=re.IGNORECASE)
     return " ".join(out.split()).strip()
+
+
+EN_DESC_RE = re.compile(
+    r"\b(requires|require|fires|target|caster|enemies|enemy|within|range|unable|deals|dealing|"
+    r"increases|decreases|reduces|restores|recovers|absorbs|reflects|steals|drains|heals|grants|"
+    r"gives|adds|removes|clears|consumes|consume|apply|applies|affects|affect|stuns|fears|sleeps|"
+    r"blinds|slows|binds|roots|holds|pushes|pulls|knocks|strikes|slashes|shoots|summons|revives|"
+    r"hides|hide|cloaked|common/uncommon/rare|estimates only|dual-wield|longbow|crossbow|2h axe|"
+    r"1h |mace|dirk|spear|sword|shield|with a |to the |of the |for target|passif skill|"
+    r"magic recovery|mp pots|scrolls|effective range|two hits|4 strikes|2 strikes|at once|"
+    r"back 5m|lasting effects|base attack|basic attacks|use skills|make caster|also had|"
+    r"a chance to|the target|your |area attack|need a pet|high rate|causes )\b",
+    re.I,
+)
+
+FR_DESC_OVERRIDES = {
+    "Apprivoisement": "Permet d'apprivoiser une créature à l'aide d'une carte vide correspondante.",
+    "Chute de Rocher": "Sort de zone faisant tomber d'énormes rochers sur les ennemis proches, avec un taux élevé de coup critique.",
+    "Enchantement d'Arme : Electricité": "Imprègne l'arme du lanceur du pouvoir de la foudre, augmentant son Agilité et son Esquive et donnant aux attaques une chance d'étourdir ou de ralentir la cible. Ne se cumule pas avec un autre enchantement d'arme.",
+}
+
+
+def is_english_desc(s: str) -> bool:
+    return bool(s and EN_DESC_RE.search(s))
 
 
 def strip_noinclude(s: str) -> str:
@@ -796,23 +1009,29 @@ def build_skill_template(
     state = states_by_id.get(skill["state_id"]) if skill["state_id"] > 0 else None
     tick_str = fmt_time(state["fire_interval_cs"]) if (state and state["fire_interval_cs"] >= 10) else ""
 
-    # Determine desc: ALWAYS prefer French (existing FR wiki desc if valid, else official FR client tooltip!)
+    # Determine desc: ALWAYS prefer clean French (manual override -> FR wiki desc if not English -> official FR client tooltip!)
     fr_tooltip_clean = clean_fr_tooltip(skill["tooltip_fr"])
     desc_note = ""
-    if fr_existing and not is_placeholder(fr_existing["params"].get("desc", "")):
+    if skill["name_fr"] in FR_DESC_OVERRIDES:
+        desc_note = FR_DESC_OVERRIDES[skill["name_fr"]]
+    elif (
+        fr_existing
+        and not is_placeholder(fr_existing["params"].get("desc", ""))
+        and not is_english_desc(fr_existing["params"].get("desc", ""))
+    ):
         desc_note = fr_existing["params"]["desc"]
-    elif fr_tooltip_clean:
+    elif fr_tooltip_clean and not is_english_desc(fr_tooltip_clean):
         desc_note = fr_tooltip_clean
     elif skill["vf_shield_only"]:
         desc_note = "Requiert un bouclier"
 
-    # Determine effect source: prefer US if updated post-2021 (translated to FR), else FR existing, else US existing
+    # Determine effect source: prefer US if updated post-2021 (translated to FR), else FR existing (also translated if EN tail!), else US existing
     fx_source = "rdb_only"
     inc_blocks, cum_params = [], {}
 
     us_post_2021 = bool(us_existing and us_existing["timestamp"] >= "2021-04-06")
     if fr_existing and not us_post_2021:
-        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=False)
+        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=True)
         if inc_blocks:
             fx_source = "wiki_fr"
     if not inc_blocks and us_existing:
@@ -820,7 +1039,7 @@ def build_skill_template(
         if inc_blocks:
             fx_source = f"wiki_us_{us_existing['timestamp'][:10]}"
     if not inc_blocks and fr_existing:
-        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=False)
+        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=True)
         if inc_blocks:
             fx_source = "wiki_fr"
     if not inc_blocks:

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires dual axes, AOE damage, 3 hits
+|desc = Tourbillonne avec la hache pour frapper tous les ennemis à proximité à de multiples reprises.Nécessite : Double Hache, Hache à une main, Hache à deux mains Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = cac

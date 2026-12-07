@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = crossbow;damages and blinds target
+|desc = Cause des dégâts et risque d'aveugler la cible.Nécessite : Arbalète ~ Arc
 
 |typeMagic = 
 |typeAttck = cac

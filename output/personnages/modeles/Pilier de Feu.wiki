@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = affects enemies within [[AOE]] range of target; requires bow
+|desc = Projette une flèche qui explose en un pilier de feu en infligeant des dégâts à la cible et aux ennemis qui l'entourent.Nécessite : Arc ~ Arbalète
 
 |typeMagic = 
 |typeAttck = cac

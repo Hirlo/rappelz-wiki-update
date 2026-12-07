@@ -21,12 +21,12 @@
 
 <!-- Source effets: wiki_us_2026-05-11 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins Immédiats Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invocation rapide qui restaure une partie des HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = target's base [[HP]] increase:
+|fx1desc = Soin de base de la cible
 |fx1magn = 220
 |fx1pLvl = + 140
 |fx1card = +140
 
-|fx2desc = targ.'s scaled [[HP]] inc.: [[Att.Mag]]*
+|fx2desc = Soin de la cible = [[Att.Mag]] ×
 |fx2magn = 11%
 |fx2pLvl = +1%
 |fx2card = +0%
@@ -133,7 +133,7 @@
 |30mp = 2145
 
 <!-- effets cumulés par niveau -->
-|0fx1 = target's base [[HP]] increase:
+|0fx1 = Soin de base de la cible
 |1fx1 = 220
 |2fx1 = 360
 |3fx1 = 500
@@ -154,7 +154,7 @@
 |18fx1 = 2600
 |19fx1 = 2740
 |20fx1 = 2880
-|0fx2 = targ.'s scaled [[HP]] inc.: [[Att.Mag]]*
+|0fx2 = Soin de la cible = [[Att.Mag]] ×
 |1fx2 = 11%
 |2fx2 = 12%
 |3fx2 = 13%

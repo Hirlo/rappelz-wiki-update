@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = 3 hits at once with crossbow
+|desc = Projette des flèches d'ombre à répétition sur la cible.Nécessite : Arbalète ~ Arc
 
 |typeMagic = 
 |typeAttck = cac

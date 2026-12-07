@@ -26,7 +26,7 @@
 |fx1pLvl = +22.5s
 |fx1card = +33.8s
 
-|fx2desc = [[Grace Sliver]] cost
+|fx2desc = Coût en Éclat de Grâce
 |fx2magn = 1
 |fx2pLvl = ?
 |fx2card = ?
@@ -65,7 +65,7 @@
 |16fx1 = 36m 0s
 |17fx1 = 36m 22.5s
 |18fx1 = 36m 45s
-|0fx2 = [[Grace Sliver]] cost
+|0fx2 = Coût en Éclat de Grâce
 |1fx2 = 1
 |2fx2 = 1
 |3fx2 = 1

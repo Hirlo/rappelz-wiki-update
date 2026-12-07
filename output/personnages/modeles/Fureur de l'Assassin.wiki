@@ -26,7 +26,7 @@
 |fx1pLvl = +1min
 |fx1card = +1.5min
 
-|fx2desc = Chances de two hits
+|fx2desc = Chances de 2 coups
 |fx2magn = 40%
 |fx2pLvl = +5%
 |fx2card = +0
@@ -74,7 +74,7 @@
 |4fx1 = 6min
 |5fx1 = 7min
 |6fx1 = 8min
-|0fx2 = Chances de two hits
+|0fx2 = Chances de 2 coups
 |1fx2 = 40%
 |2fx2 = 45%
 |3fx2 = 50%

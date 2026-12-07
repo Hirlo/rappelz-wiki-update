@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires [[2H]] axe
+|desc = Augmente l'Attaque, la Rapidité d'Attaque et la Précision lorsque des haches à deux mains sont équipées.Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = passif

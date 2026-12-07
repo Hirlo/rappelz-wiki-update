@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = consume [[spiracle]](s) to recover [[HP]] & [[MP]]
+|desc = Utilise un Spiracle pour restaurer une petite quantité de HP et de MP.
 
 |typeMagic = 
 |typeAttck = 
@@ -26,22 +26,22 @@
 |fx1pLvl = +1
 |fx1card = -0
 
-|fx2desc = base [[HP]] recovered
+|fx2desc = [[HP]] de base restaurés
 |fx2magn = 184
 |fx2pLvl = +102
 |fx2card = +30
 
-|fx3desc = scaled [[HP]] recovered = [[HP Max]] *
+|fx3desc = [[HP]] restaurés = [[HP Max]] ×
 |fx3magn = 2%
 |fx3pLvl = +2%
 |fx3card = +0%
 
-|fx4desc = base [[MP]] recovered
+|fx4desc = [[MP]] de base restaurés
 |fx4magn = 36
 |fx4pLvl = +20
 |fx4card = +6
 
-|fx5desc = scaled [[MP]] recovered = [[MP Max]] *
+|fx5desc = [[MP]] restaurés = [[MP Max]] ×
 |fx5magn = 1%
 |fx5pLvl = +1%
 |fx5card = +0%
@@ -78,28 +78,28 @@
 |4fx1 = 4
 |5fx1 = 5
 |6fx1 = 6
-|0fx2 = base [[HP]] recovered
+|0fx2 = [[HP]] de base restaurés
 |1fx2 = 184
 |2fx2 = 286
 |3fx2 = 388
 |4fx2 = 490
 |5fx2 = 592
 |6fx2 = 694
-|0fx3 = scaled [[HP]] recovered = [[HP Max]] *
+|0fx3 = [[HP]] restaurés = [[HP Max]] ×
 |1fx3 = 2%
 |2fx3 = 4%
 |3fx3 = 6%
 |4fx3 = 8%
 |5fx3 = 10%
 |6fx3 = 12%
-|0fx4 = base [[MP]] recovered
+|0fx4 = [[MP]] de base restaurés
 |1fx4 = 36
 |2fx4 = 56
 |3fx4 = 76
 |4fx4 = 96
 |5fx4 = 116
 |6fx4 = 136
-|0fx5 = scaled [[MP]] recovered = [[MP Max]] *
+|0fx5 = [[MP]] restaurés = [[MP Max]] ×
 |1fx5 = 1%
 |2fx5 = 2%
 |3fx5 = 3%

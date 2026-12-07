@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = cause [[DOT]] to enemies within [[AOE]] range of caster
+|desc = Inflige des dégâts sur le temps aux ennemis aux alentours. Cette compétence peut être affectée par des objets et d'autres compétences.
 
 |typeMagic = lumière
 |typeAttck = 

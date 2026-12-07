@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = make caster hide, also had a chance to give 2 cloaked skill attacks
+|desc = Un camouflage qui rend presque invisible. La rapidité augmente relativement au niveau de la compétence.
 
 |typeMagic = ombre
 |typeAttck = 

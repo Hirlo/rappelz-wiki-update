@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Œil du Prédateur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Dévoile brièvement les cibles camouflées.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = visible range
+|fx1desc = Portée de détection
 |fx1magn = 11m
 |fx1pLvl = +2m
 |fx1card = +0m
@@ -52,7 +52,7 @@
 | 3mp = 95
 
 <!-- effets cumulés par niveau -->
-|0fx1 = visible range
+|0fx1 = Portée de détection
 |1fx1 = 11m
 |2fx1 = 13m
 |3fx1 = 15m

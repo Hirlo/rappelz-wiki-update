@@ -31,7 +31,7 @@
 |fx2pLvl = +5%
 |fx2card = +5%
 
-|fx3desc = Chances de [[stun]]
+|fx3desc = Chances d'étourdissement
 |fx3magn = ?%
 |fx3pLvl = +?%
 |fx3card = +?%

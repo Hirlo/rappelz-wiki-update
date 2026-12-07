@@ -8,7 +8,7 @@
 
 |tick = 3s
 |rnge = 20
-|desc = [[HOT]] for target
+|desc = Augmente la rapidité de régénération de la cible.
 
 |typeMagic = eau
 |typeAttck = 
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Eau Régénératrice Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la rapidité de régénération de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = target's [[HP]] increase par tick = 6% * [[Att.Mag]] +
+|fx1desc = Soin par tick de la cible = 6% × [[Att.Mag]] +
 |fx1magn = 28
 |fx1pLvl = +28
 |fx1card = +13
@@ -123,7 +123,7 @@
 |30mp = 1282
 
 <!-- effets cumulés par niveau -->
-|0fx1 = target's [[HP]] increase par tick = 6% * [[Att.Mag]] +
+|0fx1 = Soin par tick de la cible = 6% × [[Att.Mag]] +
 |1fx1 = 28
 |2fx1 = 56
 |3fx1 = 84

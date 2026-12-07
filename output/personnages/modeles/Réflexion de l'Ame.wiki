@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 30
-|desc = target reflects magical damage
+|desc = Augmente le taux de dégâts physiques de Bouclier de Feu renvoyés aux adversaires. Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = air
 |typeAttck = passif
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Réflexion de l'Ame Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44> MP#@mp@#<#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@#<#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le taux de dégâts physiques de Bouclier de Feu renvoyés aux adversaires.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = magical Dégâts reflected
+|fx1desc = Dégâts magiques renvoyés
 |fx1magn = 22%
 |fx1pLvl = +2%
 |fx1card = +1%
@@ -46,7 +46,7 @@
 | 5jp = 216000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = magical Dégâts reflected
+|0fx1 = Dégâts magiques renvoyés
 |1fx1 = 22%
 |2fx1 = 24%
 |3fx1 = 26%

@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Caresse de la Déesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure un certain pourcentage des HP des joueurs à proximité et régénère leurs HP sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = party's [[HP]] increase par tick = 6%*[[Att.Mag]] +
+|fx1desc = Soin du groupe par tick = 6% × [[Att.Mag]] +
 |fx1magn = 520
 |fx1pLvl = +40
 |fx1card = +70
@@ -71,7 +71,7 @@
 |11mp = 1890
 
 <!-- effets cumulés par niveau -->
-|0fx1 = party's [[HP]] increase par tick = 6%*[[Att.Mag]] +
+|0fx1 = Soin du groupe par tick = 6% × [[Att.Mag]] +
 |1fx1 = 440
 |2fx1 = 480
 |3fx1 = 520

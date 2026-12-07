@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = affects enemies within [[AOE]] range of trap
+|desc = Pose un piège qui explose à l'approche d'un ennemi et inflige des dégâts sur le temps à tous les ennemis alentours.
 
 |typeMagic = 
 |typeAttck = piège
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Piège de Flammes Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Piège de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Pose un piège qui explose à l'approche d'un ennemi et inflige des dégâts sur le temps à tous les ennemis alentours. <#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Magic Dégâts
+|fx1desc = Dégâts magiques
 |fx1magn = 110
 |fx1pLvl = +110
 |fx1card = +0
@@ -78,7 +78,7 @@
 |10mp = 140
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Magic Dégâts
+|0fx1 = Dégâts magiques
 |1fx1 = +110
 |2fx1 = +220
 |3fx1 = +330

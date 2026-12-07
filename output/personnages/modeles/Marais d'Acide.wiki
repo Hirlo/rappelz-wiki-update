@@ -8,7 +8,7 @@
 
 |tick = 1s
 |rnge = 16
-|desc = [[Debuff]] attack spell that deals [[Earth]] [[DOT]] [[damage]] to the target and decreases their [[MovSpd]].
+|desc = Transforme le sol sous les pieds de vos ennemis en une marre d'acide qui les ralentit et leur inflige des dégâts sur le temps.
 
 |typeMagic = terre
 |typeAttck = magie

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires [[2H]] axe
+|desc = Invoque les flammes de l'enfer pour brûler tous les ennemis qui se trouvent aux alentours.Nécessite : Double Hache, Hache à une main, Hache à deux mains Cette compétence est affectée par les objets et autres compétences
 
 |typeMagic = 
 |typeAttck = cac

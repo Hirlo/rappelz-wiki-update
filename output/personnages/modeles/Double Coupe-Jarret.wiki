@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = gives [[hold]] effect;dual-wield only;2 strikes
+|desc = Inflige deux coups rapides qui ralentissent votre cible et augmente votre niveau de menace. Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = cac

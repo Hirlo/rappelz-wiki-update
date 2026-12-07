@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = mace used to stun target
+|desc = Inflige une lourde frappe à la cible, avec des chances de l'étourdir durant 6 secondes.Nécessite : Arme contondante
 
 |typeMagic = 
 |typeAttck = cac

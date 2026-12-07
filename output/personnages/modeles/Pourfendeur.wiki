@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires axe
+|desc = Impact vertical qui cause des dégâts et réduit la défense de la cible.Nécessite : Hache à deux mains ou Double Haches
 
 |typeMagic = 
 |typeAttck = cac

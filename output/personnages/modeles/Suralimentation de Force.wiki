@@ -21,12 +21,12 @@
 
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Suralimentation de Force Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la force de la créature ciblée tant qu'elle reste à proximité de son propriétaire. Un seul sort de suralimentation peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente creature's Force de
+|fx1desc = Augmente Force du familier de
 |fx1magn = 22
 |fx1pLvl = +2
 |fx1card = +1
 
-|fx2desc = Augmente creature's [[Att.Phys]] de
+|fx2desc = Augmente [[Att.Phys]] du familier de
 |fx2magn = 110
 |fx2pLvl = +10
 |fx2card = +5
@@ -58,13 +58,13 @@
 | 5mp = 200
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente creature's Force de
+|0fx1 = Augmente Force du familier de
 |1fx1 = 22
 |2fx1 = 24
 |3fx1 = 26
 |4fx1 = 28
 |5fx1 = 30
-|0fx2 = Augmente creature's [[Att.Phys]] de
+|0fx2 = Augmente [[Att.Phys]] du familier de
 |1fx2 = 110
 |2fx2 = 120
 |3fx2 = 130

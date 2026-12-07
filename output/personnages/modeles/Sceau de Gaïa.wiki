@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = blocks target from summoning pet
+|desc = Empêche la cible d'invoquer une créature.
 
 |typeMagic = 
 |typeAttck = magie

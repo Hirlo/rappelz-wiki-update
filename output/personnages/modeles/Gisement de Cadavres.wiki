@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = explode the target corpse to cause [[AOE]] damage
+|desc = Explose le cadavre ciblé pour infliger des dégâts aux ennemis qui l'entourent.
 
 |typeMagic = ombre
 |typeAttck = magie

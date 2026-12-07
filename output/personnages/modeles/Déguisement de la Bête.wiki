@@ -26,7 +26,7 @@
 |fx1pLvl = +15s
 |fx1card = +15s
 
-|fx2desc = Give Vitesse de déplacement of
+|fx2desc = Confère une vitesse de déplacement de
 |fx2magn = 144
 |fx2pLvl = +4
 |fx2card = +0
@@ -109,7 +109,7 @@
 |8fx1 = 220s
 |9fx1 = 235s
 |10fx1 = 250s
-|0fx2 = Give Vitesse de déplacement of
+|0fx2 = Confère une vitesse de déplacement de
 |1fx2 = 144
 |2fx2 = 148
 |3fx2 = 152

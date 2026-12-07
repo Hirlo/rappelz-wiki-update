@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires shield
+|desc = Projette le bouclier, et inflige des dégâts à la cible en augmentant le niveau de menace.Nécessite : Bouclier
 
 |typeMagic = 
 |typeAttck = cac

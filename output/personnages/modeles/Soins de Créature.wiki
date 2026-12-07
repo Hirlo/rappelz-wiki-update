@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soins de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure rapidement les HP de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = pet's [[HP]] increase = 30%*[[Att.Mag]] +
+|fx1desc = Soin du familier = 30% × [[Att.Mag]] +
 |fx1magn = 110
 |fx1pLvl = +70
 |fx1card = +73
@@ -93,7 +93,7 @@
 |20mp = 720
 
 <!-- effets cumulés par niveau -->
-|0fx1 = pet's [[HP]] increase = 30%*[[Att.Mag]] +
+|0fx1 = Soin du familier = 30% × [[Att.Mag]] +
 |1fx1 = 110
 |2fx1 = 180
 |3fx1 = 250

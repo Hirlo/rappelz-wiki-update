@@ -36,7 +36,7 @@
 |fx3pLvl = +5
 |fx3card = +0
 
-|fx4desc = Move Speed Decrease
+|fx4desc = Réduction de la vitesse de déplacement
 |fx4magn = -30%
 |fx4pLvl = +0
 |fx4card = +0

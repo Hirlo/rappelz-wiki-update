@@ -26,7 +26,7 @@
 |fx1pLvl = +6s
 |fx1card = +4s
 
-|fx2desc = 2nd pet's autorecall timer
+|fx2desc = Délai de rappel auto du 2e familier
 |fx2magn = 20s
 |fx2pLvl = +10s
 |fx2card = +0
@@ -79,7 +79,7 @@
 |8fx1 = 48s
 |9fx1 = 54s
 |10fx1 = 60s
-|0fx2 = 2nd pet's autorecall timer
+|0fx2 = Délai de rappel auto du 2e familier
 |1fx2 = 20s
 |2fx2 = 30s
 |3fx2 = 40s

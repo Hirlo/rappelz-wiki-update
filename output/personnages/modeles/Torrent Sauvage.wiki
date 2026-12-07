@@ -8,7 +8,7 @@
 
 |tick = 1s
 |rnge = 
-|desc = affects enemies within [[AOE]] range of caster
+|desc = Projette l'arme contre les ennemis pour causer des dégâts d'eau sur le temps.Nécessite : Arme à deux Mains
 
 |typeMagic = 
 |typeAttck = cac

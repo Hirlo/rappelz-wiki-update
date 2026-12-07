@@ -8,7 +8,7 @@
 
 |tick = 2s
 |rnge = 
-|desc = requires dual swords;4 strikes
+|desc = Votre personnage inflige plusieurs frappes consécutives à la cible, en y joignant les forces de la lumière qui causeront des dégâts sur le temps. Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = cac

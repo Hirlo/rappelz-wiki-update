@@ -26,7 +26,7 @@
 |fx1pLvl = +2
 |fx1card = +1
 
-|fx2desc = Augmente creature's [[Déf.Phys]] de
+|fx2desc = Augmente [[Déf.Phys]] du familier de
 |fx2magn = 110
 |fx2pLvl = +10
 |fx2card = +5
@@ -64,7 +64,7 @@
 |3fx1 = 26
 |4fx1 = 28
 |5fx1 = 30
-|0fx2 = Augmente creature's [[Déf.Phys]] de
+|0fx2 = Augmente [[Déf.Phys]] du familier de
 |1fx2 = 110
 |2fx2 = 120
 |3fx2 = 130

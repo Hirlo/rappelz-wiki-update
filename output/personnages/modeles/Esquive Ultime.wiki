@@ -26,12 +26,12 @@
 |fx1pLvl = +3
 |fx1card = +1
 
-|fx2desc = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] &amp; [[Stats & Ability#Int|Int]] de
+|fx2desc = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] & [[Stats & Ability#Int|Int]] de
 |fx2magn = 15
 |fx2pLvl = +5
 |fx2card = +?
 
-|fx3desc = Augmente [[Stats & Ability#P.Acc|P.Acc]] &amp; [[Stats & Ability#M.Acc|M.Acc]] de
+|fx3desc = Augmente [[Stats & Ability#P.Acc|P.Acc]] & [[Stats & Ability#M.Acc|M.Acc]] de
 |fx3magn = 5
 |fx3pLvl = +5
 |fx3card = +?
@@ -76,7 +76,7 @@
 |6fx1 = 33
 |7fx1 = 36
 |8fx1 = 39
-|0fx2 = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] &amp; [[Stats & Ability#Int|Int]] de
+|0fx2 = Augmente [[Stats & Ability#Str|Str]], [[Stats & Ability#Agi|Agi]] & [[Stats & Ability#Int|Int]] de
 |1fx2 = 15
 |2fx2 = 20
 |3fx2 = 25
@@ -85,7 +85,7 @@
 |6fx2 = 40?
 |7fx2 = 45?
 |8fx2 = 50?
-|0fx3 = Augmente [[Stats & Ability#P.Acc|P.Acc]] &amp; [[Stats & Ability#M.Acc|M.Acc]] de
+|0fx3 = Augmente [[Stats & Ability#P.Acc|P.Acc]] & [[Stats & Ability#M.Acc|M.Acc]] de
 |1fx3 = 5
 |2fx3 = 10
 |3fx3 = 15

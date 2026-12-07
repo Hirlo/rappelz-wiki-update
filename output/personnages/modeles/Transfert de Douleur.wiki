@@ -26,7 +26,7 @@
 |fx1pLvl = +2
 |fx1card = 0
 
-|fx2desc = incoming Dégâts transferred to pet
+|fx2desc = Dégâts reçus transférés au familier
 |fx2magn = 17%
 |fx2pLvl = +2%
 |fx2card = +1%
@@ -103,7 +103,7 @@
 |14fx1 = 15
 |15fx1 = 16
 |16fx1 = 17
-|0fx2 = incoming Dégâts transferred to pet
+|0fx2 = Dégâts reçus transférés au familier
 |1fx2 = 17%
 |2fx2 = 19%
 |3fx2 = 21%

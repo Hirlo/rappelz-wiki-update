@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = Chance to stun enemies within [[AOE]] range of target
+|desc = Projette des flèches étourdissantes sur la cible et les ennemis qui l'entourent. Consomme 2 Spiracles.Nécessite : Arc
 
 |typeMagic = 
 |typeAttck = cac

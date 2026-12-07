@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires longbow & [[spiracle]] to immobilize target
+|desc = Projette une flèche de spiracle givrée qui inflige des dégâts et immobilise la cible.Nécessite : Arc
 
 |typeMagic = 
 |typeAttck = cac

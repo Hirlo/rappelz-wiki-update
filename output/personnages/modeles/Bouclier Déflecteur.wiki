@@ -26,7 +26,7 @@
 |fx1pLvl = +1%
 |fx1card = +0
 
-|fx2desc = cooldown
+|fx2desc = Temps de recharge
 |fx2magn = 10min
 |fx2pLvl = +0
 |fx2card = -18s

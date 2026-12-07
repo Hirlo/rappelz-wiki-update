@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = A passif skill that increases magic recovery while using mp pots, scrolls, ...
+|desc = Augmente la régénération des MP.
 
 |typeMagic = 
 |typeAttck = passif
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cérémonie Magique<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la régénération des MP.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Increase MP regain by
+|fx1desc = Augmente la régénération MP de
 |fx1magn = 20%
 |fx1pLvl = +20%
 |fx1card = nc
@@ -37,7 +37,7 @@
 | 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Increase MP regain by
+|0fx1 = Augmente la régénération MP de
 |1fx1 = 20%
 |2fx1 = 40%
 

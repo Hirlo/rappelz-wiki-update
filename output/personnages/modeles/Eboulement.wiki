@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = immobilize the target
+|desc = Inflige des dégâts en provoquant une chute de rochers qui paralyse momentanément la cible et les ennemis qui l'entourent.
 
 |typeMagic = terre
 |typeAttck = magie
@@ -31,7 +31,7 @@
 |fx2pLvl = +10%
 |fx2card = +10%
 
-|fx3desc = Seal Durée
+|fx3desc = Durée du sceau
 |fx3magn = 10s
 |fx3pLvl = +0
 |fx3card = +0

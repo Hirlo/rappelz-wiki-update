@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = affects enemies within [[AOE]] range of target
+|desc = Sort de zone faisant tomber d'énormes rochers sur les ennemis proches, avec un taux élevé de coup critique.
 
 |typeMagic = terre
 |typeAttck = magie

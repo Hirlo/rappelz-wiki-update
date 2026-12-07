@@ -21,12 +21,12 @@
 
 <!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Endurance de Surate<Asura_Special(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP et MP Max en fonction du Taux d'Esquive du personnage.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences..<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = [[Stats_%26_Ability#Max.HP|Max.HP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|fx1desc = Augmentation [[HP Max]] = Esquive ×
 |fx1magn = ?
 |fx1pLvl = +?
 |fx1card = 0?
 
-|fx2desc = [[Stats_%26_Ability#Max.HP|Max.MP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|fx2desc = Augmentation [[MP Max]] = Esquive ×
 |fx2magn = ?
 |fx2pLvl = +?
 |fx2card = 0?
@@ -50,7 +50,7 @@
 | 7jp = 6396000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = [[Stats_%26_Ability#Max.HP|Max.HP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|0fx1 = Augmentation [[HP Max]] = Esquive ×
 |1fx1 = ?
 |2fx1 = ?
 |3fx1 = 510%
@@ -58,7 +58,7 @@
 |5fx1 = ?
 |6fx1 = ?
 |7fx1 = ?
-|0fx2 = [[Stats_%26_Ability#Max.HP|Max.MP]] increase = [[Stats_%26_Ability#Eva|Evasion]] *
+|0fx2 = Augmentation [[MP Max]] = Esquive ×
 |1fx2 = ?
 |2fx2 = ?
 |3fx2 = 60%

@@ -26,7 +26,7 @@
 |fx1pLvl = +0
 |fx1card = +0
 
-|fx2desc = incoming (melee) Dégâts reflected
+|fx2desc = Dégâts de mêlée reçus renvoyés
 |fx2magn = 10
 |fx2pLvl = +10
 |fx2card = +10
@@ -103,7 +103,7 @@
 |20mp = 215
 
 <!-- effets cumulés par niveau -->
-|0fx2 = incoming (melee) Dégâts reflected
+|0fx2 = Dégâts de mêlée reçus renvoyés
 |1fx2 = 10
 |2fx2 = 20
 |3fx2 = 30

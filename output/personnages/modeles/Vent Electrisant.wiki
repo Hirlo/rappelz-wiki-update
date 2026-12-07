@@ -8,7 +8,7 @@
 
 |tick = 2s
 |rnge = 
-|desc = requires dual axes
+|desc = Inflige plusieurs coupures à l'ennemi à l'aide de lames de vent électrique.Nécessite : Double Hache, Hache à une main, Hache à deux mains Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = 
 |typeAttck = cac

@@ -31,7 +31,7 @@
 |fx2pLvl = +5%
 |fx2card = +5%
 
-|fx3desc = caster's [[HP]] increase = Dégâts *
+|fx3desc = Gain de [[HP]] du lanceur = Dégâts ×
 |fx3magn = 13%
 |fx3pLvl = +3%
 |fx3card = +1%
@@ -130,7 +130,7 @@
 |8fx2 = 1.45
 |9fx2 = 1.5
 |10fx2 = 1.55
-|0fx3 = caster's [[HP]] increase = Dégâts *
+|0fx3 = Gain de [[HP]] du lanceur = Dégâts ×
 |1fx3 = .31
 |2fx3 = .32
 |3fx3 = .33

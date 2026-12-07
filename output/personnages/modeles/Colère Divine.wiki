@@ -26,7 +26,7 @@
 |fx1pLvl = +0
 |fx1card = -9s
 
-|fx2desc = Chances de remove creature´s buffs
+|fx2desc = Chances de dissiper les bienfaits de la créature
 |fx2magn = ?
 |fx2pLvl = +?
 |fx2card = +?

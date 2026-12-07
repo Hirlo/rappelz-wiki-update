@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = requires sword or dagger
+|desc = Attaque de base qui concentre l'énergie pour infliger un coup puissant.
 
 |typeMagic = 
 |typeAttck = cac

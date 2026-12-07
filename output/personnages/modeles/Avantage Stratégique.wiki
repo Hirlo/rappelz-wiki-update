@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-16 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avantage Stratégique Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les dégâts des compétences lorsqu'une arme à deux mains de type physique est équipée.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Possible increase in skill dégâts
+|fx1desc = Augmentation des dégâts de compétence
 |fx1magn = 10%
 |fx1pLvl = +0
 |fx1card = +0
@@ -33,7 +33,7 @@
 | 1jp = 4
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Possible increase in skill dégâts
+|0fx1 = Augmentation des dégâts de compétence
 |1fx1 = 10%
 
 <!-- prérequis par classe -->

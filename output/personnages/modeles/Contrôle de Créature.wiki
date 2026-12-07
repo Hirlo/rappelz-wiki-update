@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Contrôle de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Détermine le nombre de créatures que vous pouvez contrôler simultanément.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = number of creature slots
+|fx1desc = Nombre d'emplacements de créature
 |fx1magn = 1
 |fx1pLvl = +1
 |fx1card = nc
@@ -41,7 +41,7 @@
 | 5jp = 162000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = number of creature slots
+|0fx1 = Nombre d'emplacements de créature
 |1fx1 = 1
 |2fx1 = 2
 |3fx1 = 3

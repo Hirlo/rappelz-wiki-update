@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 20
-|desc = [[DOT]] to enemy within [[AOE]] range of pet
+|desc = Enrage la créature ciblée et draine ses HP-MP pour causer des dégâts sur le temps aux ennemis qui l'entourent.
 
 |typeMagic = 
 |typeAttck = 

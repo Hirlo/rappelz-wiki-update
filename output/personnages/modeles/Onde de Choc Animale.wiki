@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 16
-|desc = ranged attack that stuns target
+|desc = Cause une onde de choc étourdissante qui inflige des dégâts à la cible.
 
 |typeMagic = 
 |typeAttck = cac

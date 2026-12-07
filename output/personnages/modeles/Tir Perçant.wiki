@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = affects enemies in line of fire with target for [[AOE]] range
+|desc = Projette une flèche puissante qui inflige des dégâts critiques aux ennemis qui vous font face.Nécessite : Arc
 
 |typeMagic = 
 |typeAttck = cac

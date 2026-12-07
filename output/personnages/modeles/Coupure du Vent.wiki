@@ -8,7 +8,7 @@
 
 |tick = 2s
 |rnge = 
-|desc = requires sword or axe
+|desc = Attaque puissante utilisant les forces du vent pour infliger des plaies à l'ennemi.Nécessite : Lance ~ Epée à deux mains ~ Hache à deux mains
 
 |typeMagic = 
 |typeAttck = cac

@@ -26,7 +26,7 @@
 |fx1pLvl = +40
 |fx1card = ?
 
-|fx2desc = init. Dégâts (scaled) = [[Att.Phys]] *
+|fx2desc = Dégâts initiaux = [[Att.Phys]] ×
 |fx2magn = 220%
 |fx2pLvl = +45%
 |fx2card = +0
@@ -94,7 +94,7 @@
 |8fx1 = 320
 |9fx1 = 360
 |10fx1 = 400
-|0fx2 = init. Dégâts (scaled) = [[Att.Phys]] *
+|0fx2 = Dégâts initiaux = [[Att.Phys]] ×
 |1fx2 = 2.2
 |2fx2 = 2.65
 |3fx2 = 3.1

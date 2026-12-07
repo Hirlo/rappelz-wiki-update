@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 
-|desc = affects basic attacks; consumes 5 [[spiracle]]s
+|desc = Utilise des spiracles pour enflammer votre arme, ajoutant ainsi des dégâts de feu à vos attaques de base. Cette compétence est affectée par les objets et autres compétences.
 
 |typeMagic = feu
 |typeAttck = 

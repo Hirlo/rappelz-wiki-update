@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = petrify some enemies within [[AOE]] range of caster
+|desc = Réduit de 10% les HP du lanceur pour avoir une chance de pétrifier les ennemis qui l'entourent. Les cibles pétrifiées ne peuvent être attaquées.
 
 |typeMagic = terre
 |typeAttck = magie
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pétrification Désespérée Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit de 10% les HP du lanceur pour avoir une chance de pétrifier les ennemis qui l'entourent. Les cibles pétrifiées ne peuvent être attaquées.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de immobilizing each enemy
+|fx1desc = Chances d'immobiliser chaque ennemi
 |fx1magn = ?%
 |fx1pLvl = +?%
 |fx1card = +?%
@@ -36,7 +36,7 @@
 |fx3pLvl = -0s
 |fx3card = -54s
 
-|fx4desc = accuracy correction
+|fx4desc = Correction de précision
 |fx4magn = +0
 |fx4pLvl = +0
 |fx4card = +1
@@ -66,7 +66,7 @@
 |10jp = 253000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de immobilizing each enemy
+|0fx1 = Chances d'immobiliser chaque ennemi
 |1fx1 = ?
 
 <!-- prérequis par classe -->

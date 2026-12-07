@@ -8,7 +8,7 @@
 
 |tick = 2s
 |rnge = 
-|desc = requires longbow
+|desc = Lance une flèche enflammée qui cause des dégâts sur le temps durant 10 secondes.Nécessite : Arc
 
 |typeMagic = 
 |typeAttck = cac

@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 3
-|desc = may stun enemies within [[AOE]] range
+|desc = Attaque les ennemis à distance en y joignant les forces de la Lumière, avec une chance de les étourdir.
 
 |typeMagic = 
 |typeAttck = cac

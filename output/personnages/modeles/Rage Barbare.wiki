@@ -8,7 +8,7 @@
 
 |tick = 
 |rnge = 1
-|desc = basic attacks with an axe might strike twice
+|desc = Augmente les chances d'infliger deux coups consécutifs.Nécessite : Hache ~ Hache à deux mains
 
 |typeMagic = 
 |typeAttck = 
@@ -21,7 +21,7 @@
 
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rage Barbare Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux coups consécutifs.<#ffffff><BR><size:6><BR><size:10>Nécessite : Hache ~ Hache à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de two hits =
+|fx1desc = Chances de 2 coups =
 |fx1magn = 11%
 |fx1pLvl = +3.5%
 |fx1card = +1%
@@ -67,7 +67,7 @@
 | 8mp = 285
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de two hits =
+|0fx1 = Chances de 2 coups =
 |1fx1 = 11%
 |2fx1 = 14%
 |3fx1 = 18%
