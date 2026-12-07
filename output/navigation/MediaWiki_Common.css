@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Wiki Rappelz France — Feuille de style globale (compatible thèmes clair/sombre)
+   ========================================================================== */
+
+/* Tableaux larges (équipements, quêtes, bestiaire, titres) : lisibilité & scroll mobile */
+.mw-parser-output table.wikitable,
+.mw-parser-output table.article-table {
+    border-collapse: collapse;
+    font-size: 0.92em;
+}
+
+.mw-parser-output table.wikitable th,
+.mw-parser-output table.article-table th {
+    background-color: var(--theme-page-background-color--secondary, #2a2d35);
+    border-color: var(--theme-border-color, #444);
+    white-space: nowrap;
+}
+
+.mw-parser-output table.wikitable td,
+.mw-parser-output table.article-table td {
+    border-color: var(--theme-border-color, #444);
+}
+
+.mw-parser-output table.wikitable tr:hover td,
+.mw-parser-output table.article-table tr:hover td {
+    background-color: rgba(128, 128, 128, 0.08);
+}
+
+/* Encadrés de navigation / synthèses */
+.rappelz-navbox {
+    border: 1px solid var(--theme-border-color, #555);
+    background: var(--theme-page-background-color--secondary, rgba(128, 128, 128, 0.06));
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 10px 0 14px;
+    font-size: 0.92em;
+}
+
+/* Conteneur scrollable pour très grands tableaux */
+.rappelz-table-scroll {
+    overflow-x: auto;
+    max-width: 100%;
+    margin: 0.6em 0;
+}
+
+/* Badges de rareté / rang */
+.rz-badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.85em;
+    border: 1px solid currentColor;
+}
+.rz-rare-basic { color: #9e9e9e; }
+.rz-rare-common { color: #4caf50; }
+.rz-rare-rare { color: #2196f3; }
+.rz-rare-legendary { color: #ab47bc; }
+.rz-rare-unique { color: #ff9800; }
+.rz-rare-epic { color: #f44336; }

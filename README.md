@@ -38,7 +38,16 @@ Les données sont croisées à partir de trois sources :
 │   ├── 08_extract_missing_icons.py        # Extrait et convertit en PNG les icônes manquantes
 │   ├── 09_publish_wiki.py                 # Publication incrémentale via API Fandom (--dry-run par défaut)
 │   ├── 10_cleanup_wiki.py                 # Suppression sécurisée des doublons/anciens modèles
-│   └── 11_generate_creature_syntheses.py  # Génère les 3 pages de synthèse créatures (Unités, Cartes, Index)
+│   ├── 11_generate_creature_syntheses.py  # Génère les 3 pages de synthèse créatures (Unités, Cartes, Index)
+│   ├── 12..21_*.py                        # Chantiers 1 à 9 (Stats, Exp, Équipements Lua, Craft, Titres, Quêtes, Bestiaire)
+│   ├── 22_phase1_cleanup_and_fixes.py     # Nettoyage technique (redirections cassées, modèles cassés, Bac a sable, Mobs et Boss)
+│   ├── 23_fix_broken_files.py             # Extraction et téléversement des icônes PNG manquantes (liens de fichiers brisés)
+│   ├── 24_phase2_consolidation_nav.py     # Consolidation des doublons, refonte Accueil & MediaWiki:Wiki-navigation
+│   ├── 25_phase3_links_categories_css.py  # Redirections liens rouges, catégories majeures, MediaWiki:Common.css
+│   ├── 26_phase4_lua_migration.py         # Migration Armes/Armures/Accessoires/Sets vers Module:Équipements
+│   ├── 27_phase4b_lua_catalogs.py         # Migration Consommables/Décorations/Combinaisons vers modules Lua dédiés
+│   ├── 28_phase1c_cleanup_remaining_files.py # Correction icônes avec ':' et suppression modèles orphelins brisés
+│   └── 29_generate_creature_farm.py       # Génère et publie la page Ferme aux créatures depuis db_creaturefarm.rdb
 ├── output/
 │   ├── personnages/
 │   │   ├── arbres/                        # 42 blocs {{Arbre de compétence}}

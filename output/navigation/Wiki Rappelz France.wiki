@@ -1,0 +1,54 @@
+__SECTIONNONEDITABLE__
+__NOTOC__
+[[Fichier:2D03.jpg|frameless|right|Déva]]
+== Bienvenue sur le Wiki Rappelz France ==
+Encyclopédie francophone du MMORPG gratuit '''Rappelz''', alimentée à partir des données officielles du jeu et de la communauté. N'hésitez pas à consulter les guides, comparer les équipements ou explorer les arbres de compétences des 42 classes !
+
+''Passez à présent au-delà du portail oublié...''
+
+== Qu'est-ce que Rappelz ? ==
+'''Rappelz''' est un MMORPG de type ''Heroic Fantasy'' développé par Gala Lab. Sa grande particularité réside dans son système de familiers très élaboré : chaque joueur peut apprivoiser, faire évoluer et stader des créatures qui l'accompagnent et combattent à ses côtés.
+
+{| style="width:100%; border-collapse:separate; border-spacing:12px;"
+|- valign="top"
+| style="width:50%; vertical-align:top;" |
+
+== [[Races et Classes]] ==
+* [[Stats de base des classes]]
+* [[Table d'expérience]]
+* [[Titres]]
+* [[Statistiques]]
+
+{{TableauDesClasses}}
+
+=== Pages de synthèse par classe ===
+<categorytree mode="pages" hideroot="on">RésuméClasse</categorytree>
+
+| style="width:50%; vertical-align:top;" |
+
+== [[Créatures]] ==
+=== [[Familiers]] ===
+* [[Basiques]] • [[Communs]] • [[Communs-rares]] • [[Rares]] • [[Légendaires]] • [[Uniques]] • [[Epiques|Épiques]]
+* [[Table d'expérience des familiers]]
+* [[Combinaisons de familiers]]
+* [[Familiers ramasseurs]] • [[Ferme aux créatures]]
+
+=== [[Familiers Spirituels]] ===
+* ''Spécialités'' : [[Spécialité - Soin|Soin]] • [[Spécialité - Magicien|Magicien]] • [[Spécialité - Tank|Tank]] • [[Spécialité - Courte Distance|Courte Distance]] • [[Spécialité - Longue Distance|Longue Distance]]
+* [[Compétences aléatoires (Familiers Spirituels)|Compétences aléatoires]]
+* [[Races - Types - Raretés]] • [[Skill de famille]] • [[Unités : Reliques et Esprits]]
+
+== [[Équipements]] ==
+* [[Armes]] • [[Les armes légendaires|Armes légendaires]]
+* [[Armures]] • [[Accessoires]] • [[Décorations]]
+* [[Sets d'équipements]]
+* [[Améliorations]] : [[Enchantement de l'équipement|Enchantement]] • [[Combinaisons]] • [[Démontage]] • [[Les Pierres d'âme|Pierres d'âme]] • [[Le Système d'Éveil|Éveil]]
+* [[Les Cartes de Boss]] • [[Les consommables|Consommables]]
+
+== Monde, Quêtes & Bestiaire ==
+* [[Quêtes]]
+* [[Donjons]] • [[Les Boss]]
+* [[Villes]] • [[Autres Lieux]] • [[Montures]]
+
+|}
+[[Catégorie:Tout| ]]

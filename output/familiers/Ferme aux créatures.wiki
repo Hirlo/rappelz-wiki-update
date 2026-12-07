@@ -1,0 +1,24 @@
+La '''Ferme aux créatures''' permet de confier vos [[Familiers|familiers]] à un PNJ afin qu'ils gagnent passivement de l'expérience sans être invoqués en combat (données issues de <code>db_creaturefarm.rdb</code>).
+
+* Voir aussi : [[Familiers]] • [[Table d'expérience des familiers]] • [[Combinaisons de familiers]] • [[Familiers ramasseurs]]
+
+== Coût en tickets de Ferme ==
+Le nombre de '''tickets de Ferme''' requis pour déposer une créature dépend de son '''évolution''' (Évo 1 à Évo 3) et de son '''stade de combinaison''' (S0 à S5). Il est identique quelle que soit la rareté de la créature (de [[Basiques|Basique]] à [[Epiques|Épique]]).
+
+{| class="wikitable" style="width:100%; text-align:center;"
+! style="text-align:left;" | Évolution !! S0 !! S1 !! S2 !! S3 !! S4 !! S5
+|-
+| style="text-align:left;" | Évolution 1 (Basique / Niv. 1–50) || '''1''' || '''2''' || '''2''' || '''3''' || '''3''' || '''4'''
+|-
+| style="text-align:left;" | Évolution 2 (Niv. 50–100) || '''7''' || '''8''' || '''8''' || '''9''' || '''9''' || '''10'''
+|-
+| style="text-align:left;" | Évolution 3 (Niv. 100+) || '''25''' || '''26''' || '''26''' || '''27''' || '''27''' || '''28'''
+|}
+
+== Fonctionnement général ==
+* Les créatures placées à la Ferme consomment un ticket (durée standard 1 jour ou 7 jours selon le type de billet) et accumulent de l'expérience en continu.
+* Le niveau maximal atteignable à la Ferme dépend du niveau de votre personnage et des limites d'évolution de la créature (voir [[Table d'expérience des familiers]]).
+* Plus une créature est évoluée et stadée (S1 → S5), plus son coût en tickets augmente.
+
+[[Catégorie:Créatures]]
+[[Catégorie:Familier]]

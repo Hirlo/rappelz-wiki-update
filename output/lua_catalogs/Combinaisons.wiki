@@ -1,0 +1,7 @@
+Cette page recense les '''531 recettes de combinaison''' disponibles dans la fenêtre de combinaison de Rappelz, classées par catégorie (généré dynamiquement via [[Module:Combinaisons]]).
+
+* Voir aussi : [[Améliorations]] • [[Enchantement de l'équipement]] • [[Démontage]]
+
+{{#invoke:Combinaisons|render}}
+
+[[Catégorie:Améliorations]]

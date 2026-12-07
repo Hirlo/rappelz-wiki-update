@@ -1,0 +1,7 @@
+Cette page recense les '''1914 décorations et costumes''' disponibles dans Rappelz (généré dynamiquement via [[Module:Décorations]]).
+
+* Voir aussi : [[Équipements]] • [[Armures]] • [[Accessoires]] • [[Sets d'équipements]]
+
+{{#invoke:Décorations|render}}
+
+[[Catégorie:Équipements]]

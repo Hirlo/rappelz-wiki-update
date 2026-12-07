@@ -1,0 +1,8 @@
+== Présentation ==
+Les '''consommables''' permettent de restaurer des PV/MP, d'augmenter temporairement les statistiques du personnage ou de ses créatures, ou d'accélérer la progression. Cette page recense les '''544 consommables''' principaux du jeu (généré dynamiquement via [[Module:Consommables]]).
+
+* Voir aussi : [[Équipements]] • [[Améliorations]] • [[Les Cartes de Boss]]
+
+{{#invoke:Consommables|render}}
+
+[[Catégorie:Consommables]]
