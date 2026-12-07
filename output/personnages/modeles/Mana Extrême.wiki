@@ -21,20 +21,30 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Mana Extrême<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts dévastateurs en utilisant l'intégralité des MP.<#ffffff><BR><size:6><BR><size:10>Nécessite : Dagues<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts périodiques fixes / 1s
-|fx1magn = 3000
+|fx1desc = Dégâts = [[MP]] consommés ×
+|fx1magn = 550%
 |fx1pLvl = +0
-|fx1card = 
+|fx1card = +30%
 
-|fx2desc = Durée
-|fx2magn = 10s
+|fx2desc = MP consommés
+|fx2magn = 100%
 |fx2pLvl = +0
-|fx2card = +0.3s
+|fx2card = 
 
-|fx3desc = Temps de recharge
-|fx3magn = 1min
+|fx3desc = Dégâts périodiques fixes / 1s
+|fx3magn = 3000
 |fx3pLvl = +0
-|fx3card = -3.0%
+|fx3card = 
+
+|fx4desc = Durée
+|fx4magn = 10s
+|fx4pLvl = +0
+|fx4card = +0.3s
+
+|fx5desc = Temps de recharge
+|fx5magn = 1min
+|fx5pLvl = +0
+|fx5card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -46,8 +56,12 @@
 | 1mp = 33
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts périodiques fixes / 1s
-|1fx1 = 3000
+|0fx1 = Dégâts = [[MP]] consommés ×
+|1fx1 = 550%
+|0fx2 = MP consommés
+|1fx2 = 100%
+|0fx3 = Dégâts périodiques fixes / 1s
+|1fx3 = 3000
 
 <!-- prérequis par classe -->
 |preSkill.Démoniste = [[Double Impact Eclair]] Lv2

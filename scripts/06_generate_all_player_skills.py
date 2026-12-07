@@ -393,6 +393,10 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block("Dégâts de base", v[3], 0.0)
         if v[4] > 0:
             add_block("Nombre de cibles", v[4], 0.0)
+    elif et == 32251 and v[0] > 0:
+        add_block("Dégâts = [[MP]] consommés ×", v[0] * 100.0, 0.0, v[6] * 100.0, is_pct=True)
+        if v[14] > 0:
+            add_block("MP consommés", v[14] * 100.0, 0.0, is_pct=True)
     elif et == 501 and (v[0] > 0 or v[1] > 0):
         add_block("Soin ([[Att.Mag]] ×)", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[4] * 100.0, is_pct=True)
         if v[2] > 0 or v[3] > 0:
