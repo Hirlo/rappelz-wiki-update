@@ -33,6 +33,27 @@ local function formatDesc(ds)
     return ds
 end
 
+local function fixClassName(j)
+    if j == "MagicienduChaos" then return "Magicien du Chaos" end
+    return j
+end
+
+local function computeMaxVal(v1, inc, ml)
+    if not v1 or v1 == "" or not ml or ml < 1 then return "" end
+    local n1, u1 = v1:match("^%s*([%+%-]?%d+%.?%d*)%s*(.-)%s*$")
+    if not n1 then return "" end
+    local base = tonumber(n1)
+    if not base then return "" end
+    local step = 0
+    if inc and inc ~= "" then
+        local ni = inc:match("^%s*([%+%-]?%d+%.?%d*)")
+        if ni then step = tonumber(ni) or 0 else return "" end
+    end
+    local val = base + step * (ml - 1)
+    local fmt = (math.abs(val - math.floor(val + 0.5)) < 1e-4) and tostring(math.floor(val + 0.5)) or string.format("%.2f", val):gsub("0+$", ""):gsub("%.$", "")
+    return fmt .. u1
+end
+
 local function renderCard(name, s, withLink)
     local titleHtml = withLink and ("[[" .. name .. "]]") or name
     local icHtml = (s.ic ~= "") and ("[[Fichier:" .. s.ic .. "|36px|link=" .. name .. "]] ") or ""
@@ -65,7 +86,8 @@ local function renderCard(name, s, withLink)
     if tlen(s.jb) > 0 then
         local reqs = {}
         for _, j in ipairs(s.jb) do
-            local txt = "[[" .. j.j .. "]]"
+            local jn = fixClassName(j.j)
+            local txt = "[[" .. jn .. "]]"
             if j.p ~= "" then txt = txt .. " (" .. j.p .. ")" end
             table.insert(reqs, txt)
         end
@@ -85,8 +107,10 @@ local function renderCard(name, s, withLink)
         end
         for idx, f in ipairs(s.fx) do
             local maxVal = ""
-            if s.cu[idx] and s.cu[idx].v and s.cu[idx].v[ml] then
+            if s.cu[idx] and s.cu[idx].v and s.cu[idx].v[ml] and s.cu[idx].v[ml] ~= "" then
                 maxVal = s.cu[idx].v[ml]
+            else
+                maxVal = computeMaxVal(f[2], f[3], ml)
             end
             table.insert(out, "|-")
             table.insert(out, "| " .. f[1] .. ' || style="text-align:center;" | ' .. f[2] .. ' || style="text-align:center;" | ' .. f[3] .. ' || style="text-align:center; font-weight:bold;" | ' .. maxVal .. ' || style="text-align:center;" | ' .. f[4])
@@ -126,7 +150,7 @@ function p.fiche(frame)
         local hdrs = { "Niv." }
         for _, j in ipairs(s.jb) do
             if tlen(j.l) > 0 then
-                table.insert(hdrs, "CLv (" .. j.j .. ")")
+                table.insert(hdrs, "CLv (" .. fixClassName(j.j) .. ")")
             end
         end
         if hasJp then table.insert(hdrs, "CP (JP)") end
