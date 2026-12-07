@@ -281,20 +281,48 @@ local function fixClassName(j)
     return j
 end
 
+local function timeToSec(num, unit)
+    local u = mw.ustring.lower(mw.text.trim(unit or ""))
+    if u == "s" or u == "sec" or u == "sec." then return num, true end
+    if u == "min" or u == "m" then return num * 60, true end
+    if u == "h" then return num * 3600, true end
+    return num, false
+end
+
+local function fmtNum(val)
+    return (math.abs(val - math.floor(val + 0.5)) < 1e-4) and tostring(math.floor(val + 0.5)) or string.format("%.2f", val):gsub("0+$", ""):gsub("%.$", "")
+end
+
 local function computeMaxVal(v1, inc, ml)
     if not v1 or v1 == "" or not ml or ml < 1 then return "" end
     local n1, u1 = v1:match("^%s*([%+%-]?%d+%.?%d*)%s*(.-)%s*$")
     if not n1 then return "" end
     local base = tonumber(n1)
     if not base then return "" end
-    local step = 0
+
+    local step, u2 = 0, u1
     if inc and inc ~= "" then
-        local ni = inc:match("^%s*([%+%-]?%d+%.?%d*)")
-        if ni then step = tonumber(ni) or 0 else return "" end
+        local ni, ui = inc:match("^%s*([%+%-]?%d+%.?%d*)%s*(.-)%s*$")
+        if not ni then return "" end
+        step = tonumber(ni) or 0
+        if ui ~= "" then u2 = ui end
     end
+
+    -- Handle mixed time units (e.g. 9.5min and -30s)
+    local bSec, isT1 = timeToSec(base, u1)
+    local sSec, isT2 = timeToSec(step, u2)
+    if isT1 and (isT2 or step == 0) then
+        local tot = bSec + (isT2 and sSec or 0) * (ml - 1)
+        if tot < 0 then tot = 0 end
+        if tot >= 3600 and tot % 3600 == 0 then return fmtNum(tot / 3600) .. "h" end
+        if tot >= 60 then return fmtNum(tot / 60) .. "min" end
+        return fmtNum(tot) .. "s"
+    end
+
+    -- Refuse incompatible units (e.g. % vs flat)
+    if step ~= 0 and u1 ~= u2 then return "" end
     local val = base + step * (ml - 1)
-    local fmt = (math.abs(val - math.floor(val + 0.5)) < 1e-4) and tostring(math.floor(val + 0.5)) or string.format("%.2f", val):gsub("0+$", ""):gsub("%.$", "")
-    return fmt .. u1
+    return fmtNum(val) .. u1
 end
 
 local function computeCard10(cardStr)
