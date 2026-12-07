@@ -26,11 +26,6 @@
 |fx1pLvl = +0
 |fx1card = +0.1s
 
-|fx2desc = Temps de recharge
-|fx2magn = 1min
-|fx2pLvl = +nans
-|fx2card = 
-
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2

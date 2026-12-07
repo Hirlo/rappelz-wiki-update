@@ -38,7 +38,7 @@
 
 |fx4desc = Temps de recharge
 |fx4magn = 6min
-|fx4pLvl = +nans
+|fx4pLvl = +0
 |fx4card = -1.0%
 
 <!-- niveaux de compétence -->

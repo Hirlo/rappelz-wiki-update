@@ -33,7 +33,7 @@
 
 |fx3desc = Temps de recharge
 |fx3magn = 50s
-|fx3pLvl = +nans
+|fx3pLvl = +0
 |fx3card = -3.0%
 
 <!-- niveaux de compétence -->

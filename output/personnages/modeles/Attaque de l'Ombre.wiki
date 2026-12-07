@@ -19,12 +19,27 @@
 |MPpLvl  = MP +74
 |MPcard  = MP -50
 
-<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Attaque de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent<br>Portée : 0/10m#@detail@##@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque chargée sur une longue distance qui inflige des dégâts et étourdit la cible.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
+<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Attaque de l'Ombre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque de Vent<br>Portée : 0/10m#@detail@##@detail@#<BR><size:6><BR><size:10><#ffffcc>Attaque chargée sur une longue distance qui inflige des dégâts et étourdit la cible.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Temps de recharge
-|fx1magn = 42s
-|fx1pLvl = +nans
-|fx1card = 
+|fx1desc = Dégâts fixes
+|fx1magn = 156
+|fx1pLvl = +0
+|fx1card = +0
+
+|fx2desc = Dégâts = [[Att.Phys]] ×
+|fx2magn = 100%
+|fx2pLvl = +0
+|fx2card = +0
+
+|fx3desc = Durée
+|fx3magn = 2s
+|fx3pLvl = +0
+|fx3card = +0.5s
+
+|fx4desc = Temps de recharge
+|fx4magn = 42s
+|fx4pLvl = +0
+|fx4card = -3%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -52,6 +67,9 @@
 | 5mp = 409
 | 6mp = 483
 | 7mp = 557
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Dégâts fixes
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Hâte Soudaine]] Lv1

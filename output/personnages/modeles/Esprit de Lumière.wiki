@@ -23,7 +23,7 @@
 <!-- effets incrémentaux -->
 |fx1desc = Temps de recharge
 |fx1magn = 5min
-|fx1pLvl = +nans
+|fx1pLvl = +0
 |fx1card = -3.0%
 
 <!-- niveaux de compétence -->

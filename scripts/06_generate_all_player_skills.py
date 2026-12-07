@@ -994,20 +994,30 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 add_block(f"{verb} {stat_name}{lbl_suf} de", abs(lv1_val), per_lv_val if lv1_val >= 0 else -per_lv_val, per_card_val if lv1_val >= 0 else -per_card_val, is_pct=is_amp)
 
     # 6. Duration / Cooldown / Cast time scaling or card bonus
-    if skill["state_second_cs"] > 0 and (skill["state_second_per_skl_cs"] != 0 or skill["state_second_per_enhance_cs"] != 0):
+    import math
+    def safe_num(x):
+        return float(x) if (x is not None and math.isfinite(float(x))) else 0.0
+
+    dur_cs = safe_num(skill.get("state_second_cs"))
+    dur_ps = safe_num(skill.get("state_second_per_skl_cs"))
+    dur_pe = safe_num(skill.get("state_second_per_enhance_cs"))
+    if dur_cs > 0 and (abs(dur_ps) > 1e-6 or abs(dur_pe) > 1e-6):
         idx = len(blocks) + 1
         if idx <= 6:
-            d1 = fmt_time(skill["state_second_cs"] + skill["state_second_per_skl_cs"])
-            dp = f"+{fmt_time(skill['state_second_per_skl_cs'])}" if skill["state_second_per_skl_cs"] > 0 else "+0"
-            dc = f"+{fmt_time(skill['state_second_per_enhance_cs'])}" if skill["state_second_per_enhance_cs"] > 0 else ""
+            d1 = fmt_time(dur_cs + dur_ps)
+            dp = f"+{fmt_time(dur_ps)}" if dur_ps > 0 else "+0"
+            dc = f"+{fmt_time(dur_pe)}" if dur_pe > 0 else ""
             blocks.append({"idx": idx, "desc": "Durée", "magn": d1, "pLvl": dp, "card": dc})
 
-    if skill["delay_cooltime_cs"] > 0 and (skill["delay_cooltime_per_skl_cs"] != 0 or abs(skill["delay_cooltime_mod_per_enhance"]) > 1e-5):
+    cd_cs = safe_num(skill.get("delay_cooltime_cs"))
+    cd_ps = safe_num(skill.get("delay_cooltime_per_skl_cs"))
+    cd_me = safe_num(skill.get("delay_cooltime_mod_per_enhance"))
+    if cd_cs > 0 and (abs(cd_ps) > 1e-6 or abs(cd_me) > 1e-5):
         idx = len(blocks) + 1
         if idx <= 6:
-            c1 = fmt_time(skill["delay_cooltime_cs"])
-            cp = f"{skill['delay_cooltime_per_skl_cs']/100:+.1f}s" if skill["delay_cooltime_per_skl_cs"] != 0 else "+0"
-            cc = f"{skill['delay_cooltime_mod_per_enhance']*100:+.1f}%" if abs(skill["delay_cooltime_mod_per_enhance"]) > 1e-5 else ""
+            c1 = fmt_time(cd_cs)
+            cp = f"{cd_ps/100:+.1f}s" if abs(cd_ps) > 1e-6 else "+0"
+            cc = f"{cd_me*100:+.1f}%" if abs(cd_me) > 1e-5 else ""
             blocks.append({"idx": idx, "desc": "Temps de recharge", "magn": c1, "pLvl": cp, "card": cc})
 
     return blocks, cum

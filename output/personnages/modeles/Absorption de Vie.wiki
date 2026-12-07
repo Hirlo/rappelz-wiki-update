@@ -36,11 +36,6 @@
 |fx3pLvl = +3%
 |fx3card = +1%
 
-|fx4desc = Temps de recharge
-|fx4magn = 100s
-|fx4pLvl = +nans
-|fx4card = 
-
 <!-- niveaux de compétence -->
 | 1lv = 1
 | 2lv = 2

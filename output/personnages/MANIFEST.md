@@ -2,7 +2,7 @@
 
 - **42 arbres de classes** : `output/personnages/arbres/`
 - **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
-  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **86**
+  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **87**
   - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **1**
   - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **5**
 
@@ -34,7 +34,7 @@
 | 1832 | Assagissement de Créature | Creature MP Expansion | existant_maj | rdb_inferred | `Assagissement de Créature.wiki` |
 | 3750 | Atrophie de l'Ombre | Shadow Atrophia | existant_maj | rdb_inferred | `Atrophie de l'Ombre.wiki` |
 | 31117 | Attaque Magique d'Ombre | Twilight Strike | existant_maj | rdb_inferred | `Attaque Magique d'Ombre.wiki` |
-| 2638 | Attaque de l'Ombre | Shadow Rush | existant_maj | rdb_inferred | `Attaque de l'Ombre.wiki` |
+| 2638 | Attaque de l'Ombre | Shadow Rush | existant_maj | wiki_us_2026-05-09 | `Attaque de l'Ombre.wiki` |
 | 31119 | Attaque de l'Ombre Avancée | Death's Respite | existant_maj | rdb_inferred | `Attaque de l'Ombre Avancée.wiki` |
 | 31504 | Aura Bestiale | Aura of Inspiration | existant_maj | rdb_inferred | `Aura Bestiale.wiki` |
 | 21418 | Aura Protectrice Divine | Holy Protection | existant_maj | rdb_inferred | `Aura Protectrice Divine.wiki` |
