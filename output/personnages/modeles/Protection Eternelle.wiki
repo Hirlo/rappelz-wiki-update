@@ -33,7 +33,7 @@
 
 |fx3desc = Durée
 |fx3magn = 30min
-|fx3pLvl = +0s
+|fx3pLvl = +0
 |fx3card = +54s
 
 <!-- niveaux de compétence -->

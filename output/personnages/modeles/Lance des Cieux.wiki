@@ -4,7 +4,7 @@
 
 |cast = 1.5s
 |cool = 25s
-|durn = 10s
+|durn = 10.3s
 
 |tick = 2s
 |rnge = 20

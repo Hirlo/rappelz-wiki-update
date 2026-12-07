@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 1min
-|durn = 7.5s
+|durn = 9s
 
 |tick = 
 |rnge = 16
@@ -68,17 +68,6 @@
 |10mp = 70
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 9s
-|2fx1 = 10.5s
-|3fx1 = 12s
-|4fx1 = 13.5s
-|5fx1 = 15s
-|6fx1 = 16.5s
-|7fx1 = 18s
-|8fx1 = 19.5s
-|9fx1 = 21s
-|10fx1 = 22.5s
 |0fx2 = Augmente la menace de
 |1fx2 = 1500
 |2fx2 = 2000

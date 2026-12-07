@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 2min
-|durn = 10s
+|durn = 11.5s
 
 |tick = 3s
 |rnge = 1
@@ -37,8 +37,8 @@
 |fx3card = +0
 
 |fx4desc = Durée
-|fx4magn = 15s
-|fx4pLvl = +0s
+|fx4magn = 11.5s
+|fx4pLvl = +1.5s
 |fx4card = +1s
 
 |fx5desc = Temps de recharge

@@ -22,9 +22,9 @@
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Poussière Aveuglante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Aveugle brièvement la cible.<Just increase skill level><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
-|fx1magn = 2.3s
-|fx1pLvl = +0.3s
-|fx1card = +0.1s
+|fx1magn = 6s
+|fx1pLvl = +0
+|fx1card = +0.3s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -58,14 +58,6 @@
 | 7mp = 120
 | 8mp = 130
 | 9mp = 140
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 2.3s
-|2fx1 = 2.6s
-|3fx1 = 2.9s
-|4fx1 = 3.2s
-|5fx1 = 3.5s
 
 <!-- prérequis par classe -->
 |preSkill.Assassin = [[Poussière Soporifique]] Lv6

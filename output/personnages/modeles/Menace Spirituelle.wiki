@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 30s
-|durn = 9s
+|durn = 9.2s
 
 |tick = 
 |rnge = 10
@@ -61,19 +61,6 @@
 | 8mp = 60
 | 9mp = 65
 |10mp = 70
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 9.2s
-|2fx1 = 9.4s
-|3fx1 = 9.6s
-|4fx1 = 9.8s
-|5fx1 = 10.0s
-|6fx1 = 10.2s
-|7fx1 = 10.4s
-|8fx1 = 10.6s
-|9fx1 = 10.8s
-|10fx1 = 11.0s
 
 <!-- prérequis par classe -->
 |preSkill.Dresseur = [[Purification de Créature]] Lv1

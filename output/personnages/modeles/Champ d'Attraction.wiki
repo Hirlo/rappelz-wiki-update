@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 15s
-|durn = 2s
+|durn = 2.4s
 
 |tick = 
 |rnge = 1
@@ -27,8 +27,8 @@
 |fx1card = +0
 
 |fx2desc = Durée
-|fx2magn = 3.2s
-|fx2pLvl = +0.2s
+|fx2magn = 2.4s
+|fx2pLvl = +0.4s
 |fx2card = +0s
 
 |fx3desc = Augmente Précision de
@@ -82,12 +82,6 @@
 |3fx1 = 1200
 |4fx1 = 1300
 |5fx1 = 1400
-|0fx2 = Durée
-|1fx2 = 3.2s
-|2fx2 = 3.4s
-|3fx2 = 3.6s
-|4fx2 = 3.8s
-|5fx2 = 4.0s
 
 <!-- prérequis par classe -->
 |preSkill.Paladin = [[Bain de Lumière]] Lv1

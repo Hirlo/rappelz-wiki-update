@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 5min
-|durn = 4s
+|durn = 5s
 
 |tick = 
 |rnge = 
@@ -22,7 +22,7 @@
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Spiracles d'Invincibilité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise 5 spiracles pour vous protéger contre toutes les attaques physiques. La durée de l'effet varie en fonction du niveau de la compétence.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
-|fx1magn = 6s
+|fx1magn = 5s
 |fx1pLvl = +1s
 |fx1card = +0.5s
 
@@ -58,10 +58,6 @@
 | 5mp = 70
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 6s
-|2fx1 = 7s
-|3fx1 = 8s
 |0fx2 = Spiracles consommés
 |1fx2 = 5
 |2fx2 = 5

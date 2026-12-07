@@ -4,7 +4,7 @@
 
 |cast = 2.5s
 |cool = 20min
-|durn = 4s
+|durn = 5s
 
 |tick = 
 |rnge = 20
@@ -27,7 +27,7 @@
 |fx1card = +1%
 
 |fx2desc = Durée
-|fx2magn = 6s
+|fx2magn = 5s
 |fx2pLvl = +1s
 |fx2card = +0
 
@@ -64,12 +64,6 @@
 |3fx1 = 75%
 |4fx1 = 80%
 |5fx1 = 85%
-|0fx2 = Durée
-|1fx2 = 6s
-|2fx2 = 7s
-|3fx2 = 8s
-|4fx2 = 9s
-|5fx2 = 10s
 
 <!-- prérequis par classe -->
 |preSkill.Invocateur = [[Extraction de MP]] Lv1

@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 6min
-|durn = 3s
+|durn = 3.4s
 
 |tick = 
 |rnge = 1
@@ -27,8 +27,8 @@
 |fx1card = +0%
 
 |fx2desc = Durée
-|fx2magn = 6s
-|fx2pLvl = +0.2s
+|fx2magn = 3.4s
+|fx2pLvl = +0.4s
 |fx2card = +0s
 
 |fx3desc = Temps de recharge
@@ -124,17 +124,6 @@
 |18fx1 = 64%
 |19fx1 = 67%
 |20fx1 = 70%
-|0fx2 = Durée
-|1fx2 = 6.0s
-|2fx2 = 6.2s
-|3fx2 = 6.4s
-|4fx2 = 6.6s
-|5fx2 = 6.8s
-|6fx2 = 7.0s
-|7fx2 = 7.2s
-|8fx2 = 7.4s
-|9fx2 = 7.6s
-|10fx2 = 7.8s
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Soins Immédiats]] Lv1

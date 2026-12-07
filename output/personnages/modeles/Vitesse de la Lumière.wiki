@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 5min
-|durn = 3s
+|durn = 4s
 
 |tick = 
 |rnge = 1
@@ -27,8 +27,8 @@
 |fx1card = +1%
 
 |fx2desc = Durée
-|fx2magn = 6.5s
-|fx2pLvl = +0.5s
+|fx2magn = 4s
+|fx2pLvl = +1s
 |fx2card = +0.2s
 
 <!-- niveaux de compétence -->
@@ -77,12 +77,6 @@
 |3fx1 = 36%
 |4fx1 = 38%
 |5fx1 = 40%
-|0fx2 = Durée
-|1fx2 = 6.5s
-|2fx2 = 7s
-|3fx2 = 7.5s
-|4fx2 = 8s
-|5fx2 = 8.5s
 
 <!-- prérequis par classe -->
 |preSkill.Champion = [[Briseur de Mental]] Lv6

@@ -27,9 +27,9 @@
 |fx1card = +1
 
 |fx2desc = Durée
-|fx2magn = 20min
+|fx2magn = 30min
 |fx2pLvl = +0
-|fx2card = +36s
+|fx2card = +3min
 
 <!-- niveaux de compétence -->
 | 1lv = 1

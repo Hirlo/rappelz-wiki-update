@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 10min
-|durn = 10s
+|durn = 12s
 
 |tick = 
 |rnge = 16
@@ -46,14 +46,6 @@
 | 3mp = 237
 | 4mp = 266
 | 5mp = 295
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 12s
-|2fx1 = 14s
-|3fx1 = 16s
-|4fx1 = 18s
-|5fx1 = 20s
 
 <!-- prérequis par classe -->
 |preSkill.Animiste = [[Contrôle de Créature]] Lv4

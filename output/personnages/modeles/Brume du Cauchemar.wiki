@@ -41,12 +41,6 @@
 | 2mp = 251
 | 3mp = 295
 
-<!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 10s
-|2fx1 = 10s
-|3fx1 = 10s
-
 <!-- prérequis par classe -->
 |preSkill.Sorcier = [[Flammes de l'Ombre]] Lv1
 | 1JLv.Sorcier = 40

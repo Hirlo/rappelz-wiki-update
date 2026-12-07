@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 10min
-|durn = 2min
+|durn = 3min
 
 |tick = 
 |rnge = 
@@ -24,7 +24,7 @@
 |fx1desc = Durée
 |fx1magn = 3min
 |fx1pLvl = +1min
-|fx1card = +1.5min
+|fx1card = +90s
 
 |fx2desc = Chances de 2 coups
 |fx2magn = 40%
@@ -67,13 +67,6 @@
 | 8mp = 225
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 3min
-|2fx1 = 4min
-|3fx1 = 5min
-|4fx1 = 6min
-|5fx1 = 7min
-|6fx1 = 8min
 |0fx2 = Chances de 2 coups
 |1fx2 = 40%
 |2fx2 = 45%

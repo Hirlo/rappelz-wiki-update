@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 1min
-|durn = 3s
+|durn = 3.2s
 
 |tick = 
 |rnge = 16
@@ -22,8 +22,8 @@
 <!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Avènement de Yak Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Sort d'attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Changez l'apparence d'un groupe d'ennemis en un Yak, qui bloque les compétences et les attaques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
-|fx1magn = 10s
-|fx1pLvl = +0s
+|fx1magn = 3.2s
+|fx1pLvl = +0.2s
 |fx1card = +0s
 
 |fx2desc = Réduit [[Att.Phys]] et [[Att.Mag]] de

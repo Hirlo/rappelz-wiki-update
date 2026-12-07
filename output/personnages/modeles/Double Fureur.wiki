@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 10min
-|durn = 2min
+|durn = 3min
 
 |tick = 
 |rnge = 
@@ -27,9 +27,9 @@
 |fx1card = +1%
 
 |fx2desc = Durée
-|fx2magn = 180s
-|fx2pLvl = +60s
-|fx2card = +5s
+|fx2magn = 3min
+|fx2pLvl = +1min
+|fx2card = +90s
 
 |fx3desc = Temps de recharge
 |fx3magn = 10min
@@ -62,10 +62,6 @@
 |1fx1 = 15%
 |2fx1 = 20%
 |3fx1 = 25%
-|0fx2 = Durée
-|1fx2 = 180s
-|2fx2 = 240s
-|3fx2 = 300s
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Brise Crâne]] Lv1

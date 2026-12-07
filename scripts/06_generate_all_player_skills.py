@@ -1128,10 +1128,13 @@ def build_skill_template(
         if inc_blocks:
             fx_source = "wiki_fr"
 
-    # Sanitize residual Wiki US artifacts: sync cooldown row with 2026 RDB header and drop '?' cells/rows
+    # Sanitize residual Wiki US artifacts: sync cooldown & duration rows with 2026 RDB header and drop '?'/'nc' cells
     if inc_blocks and not fx_source.startswith("rdb"):
         rdb_cd_str = fmt_time(skill["delay_cooltime_cs"])
+        rdb_dur_cs = skill["state_second_cs"] + skill["state_second_per_skl_cs"]
+        rdb_dur_str = fmt_time(rdb_dur_cs) if skill["state_second_cs"] > 0 else ""
         cleaned_blocks = []
+        overwritten_descs = set()
         for b in inc_blocks:
             # Drop completely unknown rows where Lv1 itself is '?'
             if "?" in b["magn"]:
@@ -1142,11 +1145,28 @@ def build_skill_template(
                 b["card"] = ""
             if b["desc"].lower() in ("temps de recharge", "cooldown") and rdb_cd_str and not b["magn"].startswith("-"):
                 b["magn"] = rdb_cd_str
+                overwritten_descs.add(b["desc"].lower())
+            if b["desc"].lower() == "durée" and rdb_dur_str and not b["magn"].startswith("-"):
+                b["magn"] = rdb_dur_str
+                b["pLvl"] = f"+{fmt_time(skill['state_second_per_skl_cs'])}" if skill["state_second_per_skl_cs"] > 0 else "+0"
+                if skill["state_second_per_enhance_cs"] > 0:
+                    b["card"] = f"+{fmt_time(skill['state_second_per_enhance_cs'])}"
+                overwritten_descs.add(b["desc"].lower())
             cleaned_blocks.append(b)
         for new_idx, b in enumerate(cleaned_blocks, 1):
             b["idx"] = new_idx
         inc_blocks = cleaned_blocks
-        cum_params = {k: v for k, v in cum_params.items() if "?" not in v}
+        # Remove '?' entries and stale cumulative columns for overwritten Durée/Recharge rows so Lua recomputes them cleanly
+        drop_fx_indices = set()
+        for k, v in list(cum_params.items()):
+            m0 = re.match(r"^0fx([1-6])$", k)
+            if m0 and v.strip().lower() in overwritten_descs:
+                drop_fx_indices.add(m0.group(1))
+        cum_params = {
+            k: v
+            for k, v in cum_params.items()
+            if "?" not in v and not any(k.endswith(f"fx{di}") for di in drop_fx_indices)
+        }
 
     mp_lv1 = skill["cost_mp"] + skill["cost_mp_per_skl"]
     mp_inc = skill["cost_mp_per_skl"]
@@ -1159,7 +1179,7 @@ def build_skill_template(
         "",
         f"|cast = {fmt_time(skill['delay_cast_cs'])}",
         f"|cool = {fmt_time(skill['delay_cooltime_cs'])}",
-        f"|durn = {fmt_time(skill['state_second_cs']) if skill['state_second_cs'] > 0 else ''}",
+        f"|durn = {fmt_time(skill['state_second_cs'] + skill['state_second_per_skl_cs']) if skill['state_second_cs'] > 0 else ''}",
         "",
         f"|tick = {tick_str}",
         f"|rnge = {skill['cast_range'] if skill['cast_range'] > 0 else ''}",

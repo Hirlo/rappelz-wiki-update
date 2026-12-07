@@ -29,7 +29,7 @@
 |fx2desc = Durée
 |fx2magn = 10s
 |fx2pLvl = +0
-|fx2card = +1s
+|fx2card = +0.5s
 
 |fx3desc = Temps de recharge
 |fx3magn = 5min

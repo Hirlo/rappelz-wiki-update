@@ -4,7 +4,7 @@
 
 |cast = 0s
 |cool = 5min
-|durn = 4s
+|durn = 5s
 
 |tick = 
 |rnge = 30
@@ -37,8 +37,8 @@
 |fx3card = -9s
 
 |fx4desc = Durée
-|fx4magn = 18s
-|fx4pLvl = +0
+|fx4magn = 5s
+|fx4pLvl = +1s
 |fx4card = +1s
 
 <!-- niveaux de compétence -->

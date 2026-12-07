@@ -4,7 +4,7 @@
 
 |cast = 2s
 |cool = 15min
-|durn = 100s
+|durn = 130s
 
 |tick = 
 |rnge = 30
@@ -22,8 +22,8 @@
 <!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Déguisement de la Bête Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Vous donne l'apparence d'un monstre possédant une vitesse de déplacement immuable et vous rendant méconnaissable.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Durée
-|fx1magn = 115s
-|fx1pLvl = +15s
+|fx1magn = 130s
+|fx1pLvl = +30s
 |fx1card = +15s
 
 |fx2desc = Confère une vitesse de déplacement de
@@ -98,17 +98,6 @@
 |20mp = 120
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Durée
-|1fx1 = 115s
-|2fx1 = 130s
-|3fx1 = 145s
-|4fx1 = 160s
-|5fx1 = 175s
-|6fx1 = 190s
-|7fx1 = 205s
-|8fx1 = 220s
-|9fx1 = 235s
-|10fx1 = 250s
 |0fx2 = Confère une vitesse de déplacement de
 |1fx2 = 144
 |2fx2 = 148
