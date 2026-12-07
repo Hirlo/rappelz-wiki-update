@@ -38,20 +38,60 @@
 
 <!-- niveaux de compétence -->
 | 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
+| 2jp = 0
+| 3jp = 0
+| 4jp = 0
+| 5jp = 0
+| 6jp = 0
+| 7jp = 0
+| 8jp = 0
+| 9jp = 0
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1000
+| 2mp = 1400
+| 3mp = 1800
+| 4mp = 2200
+| 5mp = 2600
+| 6mp = 3000
+| 7mp = 3400
+| 8mp = 3800
+| 9mp = 4200
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse / Chance de
 |1fx1 = 30
+|2fx1 = 60
+|3fx1 = 90
+|4fx1 = 120
+|5fx1 = 150
+|6fx1 = 180
+|7fx1 = 210
+|8fx1 = 240
+|9fx1 = 270
 
 <!-- prérequis par classe -->
 |preSkill.Kahuna = [[Enchantement Céleste]] Lv2
 | 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 102
+| 5JLv.Kahuna = 105
+| 6JLv.Kahuna = 110
+| 7JLv.Kahuna = 114
+| 8JLv.Kahuna = 117
+| 9JLv.Kahuna = 120
 
 }}<noinclude>
 {{Compétence/présentation}}

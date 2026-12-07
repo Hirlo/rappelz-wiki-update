@@ -19,12 +19,22 @@
 |MPpLvl  = MP +90
 |MPcard  = MP -99
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison Massive Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure des HP à tous les membres du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Guérison Massive Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure des HP à tous les membres du groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[HP]] du groupe de
-|fx1magn = 990
-|fx1pLvl = +90
-|fx1card = +81
+|fx1desc = Soin = [[Att.Mag]] ×
+|fx1magn = 37.5%
+|fx1pLvl = +7.5%
+|fx1card = 
+
+|fx2desc = Soin de base
+|fx2magn = 1585
+|fx2pLvl = +135
+|fx2card = +81
+
+|fx3desc = Temps de recharge
+|fx3magn = 1min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -93,17 +103,48 @@
 |20mp = 2700
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[HP]] du groupe de
-|1fx1 = 990
-|2fx1 = 1080
-|3fx1 = 1170
-|4fx1 = 1260
-|5fx1 = 1350
-|6fx1 = 1440
-|7fx1 = 1530
-|8fx1 = 1620
-|9fx1 = 1710
-|10fx1 = 1800
+|0fx1 = Soin = [[Att.Mag]] ×
+|1fx1 = 37.5%
+|2fx1 = 45%
+|3fx1 = 52.5%
+|4fx1 = 60%
+|5fx1 = 67.5%
+|6fx1 = 75%
+|7fx1 = 82.5%
+|8fx1 = 90%
+|9fx1 = 97.5%
+|10fx1 = 105%
+|11fx1 = 112.5%
+|12fx1 = 120%
+|13fx1 = 127.5%
+|14fx1 = 135%
+|15fx1 = 142.5%
+|16fx1 = 150%
+|17fx1 = 157.5%
+|18fx1 = 165%
+|19fx1 = 172.5%
+|20fx1 = 180%
+|0fx2 = Soin de base
+|1fx2 = 1585
+|2fx2 = 1720
+|3fx2 = 1855
+|4fx2 = 1990
+|5fx2 = 2125
+|6fx2 = 2260
+|7fx2 = 2395
+|8fx2 = 2530
+|9fx2 = 2665
+|10fx2 = 2800
+|11fx2 = 2935
+|12fx2 = 3070
+|13fx2 = 3205
+|14fx2 = 3340
+|15fx2 = 3475
+|16fx2 = 3610
+|17fx2 = 3745
+|18fx2 = 3880
+|19fx2 = 4015
+|20fx2 = 4150
 
 <!-- prérequis par classe -->
 |preSkill.Prêtre = [[Résurrection]] Lv6

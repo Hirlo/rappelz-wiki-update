@@ -19,12 +19,12 @@
 |MPpLvl  = MP +1
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Menace Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la taille de la créature mais la rend enragée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Menace Sauvage Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation#@detail@#<BR><size:6><BR><size:10><#ffffcc>Réduit la taille de la créature mais la rend enragée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = durée
-|fx1magn = 9.2s
-|fx1pLvl = +0.2s
-|fx1card = +0.4s
+|fx1desc = Augmente [[Att.Phys]] de
+|fx1magn = 95%
+|fx1pLvl = -10%
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -32,6 +32,11 @@
 | 3lv = 3
 | 4lv = 4
 | 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
+|10lv = 10
 
 <!-- coût en JP par niveau -->
 | 1jp = 10000
@@ -39,6 +44,11 @@
 | 3jp = 30000
 | 4jp = 40000
 | 5jp = 50000
+| 6jp = 60000
+| 7jp = 70000
+| 8jp = 80000
+| 9jp = 90000
+|10jp = 100000
 
 <!-- coût en MP par utilisation -->
 | 1mp = 2
@@ -46,27 +56,44 @@
 | 3mp = 4
 | 4mp = 5
 | 5mp = 6
+| 6mp = 7
+| 7mp = 8
+| 8mp = 9
+| 9mp = 10
+|10mp = 11
 
 <!-- effets cumulés par niveau -->
-|0fx1 = durée
-|1fx1 = 9.2s
-|2fx1 = 9.4s
-|3fx1 = 9.6s
-|4fx1 = 9.8s
-|5fx1 = 10.0s
-|6fx1 = 10.2s
-|7fx1 = 10.4s
-|8fx1 = 10.6s
-|9fx1 = 10.8s
-|10fx1 = 11.0s
+|0fx1 = Augmente [[Att.Phys]] de
+|1fx1 = 95%
+|2fx1 = 85%
+|3fx1 = 75%
+|4fx1 = 65%
+|5fx1 = 55%
+|6fx1 = 45%
+|7fx1 = 35%
+|8fx1 = 25%
+|9fx1 = 15%
+|10fx1 = 5%
 
 <!-- prérequis par classe -->
+|preSkill.Dresseur = [[Guérison de Créature]] Lv1
+| 1JLv.Dresseur = 20
+| 2JLv.Dresseur = 20
+| 3JLv.Dresseur = 20
+| 4JLv.Dresseur = 30
+| 5JLv.Dresseur = 40
+
 |preSkill.Animiste = 
 | 1JLv.Animiste = 1
 | 2JLv.Animiste = 1
 | 3JLv.Animiste = 1
 | 4JLv.Animiste = 1
 | 5JLv.Animiste = 1
+| 6JLv.Animiste = 20
+| 7JLv.Animiste = 20
+| 8JLv.Animiste = 20
+| 9JLv.Animiste = 30
+|10JLv.Animiste = 40
 
 }}<noinclude>
 {{Compétence/présentation}}

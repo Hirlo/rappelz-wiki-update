@@ -21,15 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Esprit de la Providence<High Druid(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une quantité de HP de la cible.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Soin ([[Att.Mag]] ×)
+|fx1desc = Soin = [[Att.Mag]] ×
 |fx1magn = 11.25%
 |fx1pLvl = +1.25%
-|fx1card = +5%
+|fx1card = 
 
-|fx2desc = Soin fixe
+|fx2desc = Soin de base
 |fx2magn = 220
 |fx2pLvl = +140
-|fx2card = 
+|fx2card = +140
+
+|fx3desc = Soin = [[HP Max]] ×
+|fx3magn = 5%
+|fx3pLvl = +0
+|fx3card = +1%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,7 +73,7 @@
 |10mp = 445
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Soin ([[Att.Mag]] ×)
+|0fx1 = Soin = [[Att.Mag]] ×
 |1fx1 = 11.25%
 |2fx1 = 12.5%
 |3fx1 = 13.75%
@@ -79,7 +84,7 @@
 |8fx1 = 20%
 |9fx1 = 21.25%
 |10fx1 = 22.5%
-|0fx2 = Soin fixe
+|0fx2 = Soin de base
 |1fx2 = 220
 |2fx2 = 360
 |3fx2 = 500
@@ -90,6 +95,17 @@
 |8fx2 = 1200
 |9fx2 = 1340
 |10fx2 = 1480
+|0fx3 = Soin = [[HP Max]] ×
+|1fx3 = 5%
+|2fx3 = 5%
+|3fx3 = 5%
+|4fx3 = 5%
+|5fx3 = 5%
+|6fx3 = 5%
+|7fx3 = 5%
+|8fx3 = 5%
+|9fx3 = 5%
+|10fx3 = 5%
 
 <!-- prérequis par classe -->
 |preSkill.Archidruide = [[Cérémonie Magique]] Lv1

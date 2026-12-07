@@ -655,10 +655,15 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
         add_block("Dégâts = [[MP]] consommés ×", v[0] * 100.0, 0.0, v[6] * 100.0, is_pct=True)
         if v[14] > 0:
             add_block("MP consommés", v[14] * 100.0, 0.0, is_pct=True)
-    elif et == 501 and (v[0] > 0 or v[1] > 0):
-        add_block("Soin ([[Att.Mag]] ×)", (v[0] + v[1]) * 100.0, v[1] * 100.0, v[4] * 100.0, is_pct=True)
-        if v[2] > 0 or v[3] > 0:
-            add_block("Soin fixe", v[2] + v[3], v[3])
+    elif et == 501:
+        # Exact C++ HEALING_SKILL_FUNCTOR (StructSkill.cpp):
+        #   M.Atk * (v[0] + v[1]*slv) + (v[2] + v[3]*slv + v[6]*enhance) + target.MaxHP * (v[4] + v[5]*slv + v[7]*enhance)
+        if v[0] > 0 or v[1] > 0:
+            add_block("Soin = [[Att.Mag]] ×", (v[0] + v[1]) * 100.0, v[1] * 100.0, 0.0, is_pct=True)
+        if v[2] > 0 or v[3] > 0 or v[6] > 0:
+            add_block("Soin de base", v[2] + v[3], v[3], v[6])
+        if v[4] > 0 or v[5] > 0 or v[7] > 0:
+            add_block("Soin = [[HP Max]] ×", (v[4] + v[5]) * 100.0, v[5] * 100.0, v[7] * 100.0, is_pct=True)
 
     # 4. Toggle Aura upkeep (701, 702)
     if et in (701, 702) and v[0] > 0:
@@ -799,8 +804,18 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 seen_sids.add(sub_id)
         elif setype == 73 and fv[3] > 0:
             add_block("Régénération HP", fv[3] * 100.0, 0.0, is_pct=True)
-        elif setype == 64 and fv[0] > 0:
-            add_block("Régénération", fv[0] * 100.0, 0.0, is_pct=True)
+        elif setype == 64:
+            # Exact C++ EF_HEAL_HPMP_PER (StructCreature.cpp):
+            #   HP = (fv[0] + fv[1]*slv) * MaxHP, MP = (fv[3] + fv[4]*slv) * MaxMP per tick
+            t_s = ts.get("fire_interval_cs", 0) // 100
+            t_lbl = f" / {t_s}s" if t_s > 0 else " / tick"
+            slv_b = skill["state_level_base"] if use_slv else 0
+            slv_p = skill["state_level_per_skl"] if use_slv else (v[2] if (0 < v[2] <= 10) else 1.0)
+            lv1_s = slv_b + slv_p
+            if abs(fv[0]) > 1e-6 or abs(fv[1]) > 1e-6:
+                add_block(f"Régénération [[HP Max]]{t_lbl}", (fv[0] + fv[1] * lv1_s) * 100.0, (fv[1] * slv_p) * 100.0, is_pct=True)
+            if abs(fv[3]) > 1e-6 or abs(fv[4]) > 1e-6:
+                add_block(f"Régénération [[MP Max]]{t_lbl}", (fv[3] + fv[4] * lv1_s) * 100.0, (fv[4] * slv_p) * 100.0, is_pct=True)
         elif setype == 21 and fv[1] > 0:
             add_block("Chances de double frappe", fv[1] * 100.0, 0.0, is_pct=True)
         elif setype == 3071 and fv[2] > 0:
@@ -956,8 +971,10 @@ def build_skill_template(
     states_by_id: dict,
     fr_existing: dict | None,
     us_existing: dict | None,
+    all_sids: set[int] | None = None,
 ) -> tuple[str, str]:
     sid = skill["id"]
+    match_sids = all_sids if all_sids else {sid}
     per_job: dict[str, list[dict]] = {}
     max_lv = 1
     jp_ratio = 1.0
@@ -965,7 +982,7 @@ def build_skill_template(
         entries = trees.get(str(tid), [])
         jname = job["name_fr"]
         for e in entries:
-            if e["skill_id"] == sid:
+            if e["skill_id"] in match_sids:
                 per_job.setdefault(jname, []).append(e)
                 if e["max_skill_lv"] > max_lv:
                     max_lv = e["max_skill_lv"]
@@ -1025,27 +1042,29 @@ def build_skill_template(
     elif skill["vf_shield_only"]:
         desc_note = "Requiert un bouclier"
 
-    # Determine effect source: prefer US if updated post-2021 (translated to FR), else FR existing (also translated if EN tail!), else US existing
+    # Determine effect source:
+    # - For exact C++-verified healing skills (EF_ADD_HP = 501), always prefer live 2026 RDB over outdated Wiki US/FR.
+    # - Otherwise prefer US if updated post-2021, else US existing, else RDB inferred, else old FR wiki fallback.
     fx_source = "rdb_only"
     inc_blocks, cum_params = [], {}
 
-    us_post_2021 = bool(us_existing and us_existing["timestamp"] >= "2021-04-06")
-    if fr_existing and not us_post_2021:
-        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=True)
+    if skill["effect_type"] == 501:
+        inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
         if inc_blocks:
-            fx_source = "wiki_fr"
+            fx_source = "rdb_inferred"
+
     if not inc_blocks and us_existing:
         inc_blocks, cum_params = extract_fx_blocks(us_existing["params"], translate=True)
         if inc_blocks:
             fx_source = f"wiki_us_{us_existing['timestamp'][:10]}"
-    if not inc_blocks and fr_existing:
-        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=True)
-        if inc_blocks:
-            fx_source = "wiki_fr"
     if not inc_blocks:
         inc_blocks, cum_params = infer_rdb_fx_blocks(skill, state, max_lv, states_by_id=states_by_id)
         if inc_blocks:
             fx_source = "rdb_inferred"
+    if not inc_blocks and fr_existing:
+        inc_blocks, cum_params = extract_fx_blocks(fr_existing["params"], translate=True)
+        if inc_blocks:
+            fx_source = "wiki_fr"
 
     mp_lv1 = skill["cost_mp"] + skill["cost_mp_per_skl"]
     mp_inc = skill["cost_mp_per_skl"]
@@ -1216,10 +1235,12 @@ def main():
     # 3. Generate all unique player Modèle:Compétence/*
     print("3. Generating all unique player Modèle:Compétence/* files...")
     player_unique = {}
+    sids_by_nfr: dict[str, set[int]] = {}
     for sid in sorted(all_player_skill_ids):
         s = skill_by_id[sid]
         if s["name_fr"]:
             nfr = norm(s["name_fr"])
+            sids_by_nfr.setdefault(nfr, set()).add(sid)
             if nfr not in player_unique:
                 player_unique[nfr] = s
 
@@ -1228,7 +1249,7 @@ def main():
     for nfr, s in sorted(player_unique.items(), key=lambda kv: kv[1]["name_fr"]):
         fr_ex = fr_tpls.get(nfr)
         us_ex = us_tpls.get(norm(s["name_en"])) if s["name_en"] else None
-        wt, fx_src = build_skill_template(s, trees, tree_to_job, skill_by_id, states, fr_ex, us_ex)
+        wt, fx_src = build_skill_template(s, trees, tree_to_job, skill_by_id, states, fr_ex, us_ex, all_sids=sids_by_nfr[nfr])
         fname = f"{safe_filename(s['name_fr'])}.wiki"
         (OUT_MODELES / fname).write_text(wt, encoding="utf-8")
         # Also generate standard main-namespace skill page (used when page doesn't exist yet on Wiki FR)

@@ -19,22 +19,27 @@
 |MPpLvl  = MP +84
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure instantanément un certain pourcentage des HP de la cible et lui permet de se régénérer sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure instantanément un certain pourcentage des HP de la cible et lui permet de se régénérer sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Soin initial de la cible
+|fx1desc = Soin de base
 |fx1magn = 60
 |fx1pLvl = +60
-|fx1card = +0
+|fx1card = 
 
-|fx2desc = Soin par tick de la cible = 6% × [[Att.Mag]] +
-|fx2magn = 42
-|fx2pLvl = +28
-|fx2card = +13
+|fx2desc = Soin = [[HP Max]] ×
+|fx2magn = 5.1%
+|fx2pLvl = +0.1%
+|fx2card = 
 
-|fx3desc = Augmente menace du lanceur de
-|fx3magn = 300
-|fx3pLvl = +300
-|fx3card = +0
+|fx3desc = Soin HP / 3s ([[Att.Mag]] ×)
+|fx3magn = 16%
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Soin HP fixe / 3s
+|fx4magn = 42 HP
+|fx4pLvl = +28 HP
+|fx4card = +13 HP
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,7 +108,7 @@
 |20mp = 1722
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Soin initial de la cible
+|0fx1 = Soin de base
 |1fx1 = 60
 |2fx1 = 120
 |3fx1 = 180
@@ -114,28 +119,79 @@
 |8fx1 = 480
 |9fx1 = 540
 |10fx1 = 600
-|0fx2 = Soin par tick de la cible = 6% × [[Att.Mag]] +
-|1fx2 = 42
-|2fx2 = 70
-|3fx2 = 98
-|4fx2 = 126
-|5fx2 = 154
-|6fx2 = 182
-|7fx2 = 210
-|8fx2 = 238
-|9fx2 = 266
-|10fx2 = 294
-|0fx3 = Augmente menace du lanceur de
-|1fx3 = 300
-|2fx3 = 600
-|3fx3 = 900
-|4fx3 = 1200
-|5fx3 = 1500
-|6fx3 = 1800
-|7fx3 = 2100
-|8fx3 = 2400
-|9fx3 = 2700
-|10fx3 = 3000
+|11fx1 = 660
+|12fx1 = 720
+|13fx1 = 780
+|14fx1 = 840
+|15fx1 = 900
+|16fx1 = 960
+|17fx1 = 1020
+|18fx1 = 1080
+|19fx1 = 1140
+|20fx1 = 1200
+|0fx2 = Soin = [[HP Max]] ×
+|1fx2 = 5.1%
+|2fx2 = 5.2%
+|3fx2 = 5.3%
+|4fx2 = 5.4%
+|5fx2 = 5.5%
+|6fx2 = 5.6%
+|7fx2 = 5.7%
+|8fx2 = 5.8%
+|9fx2 = 5.9%
+|10fx2 = 6%
+|11fx2 = 6.1%
+|12fx2 = 6.2%
+|13fx2 = 6.3%
+|14fx2 = 6.4%
+|15fx2 = 6.5%
+|16fx2 = 6.6%
+|17fx2 = 6.7%
+|18fx2 = 6.8%
+|19fx2 = 6.9%
+|20fx2 = 7%
+|0fx3 = Soin HP / 3s ([[Att.Mag]] ×)
+|1fx3 = 16%
+|2fx3 = 16%
+|3fx3 = 16%
+|4fx3 = 16%
+|5fx3 = 16%
+|6fx3 = 16%
+|7fx3 = 16%
+|8fx3 = 16%
+|9fx3 = 16%
+|10fx3 = 16%
+|11fx3 = 16%
+|12fx3 = 16%
+|13fx3 = 16%
+|14fx3 = 16%
+|15fx3 = 16%
+|16fx3 = 16%
+|17fx3 = 16%
+|18fx3 = 16%
+|19fx3 = 16%
+|20fx3 = 16%
+|0fx4 = Soin HP fixe / 3s
+|1fx4 = 42 HP
+|2fx4 = 70 HP
+|3fx4 = 98 HP
+|4fx4 = 126 HP
+|5fx4 = 154 HP
+|6fx4 = 182 HP
+|7fx4 = 210 HP
+|8fx4 = 238 HP
+|9fx4 = 266 HP
+|10fx4 = 294 HP
+|11fx4 = 322 HP
+|12fx4 = 350 HP
+|13fx4 = 378 HP
+|14fx4 = 406 HP
+|15fx4 = 434 HP
+|16fx4 = 462 HP
+|17fx4 = 490 HP
+|18fx4 = 518 HP
+|19fx4 = 546 HP
+|20fx4 = 574 HP
 
 <!-- prérequis par classe -->
 |preSkill.Clerc = [[Résurrection]] Lv1

@@ -19,22 +19,22 @@
 |MPpLvl  = MP +43
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Premiers Soins Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une petite quantité des HP de l'utilisateur.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Premiers Soins Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une petite quantité des HP de l'utilisateur.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[HP]] de
-|fx1magn = 130
-|fx1pLvl = +85
-|fx1card = +40
+|fx1desc = Soin = [[Att.Mag]] ×
+|fx1magn = 30%
+|fx1pLvl = +0
+|fx1card = 
 
-|fx2desc = Augmente [[HP]] de Max. HP *
-|fx2magn = 0
-|fx2pLvl = 0
-|fx2card = +0.5%
+|fx2desc = Soin de base
+|fx2magn = 130
+|fx2pLvl = +85
+|fx2card = +40
 
-|fx3desc = Augmente la menace de
-|fx3magn = 200%
-|fx3pLvl = +0%
-|fx3card = +0%
+|fx3desc = Soin = [[HP Max]] ×
+|fx3magn = 0%
+|fx3pLvl = +0
+|fx3card = +0.5%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -73,17 +73,39 @@
 |10mp = 453
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[HP]] de
-|1fx1 = 130
-|2fx1 = 215
-|3fx1 = 300
-|4fx1 = 385
-|5fx1 = 470
-|6fx1 = 555
-|7fx1 = 640
-|8fx1 = 725
-|9fx1 = 810
-|10fx1 = 895
+|0fx1 = Soin = [[Att.Mag]] ×
+|1fx1 = 30%
+|2fx1 = 30%
+|3fx1 = 30%
+|4fx1 = 30%
+|5fx1 = 30%
+|6fx1 = 30%
+|7fx1 = 30%
+|8fx1 = 30%
+|9fx1 = 30%
+|10fx1 = 30%
+|0fx2 = Soin de base
+|1fx2 = 130
+|2fx2 = 215
+|3fx2 = 300
+|4fx2 = 385
+|5fx2 = 470
+|6fx2 = 555
+|7fx2 = 640
+|8fx2 = 725
+|9fx2 = 810
+|10fx2 = 895
+|0fx3 = Soin = [[HP Max]] ×
+|1fx3 = 0%
+|2fx3 = 0%
+|3fx3 = 0%
+|4fx3 = 0%
+|5fx3 = 0%
+|6fx3 = 0%
+|7fx3 = 0%
+|8fx3 = 0%
+|9fx3 = 0%
+|10fx3 = 0%
 
 <!-- prérequis par classe -->
 |preSkill.Disciple = [[Frappe Centrée]] Lv1

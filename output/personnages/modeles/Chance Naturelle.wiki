@@ -38,20 +38,60 @@
 
 <!-- niveaux de compétence -->
 | 1lv = 1
+| 2lv = 2
+| 3lv = 3
+| 4lv = 4
+| 5lv = 5
+| 6lv = 6
+| 7lv = 7
+| 8lv = 8
+| 9lv = 9
 
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
+| 2jp = 0
+| 3jp = 0
+| 4jp = 0
+| 5jp = 0
+| 6jp = 0
+| 7jp = 0
+| 8jp = 0
+| 9jp = 0
 
 <!-- coût en MP par utilisation -->
 | 1mp = 360
+| 2mp = 400
+| 3mp = 440
+| 4mp = 480
+| 5mp = 520
+| 6mp = 560
+| 7mp = 600
+| 8mp = 640
+| 9mp = 680
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Augmente Chance de
 |1fx1 = 75
+|2fx1 = 75
+|3fx1 = 75
+|4fx1 = 75
+|5fx1 = 75
+|6fx1 = 75
+|7fx1 = 75
+|8fx1 = 75
+|9fx1 = 75
 
 <!-- prérequis par classe -->
 |preSkill.Métamorphe = [[Rapidité de la Bête]] Lv2
 | 1JLv.Métamorphe = 0
+| 2JLv.Métamorphe = 0
+| 3JLv.Métamorphe = 0
+| 4JLv.Métamorphe = 102
+| 5JLv.Métamorphe = 105
+| 6JLv.Métamorphe = 110
+| 7JLv.Métamorphe = 114
+| 8JLv.Métamorphe = 117
+| 9JLv.Métamorphe = 120
 
 }}<noinclude>
 {{Compétence/présentation}}

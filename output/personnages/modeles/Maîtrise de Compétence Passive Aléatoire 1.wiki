@@ -36,6 +36,76 @@
 | 2JLv.Templier = 115
 | 3JLv.Templier = 123
 
+|preSkill.Héros = 
+| 1JLv.Héros = 105
+| 2JLv.Héros = 115
+| 3JLv.Héros = 123
+
+|preSkill.Erudit = 
+| 1JLv.Erudit = 105
+| 2JLv.Erudit = 115
+| 3JLv.Erudit = 123
+
+|preSkill.Oracle = 
+| 1JLv.Oracle = 105
+| 2JLv.Oracle = 115
+| 3JLv.Oracle = 123
+
+|preSkill.Bestiaire = 
+| 1JLv.Bestiaire = 105
+| 2JLv.Bestiaire = 115
+| 3JLv.Bestiaire = 123
+
+|preSkill.Exécuteur = 
+| 1JLv.Exécuteur = 105
+| 2JLv.Exécuteur = 115
+| 3JLv.Exécuteur = 123
+
+|preSkill.Prédateur = 
+| 1JLv.Prédateur = 105
+| 2JLv.Prédateur = 115
+| 3JLv.Prédateur = 123
+
+|preSkill.MagicienduChaos = 
+| 1JLv.MagicienduChaos = 105
+| 2JLv.MagicienduChaos = 115
+| 3JLv.MagicienduChaos = 123
+
+|preSkill.Nécromancien = 
+| 1JLv.Nécromancien = 105
+| 2JLv.Nécromancien = 115
+| 3JLv.Nécromancien = 123
+
+|preSkill.Démoniste = 
+| 1JLv.Démoniste = 105
+| 2JLv.Démoniste = 115
+| 3JLv.Démoniste = 123
+
+|preSkill.Berserker = 
+| 1JLv.Berserker = 105
+| 2JLv.Berserker = 115
+| 3JLv.Berserker = 123
+
+|preSkill.Sentinelle = 
+| 1JLv.Sentinelle = 105
+| 2JLv.Sentinelle = 115
+| 3JLv.Sentinelle = 123
+
+|preSkill.Archidruide = 
+| 1JLv.Archidruide = 105
+| 2JLv.Archidruide = 115
+| 3JLv.Archidruide = 123
+
+|preSkill.Kahuna = 
+| 1JLv.Kahuna = 105
+| 2JLv.Kahuna = 115
+| 3JLv.Kahuna = 123
+
+|preSkill.Métamorphe = 
+| 1JLv.Métamorphe = 105
+| 2JLv.Métamorphe = 115
+| 3JLv.Métamorphe = 123
+
 }}<noinclude>
 {{Compétence/présentation}}
 {{Compétence/format}}

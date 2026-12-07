@@ -19,17 +19,27 @@
 |MPpLvl  = MP +42
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure les HP de la créature et accélère sa régénération.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration de Créature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure les HP de la créature et accélère sa régénération.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les [[HP]] de la cible de
+|fx1desc = Soin de base
 |fx1magn = 60
 |fx1pLvl = +60
-|fx1card = +0
+|fx1card = 
 
-|fx2desc = Soin par tick de la cible = 30% × [[Att.Mag]] +
-|fx2magn = 28
-|fx2pLvl = +28
-|fx2card = +0
+|fx2desc = Soin HP / 2s ([[Att.Mag]] ×)
+|fx2magn = 30%
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = Soin HP fixe / 2s
+|fx3magn = 28 HP
+|fx3pLvl = +28 HP
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,7 +108,7 @@
 |20mp = 840
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les [[HP]] de la cible de
+|0fx1 = Soin de base
 |1fx1 = 60
 |2fx1 = 120
 |3fx1 = 180
@@ -109,17 +119,58 @@
 |8fx1 = 480
 |9fx1 = 540
 |10fx1 = 600
-|0fx2 = Soin par tick de la cible = 30% × [[Att.Mag]] +
-|1fx2 = 28
-|2fx2 = 56
-|3fx2 = 84
-|4fx2 = 112
-|5fx2 = 140
-|6fx2 = 168
-|7fx2 = 196
-|8fx2 = 224
-|9fx2 = 252
-|10fx2 = 280
+|11fx1 = 660
+|12fx1 = 720
+|13fx1 = 780
+|14fx1 = 840
+|15fx1 = 900
+|16fx1 = 960
+|17fx1 = 1020
+|18fx1 = 1080
+|19fx1 = 1140
+|20fx1 = 1200
+|0fx2 = Soin HP / 2s ([[Att.Mag]] ×)
+|1fx2 = 30%
+|2fx2 = 30%
+|3fx2 = 30%
+|4fx2 = 30%
+|5fx2 = 30%
+|6fx2 = 30%
+|7fx2 = 30%
+|8fx2 = 30%
+|9fx2 = 30%
+|10fx2 = 30%
+|11fx2 = 30%
+|12fx2 = 30%
+|13fx2 = 30%
+|14fx2 = 30%
+|15fx2 = 30%
+|16fx2 = 30%
+|17fx2 = 30%
+|18fx2 = 30%
+|19fx2 = 30%
+|20fx2 = 30%
+|0fx3 = Soin HP fixe / 2s
+|1fx3 = 28 HP
+|2fx3 = 56 HP
+|3fx3 = 84 HP
+|4fx3 = 112 HP
+|5fx3 = 140 HP
+|6fx3 = 168 HP
+|7fx3 = 196 HP
+|8fx3 = 224 HP
+|9fx3 = 252 HP
+|10fx3 = 280 HP
+|11fx3 = 308 HP
+|12fx3 = 336 HP
+|13fx3 = 364 HP
+|14fx3 = 392 HP
+|15fx3 = 420 HP
+|16fx3 = 448 HP
+|17fx3 = 476 HP
+|18fx3 = 504 HP
+|19fx3 = 532 HP
+|20fx3 = 560 HP
 
 <!-- prérequis par classe -->
 |preSkill.Charmeur = [[Soins de Créature]] Lv1

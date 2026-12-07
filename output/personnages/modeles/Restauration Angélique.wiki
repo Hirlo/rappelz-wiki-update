@@ -19,17 +19,22 @@
 |MPpLvl  = MP +75
 |MPcard  = MP -8
 
-<!-- Source effets: wiki_us_2026-10-13 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration Angélique<Deva_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère périodiquement des HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Restauration Angélique<Deva_race-specific(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère périodiquement des HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit Temps de recharge de
-|fx1magn = 9.5min
-|fx1pLvl = -30s
-|fx1card = 0
+|fx1desc = Régénération [[HP Max]] / 3s
+|fx1magn = 2%
+|fx1pLvl = +0
+|fx1card = 
 
-|fx2desc = Augmente Durée de
+|fx2desc = Durée
 |fx2magn = 17s
-|fx2pLvl = 0
+|fx2pLvl = +0
 |fx2card = +1.2s
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -59,10 +64,14 @@
 | 7mp = 565
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit Temps de recharge de
-|1fx1 = 9.5
-|2fx1 = 9.0
-|3fx1 = 8.5
+|0fx1 = Régénération [[HP Max]] / 3s
+|1fx1 = 2%
+|2fx1 = 2%
+|3fx1 = 2%
+|4fx1 = 2%
+|5fx1 = 2%
+|6fx1 = 2%
+|7fx1 = 2%
 
 <!-- prérequis par classe -->
 |preSkill.Disciple = 

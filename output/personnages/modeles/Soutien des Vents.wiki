@@ -102,6 +102,30 @@
 | 9JLv.Chaman = 30
 |10JLv.Chaman = 40
 
+|preSkill.Archidruide = [[Enchantement Céleste]] Lv1
+| 1JLv.Archidruide = 0
+| 2JLv.Archidruide = 0
+| 3JLv.Archidruide = 0
+| 4JLv.Archidruide = 0
+| 5JLv.Archidruide = 0
+| 6JLv.Archidruide = 0
+| 7JLv.Archidruide = 0
+| 8JLv.Archidruide = 0
+| 9JLv.Archidruide = 0
+|10JLv.Archidruide = 0
+
+|preSkill.Kahuna = [[Enchantement Céleste]] Lv1
+| 1JLv.Kahuna = 0
+| 2JLv.Kahuna = 0
+| 3JLv.Kahuna = 0
+| 4JLv.Kahuna = 0
+| 5JLv.Kahuna = 0
+| 6JLv.Kahuna = 0
+| 7JLv.Kahuna = 0
+| 8JLv.Kahuna = 0
+| 9JLv.Kahuna = 0
+|10JLv.Kahuna = 0
+
 }}<noinclude>
 {{Compétence/présentation}}
 {{Compétence/format}}

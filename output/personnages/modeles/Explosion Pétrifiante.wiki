@@ -19,17 +19,27 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion Pétrifiante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts de terre sur le temps avec une chance de pétrifier la cible. Une cible pétrifiée ne peut plus attaquer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Explosion Pétrifiante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts de terre sur le temps avec une chance de pétrifier la cible. Une cible pétrifiée ne peut plus attaquer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base par tick
-|fx1magn = 135
-|fx1pLvl = +15
-|fx1card = +15
+|fx1desc = Dégâts périodiques / 3s (×)
+|fx1magn = 30%
+|fx1pLvl = +30%
+|fx1card = +30%
 
-|fx2desc = Dégâts par tick = [[Att.Mag]] ×
-|fx2magn = 10%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts périodiques fixes / 3s
+|fx2magn = 135
+|fx2pLvl = +15
+|fx2card = +15
+
+|fx3desc = Durée
+|fx3magn = 3.5s
+|fx3pLvl = +0.5s
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 30s
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,28 +108,48 @@
 |20mp = 437
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base par tick
-|1fx1 = 135
-|2fx1 = 150
-|3fx1 = 165
-|4fx1 = 180
-|5fx1 = 195
-|6fx1 = 210
-|7fx1 = 225
-|8fx1 = 240
-|9fx1 = 255
-|10fx1 = 270
-|0fx2 = Dégâts par tick = [[Att.Mag]] ×
-|1fx2 = .1
-|2fx2 = .2
-|3fx2 = .3
-|4fx2 = .4
-|5fx2 = .5
-|6fx2 = .6
-|7fx2 = .7
-|8fx2 = .8
-|9fx2 = .9
-|10fx2 = 1.0
+|0fx1 = Dégâts périodiques / 3s (×)
+|1fx1 = 30%
+|2fx1 = 60%
+|3fx1 = 90%
+|4fx1 = 120%
+|5fx1 = 150%
+|6fx1 = 180%
+|7fx1 = 210%
+|8fx1 = 240%
+|9fx1 = 270%
+|10fx1 = 300%
+|11fx1 = 330%
+|12fx1 = 360%
+|13fx1 = 390%
+|14fx1 = 420%
+|15fx1 = 450%
+|16fx1 = 480%
+|17fx1 = 510%
+|18fx1 = 540%
+|19fx1 = 570%
+|20fx1 = 600%
+|0fx2 = Dégâts périodiques fixes / 3s
+|1fx2 = 135
+|2fx2 = 150
+|3fx2 = 165
+|4fx2 = 180
+|5fx2 = 195
+|6fx2 = 210
+|7fx2 = 225
+|8fx2 = 240
+|9fx2 = 255
+|10fx2 = 270
+|11fx2 = 285
+|12fx2 = 300
+|13fx2 = 315
+|14fx2 = 330
+|15fx2 = 345
+|16fx2 = 360
+|17fx2 = 375
+|18fx2 = 390
+|19fx2 = 405
+|20fx2 = 420
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Chute de Rocher]] Lv11

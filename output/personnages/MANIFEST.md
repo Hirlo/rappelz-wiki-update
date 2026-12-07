@@ -2,8 +2,8 @@
 
 - **42 arbres de classes** : `output/personnages/arbres/`
 - **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
-  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **346**
-  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **8**
+  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **335**
+  - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **1**
   - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **12**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
@@ -19,7 +19,7 @@
 | 41333 | Aide Divine | Cyclone Lord's Blessing | existant_maj | rdb_inferred | `Aide Divine.wiki` |
 | 3752 | Amplification de Gravité | Gravity Amplification | existant_maj | wiki_us_2026-05-09 | `Amplification de Gravité.wiki` |
 | 21528 | Amélioration des Capacités Physiques | Expert Caretaker | existant_maj | rdb_inferred | `Amélioration des Capacités Physiques.wiki` |
-| 21401 | Ange de la Résurrection | Guardian Angel | existant_maj | wiki_fr | `Ange de la Résurrection.wiki` |
+| 21401 | Ange de la Résurrection | Guardian Angel | existant_maj | rdb_inferred | `Ange de la Résurrection.wiki` |
 | 3204 | Antidote | Clear Poison | existant_maj | wiki_us_2026-05-08 | `Antidote.wiki` |
 | 2071 | Apocalypse | Apocalypse | existant_maj | wiki_us_2026-05-08 | `Apocalypse.wiki` |
 | 31105 | Apocalypse des Ténèbres | Hellstorm | existant_maj | rdb_inferred | `Apocalypse des Ténèbres.wiki` |
@@ -148,7 +148,7 @@
 | 31518 | Crête d'Intelligence | Electric Synergy | existant_maj | rdb_inferred | `Crête d'Intelligence.wiki` |
 | 31535 | Crête de Force | Blood Synergy | existant_maj | rdb_inferred | `Crête de Force.wiki` |
 | 41308 | Culture Magique | Ponder | existant_maj | rdb_inferred | `Culture Magique.wiki` |
-| 21417 | Cycles Circulaires | Mass Repentance | existant_maj | wiki_fr | `Cycles Circulaires.wiki` |
+| 21417 | Cycles Circulaires | Mass Repentance | existant_maj | rdb_inferred | `Cycles Circulaires.wiki` |
 | 41301 | Cérémonie Magique | Spiritual Attunement | existant_maj | wiki_fr | `Cérémonie Magique.wiki` |
 | 21102 | Cœur de Prière | Righteous Purpose | existant_maj | rdb_inferred | `Cœur de Prière.wiki` |
 | 2060 | Danse Funeste | Deadly Dancing | existant_maj | wiki_us_2026-05-08 | `Danse Funeste.wiki` |
@@ -198,7 +198,7 @@
 | 21128 | Energie Bienfaisante | Quick Mending | existant_maj | rdb_inferred | `Energie Bienfaisante.wiki` |
 | 2668 | Energie Mystérieuse | Mysterious Energy | existant_maj | wiki_us_2026-05-09 | `Energie Mystérieuse.wiki` |
 | 21408 | Energie Progressive | Divine Recovery | existant_maj | rdb_inferred | `Energie Progressive.wiki` |
-| 3224 | Energie Restauratrice | Essence of Life | existant_maj | wiki_us_2026-05-09 | `Energie Restauratrice.wiki` |
+| 3224 | Energie Restauratrice | Essence of Life | existant_maj | rdb_inferred | `Energie Restauratrice.wiki` |
 | 41526 | Energie Sauvage | Aspect of the Beast | existant_maj | rdb_only | `Energie Sauvage.wiki` |
 | 41210 | Energie de Mana | Victory Cheer | existant_maj | rdb_inferred | `Energie de Mana.wiki` |
 | 3424 | Energie de la Pierre | Rock Energy | existant_maj | wiki_us_2026-05-09 | `Energie de la Pierre.wiki` |
@@ -226,7 +226,7 @@
 | 61010 | Expert des Doubles Armes | Dual Blade Expert | existant_maj | wiki_us_2026-05-30 | `Expert des Doubles Armes.wiki` |
 | 1181 | Expert des Doubles Epées | Dual Sword Expert | existant_maj | wiki_us_2026-05-09 | `Expert des Doubles Epées.wiki` |
 | 31208 | Expertise du Traqueur | Veteran Senses | existant_maj | rdb_inferred | `Expertise du Traqueur.wiki` |
-| 3151 | Explosion Pétrifiante | Explosion of Petrification | existant_maj | wiki_fr | `Explosion Pétrifiante.wiki` |
+| 3151 | Explosion Pétrifiante | Explosion of Petrification | existant_maj | rdb_inferred | `Explosion Pétrifiante.wiki` |
 | 63016 | Explosion Volcanique | Huge Volcanic Eruption | existant_maj | wiki_us_2026-05-09 | `Explosion Volcanique.wiki` |
 | 3156 | Explosion de Feu | Fire Blast | existant_maj | wiki_us_2026-05-09 | `Explosion de Feu.wiki` |
 | 63010 | Explosion de Lumière | Judgment Buster | existant_maj | wiki_us_2026-05-09 | `Explosion de Lumière.wiki` |
@@ -281,7 +281,7 @@
 | 21319 | Formule Soignante | Mass Restoration | existant_maj | rdb_inferred | `Formule Soignante.wiki` |
 | 31315 | Foudre Suprême | Maelstrom Bolt | existant_maj | rdb_inferred | `Foudre Suprême.wiki` |
 | 2656 | Foudre de Spiracles | Essence of Thunder | existant_maj | wiki_us_2026-05-09 | `Foudre de Spiracles.wiki` |
-| 6010 | Fragment de Lune | Skill: Luna Chip | existant_maj | wiki_fr | `Fragment de Lune.wiki` |
+| 6010 | Fragment de Lune | Skill: Luna Chip | existant_maj | rdb_inferred | `Fragment de Lune.wiki` |
 | 2041 | Frappe Centrifuge | Spinning Blow | existant_maj | wiki_us_2026-05-09 | `Frappe Centrifuge.wiki` |
 | 2001 | Frappe Centrée | Smite | existant_maj | wiki_us_2026-05-09 | `Frappe Centrée.wiki` |
 | 41413 | Frappe Océanique | Leviathan's Torrent | existant_maj | rdb_inferred | `Frappe Océanique.wiki` |
@@ -306,7 +306,7 @@
 | 31324 | Guerrier du Temps | Chrono Shift | existant_maj | rdb_inferred | `Guerrier du Temps.wiki` |
 | 31325 | Guerrier du Temps Renforcé | Temporal Mastery | existant_maj | rdb_only | `Guerrier du Temps Renforcé.wiki` |
 | 21216 | Guide de Lumière | Guiding Light | existant_maj | rdb_inferred | `Guide de Lumière.wiki` |
-| 63204 | Guérison Massive | Mass Healing | existant_maj | wiki_us_2026-05-09 | `Guérison Massive.wiki` |
+| 63204 | Guérison Massive | Mass Healing | existant_maj | rdb_inferred | `Guérison Massive.wiki` |
 | 21502 | Guérison Néophyte | Rejuvenating Roar | existant_maj | rdb_inferred | `Guérison Néophyte.wiki` |
 | 21503 | Guérison Néophyte Renforcée | Feral Aspect | existant_maj | rdb_inferred | `Guérison Néophyte Renforcée.wiki` |
 | 64202 | Guérison de Créature | Soothe Creature | existant_maj | wiki_us_2026-05-09 | `Guérison de Créature.wiki` |
@@ -411,9 +411,9 @@
 | 1082 | Maîtrise des Spiracles | Energy Mastery | existant_maj | rdb_only | `Maîtrise des Spiracles.wiki` |
 | 1211 | Maîtrise du Bouclier | Shield Mastery | existant_maj | wiki_us_2026-05-09 | `Maîtrise du Bouclier.wiki` |
 | 61012 | Maîtrise du Combat du Mercenaire | Fighter's Combat Skill | existant_maj | wiki_us_2026-05-09 | `Maîtrise du Combat du Mercenaire.wiki` |
-| 41529 | Menace Sauvage | Girl Bears Four Leaf Clover | existant_maj | wiki_fr | `Menace Sauvage.wiki` |
+| 41529 | Menace Sauvage | Girl Bears Four Leaf Clover | existant_maj | rdb_inferred | `Menace Sauvage.wiki` |
 | 63604 | Menace Spirituelle | Threat of Spirit | existant_maj | wiki_us_2026-05-09 | `Menace Spirituelle.wiki` |
-| 63206 | Miracle | Miracle | existant_maj | wiki_us_2026-05-09 | `Miracle.wiki` |
+| 63206 | Miracle | Miracle | existant_maj | rdb_inferred | `Miracle.wiki` |
 | 41202 | Mouvement de Spiracles | Endless Energy | existant_maj | rdb_inferred | `Mouvement de Spiracles.wiki` |
 | 41203 | Mouvement de Spiracles Renforcé | Tireless | existant_maj | rdb_inferred | `Mouvement de Spiracles Renforcé.wiki` |
 | 3185 | Mur de Feu | Fire Field | existant_maj | wiki_us_2026-05-09 | `Mur de Feu.wiki` |
@@ -453,7 +453,7 @@
 | 3033 | Pourfendeur d'Eclair | Thunder Slayer | existant_maj | wiki_us_2026-05-09 | `Pourfendeur d'Eclair.wiki` |
 | 2649 | Poussière Aveuglante | Blinding Dust | existant_maj | wiki_us_2026-05-08 | `Poussière Aveuglante.wiki` |
 | 2623 | Poussière Soporifique | Sleeping Dust | existant_maj | wiki_us_2026-05-09 | `Poussière Soporifique.wiki` |
-| 3201 | Premiers Soins | Minor Healing | existant_maj | wiki_us_2026-05-09 | `Premiers Soins.wiki` |
+| 3201 | Premiers Soins | Minor Healing | existant_maj | rdb_inferred | `Premiers Soins.wiki` |
 | 3003 | Prison de Givre | Frozen Snare | existant_maj | wiki_us_2026-05-09 | `Prison de Givre.wiki` |
 | 31101 | Prière de Surate | Surge of Adrenaline | existant_maj | rdb_inferred | `Prière de Surate.wiki` |
 | 41318 | Profondeurs Scellées | Earthly Presence | existant_maj | rdb_inferred | `Profondeurs Scellées.wiki` |
@@ -469,12 +469,12 @@
 | 31108 | Pénitence | Pact With Darkness | existant_maj | rdb_inferred | `Pénitence.wiki` |
 | 31423 | Pénétration Mentale | Intuition | existant_maj | rdb_inferred | `Pénétration Mentale.wiki` |
 | 31424 | Pénétration Mentale Renforcée | Envision | existant_maj | rdb_inferred | `Pénétration Mentale Renforcée.wiki` |
-| 3751 | Pétrification Désespérée | Deadly Petrification | existant_maj | wiki_fr | `Pétrification Désespérée.wiki` |
+| 3751 | Pétrification Désespérée | Deadly Petrification | existant_maj | rdb_inferred | `Pétrification Désespérée.wiki` |
 | 3181 | Racines de Mère Nature | Root of Mother Nature | existant_maj | wiki_us_2026-05-09 | `Racines de Mère Nature.wiki` |
 | 21304 | Rafale d'Energie | Mighty Energy Beat | existant_maj | wiki_us_2026-05-09 | `Rafale d'Energie.wiki` |
 | 2055 | Rafale de Spiracles | Spiracle Cannon | existant_maj | wiki_us_2026-05-09 | `Rafale de Spiracles.wiki` |
 | 3022 | Rafale de Vent | Chainsickle Wind | existant_maj | wiki_us_2026-05-08 | `Rafale de Vent.wiki` |
-| 1451 | Rafraîchisseur de Compétences | Skill Cool Time Reduce | existant_maj | wiki_fr | `Rafraîchisseur de Compétences.wiki` |
+| 1451 | Rafraîchisseur de Compétences | Skill Cool Time Reduce | existant_maj | rdb_inferred | `Rafraîchisseur de Compétences.wiki` |
 | 62501 | Rage Barbare | Barbarian Rage | existant_maj | wiki_us_2026-05-08 | `Rage Barbare.wiki` |
 | 41520 | Rapidité de la Bête | Overrun | existant_maj | rdb_inferred | `Rapidité de la Bête.wiki` |
 | 4002 | Rappel de Créature | Recall Creature | existant_maj | wiki_us_2026-05-09 | `Rappel de Créature.wiki` |
@@ -482,9 +482,9 @@
 | 41331 | Reflet de l'Irrésistible Apôtre | Mirrored Swiftness | existant_maj | rdb_inferred | `Reflet de l'Irrésistible Apôtre.wiki` |
 | 2018 | Reflet du Bouclier | Shield Smash | existant_maj | wiki_us_2026-10-21 | `Reflet du Bouclier.wiki` |
 | 1831 | Renforcement de Créature | Creature HP Expansion | existant_maj | wiki_us_2026-05-08 | `Renforcement de Créature.wiki` |
-| 3210 | Restauration | Restoration | existant_maj | wiki_us_2026-05-09 | `Restauration.wiki` |
-| 50101 | Restauration Angélique | Heavenly Restoration | existant_maj | wiki_us_2026-10-13 | `Restauration Angélique.wiki` |
-| 64204 | Restauration de Créature | Creature Restoration | existant_maj | wiki_us_2026-05-08 | `Restauration de Créature.wiki` |
+| 3210 | Restauration | Restoration | existant_maj | rdb_inferred | `Restauration.wiki` |
+| 50101 | Restauration Angélique | Heavenly Restoration | existant_maj | rdb_inferred | `Restauration Angélique.wiki` |
+| 64204 | Restauration de Créature | Creature Restoration | existant_maj | rdb_inferred | `Restauration de Créature.wiki` |
 | 62003 | Restriction | Restrain | existant_maj | wiki_us_2026-05-09 | `Restriction.wiki` |
 | 6110 | Revivre | Revive | existant_maj | rdb_inferred | `Revivre.wiki` |
 | 50303 | Roue du Destin | Wheel of Destiny | existant_maj | rdb_inferred | `Roue du Destin.wiki` |
@@ -520,12 +520,12 @@
 | 21104 | Sceau de Vindicte Renforcé | Salvation | existant_maj | rdb_inferred | `Sceau de Vindicte Renforcé.wiki` |
 | 41201 | Second Souffle | Prey Upon the Weak | existant_maj | rdb_inferred | `Second Souffle.wiki` |
 | 21318 | Serpent de Glace | Brisk Reprisal | existant_maj | rdb_inferred | `Serpent de Glace.wiki` |
-| 3202 | Soins | Healing | existant_maj | wiki_us_2026-05-09 | `Soins.wiki` |
+| 3202 | Soins | Healing | existant_maj | rdb_inferred | `Soins.wiki` |
 | 41302 | Soins Boomerang | Healing Gust | existant_maj | rdb_inferred | `Soins Boomerang.wiki` |
 | 41303 | Soins Boomerang Renforcés | Elemental Devotion | existant_maj | rdb_inferred | `Soins Boomerang Renforcés.wiki` |
-| 3203 | Soins Immédiats | Rapid Healing | existant_maj | wiki_us_2026-05-11 | `Soins Immédiats.wiki` |
+| 3203 | Soins Immédiats | Rapid Healing | existant_maj | rdb_inferred | `Soins Immédiats.wiki` |
 | 21504 | Soins Ricochet | Healing Wave | existant_maj | wiki_us_2026-05-09 | `Soins Ricochet.wiki` |
-| 4201 | Soins de Créature | Creature Healing | existant_maj | wiki_us_2026-05-08 | `Soins de Créature.wiki` |
+| 4201 | Soins de Créature | Creature Healing | existant_maj | rdb_inferred | `Soins de Créature.wiki` |
 | 3027 | Sombre Spirale | Dark Spiral | existant_maj | wiki_us_2026-05-08 | `Sombre Spirale.wiki` |
 | 61018 | Sorcellerie Naturelle | Natural Sorcery | existant_maj | wiki_us_2026-06-09 | `Sorcellerie Naturelle.wiki` |
 | 3220 | Sorcellerie de Résurrection | Resurrection Sorcery | existant_maj | wiki_us_2026-05-09 | `Sorcellerie de Résurrection.wiki` |
@@ -583,7 +583,7 @@
 | 31124 | Torsion de Furie | Gloom Aura | existant_maj | rdb_inferred | `Torsion de Furie.wiki` |
 | 2070 | Tranchant Sonique | Sonic Blade | existant_maj | wiki_us_2026-05-09 | `Tranchant Sonique.wiki` |
 | 4012 | Transfert de Douleur | Pass Damage | existant_maj | wiki_us_2026-05-09 | `Transfert de Douleur.wiki` |
-| 3211 | Transfert de Vie | Life Transfer | existant_maj | wiki_us_2026-05-09 | `Transfert de Vie.wiki` |
+| 3211 | Transfert de Vie | Life Transfer | existant_maj | rdb_inferred | `Transfert de Vie.wiki` |
 | 41316 | Transmission d'Intelligence | Mental Link | existant_maj | rdb_inferred | `Transmission d'Intelligence.wiki` |
 | 63013 | Tremblement de Terre | Earthquake | existant_maj | wiki_us_2026-05-09 | `Tremblement de Terre.wiki` |
 | 3602 | Tremblements du Vent | Windy Shackle | existant_maj | wiki_us_2026-05-09 | `Tremblements du Vent.wiki` |

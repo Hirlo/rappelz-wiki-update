@@ -19,22 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fragment de Lune<Common Skill(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Après avoir lancé un Fragment de Lune, le taux de dégâts physiques et magiques infligés à la cible augmente considérablement.<br>L'effet sur le temps peut échouer lorsque vous utilisez un fragment de niveau inférieur à celui de la cible.<br>Consomme des Fragments de Lune pouvant être achetés à un Marchand de Laks.<br>1 Fragment de Lune pour le niv.1<br>2 Fragments de Lune pour le niv.2<br>4 Fragments de Lune pour le niv.3<br>7 Fragments de Lune pour le niv.4<br>11 Fragments de Lune pour le niv.5<br>16 Fragments de Lune pour le niv.6<br>22 Fragments de Lune pour le niv.7<br>55 Fragments de Lune pour le niv.8<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fragment de Lune<Common Skill(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Après avoir lancé un Fragment de Lune, le taux de dégâts physiques et magiques infligés à la cible augmente considérablement.<br>L'effet sur le temps peut échouer lorsque vous utilisez un fragment de niveau inférieur à celui de la cible.<br>Consomme des Fragments de Lune pouvant être achetés à un Marchand de Laks.<br>1 Fragment de Lune pour le niv.1<br>2 Fragments de Lune pour le niv.2<br>4 Fragments de Lune pour le niv.3<br>7 Fragments de Lune pour le niv.4<br>11 Fragments de Lune pour le niv.5<br>16 Fragments de Lune pour le niv.6<br>22 Fragments de Lune pour le niv.7<br>55 Fragments de Lune pour le niv.8<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Consommation en Frag. de Lune
-|fx1magn = 1
-|fx1pLvl = variable
-|fx1card = -0
-
-|fx2desc = 100% de réussite avec rang cible <
-|fx2magn = 1
-|fx2pLvl = +1
-|fx2card = +0
-
-|fx3desc = durée de l'effet
-|fx3magn = 10s
-|fx3pLvl = +0
-|fx3card = +0.7s
+|fx1desc = Durée
+|fx1magn = 10s
+|fx1pLvl = +0
+|fx1card = +0.7s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -65,26 +55,6 @@
 | 6mp = 1
 | 7mp = 1
 | 8mp = 1
-
-<!-- effets cumulés par niveau -->
-|0fx1 = Consommation en Frag. de Lune
-|1fx1 = 1
-|2fx1 = 2
-|3fx1 = 4
-|4fx1 = 7
-|5fx1 = 11
-|6fx1 = 16
-|7fx1 = 22
-|8fx1 = 55
-|0fx2 = 100% de réussite avec rang cible <
-|1fx2 = 1
-|2fx2 = 2
-|3fx2 = 3
-|4fx2 = 4
-|5fx2 = 5
-|6fx2 = 6
-|7fx2 = 7
-|8fx2 = 8
 
 <!-- prérequis par classe -->
 |preSkill.Disciple = 

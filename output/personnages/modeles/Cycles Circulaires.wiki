@@ -19,27 +19,22 @@
 |MPpLvl  = MP +50
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_fr | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cycles Circulaires<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique.#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts magiques à la cible et aux adversaires à portée. La puissance diminue après une certaine quantité de dégâts infligés.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Cycles Circulaires<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Attaque Magique.#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts magiques à la cible et aux adversaires à portée. La puissance diminue après une certaine quantité de dégâts infligés.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégats magique
-|fx1magn = 175
-|fx1pLvl = 15
-|fx1card = 
+|fx1desc = Dégâts = [[Att.Mag]] ×
+|fx1magn = 280%
+|fx1pLvl = +30%
+|fx1card = +20%
 
-|fx2desc = Dégats magique
-|fx2magn = 
-|fx2pLvl = 19
-|fx2card = 
+|fx2desc = Dégâts de base
+|fx2magn = 105
+|fx2pLvl = +105
+|fx2card = +4.5
 
-|fx3desc = Nombre de Cibles
-|fx3magn = 1
-|fx3pLvl = 0.5
-|fx3card = 
-
-|fx4desc = Temps de recharge
-|fx4magn = 
-|fx4pLvl = 
-|fx4card = 
+|fx3desc = Temps de recharge
+|fx3magn = 10s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -78,90 +73,28 @@
 |10mp = 1100
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégats magique
-|1fx1 = 187
-|2fx1 = 202
-|3fx1 = 217
-|4fx1 = 232
-|5fx1 = 247
-|6fx1 = 262
-|7fx1 = 277
-|8fx1 = 292
-|9fx1 = 307
-|10fx1 = 322
-|11fx1 = 337
-|12fx1 = 352
-|13fx1 = 367
-|14fx1 = 382
-|15fx1 = 397
-|16fx1 = 412
-|17fx1 = 427
-|18fx1 = 442
-|19fx1 = 457
-|20fx1 = 472
-|0fx2 = Dégats magique
-|1fx2 = 19
-|2fx2 = 38
-|3fx2 = 57
-|4fx2 = 76
-|5fx2 = 95
-|6fx2 = 114
-|7fx2 = 133
-|8fx2 = 152
-|9fx2 = 171
-|10fx2 = 190
-|11fx2 = 209
-|12fx2 = 228
-|13fx2 = 247
-|14fx2 = 266
-|15fx2 = 285
-|16fx2 = 304
-|17fx2 = 323
-|18fx2 = 342
-|19fx2 = 361
-|20fx2 = 380
-|0fx3 = Nombre de Cibles
-|1fx3 = 1
-|2fx3 = 2
-|3fx3 = 2
-|4fx3 = 3
-|5fx3 = 3
-|6fx3 = 4
-|7fx3 = 4
-|8fx3 = 5
-|9fx3 = 5
-|10fx3 = 6
-|11fx3 = 6
-|12fx3 = 7
-|13fx3 = 7
-|14fx3 = 8
-|15fx3 = 8
-|16fx3 = 9
-|17fx3 = 9
-|18fx3 = 10
-|19fx3 = 10
-|20fx3 = 11
-|0fx4 = Temps de recharge
-|1fx4 = 5s
-|2fx4 = 5s
-|3fx4 = 5s
-|4fx4 = 5s
-|5fx4 = 5s
-|6fx4 = 5s
-|7fx4 = 5s
-|8fx4 = 5s
-|9fx4 = 5s
-|10fx4 = 5s
-|11fx4 = 5s
-|12fx4 = 5s
-|13fx4 = 5s
-|14fx4 = 5s
-|15fx4 = 5s
-|16fx4 = 5s
-|17fx4 = 5s
-|18fx4 = 5s
-|19fx4 = 5s
-|20fx4 = 5s
+|0fx1 = Dégâts = [[Att.Mag]] ×
+|1fx1 = 280%
+|2fx1 = 310%
+|3fx1 = 340%
+|4fx1 = 370%
+|5fx1 = 400%
+|6fx1 = 430%
+|7fx1 = 460%
+|8fx1 = 490%
+|9fx1 = 520%
+|10fx1 = 550%
+|0fx2 = Dégâts de base
+|1fx2 = 105
+|2fx2 = 210
+|3fx2 = 315
+|4fx2 = 420
+|5fx2 = 525
+|6fx2 = 630
+|7fx2 = 735
+|8fx2 = 840
+|9fx2 = 945
+|10fx2 = 1050
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Malice d'Ange]] Lv1

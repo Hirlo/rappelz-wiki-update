@@ -19,27 +19,32 @@
 |MPpLvl  = MP +50
 |MPcard  = MP -47
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Restauratrice Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Water Buff spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Récupère les PV de la cible et lui confère un buff qui continue à restaurer ses PV au fil du temps et augmente les PV récupérés grâce aux sorts de soin.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Energie Restauratrice Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Water Buff spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Récupère les PV de la cible et lui confère un buff qui continue à restaurer ses PV au fil du temps et augmente les PV récupérés grâce aux sorts de soin.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Soin de la cible = 30% × [[Att.Mag]] +
-|fx1magn = 550
-|fx1pLvl = +50
-|fx1card = +50
+|fx1desc = Soin = [[Att.Mag]] ×
+|fx1magn = 40%
+|fx1pLvl = +0
+|fx1card = 
 
-|fx3desc = Soin par tick de la cible (base)
-|fx3magn = 231
-|fx3pLvl = +21
-|fx3card = +21
+|fx2desc = Soin de base
+|fx2magn = 550
+|fx2pLvl = +50
+|fx2card = +50
 
-|fx4desc = Soin par tick de la cible = [[Att.Mag]] ×
-|fx4magn = 6%
-|fx4pLvl = +0
-|fx4card = +0
+|fx3desc = Soin = [[HP Max]] ×
+|fx3magn = 2%
+|fx3pLvl = +0
+|fx3card = 
 
-|fx5desc = Augmente menace du lanceur de
-|fx5magn = 250%
-|fx5pLvl = +0
-|fx5card = +0
+|fx4desc = Soin HP / 3s ([[Att.Mag]] ×)
+|fx4magn = 5.4%
+|fx4pLvl = +0.4%
+|fx4card = +0.2%
+
+|fx5desc = Soin HP fixe / 3s
+|fx5magn = 2 HP
+|fx5pLvl = +2 HP
+|fx5card = +1 HP
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -78,28 +83,61 @@
 |10mp = 920
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Soin de la cible = 30% × [[Att.Mag]] +
-|1fx1 = 550
-|2fx1 = 600
-|3fx1 = 650
-|4fx1 = 700
-|5fx1 = 750
-|6fx1 = 800
-|7fx1 = 850
-|8fx1 = 900
-|9fx1 = 950
-|10fx1 = 1000
-|0fx3 = Soin par tick de la cible (base)
-|1fx3 = 231
-|2fx3 = 252
-|3fx3 = 273
-|4fx3 = 294
-|5fx3 = 315
-|6fx3 = 336
-|7fx3 = 357
-|8fx3 = 378
-|9fx3 = 399
-|10fx3 = 420
+|0fx1 = Soin = [[Att.Mag]] ×
+|1fx1 = 40%
+|2fx1 = 40%
+|3fx1 = 40%
+|4fx1 = 40%
+|5fx1 = 40%
+|6fx1 = 40%
+|7fx1 = 40%
+|8fx1 = 40%
+|9fx1 = 40%
+|10fx1 = 40%
+|0fx2 = Soin de base
+|1fx2 = 550
+|2fx2 = 600
+|3fx2 = 650
+|4fx2 = 700
+|5fx2 = 750
+|6fx2 = 800
+|7fx2 = 850
+|8fx2 = 900
+|9fx2 = 950
+|10fx2 = 1000
+|0fx3 = Soin = [[HP Max]] ×
+|1fx3 = 2%
+|2fx3 = 2%
+|3fx3 = 2%
+|4fx3 = 2%
+|5fx3 = 2%
+|6fx3 = 2%
+|7fx3 = 2%
+|8fx3 = 2%
+|9fx3 = 2%
+|10fx3 = 2%
+|0fx4 = Soin HP / 3s ([[Att.Mag]] ×)
+|1fx4 = 5.4%
+|2fx4 = 5.8%
+|3fx4 = 6.2%
+|4fx4 = 6.6%
+|5fx4 = 7%
+|6fx4 = 7.4%
+|7fx4 = 7.8%
+|8fx4 = 8.2%
+|9fx4 = 8.6%
+|10fx4 = 9%
+|0fx5 = Soin HP fixe / 3s
+|1fx5 = 2 HP
+|2fx5 = 4 HP
+|3fx5 = 6 HP
+|4fx5 = 8 HP
+|5fx5 = 10 HP
+|6fx5 = 12 HP
+|7fx5 = 14 HP
+|8fx5 = 16 HP
+|9fx5 = 18 HP
+|10fx5 = 20 HP
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Sorcellerie de Résurrection]] Lv1
