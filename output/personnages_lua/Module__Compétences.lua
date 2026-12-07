@@ -1,0 +1,195 @@
+-- Module:Compétences — Fiches de compétences personnages et arbres de classes dynamiques
+local p = {}
+
+local function tlen(t)
+    local n = 0
+    for _ in ipairs(t) do n = n + 1 end
+    return n
+end
+
+local function typeBadges(s)
+    local b = {}
+    if s.ta ~= "" then table.insert(b, '<span class="rz-badge">' .. s.ta .. "</span>") end
+    if s.tm ~= "" then table.insert(b, '<span class="rz-badge">' .. s.tm .. "</span>") end
+    if s.tb ~= "" then table.insert(b, '<span class="rz-badge">' .. s.tb .. "</span>") end
+    return table.concat(b, " ")
+end
+
+local function renderCard(name, s, withLink)
+    local titleHtml = withLink and ("[[" .. name .. "]]") or name
+    local icHtml = (s.ic ~= "") and ("[[Fichier:" .. s.ic .. "|36px|link=" .. name .. "]] ") or ""
+    local out = {
+        '<div id="' .. name .. '"></div>',
+        '{| class="wikitable" style="width:100%; margin-bottom:10px;"',
+        '|-',
+        '! colspan="4" style="text-align:left; font-size:1.05em;" | ' .. icHtml .. "'''" .. titleHtml .. "''' " .. typeBadges(s),
+    }
+
+    -- Timing & range row
+    local infos = {}
+    if s.ca ~= "" then table.insert(infos, "'''Incantation :''' " .. s.ca) end
+    if s.co ~= "" then table.insert(infos, "'''Recharge :''' " .. s.co) end
+    if s.du ~= "" then table.insert(infos, "'''Durée :''' " .. s.du) end
+    if s.ti ~= "" then table.insert(infos, "'''Tick :''' " .. s.ti) end
+    if s.rg ~= "" then table.insert(infos, "'''Portée :''' " .. s.rg .. " m") end
+    if #infos > 0 then
+        table.insert(out, "|-")
+        table.insert(out, '| colspan="4" | ' .. table.concat(infos, " &nbsp;•&nbsp; "))
+    end
+
+    if s.ds ~= "" then
+        table.insert(out, "|-")
+        table.insert(out, '| colspan="4" | ' .. s.ds)
+    end
+
+    -- Prerequisites by class
+    if tlen(s.jb) > 0 then
+        local reqs = {}
+        for _, j in ipairs(s.jb) do
+            local txt = "[[" .. j.j .. "]]"
+            if j.p ~= "" then txt = txt .. " (" .. j.p .. ")" end
+            table.insert(reqs, txt)
+        end
+        table.insert(out, "|-")
+        table.insert(out, '| colspan="4" | ' .. "'''Classes :''' " .. table.concat(reqs, " • "))
+    end
+
+    -- Incremental summary (MP + fx1..fx6)
+    local hasInc = (s.mm ~= "") or (tlen(s.fx) > 0)
+    if hasInc then
+        table.insert(out, "|-")
+        table.insert(out, '! style="width:46%;" | Effet / Coût !! style="width:18%; text-align:center;" | Niv. 1 !! style="width:18%; text-align:center;" | Par niveau !! style="width:18%; text-align:center;" | Par carte')
+        if s.mm ~= "" then
+            table.insert(out, "|-")
+            table.insert(out, '| Coût en [[MP]] || style="text-align:center;" | ' .. s.mm .. ' || style="text-align:center;" | ' .. s.mp .. ' || style="text-align:center;" | ' .. s.mc)
+        end
+        for _, f in ipairs(s.fx) do
+            table.insert(out, "|-")
+            table.insert(out, "| " .. f[1] .. ' || style="text-align:center;" | ' .. f[2] .. ' || style="text-align:center;" | ' .. f[3] .. ' || style="text-align:center;" | ' .. f[4])
+        end
+    end
+
+    table.insert(out, "|}")
+    return table.concat(out, "\n")
+end
+
+-- {{#invoke:Compétences|fiche}} ou {{#invoke:Compétences|fiche|Vague de Lumière}}
+function p.fiche(frame)
+    local name = mw.text.trim(frame.args[1] or "")
+    if name == "" then name = mw.title.getCurrentTitle().text end
+    local data = mw.loadData("Module:Compétences/data")
+    local s = data[name]
+    if not s then
+        return "''Compétence introuvable : « " .. name .. " ».''"
+    end
+
+    local out = { renderCard(name, s, false) }
+
+    -- Cumulative level-by-level table
+    local ml = s.ml or 1
+    local hasJp = tlen(s.jp) > 0
+    local hasMp = tlen(s.mv) > 0
+    local hasCum = tlen(s.cu) > 0
+    local hasJlv = false
+    for _, j in ipairs(s.jb) do
+        if tlen(j.l) > 0 then hasJlv = true break end
+    end
+
+    if ml > 0 and (hasJp or hasMp or hasCum or hasJlv) then
+        table.insert(out, "")
+        table.insert(out, "== Détails par niveau ==")
+        table.insert(out, '{| class="wikitable" style="width:100%; text-align:center;"')
+        local hdrs = { "Niv." }
+        for _, j in ipairs(s.jb) do
+            if tlen(j.l) > 0 then
+                table.insert(hdrs, "CLv (" .. j.j .. ")")
+            end
+        end
+        if hasJp then table.insert(hdrs, "CP (JP)") end
+        if hasMp then table.insert(hdrs, "[[MP]]") end
+        for _, c in ipairs(s.cu) do
+            table.insert(hdrs, c.h)
+        end
+        table.insert(out, "! " .. table.concat(hdrs, " !! "))
+
+        for lv = 1, ml do
+            local row = { "'''" .. lv .. "'''" }
+            for _, j in ipairs(s.jb) do
+                if tlen(j.l) > 0 then
+                    table.insert(row, j.l[lv] or "")
+                end
+            end
+            if hasJp then table.insert(row, s.jp[lv] or "") end
+            if hasMp then table.insert(row, s.mv[lv] or "") end
+            for _, c in ipairs(s.cu) do
+                table.insert(row, c.v[lv] or "")
+            end
+            table.insert(out, "|-")
+            table.insert(out, "| " .. table.concat(row, " || "))
+        end
+        table.insert(out, "|}")
+    end
+
+    -- Automatic categories
+    table.insert(out, "")
+    table.insert(out, "[[Catégorie:Compétence]]")
+    if s.ta == "passif" then
+        table.insert(out, "[[Catégorie:Compétence passive]]")
+    else
+        table.insert(out, "[[Catégorie:Compétence active]]")
+    end
+    return table.concat(out, "\n")
+end
+
+-- {{#invoke:Compétences|arbre}} ou {{#invoke:Compétences|arbre|Templier}}
+function p.arbre(frame)
+    local cname = mw.text.trim(frame.args[1] or "")
+    if cname == "" then cname = mw.title.getCurrentTitle().text end
+    local arbres = mw.loadData("Module:Compétences/arbres")
+    local data = mw.loadData("Module:Compétences/data")
+    local a = arbres[cname]
+    if not a then
+        return "''Arbre de compétences introuvable pour « " .. cname .. " ».''"
+    end
+
+    local out = {
+        "== Arbre de compétences — " .. cname .. " ==",
+        "''Cliquez sur une icône de l'arbre pour accéder directement à son résumé ci-dessous, ou cliquez sur son nom pour ouvrir sa fiche complète par niveau.''",
+        "",
+    }
+
+    -- Clickable imagemap preserving the exact 5x9 grid coordinates
+    if a.img ~= "" then
+        local imap = { "Image:" .. a.img }
+        local jobCoords = { {15,11,37,33}, {44,11,66,33}, {73,11,95,33}, {102,11,124,33} }
+        for i = 1, 4 do
+            local jn = a.ch[i]
+            if jn and jn ~= "" and jn ~= "none" then
+                local c = jobCoords[i]
+                table.insert(imap, string.format("rect %d %d %d %d [[%s]]", c[1], c[2], c[3], c[4], jn))
+            end
+        end
+        for _, cell in ipairs(a.g) do
+            local col, row, sk = cell[1], cell[2], cell[3]
+            local x1 = 27 + (col - 1) * 64
+            local y1 = 46 + (row - 1) * 64
+            table.insert(imap, string.format("rect %d %d %d %d [[#%s|%s]]", x1, y1, x1 + 33, y1 + 33, sk, sk))
+        end
+        table.insert(out, frame:extensionTag("imagemap", table.concat(imap, "\n")))
+        table.insert(out, "")
+    end
+
+    -- Skill summary cards ordered by tree position
+    table.insert(out, "=== Liste des compétences (" .. tlen(a.g) .. ") ===")
+    for _, cell in ipairs(a.g) do
+        local sk = cell[3]
+        local s = data[sk]
+        if s then
+            table.insert(out, renderCard(sk, s, true))
+        end
+    end
+
+    return table.concat(out, "\n")
+end
+
+return p

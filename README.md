@@ -49,7 +49,9 @@ Les données sont croisées à partir de trois sources :
 │   ├── 28_phase1c_cleanup_remaining_files.py # Correction icônes avec ':' et suppression modèles orphelins brisés
 │   ├── 29_generate_creature_farm.py       # Génère et publie la page Ferme aux créatures depuis db_creaturefarm.rdb
 │   ├── 30_generate_creatures_lua.py       # Génère Module:Créatures (+ /data, /skills), tooltips CSS et Stats de base des familiers
-│   └── 31_update_creature_pages.py        # Uniformise les 44 fiches de familiers avec {{#invoke:Créatures|stats/competences}}
+│   ├── 31_update_creature_pages.py        # Uniformise les 44 fiches de familiers avec {{#invoke:Créatures|stats/competences}}
+│   ├── 32_generate_player_skills_lua.py   # Génère Module:Compétences (+ /data, /arbres) pour les 613 compétences et 42 arbres
+│   └── 33_migrate_player_skills_to_lua.py # Migre les 42 pages de classes et 613 fiches de compétences vers Module:Compétences
 ├── output/
 │   ├── personnages/
 │   │   ├── arbres/                        # 42 blocs {{Arbre de compétence}}
