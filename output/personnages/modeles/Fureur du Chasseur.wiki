@@ -19,17 +19,22 @@
 |MPpLvl  = MP +25
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-05-29 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur du Chasseur  Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur du Chasseur  Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Arbalète<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de 2 coups
+|fx1desc = Chances de double frappe
 |fx1magn = 10%
 |fx1pLvl = +10%
-|fx1card = +1%
+|fx1card = +3%
 
-|fx2desc = Temps de recharge
-|fx2magn = 10min
-|fx2pLvl = -0
-|fx2card = -18s
+|fx2desc = Durée
+|fx2magn = 30min
+|fx2pLvl = +0
+|fx2card = +12s
+
+|fx3desc = Temps de recharge
+|fx3magn = 10min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -56,7 +61,7 @@
 | 6mp = 175
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de 2 coups
+|0fx1 = Chances de double frappe
 |1fx1 = 10%
 |2fx1 = 20%
 |3fx1 = 30%

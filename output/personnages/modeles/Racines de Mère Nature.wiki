@@ -19,17 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Racines de Mère Nature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Paralyse un groupe d'ennemis en causant des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Racines de Mère Nature Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Paralyse un groupe d'ennemis en causant des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts de base par tick
-|fx1magn = 66
-|fx1pLvl = +6
-|fx1card = +6
+|fx1desc = Dégâts périodiques / 1s (×)
+|fx1magn = 150%
+|fx1pLvl = +30%
+|fx1card = +20%
 
-|fx2desc = Dégâts par tick = [[Att.Mag]] ×
-|fx2magn = 10%
-|fx2pLvl = +10%
-|fx2card = +10%
+|fx2desc = Dégâts périodiques fixes / 1s
+|fx2magn = 960
+|fx2pLvl = +360
+|fx2card = +240
+
+|fx3desc = Temps de recharge
+|fx3magn = 35s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,28 +73,28 @@
 |10mp = 200
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts de base par tick
-|1fx1 = 66
-|2fx1 = 72
-|3fx1 = 78
-|4fx1 = 84
-|5fx1 = 90
-|6fx1 = 96
-|7fx1 = 102
-|8fx1 = 108
-|9fx1 = 114
-|10fx1 = 120
-|0fx2 = Dégâts par tick = [[Att.Mag]] ×
-|1fx2 = .1
-|2fx2 = .2
-|3fx2 = .3
-|4fx2 = .4
-|5fx2 = .5
-|6fx2 = .6
-|7fx2 = .7
-|8fx2 = .8
-|9fx2 = .9
-|10fx2 = 1.0
+|0fx1 = Dégâts périodiques / 1s (×)
+|1fx1 = 150%
+|2fx1 = 180%
+|3fx1 = 210%
+|4fx1 = 240%
+|5fx1 = 270%
+|6fx1 = 300%
+|7fx1 = 330%
+|8fx1 = 360%
+|9fx1 = 390%
+|10fx1 = 420%
+|0fx2 = Dégâts périodiques fixes / 1s
+|1fx2 = 960
+|2fx2 = 1320
+|3fx2 = 1680
+|4fx2 = 2040
+|5fx2 = 2400
+|6fx2 = 2760
+|7fx2 = 3120
+|8fx2 = 3480
+|9fx2 = 3840
+|10fx2 = 4200
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Explosion Pétrifiante]] Lv1

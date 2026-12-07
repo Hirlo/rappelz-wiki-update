@@ -19,22 +19,17 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bain de Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts sur le temps aux ennemis aux alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bain de Lumière Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Inflige des dégâts sur le temps aux ennemis aux alentours.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Cette compétence peut être affectée par des objets et d'autres compétences.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts par tick
-|fx1magn = 56
-|fx1pLvl = +6
-|fx1card = +0
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 13 MP
+|fx1pLvl = +3 MP
+|fx1card = 
 
 |fx2desc = Temps de recharge
 |fx2magn = 15s
 |fx2pLvl = +0
-|fx2card = -9s
-
-|fx3desc = Durée
-|fx3magn = 30s
-|fx3pLvl = +0
-|fx3card = +1s
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,17 +98,27 @@
 |20mp = 280
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts par tick
-|1fx1 = 56
-|2fx1 = 62
-|3fx1 = 68
-|4fx1 = 74
-|5fx1 = 80
-|6fx1 = 86
-|7fx1 = 92
-|8fx1 = 98
-|9fx1 = 104
-|10fx1 = 110
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 13 MP
+|2fx1 = 16 MP
+|3fx1 = 19 MP
+|4fx1 = 22 MP
+|5fx1 = 25 MP
+|6fx1 = 28 MP
+|7fx1 = 31 MP
+|8fx1 = 34 MP
+|9fx1 = 37 MP
+|10fx1 = 40 MP
+|11fx1 = 43 MP
+|12fx1 = 46 MP
+|13fx1 = 49 MP
+|14fx1 = 52 MP
+|15fx1 = 55 MP
+|16fx1 = 58 MP
+|17fx1 = 61 MP
+|18fx1 = 64 MP
+|19fx1 = 67 MP
+|20fx1 = 70 MP
 
 <!-- prérequis par classe -->
 |preSkill.Paladin = [[Provocation]] Lv2

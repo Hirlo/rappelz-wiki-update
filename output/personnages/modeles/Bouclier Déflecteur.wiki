@@ -19,17 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Déflecteur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue grandement les dégâts reçus pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Déflecteur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue grandement les dégâts reçus pour une courte durée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit les dégâts subis de
+|fx1desc = Réduction des dégâts reçus
 |fx1magn = 70%
 |fx1pLvl = +1%
-|fx1card = +0
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 5min
+|fx2desc = Durée
+|fx2magn = 6s
 |fx2pLvl = +0
-|fx2card = -18s
+|fx2card = +1s
+
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,7 +73,7 @@
 |10mp = 164
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit les dégâts subis de
+|0fx1 = Réduction des dégâts reçus
 |1fx1 = 70%
 |2fx1 = 71%
 |3fx1 = 72%

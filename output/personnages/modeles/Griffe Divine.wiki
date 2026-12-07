@@ -19,9 +19,9 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -8
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Griffe Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts supplémentaires de lumière aux attaques de base de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Griffe Divine Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts supplémentaires de lumière aux attaques de base de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les dégâts de
+|fx1desc = Dégâts supplémentaires
 |fx1magn = 32
 |fx1pLvl = +26
 |fx1card = +8
@@ -56,7 +56,7 @@
 | 6mp = 240
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les dégâts de
+|0fx1 = Dégâts supplémentaires
 |1fx1 = 32
 |2fx1 = 58
 |3fx1 = 84

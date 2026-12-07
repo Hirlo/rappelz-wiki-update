@@ -19,37 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style Brûlant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Agilité et la Dextérité, mais diminue les HP max et la Menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style Brûlant Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Agilité et la Dextérité, mais diminue les HP max et la Menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 13
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 13 MP
+|fx1pLvl = +2 MP
+|fx1card = 
 
-|fx2desc = Augmente l'[[Att.Phys]] de
-|fx2magn = 6%
-|fx2pLvl = +1%
-|fx2card = +0
+|fx2desc = Augmente Dextérité / Agilité / [[Att.Phys]] de
+|fx2magn = 2%
+|fx2pLvl = +2%
+|fx2card = +0.5%
 
-|fx3desc = Augmente la menace de
-|fx3magn = 0
-|fx3pLvl = +0
-|fx3card = +0
+|fx3desc = Réduit [[HP Max]] de
+|fx3magn = 15.8%
+|fx3pLvl = +0.8%
+|fx3card = +0.2%
 
-|fx4desc = Réduit Esquive & [[Déf.Phys]] de
-|fx4magn = 3.5%
-|fx4pLvl = +0.5%
-|fx4card = +0
-
-|fx5desc = Augmente taux critique de
-|fx5magn = 17%
-|fx5pLvl = +2%
-|fx5card = +0
-
-|fx6desc = Temps de recharge
-|fx6magn = 20s
-|fx6pLvl = -0s
-|fx6card = -1s
+|fx4desc = Temps de recharge
+|fx4magn = 20s
+|fx4pLvl = +0
+|fx4card = -5.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -86,29 +76,35 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 13
-|2fx1 = 15
-|3fx1 = 17
-|4fx1 = 19
-|5fx1 = 21
-|0fx2 = Augmente l'[[Att.Phys]] de
-|1fx2 = 6%
-|2fx2 = 7%
-|3fx2 = 8%
-|4fx2 = 9%
+|1fx1 = 13 MP
+|2fx1 = 15 MP
+|3fx1 = 17 MP
+|4fx1 = 19 MP
+|5fx1 = 21 MP
+|6fx1 = 23 MP
+|7fx1 = 25 MP
+|8fx1 = 27 MP
+|9fx1 = 29 MP
+|0fx2 = Augmente Dextérité / Agilité / [[Att.Phys]] de
+|1fx2 = 2%
+|2fx2 = 4%
+|3fx2 = 6%
+|4fx2 = 8%
 |5fx2 = 10%
-|0fx3 = Augmente la menace de
-|1fx3 = 17%
-|2fx3 = 19%
-|3fx3 = 21%
-|4fx3 = 23%
-|5fx3 = 25%
-|0fx4 = Réduit Esquive & [[Déf.Phys]] de
-|1fx4 = 3.5%
-|2fx4 = 4.0%
-|3fx4 = 4.5%
-|4fx4 = 5.0%
-|5fx4 = 5.5%
+|6fx2 = 12%
+|7fx2 = 14%
+|8fx2 = 16%
+|9fx2 = 18%
+|0fx3 = Réduit [[HP Max]] de
+|1fx3 = 15.8%
+|2fx3 = 16.6%
+|3fx3 = 17.4%
+|4fx3 = 18.2%
+|5fx3 = 19%
+|6fx3 = 19.8%
+|7fx3 = 20.6%
+|8fx3 = 21.4%
+|9fx3 = 22.2%
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Expert de l'Arbalète]] Lv6

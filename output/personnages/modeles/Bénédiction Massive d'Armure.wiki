@@ -19,22 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -15
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Massive d'Armure Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense des membres du groupe. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Massive d'Armure Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la défense des membres du groupe. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 12
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 6 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente Vitalité du groupe de
-|fx2magn = 5
-|fx2pLvl = +0
-|fx2card = +0
+|fx2desc = Augmente [[Déf.Phys]] de
+|fx2magn = 54
+|fx2pLvl = +54
+|fx2card = +36
 
-|fx3desc = Augmente [[Déf.Phys]] du groupe de
-|fx3magn = 102
-|fx3pLvl = +12
-|fx3card = +6
+|fx3desc = Augmente Vitalité de
+|fx3magn = 8
+|fx3pLvl = +3
+|fx3card = +2
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -92,38 +92,56 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 12
-|2fx1 = 14
-|3fx1 = 16
-|4fx1 = 18
-|5fx1 = 20
-|6fx1 = 22
-|7fx1 = 24
-|8fx1 = 26
-|9fx1 = 28
-|10fx1 = 30
-|0fx2 = Augmente Vitalité du groupe de
-|1fx2 = 5
-|2fx2 = 5
-|3fx2 = 5
-|4fx2 = 5
-|5fx2 = 5
-|6fx2 = 5
-|7fx2 = 5
-|8fx2 = 5
-|9fx2 = 5
-|10fx2 = 5
-|0fx3 = Augmente [[Déf.Phys]] du groupe de
-|1fx3 = 102
-|2fx3 = 114
-|3fx3 = 126
-|4fx3 = 138
-|5fx3 = 150
-|6fx3 = 162
-|7fx3 = 174
-|8fx3 = 186
-|9fx3 = 198
-|10fx3 = 210
+|1fx1 = 6 MP
+|2fx1 = 7 MP
+|3fx1 = 8 MP
+|4fx1 = 9 MP
+|5fx1 = 10 MP
+|6fx1 = 11 MP
+|7fx1 = 12 MP
+|8fx1 = 13 MP
+|9fx1 = 14 MP
+|10fx1 = 15 MP
+|11fx1 = 16 MP
+|12fx1 = 17 MP
+|13fx1 = 18 MP
+|14fx1 = 19 MP
+|15fx1 = 20 MP
+|16fx1 = 21 MP
+|0fx2 = Augmente [[Déf.Phys]] de
+|1fx2 = 54
+|2fx2 = 108
+|3fx2 = 162
+|4fx2 = 216
+|5fx2 = 270
+|6fx2 = 324
+|7fx2 = 378
+|8fx2 = 432
+|9fx2 = 486
+|10fx2 = 540
+|11fx2 = 594
+|12fx2 = 648
+|13fx2 = 702
+|14fx2 = 756
+|15fx2 = 810
+|16fx2 = 864
+|0fx3 = Augmente Vitalité de
+|1fx3 = 8
+|2fx3 = 11
+|3fx3 = 14
+|4fx3 = 17
+|5fx3 = 20
+|6fx3 = 23
+|7fx3 = 26
+|8fx3 = 29
+|9fx3 = 32
+|10fx3 = 35
+|11fx3 = 38
+|12fx3 = 41
+|13fx3 = 44
+|14fx3 = 47
+|15fx3 = 50
+|16fx3 = 53
 
 <!-- prérequis par classe -->
 |preSkill.Prêtre = [[Régénération Massive de MP]] Lv1

@@ -19,17 +19,22 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -11
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Régénération Massive de HP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accélère la régénération des HP des membres de votre groupe. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Régénération Massive de HP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Accélère la régénération des HP des membres de votre groupe. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 12
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 6 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente Régénération HP du groupe de
-|fx2magn = 97
-|fx2pLvl = +7
-|fx2card = +7
+|fx2desc = Augmente Régénération HP de
+|fx2magn = 21%
+|fx2pLvl = +1%
+|fx2card = +0.5%
+
+|fx3desc = Augmente [[HP Max]] de
+|fx3magn = 6%
+|fx3pLvl = +1%
+|fx3card = +0.5%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -69,27 +74,38 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 12
-|2fx1 = 14
-|3fx1 = 16
-|4fx1 = 18
-|5fx1 = 20
-|6fx1 = 22
-|7fx1 = 24
-|8fx1 = 26
-|9fx1 = 28
-|10fx1 = 30
-|0fx2 = Augmente Régénération HP du groupe de
-|1fx2 = 97
-|2fx2 = 104
-|3fx2 = 111
-|4fx2 = 118
-|5fx2 = 125
-|6fx2 = 132
-|7fx2 = 139
-|8fx2 = 146
-|9fx2 = 153
-|10fx2 = 160
+|1fx1 = 6 MP
+|2fx1 = 7 MP
+|3fx1 = 8 MP
+|4fx1 = 9 MP
+|5fx1 = 10 MP
+|6fx1 = 11 MP
+|7fx1 = 12 MP
+|8fx1 = 13 MP
+|9fx1 = 14 MP
+|10fx1 = 15 MP
+|0fx2 = Augmente Régénération HP de
+|1fx2 = 21%
+|2fx2 = 22%
+|3fx2 = 23%
+|4fx2 = 24%
+|5fx2 = 25%
+|6fx2 = 26%
+|7fx2 = 27%
+|8fx2 = 28%
+|9fx2 = 29%
+|10fx2 = 30%
+|0fx3 = Augmente [[HP Max]] de
+|1fx3 = 6%
+|2fx3 = 7%
+|3fx3 = 8%
+|4fx3 = 9%
+|5fx3 = 10%
+|6fx3 = 11%
+|7fx3 = 12%
+|8fx3 = 13%
+|9fx3 = 14%
+|10fx3 = 15%
 
 <!-- prérequis par classe -->
 |preSkill.Prêtre = [[Soins]] Lv11

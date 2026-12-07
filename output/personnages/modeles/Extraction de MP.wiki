@@ -19,17 +19,12 @@
 |MPpLvl  = MP +4
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de MP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une partie de vos MP en les absorbant sur votre créature principale.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de MP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure une partie de vos MP en les absorbant sur votre créature principale.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[MP]] du lanceur de
+|fx1desc = Restauration [[MP]]
 |fx1magn = 40
 |fx1pLvl = +40
 |fx1card = +10
-
-|fx2desc = Réduit [[MP]] du familier de
-|fx2magn = 40
-|fx2pLvl = +40
-|fx2card = +10
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,7 +63,7 @@
 |10mp = 50
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[MP]] du lanceur de
+|0fx1 = Restauration [[MP]]
 |1fx1 = 40
 |2fx1 = 80
 |3fx1 = 120
@@ -79,17 +74,6 @@
 |8fx1 = 320
 |9fx1 = 360
 |10fx1 = 400
-|0fx2 = Réduit [[MP]] du familier de
-|1fx2 = 40
-|2fx2 = 80
-|3fx2 = 120
-|4fx2 = 160
-|5fx2 = 200
-|6fx2 = 240
-|7fx2 = 280
-|8fx2 = 320
-|9fx2 = 360
-|10fx2 = 400
 
 <!-- prérequis par classe -->
 |preSkill.Invocateur = [[Flèche Sanglante]] Lv1

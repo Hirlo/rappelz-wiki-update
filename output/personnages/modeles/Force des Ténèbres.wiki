@@ -19,17 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts d'ombre à vos attaques de base ainsi qu'aux personnages vous entourant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Force des Ténèbres Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ajoute des dégâts d'ombre à vos attaques de base ainsi qu'aux personnages vous entourant.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les dégâts de
-|fx1magn = 24
-|fx1pLvl = +16
-|fx1card = +16
+|fx1desc = Dégâts supplémentaires
+|fx1magn = 12
+|fx1pLvl = +8
+|fx1card = +8
 
 |fx2desc = Durée
 |fx2magn = 30min
 |fx2pLvl = +0
 |fx2card = +3min
+
+|fx3desc = Temps de recharge
+|fx3magn = 15s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,17 +103,27 @@
 |20mp = 440
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les dégâts de
-|1fx1 = 24
-|2fx1 = 40
-|3fx1 = 56
-|4fx1 = 72
-|5fx1 = 88
-|6fx1 = 104
-|7fx1 = 120
-|8fx1 = 136
-|9fx1 = 152
-|10fx1 = 168
+|0fx1 = Dégâts supplémentaires
+|1fx1 = 12
+|2fx1 = 20
+|3fx1 = 28
+|4fx1 = 36
+|5fx1 = 44
+|6fx1 = 52
+|7fx1 = 60
+|8fx1 = 68
+|9fx1 = 76
+|10fx1 = 84
+|11fx1 = 92
+|12fx1 = 100
+|13fx1 = 108
+|14fx1 = 116
+|15fx1 = 124
+|16fx1 = 132
+|17fx1 = 140
+|18fx1 = 148
+|19fx1 = 156
+|20fx1 = 164
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Préservation des Ténèbres]] Lv1

@@ -19,9 +19,9 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Résistance Inorganique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la résistance de la créature ciblée contre les morts-vivants et les mechas.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Résistance Inorganique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la résistance de la créature ciblée contre les morts-vivants et les mechas.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit [[inorganic]] dégâts received de
+|fx1desc = Réduction des dégâts reçus
 |fx1magn = 2%
 |fx1pLvl = +2%
 |fx1card = +0.5%
@@ -56,7 +56,7 @@
 | 6mp = 120
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit [[inorganic]] dégâts received de
+|0fx1 = Réduction des dégâts reçus
 |1fx1 = 2%
 |2fx1 = 4%
 |3fx1 = 6%

@@ -19,17 +19,17 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Massive de Coordination<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Dextérité et l'Agilité de tous les membres de votre groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bénédiction Massive de Coordination<Saint(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Dextérité et l'Agilité de tous les membres de votre groupe.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 12
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 12 MP
+|fx1pLvl = +2 MP
+|fx1card = 
 
-|fx2desc = Augmente Agilité et Dextérité du groupe de
-|fx2magn = 4
-|fx2pLvl = +4
-|fx2card = +1
+|fx2desc = Augmente Dextérité / Agilité de
+|fx2magn = 6
+|fx2pLvl = +6
+|fx2card = +3
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -87,39 +87,39 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 12
-|2fx1 = 14
-|3fx1 = 16
-|4fx1 = 18
-|5fx1 = 20
-|6fx1 = 22
-|7fx1 = 24
-|8fx1 = 26
-|9fx1 = 28
-|10fx1 = 30
-|11fx1 = 32
-|12fx1 = 34
-|13fx1 = 36
-|14fx1 = 38
-|15fx1 = 40
-|16fx1 = 42
-|0fx2 = Augmente Agilité et Dextérité du groupe de
-|1fx2 = 4
-|2fx2 = 8
-|3fx2 = 12
-|4fx2 = 16
-|5fx2 = 20
-|6fx2 = 24
-|7fx2 = 28
-|8fx2 = 32
-|9fx2 = 36
-|10fx2 = 40
-|11fx2 = 44
-|12fx2 = 48
-|13fx2 = 52
-|14fx2 = 56
-|15fx2 = 60
-|16fx2 = 64
+|1fx1 = 12 MP
+|2fx1 = 14 MP
+|3fx1 = 16 MP
+|4fx1 = 18 MP
+|5fx1 = 20 MP
+|6fx1 = 22 MP
+|7fx1 = 24 MP
+|8fx1 = 26 MP
+|9fx1 = 28 MP
+|10fx1 = 30 MP
+|11fx1 = 32 MP
+|12fx1 = 34 MP
+|13fx1 = 36 MP
+|14fx1 = 38 MP
+|15fx1 = 40 MP
+|16fx1 = 42 MP
+|0fx2 = Augmente Dextérité / Agilité de
+|1fx2 = 6
+|2fx2 = 12
+|3fx2 = 18
+|4fx2 = 24
+|5fx2 = 30
+|6fx2 = 36
+|7fx2 = 42
+|8fx2 = 48
+|9fx2 = 54
+|10fx2 = 60
+|11fx2 = 66
+|12fx2 = 72
+|13fx2 = 78
+|14fx2 = 84
+|15fx2 = 90
+|16fx2 = 96
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Bénédiction du Ciel]] Lv1

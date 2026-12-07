@@ -22,9 +22,9 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Résistance<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Diminue les dégâts physiques et magiques reçus par la créature.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Réduction des dégâts reçus
-|fx1magn = 1.6%
-|fx1pLvl = +1.6%
-|fx1card = 
+|fx1magn = 3.2%
+|fx1pLvl = +3.2%
+|fx1card = +0.8%
 
 |fx2desc = Durée
 |fx2magn = 30min
@@ -57,12 +57,12 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Réduction des dégâts reçus
-|1fx1 = 1.6%
-|2fx1 = 3.2%
-|3fx1 = 4.8%
-|4fx1 = 6.4%
-|5fx1 = 8%
-|6fx1 = 9.6%
+|1fx1 = 3.2%
+|2fx1 = 6.4%
+|3fx1 = 9.6%
+|4fx1 = 12.8%
+|5fx1 = 16%
+|6fx1 = 19.2%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Créature Eclair]] Lv1

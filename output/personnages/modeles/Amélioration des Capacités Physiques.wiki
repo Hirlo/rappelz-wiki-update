@@ -21,10 +21,15 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Amélioration de Créatures<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Max HP et MP de vos créatures.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Bonus par niveau
+|fx1desc = Augmente [[HP Max]] du familier de
 |fx1magn = 1%
 |fx1pLvl = +1%
 |fx1card = 
+
+|fx2desc = Augmente [[MP Max]] du familier de
+|fx2magn = 1%
+|fx2pLvl = +1%
+|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -51,7 +56,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Bonus par niveau
+|0fx1 = Augmente [[HP Max]] du familier de
 |1fx1 = 1%
 |2fx1 = 2%
 |3fx1 = 3%
@@ -62,6 +67,17 @@
 |8fx1 = 8%
 |9fx1 = 9%
 |10fx1 = 10%
+|0fx2 = Augmente [[MP Max]] du familier de
+|1fx2 = 1%
+|2fx2 = 2%
+|3fx2 = 3%
+|4fx2 = 4%
+|5fx2 = 5%
+|6fx2 = 6%
+|7fx2 = 7%
+|8fx2 = 8%
+|9fx2 = 9%
+|10fx2 = 10%
 
 <!-- prérequis par classe -->
 |preSkill.Bestiaire = [[Créature Eclair]] Lv1

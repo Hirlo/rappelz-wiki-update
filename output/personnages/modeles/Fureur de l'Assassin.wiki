@@ -19,22 +19,22 @@
 |MPpLvl  = MP +25
 |MPcard  = MP -10
 
-<!-- Source effets: wiki_us_2026-05-24 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur de l'Assassin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Fureur de l'Assassin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux attaques consécutives.<#ffffff><BR><size:6><BR><size:10>Nécessite : Double Dagues ~ Double Epées<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 3min
-|fx1pLvl = +1min
-|fx1card = +90s
+|fx1desc = Chances de double frappe
+|fx1magn = 40%
+|fx1pLvl = +5%
+|fx1card = 
 
-|fx2desc = Chances de 2 coups
-|fx2magn = 40%
-|fx2pLvl = +5%
-|fx2card = +0
+|fx2desc = Durée
+|fx2magn = 3min
+|fx2pLvl = +1min
+|fx2card = +90s
 
 |fx3desc = Temps de recharge
 |fx3magn = 10min
-|fx3pLvl = -0
-|fx3card = -18s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -67,13 +67,15 @@
 | 8mp = 225
 
 <!-- effets cumulés par niveau -->
-|0fx2 = Chances de 2 coups
-|1fx2 = 40%
-|2fx2 = 45%
-|3fx2 = 50%
-|4fx2 = 55%
-|5fx2 = 60%
-|6fx2 = 65%
+|0fx1 = Chances de double frappe
+|1fx1 = 40%
+|2fx1 = 45%
+|3fx1 = 50%
+|4fx1 = 55%
+|5fx1 = 60%
+|6fx1 = 65%
+|7fx1 = 70%
+|8fx1 = 75%
 
 <!-- prérequis par classe -->
 |preSkill.Rôdeur = [[Expert des Doubles Armes]] Lv1

@@ -19,17 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -24
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme Etincelante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante l'arme de la cible avec une lumière sacrée qui ajoute des dégâts supplémentaires aux attaques de base. Imprègne l'arme de la Puissance de Lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Arme Etincelante Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enchante l'arme de la cible avec une lumière sacrée qui ajoute des dégâts supplémentaires aux attaques de base. Imprègne l'arme de la Puissance de Lumière.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les dégâts de
-|fx1magn = 44
-|fx1pLvl = +4
-|fx1card = +4
+|fx1desc = Dégâts supplémentaires
+|fx1magn = 8
+|fx1pLvl = +8
+|fx1card = +9
 
 |fx2desc = Durée
 |fx2magn = 30min
 |fx2pLvl = +0
 |fx2card = +3min
+
+|fx3desc = Temps de recharge
+|fx3magn = 15s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,17 +103,27 @@
 |20mp = 620
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les dégâts de
-|1fx1 = 44
-|2fx1 = 48
-|3fx1 = 52
-|4fx1 = 56
-|5fx1 = 60
-|6fx1 = 64
-|7fx1 = 68
-|8fx1 = 72
-|9fx1 = 76
+|0fx1 = Dégâts supplémentaires
+|1fx1 = 8
+|2fx1 = 16
+|3fx1 = 24
+|4fx1 = 32
+|5fx1 = 40
+|6fx1 = 48
+|7fx1 = 56
+|8fx1 = 64
+|9fx1 = 72
 |10fx1 = 80
+|11fx1 = 88
+|12fx1 = 96
+|13fx1 = 104
+|14fx1 = 112
+|15fx1 = 120
+|16fx1 = 128
+|17fx1 = 136
+|18fx1 = 144
+|19fx1 = 152
+|20fx1 = 160
 
 <!-- prérequis par classe -->
 |preSkill.Sage = [[Sauveur de lumière]] Lv11

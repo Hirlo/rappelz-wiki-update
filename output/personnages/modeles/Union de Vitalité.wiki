@@ -19,17 +19,17 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -5
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Union de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre vitalité et celle de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Union de Vitalité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Terre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre vitalité et celle de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 2 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente la Vitalité du lanceur et du familier de
-|fx2magn = 4
-|fx2pLvl = +4
-|fx2card = +2
+|fx2desc = Augmente Vitalité de
+|fx2magn = 3%
+|fx2pLvl = +3%
+|fx2card = +1%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -69,27 +69,27 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 4
-|2fx1 = 6
-|3fx1 = 8
-|4fx1 = 10
-|5fx1 = 12
-|6fx1 = 14
-|7fx1 = 16
-|8fx1 = 18
-|9fx1 = 20
-|10fx1 = 22
-|0fx2 = Augmente la Vitalité du lanceur et du familier de
-|1fx2 = 4
-|2fx2 = 8
-|3fx2 = 12
-|4fx2 = 16
-|5fx2 = 20
-|6fx2 = 24
-|7fx2 = 28
-|8fx2 = 32
-|9fx2 = 36
-|10fx2 = 40
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
+|0fx2 = Augmente Vitalité de
+|1fx2 = 3%
+|2fx2 = 6%
+|3fx2 = 9%
+|4fx2 = 12%
+|5fx2 = 15%
+|6fx2 = 18%
+|7fx2 = 21%
+|8fx2 = 24%
+|9fx2 = 27%
+|10fx2 = 30%
 
 <!-- prérequis par classe -->
 |preSkill.Dresseur = [[Stimulation de Créature]] Lv2

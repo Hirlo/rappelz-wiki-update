@@ -19,12 +19,12 @@
 |MPpLvl  = MP +42
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Guérison Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère les HP de votre créature. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Guérison Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Régénère les HP de votre créature. Draine continuellement vos MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Soin du familier par tick
-|fx1magn = 28
-|fx1pLvl = +28
-|fx1card = +7
+|fx1desc = Soin HP fixe / 3s
+|fx1magn = 28 HP
+|fx1pLvl = +28 HP
+|fx1card = +7 HP
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -63,17 +63,17 @@
 |10mp = 442
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Soin du familier par tick
-|1fx1 = 28
-|2fx1 = 56
-|3fx1 = 84
-|4fx1 = 112
-|5fx1 = 140
-|6fx1 = 168
-|7fx1 = 196
-|8fx1 = 224
-|9fx1 = 252
-|10fx1 = 280
+|0fx1 = Soin HP fixe / 3s
+|1fx1 = 28 HP
+|2fx1 = 56 HP
+|3fx1 = 84 HP
+|4fx1 = 112 HP
+|5fx1 = 140 HP
+|6fx1 = 168 HP
+|7fx1 = 196 HP
+|8fx1 = 224 HP
+|9fx1 = 252 HP
+|10fx1 = 280 HP
 
 <!-- prérequis par classe -->
 |preSkill.Dresseur = [[Union de Force]] Lv1

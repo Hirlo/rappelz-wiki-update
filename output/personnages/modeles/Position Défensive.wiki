@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Position Défensive<Hero(version 9.6)>#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@#<#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les HP max. et réduit l'Attaque et la Force Critique.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 30 MP
+|fx1magn = 29 MP
 |fx1pLvl = -1 MP
 |fx1card = -0.5 MP
 
@@ -69,16 +69,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 30 MP
-|2fx1 = 29 MP
-|3fx1 = 28 MP
-|4fx1 = 27 MP
-|5fx1 = 26 MP
-|6fx1 = 25 MP
-|7fx1 = 24 MP
-|8fx1 = 23 MP
-|9fx1 = 22 MP
-|10fx1 = 21 MP
+|1fx1 = 29 MP
+|2fx1 = 28 MP
+|3fx1 = 27 MP
+|4fx1 = 26 MP
+|5fx1 = 25 MP
+|6fx1 = 24 MP
+|7fx1 = 23 MP
+|8fx1 = 22 MP
+|9fx1 = 21 MP
+|10fx1 = 20 MP
 |0fx2 = Augmente [[HP Max]] de
 |1fx2 = 140%
 |2fx2 = 180%

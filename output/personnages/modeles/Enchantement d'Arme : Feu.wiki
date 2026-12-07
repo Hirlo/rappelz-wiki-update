@@ -19,17 +19,17 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Feu Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance du feu, élevant son esprit combatif pour augmenter sa Force et sa Pénétration des Dégâts Physiques, permet aux attaques du lanceur de sorts d'infliger à sa cible une flamme enchantée qui inflige des dégâts sur la durée et devient de plus en plus féroce lorsqu'elle s'empile jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Feu Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance du feu, élevant son esprit combatif pour augmenter sa Force et sa Pénétration des Dégâts Physiques, permet aux attaques du lanceur de sorts d'infliger à sa cible une flamme enchantée qui inflige des dégâts sur la durée et devient de plus en plus féroce lorsqu'elle s'empile jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 2 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente les dégâts de
-|fx2magn = 24
-|fx2pLvl = +16
-|fx2card = +8
+|fx2desc = Augmente Force de
+|fx2magn = 15
+|fx2pLvl = +15
+|fx2card = +6
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -87,27 +87,39 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 4
-|2fx1 = 6
-|3fx1 = 8
-|4fx1 = 10
-|5fx1 = 12
-|6fx1 = 14
-|7fx1 = 16
-|8fx1 = 18
-|9fx1 = 20
-|10fx1 = 22
-|0fx2 = Augmente les dégâts de
-|1fx2 = 24
-|2fx2 = 40
-|3fx2 = 56
-|4fx2 = 72
-|5fx2 = 88
-|6fx2 = 104
-|7fx2 = 120
-|8fx2 = 136
-|9fx2 = 152
-|10fx2 = 168
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
+|11fx1 = 12 MP
+|12fx1 = 13 MP
+|13fx1 = 14 MP
+|14fx1 = 15 MP
+|15fx1 = 16 MP
+|16fx1 = 17 MP
+|0fx2 = Augmente Force de
+|1fx2 = 15
+|2fx2 = 30
+|3fx2 = 45
+|4fx2 = 60
+|5fx2 = 75
+|6fx2 = 90
+|7fx2 = 105
+|8fx2 = 120
+|9fx2 = 135
+|10fx2 = 150
+|11fx2 = 165
+|12fx2 = 180
+|13fx2 = 195
+|14fx2 = 210
+|15fx2 = 225
+|16fx2 = 240
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Sorcellerie Naturelle]] Lv1

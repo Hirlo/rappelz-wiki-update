@@ -19,22 +19,22 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le niveau de menace et diminue la quantité de dégâts reçus.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier Divin Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le niveau de menace et diminue la quantité de dégâts reçus.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduction des dégâts
+|fx1desc = Réduction des dégâts reçus
 |fx1magn = 13%
 |fx1pLvl = +3%
-|fx1card = +0%
+|fx1card = 
 
 |fx2desc = Durée
 |fx2magn = 3.4s
 |fx2pLvl = +0.4s
-|fx2card = +0s
+|fx2card = 
 
 |fx3desc = Temps de recharge
 |fx3magn = 6min
-|fx3pLvl = -0s
-|fx3card = -18s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -103,7 +103,7 @@
 |20mp = 314
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduction des dégâts
+|0fx1 = Réduction des dégâts reçus
 |1fx1 = 13%
 |2fx1 = 16%
 |3fx1 = 19%

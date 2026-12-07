@@ -19,17 +19,17 @@
 |MPpLvl  = MP +5
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des MP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Draine l'essence du cadavre ciblé, afin d'absorber une partie des MP qu'il contient.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des MP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Draine l'essence du cadavre ciblé, afin d'absorber une partie des MP qu'il contient.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[MP]] de
-|fx1magn = 40
-|fx1pLvl = +40
-|fx1card = +35
+|fx1desc = Restauration [[MP]]
+|fx1magn = 320
+|fx1pLvl = +120
+|fx1card = +60
 
 |fx2desc = Temps de recharge
 |fx2magn = 1min
-|fx2pLvl = -0s
-|fx2card = -1.2s
+|fx2pLvl = +nans
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,17 +98,27 @@
 |20mp = 100
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[MP]] de
-|1fx1 = 40
-|2fx1 = 80
-|3fx1 = 120
-|4fx1 = 160
-|5fx1 = 200
-|6fx1 = 240
-|7fx1 = 280
-|8fx1 = 320
-|9fx1 = 360
-|10fx1 = 400
+|0fx1 = Restauration [[MP]]
+|1fx1 = 320
+|2fx1 = 440
+|3fx1 = 560
+|4fx1 = 680
+|5fx1 = 800
+|6fx1 = 920
+|7fx1 = 1040
+|8fx1 = 1160
+|9fx1 = 1280
+|10fx1 = 1400
+|11fx1 = 1520
+|12fx1 = 1640
+|13fx1 = 1760
+|14fx1 = 1880
+|15fx1 = 2000
+|16fx1 = 2120
+|17fx1 = 2240
+|18fx1 = 2360
+|19fx1 = 2480
+|20fx1 = 2600
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Absorption des HP d'un Cadavre]] Lv1

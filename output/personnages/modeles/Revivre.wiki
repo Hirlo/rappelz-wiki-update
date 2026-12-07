@@ -21,10 +21,25 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Revivre<TP> Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumièrel#@detail@#<BR><size:6><BR><size:10><#ffffcc>Peut être utilisé pour se réanimer quand on est mort.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff><BR><size:6><BR><size:10><#ffffcc>Le niveau de cette compétence n'est pas augmenté par tous les buffs d'augmentation.<#ffffff><BR> -->
 <!-- effets incrémentaux -->
-|fx1desc = Temps de recharge
-|fx1magn = 36h
-|fx1pLvl = +nans
+|fx1desc = [[HP]] restaurés
+|fx1magn = 100%
+|fx1pLvl = +0
 |fx1card = 
+
+|fx2desc = [[MP]] restaurés
+|fx2magn = 100%
+|fx2pLvl = +0
+|fx2card = 
+
+|fx3desc = [[EXP]] restaurée
+|fx3magn = 100%
+|fx3pLvl = +0
+|fx3card = 
+
+|fx4desc = Temps de recharge
+|fx4magn = 36h
+|fx4pLvl = +nans
+|fx4card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -33,6 +48,17 @@
 <!-- coût en JP par niveau -->
 | 1jp = 1 PT
 | 2jp = 1 PT
+
+<!-- effets cumulés par niveau -->
+|0fx1 = [[HP]] restaurés
+|1fx1 = 100%
+|2fx1 = 100%
+|0fx2 = [[MP]] restaurés
+|1fx2 = 100%
+|2fx2 = 100%
+|0fx3 = [[EXP]] restaurée
+|1fx3 = 100%
+|2fx3 = 100%
 
 <!-- prérequis par classe -->
 |preSkill.Templier = 

@@ -2,15 +2,15 @@
 
 - **42 arbres de classes** : `output/personnages/arbres/`
 - **610 modèles `Modèle:Compétence/*`** : `output/personnages/modeles/`
-  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **148**
+  - Effets `fx1..fx6` fusionnés depuis le **Wiki US (post-2021 / manquants FR)** : **86**
   - Effets `fx1..fx6` conservés depuis le **Wiki FR** : **1**
   - Données **Client FR 2021 seul** (tooltip FR inclus en commentaire pour compléter `fx`) : **5**
 
 | ID | Modèle FR | Nom EN | Statut Wiki FR | Source effets | Fichier |
 |---:|---|---|---|---|---|
 | 3014 | Absorption de Vie | Life Leech | existant_maj | rdb_inferred | `Absorption de Vie.wiki` |
-| 63203 | Absorption des HP d'un Cadavre | Corpse HP Drain | existant_maj | wiki_us_2026-05-08 | `Absorption des HP d'un Cadavre.wiki` |
-| 3212 | Absorption des MP d'un Cadavre | Corpse MP Drain | existant_maj | wiki_us_2026-05-08 | `Absorption des MP d'un Cadavre.wiki` |
+| 63203 | Absorption des HP d'un Cadavre | Corpse HP Drain | existant_maj | rdb_inferred | `Absorption des HP d'un Cadavre.wiki` |
+| 3212 | Absorption des MP d'un Cadavre | Corpse MP Drain | existant_maj | rdb_inferred | `Absorption des MP d'un Cadavre.wiki` |
 | 41430 | Abysses d'Emeraude | Prismatic Soul | existant_maj | rdb_inferred | `Abysses d'Emeraude.wiki` |
 | 31220 | Acuité | Demonic Howl | existant_maj | rdb_inferred | `Acuité.wiki` |
 | 31221 | Acuité Renforcée | Booming Voice | existant_maj | rdb_inferred | `Acuité Renforcée.wiki` |
@@ -25,13 +25,13 @@
 | 31105 | Apocalypse des Ténèbres | Hellstorm | existant_maj | rdb_inferred | `Apocalypse des Ténèbres.wiki` |
 | 4003 | Apprivoisement | Creature Taming | existant_maj | wiki_us_2026-05-29 | `Apprivoisement.wiki` |
 | 21527 | Appuis Solides | Bestial Cry | existant_maj | rdb_inferred | `Appuis Solides.wiki` |
-| 3454 | Arme Etincelante | Shining Weapon | existant_maj | wiki_us_2026-05-09 | `Arme Etincelante.wiki` |
+| 3454 | Arme Etincelante | Shining Weapon | existant_maj | rdb_inferred | `Arme Etincelante.wiki` |
 | 3402 | Arme Lumineuse | Minor Shining Weapon | existant_maj | rdb_inferred | `Arme Lumineuse.wiki` |
 | 63429 | Arme de Vent | Wind Weapon | existant_maj | rdb_inferred | `Arme de Vent.wiki` |
 | 1005 | Armure Divine | Divine Armor | existant_maj | rdb_inferred | `Armure Divine.wiki` |
-| 63433 | Armure Scintillante | Shining Armor | existant_maj | wiki_us_2026-05-09 | `Armure Scintillante.wiki` |
+| 63433 | Armure Scintillante | Shining Armor | existant_maj | rdb_inferred | `Armure Scintillante.wiki` |
 | 41209 | Armure de Glace | Frozen Armor | existant_maj | rdb_inferred | `Armure de Glace.wiki` |
-| 1832 | Assagissement de Créature | Creature MP Expansion | existant_maj | wiki_us_2026-05-08 | `Assagissement de Créature.wiki` |
+| 1832 | Assagissement de Créature | Creature MP Expansion | existant_maj | rdb_inferred | `Assagissement de Créature.wiki` |
 | 3750 | Atrophie de l'Ombre | Shadow Atrophia | existant_maj | rdb_inferred | `Atrophie de l'Ombre.wiki` |
 | 31117 | Attaque Magique d'Ombre | Twilight Strike | existant_maj | rdb_inferred | `Attaque Magique d'Ombre.wiki` |
 | 2638 | Attaque de l'Ombre | Shadow Rush | existant_maj | rdb_inferred | `Attaque de l'Ombre.wiki` |
@@ -46,18 +46,18 @@
 | 31102 | Aveuglement Héroïque | Smoke Bomb | existant_maj | rdb_inferred | `Aveuglement Héroïque.wiki` |
 | 31103 | Aveuglement Héroïque Renforcé | Short Fuse | existant_maj | rdb_inferred | `Aveuglement Héroïque Renforcé.wiki` |
 | 3754 | Avènement de Yak | Yak Advent | existant_maj | wiki_us_2026-05-09 | `Avènement de Yak.wiki` |
-| 3492 | Bain de Lumière | Holy Aura | existant_maj | wiki_us_2026-05-09 | `Bain de Lumière.wiki` |
+| 3492 | Bain de Lumière | Holy Aura | existant_maj | rdb_inferred | `Bain de Lumière.wiki` |
 | 41419 | Bienfait du Kahuna | Protector's Force | existant_maj | rdb_inferred | `Bienfait du Kahuna.wiki` |
 | 2076 | Blessure de l'Ombre | Shadow Wound | existant_maj | rdb_inferred | `Blessure de l'Ombre.wiki` |
 | 61019 | Blocage en Croix | React | existant_maj | rdb_inferred | `Blocage en Croix.wiki` |
 | 2056 | Bombe de Spiracles | Energy Bomb | existant_maj | rdb_inferred | `Bombe de Spiracles.wiki` |
 | 41408 | Bonne Fortune | Endless Luck | existant_maj | rdb_inferred | `Bonne Fortune.wiki` |
-| 63409 | Bouclier Divin | Divine Shield | existant_maj | wiki_us_2026-05-09 | `Bouclier Divin.wiki` |
-| 63402 | Bouclier Déflecteur | Deflecting Shield | existant_maj | wiki_us_2026-05-09 | `Bouclier Déflecteur.wiki` |
+| 63409 | Bouclier Divin | Divine Shield | existant_maj | rdb_inferred | `Bouclier Divin.wiki` |
+| 63402 | Bouclier Déflecteur | Deflecting Shield | existant_maj | rdb_inferred | `Bouclier Déflecteur.wiki` |
 | 62001 | Bouclier Offensif | Shield Blow | existant_maj | rdb_inferred | `Bouclier Offensif.wiki` |
 | 21129 | Bouclier d'Epines | Thorned Shield | existant_maj | rdb_inferred | `Bouclier d'Epines.wiki` |
 | 3430 | Bouclier de Feu | Fireshield | existant_maj | wiki_us_2026-05-09 | `Bouclier de Feu.wiki` |
-| 2681 | Bouclier de Spiracles | Essence of Steel | existant_maj | wiki_us_2026-05-09 | `Bouclier de Spiracles.wiki` |
+| 2681 | Bouclier de Spiracles | Essence of Steel | existant_maj | rdb_inferred | `Bouclier de Spiracles.wiki` |
 | 63403 | Bouclier de Vengeance | Shield of Revenge | existant_maj | wiki_us_2026-05-09 | `Bouclier de Vengeance.wiki` |
 | 63445 | Bouclier du Cauchemar | Shield of Nightmare | existant_maj | rdb_inferred | `Bouclier du Cauchemar.wiki` |
 | 3012 | Boule de Feu | Fireball | existant_maj | rdb_inferred | `Boule de Feu.wiki` |
@@ -71,11 +71,11 @@
 | 3616 | Brume du Cauchemar | Fog of Horror | existant_maj | wiki_us_2026-05-09 | `Brume du Cauchemar.wiki` |
 | 3030 | Brûlure de Mana | Mana Burn | existant_maj | wiki_us_2026-05-09 | `Brûlure de Mana.wiki` |
 | 63401 | Bénédiction | Blessing | existant_maj | rdb_inferred | `Bénédiction.wiki` |
-| 63437 | Bénédiction Massive d'Arme | Mass Bless Weapon | existant_maj | wiki_us_2026-05-09 | `Bénédiction Massive d'Arme.wiki` |
-| 63436 | Bénédiction Massive d'Armure | Mass Bless Armor | existant_maj | wiki_us_2026-05-09 | `Bénédiction Massive d'Armure.wiki` |
-| 63438 | Bénédiction Massive d'Armure Magique | Mass Bless Magic Armor | existant_maj | wiki_us_2026-05-09 | `Bénédiction Massive d'Armure Magique.wiki` |
-| 21427 | Bénédiction Massive de Coordination | Hymn of Focus | existant_maj | wiki_us_2026-05-09 | `Bénédiction Massive de Coordination.wiki` |
-| 63439 | Bénédiction Massive de Pouvoir | Mass Bless Magic Power | existant_maj | wiki_us_2026-05-09 | `Bénédiction Massive de Pouvoir.wiki` |
+| 63437 | Bénédiction Massive d'Arme | Mass Bless Weapon | existant_maj | rdb_inferred | `Bénédiction Massive d'Arme.wiki` |
+| 63436 | Bénédiction Massive d'Armure | Mass Bless Armor | existant_maj | rdb_inferred | `Bénédiction Massive d'Armure.wiki` |
+| 63438 | Bénédiction Massive d'Armure Magique | Mass Bless Magic Armor | existant_maj | rdb_inferred | `Bénédiction Massive d'Armure Magique.wiki` |
+| 21427 | Bénédiction Massive de Coordination | Hymn of Focus | existant_maj | rdb_inferred | `Bénédiction Massive de Coordination.wiki` |
+| 63439 | Bénédiction Massive de Pouvoir | Mass Bless Magic Power | existant_maj | rdb_inferred | `Bénédiction Massive de Pouvoir.wiki` |
 | 41401 | Bénédiction d'Eau Pure | Blessing of Purified Water | existant_maj | rdb_inferred | `Bénédiction d'Eau Pure.wiki` |
 | 63405 | Bénédiction d'Intelligence | Blessing of Intelligence | existant_maj | rdb_inferred | `Bénédiction d'Intelligence.wiki` |
 | 63407 | Bénédiction de Force | Blessing of Strength | existant_maj | rdb_inferred | `Bénédiction de Force.wiki` |
@@ -89,7 +89,7 @@
 | 41513 | Bête Féroce | Savage Frenzy | existant_maj | rdb_inferred | `Bête Féroce.wiki` |
 | 2676 | Camouflage d'Hostilité | Subtle Enmity | existant_maj | wiki_us_2026-05-09 | `Camouflage d'Hostilité.wiki` |
 | 2639 | Cape de l'Ombre | Cloak of Shadow | existant_maj | wiki_us_2026-05-08 | `Cape de l'Ombre.wiki` |
-| 63205 | Caresse de la Déesse | Touch of the Goddess | existant_maj | wiki_us_2026-05-09 | `Caresse de la Déesse.wiki` |
+| 63205 | Caresse de la Déesse | Touch of the Goddess | existant_maj | rdb_inferred | `Caresse de la Déesse.wiki` |
 | 2340 | Cascade des Ténèbres | Cascade of Darkness | existant_maj | rdb_inferred | `Cascade des Ténèbres.wiki` |
 | 3601 | Cauchemar | Nightmare | existant_maj | rdb_inferred | `Cauchemar.wiki` |
 | 31421 | Cercle Vicieux | Occultism | existant_maj | rdb_inferred | `Cercle Vicieux.wiki` |
@@ -123,7 +123,7 @@
 | 31511 | Convergence d'Intelligence | Mastermind | existant_maj | rdb_inferred | `Convergence d'Intelligence.wiki` |
 | 2052 | Convulsion Terrestre | Earth Shaker | existant_maj | rdb_inferred | `Convulsion Terrestre.wiki` |
 | 41208 | Coordination Extrême | Strategic Agility | existant_maj | rdb_inferred | `Coordination Extrême.wiki` |
-| 63605 | Corruption | Corruption | existant_maj | wiki_us_2026-05-08 | `Corruption.wiki` |
+| 63605 | Corruption | Corruption | existant_maj | rdb_inferred | `Corruption.wiki` |
 | 41107 | Coup Coupe-vent | Zephyr Strike | existant_maj | rdb_inferred | `Coup Coupe-vent.wiki` |
 | 62301 | Coup Double | Dual Shot | existant_maj | rdb_inferred | `Coup Double.wiki` |
 | 2331 | Coup Empoisonné | Poison Shot | existant_maj | rdb_inferred | `Coup Empoisonné.wiki` |
@@ -138,12 +138,12 @@
 | 62004 | Croix Sacrée | Holy Cross | existant_maj | rdb_inferred | `Croix Sacrée.wiki` |
 | 31411 | Crâne Percé | Vengeful Spirit | existant_maj | rdb_inferred | `Crâne Percé.wiki` |
 | 31412 | Crâne Percé Renforcé | Hunger for Blood | existant_maj | rdb_inferred | `Crâne Percé Renforcé.wiki` |
-| 64407 | Créature Aura Maitresse | Aura of Halisha | existant_maj | wiki_us_2026-05-08 | `Créature Aura Maitresse.wiki` |
-| 64405 | Créature Aura de Force | Blood Aura | existant_maj | wiki_us_2026-05-08 | `Créature Aura de Force.wiki` |
-| 64406 | Créature Aura de l'Esprit | Spirit Aura | existant_maj | wiki_us_2026-05-09 | `Créature Aura de l'Esprit.wiki` |
+| 64407 | Créature Aura Maitresse | Aura of Halisha | existant_maj | rdb_inferred | `Créature Aura Maitresse.wiki` |
+| 64405 | Créature Aura de Force | Blood Aura | existant_maj | rdb_inferred | `Créature Aura de Force.wiki` |
+| 64406 | Créature Aura de l'Esprit | Spirit Aura | existant_maj | rdb_inferred | `Créature Aura de l'Esprit.wiki` |
 | 21520 | Créature Eclair | Grim Desire | existant_maj | rdb_inferred | `Créature Eclair.wiki` |
 | 41410 | Créature Magique | Beast's Wrath | existant_maj | rdb_inferred | `Créature Magique.wiki` |
-| 4202 | Créature Résurrection | Creature Resurrection | existant_maj | wiki_us_2026-05-08 | `Créature Résurrection.wiki` |
+| 4202 | Créature Résurrection | Creature Resurrection | existant_maj | rdb_inferred | `Créature Résurrection.wiki` |
 | 4211 | Créature Transfert d'Ame | Creature Soul Transfer | existant_maj | wiki_us_2026-05-08 | `Créature Transfert d'Ame.wiki` |
 | 31518 | Crête d'Intelligence | Electric Synergy | existant_maj | rdb_inferred | `Crête d'Intelligence.wiki` |
 | 31535 | Crête de Force | Blood Synergy | existant_maj | rdb_inferred | `Crête de Force.wiki` |
@@ -156,13 +156,13 @@
 | 3607 | Dissipation Magique | Dispel Magic | existant_maj | rdb_inferred | `Dissipation Magique.wiki` |
 | 2637 | Distorsion de la Rage | Distortion of Rage | existant_maj | wiki_us_2026-05-09 | `Distorsion de la Rage.wiki` |
 | 62006 | Double Coupe-Jarret | Laser Blade | existant_maj | rdb_inferred | `Double Coupe-Jarret.wiki` |
-| 2501 | Double Fureur | Double Impact | existant_maj | wiki_us_2026-05-09 | `Double Fureur.wiki` |
+| 2501 | Double Fureur | Double Impact | existant_maj | rdb_inferred | `Double Fureur.wiki` |
 | 31520 | Double Impact Eclair | Swift Impact | existant_maj | rdb_inferred | `Double Impact Eclair.wiki` |
 | 2682 | Double invocation | Dual Summoning Control | existant_maj | wiki_us_2026-05-09 | `Double invocation.wiki` |
 | 21210 | Duo Fatal | Remorselessness | existant_maj | rdb_inferred | `Duo Fatal.wiki` |
 | 63420 | Débordement d'Eclairs | Recklessness of Thunder | existant_maj | wiki_us_2026-05-09 | `Débordement d'Eclairs.wiki` |
 | 63422 | Débordement des Forces de l'Eau | Recklessness of Water | existant_maj | rdb_inferred | `Débordement des Forces de l'Eau.wiki` |
-| 63421 | Débordement des Puissances Terrestres | Recklessness of Earth | existant_maj | wiki_us_2026-05-09 | `Débordement des Puissances Terrestres.wiki` |
+| 63421 | Débordement des Puissances Terrestres | Recklessness of Earth | existant_maj | rdb_inferred | `Débordement des Puissances Terrestres.wiki` |
 | 63419 | Débordement du Feu Infernal | Recklessness of Fire | existant_maj | rdb_inferred | `Débordement du Feu Infernal.wiki` |
 | 62306 | Décharge de Flèches | Lightning Fury | existant_maj | rdb_inferred | `Décharge de Flèches.wiki` |
 | 21108 | Défense Eclair | Zeal | existant_maj | rdb_inferred | `Défense Eclair.wiki` |
@@ -173,7 +173,7 @@
 | 31116 | Démolition Double | Dusk Gaze | existant_maj | rdb_inferred | `Démolition Double.wiki` |
 | 21420 | Dés Machiavéliques | Heaven and Hell | existant_maj | rdb_inferred | `Dés Machiavéliques.wiki` |
 | 21421 | Dés Machiavéliques Renforcés | Kismet | existant_maj | rdb_inferred | `Dés Machiavéliques Renforcés.wiki` |
-| 3222 | Eau Régénératrice | Restoring Purified Water | existant_maj | wiki_us_2026-05-09 | `Eau Régénératrice.wiki` |
+| 3222 | Eau Régénératrice | Restoring Purified Water | existant_maj | rdb_inferred | `Eau Régénératrice.wiki` |
 | 63012 | Eboulement | Rock Pin | existant_maj | rdb_inferred | `Eboulement.wiki` |
 | 21521 | Echange Equitable | Law of Exchange | existant_maj | rdb_inferred | `Echange Equitable.wiki` |
 | 21522 | Echange Equitable Renforcé | Potency | existant_maj | rdb_inferred | `Echange Equitable Renforcé.wiki` |
@@ -188,10 +188,10 @@
 | 21507 | Empreinte du Bestiaire | Breeder's Synergy | existant_maj | rdb_inferred | `Empreinte du Bestiaire.wiki` |
 | 41507 | Empreinte du Dompteur | Domestication | existant_maj | rdb_inferred | `Empreinte du Dompteur.wiki` |
 | 41319 | Enchantement Céleste | Tidal Trance | existant_maj | rdb_inferred | `Enchantement Céleste.wiki` |
-| 3427 | Enchantement d'Arme : Eau | Enchant Weapon: Water | existant_maj | wiki_us_2026-05-09 | `Enchantement d'Arme : Eau.wiki` |
-| 3428 | Enchantement d'Arme : Electricité | Enchant Weapon: Lightning | existant_maj | wiki_us_2026-05-09 | `Enchantement d'Arme : Electricité.wiki` |
-| 3426 | Enchantement d'Arme : Feu | Enchant Weapon: Fire | existant_maj | wiki_us_2026-05-09 | `Enchantement d'Arme : Feu.wiki` |
-| 3429 | Enchantement d'Arme : Terre | Enchant Weapon: Earth | existant_maj | wiki_us_2026-05-09 | `Enchantement d'Arme : Terre.wiki` |
+| 3427 | Enchantement d'Arme : Eau | Enchant Weapon: Water | existant_maj | rdb_inferred | `Enchantement d'Arme : Eau.wiki` |
+| 3428 | Enchantement d'Arme : Electricité | Enchant Weapon: Lightning | existant_maj | rdb_inferred | `Enchantement d'Arme : Electricité.wiki` |
+| 3426 | Enchantement d'Arme : Feu | Enchant Weapon: Fire | existant_maj | rdb_inferred | `Enchantement d'Arme : Feu.wiki` |
+| 3429 | Enchantement d'Arme : Terre | Enchant Weapon: Earth | existant_maj | rdb_inferred | `Enchantement d'Arme : Terre.wiki` |
 | 31310 | Endurance Silencieuse | Sharp Tongue | existant_maj | rdb_inferred | `Endurance Silencieuse.wiki` |
 | 50202 | Endurance de Surate | Evasive Resilience | existant_maj | rdb_inferred | `Endurance de Surate.wiki` |
 | 41110 | Energie Berserker | Berserker Rage | existant_maj | rdb_inferred | `Energie Berserker.wiki` |
@@ -230,8 +230,8 @@
 | 63016 | Explosion Volcanique | Huge Volcanic Eruption | existant_maj | rdb_inferred | `Explosion Volcanique.wiki` |
 | 3156 | Explosion de Feu | Fire Blast | existant_maj | rdb_inferred | `Explosion de Feu.wiki` |
 | 63010 | Explosion de Lumière | Judgment Buster | existant_maj | rdb_inferred | `Explosion de Lumière.wiki` |
-| 64802 | Extraction de HP | Creature HP Extract | existant_maj | wiki_us_2026-05-08 | `Extraction de HP.wiki` |
-| 4801 | Extraction de MP | Creature MP Extract | existant_maj | wiki_us_2026-05-08 | `Extraction de MP.wiki` |
+| 64802 | Extraction de HP | Creature HP Extract | existant_maj | rdb_inferred | `Extraction de HP.wiki` |
+| 4801 | Extraction de MP | Creature MP Extract | existant_maj | rdb_inferred | `Extraction de MP.wiki` |
 | 3613 | Faiblesse Enfumée | Stench of Frailty | existant_maj | rdb_inferred | `Faiblesse Enfumée.wiki` |
 | 31409 | Faiblesse Mortelle | Scent of Death | existant_maj | rdb_inferred | `Faiblesse Mortelle.wiki` |
 | 41523 | Faveur de la Bête | Field of Clovers | existant_maj | rdb_inferred | `Faveur de la Bête.wiki` |
@@ -275,7 +275,7 @@
 | 31407 | Force de l'Ombre | Putrefy | existant_maj | rdb_inferred | `Force de l'Ombre.wiki` |
 | 41320 | Force des Eléments | Angel's Force | existant_maj | rdb_inferred | `Force des Eléments.wiki` |
 | 41321 | Force des Eléments Renforcée | Heavenly Power | existant_maj | rdb_inferred | `Force des Eléments Renforcée.wiki` |
-| 3412 | Force des Ténèbres | Dark Might | existant_maj | wiki_us_2026-05-08 | `Force des Ténèbres.wiki` |
+| 3412 | Force des Ténèbres | Dark Might | existant_maj | rdb_inferred | `Force des Ténèbres.wiki` |
 | 3425 | Force du Feu Sacré | Force of Sacred Fire | existant_maj | rdb_inferred | `Force du Feu Sacré.wiki` |
 | 21110 | Formation Défensive | Crusade | existant_maj | rdb_inferred | `Formation Défensive.wiki` |
 | 21319 | Formule Soignante | Mass Restoration | existant_maj | rdb_inferred | `Formule Soignante.wiki` |
@@ -292,15 +292,15 @@
 | 3753 | Fumée Pétrifiante | Petrified Stench | existant_maj | wiki_us_2026-05-09 | `Fumée Pétrifiante.wiki` |
 | 2067 | Fureur Divine | Heaven's Madness | existant_maj | rdb_inferred | `Fureur Divine.wiki` |
 | 63427 | Fureur Sauvage | Anger of the Wild | existant_maj | rdb_inferred | `Fureur Sauvage.wiki` |
-| 2502 | Fureur de l'Assassin | Assassin Impact | existant_maj | wiki_us_2026-05-24 | `Fureur de l'Assassin.wiki` |
+| 2502 | Fureur de l'Assassin | Assassin Impact | existant_maj | rdb_inferred | `Fureur de l'Assassin.wiki` |
 | 64801 | Fureur de l'Esprit | Anger of Spirit | existant_maj | wiki_us_2026-05-08 | `Fureur de l'Esprit.wiki` |
 | 41416 | Fureur de la Nature | Nature's Rage | existant_maj | rdb_inferred | `Fureur de la Nature.wiki` |
-| 2503 | Fureur du Chasseur | Hunter Impact | existant_maj | wiki_us_2026-05-29 | `Fureur du Chasseur.wiki` |
+| 2503 | Fureur du Chasseur | Hunter Impact | existant_maj | rdb_inferred | `Fureur du Chasseur.wiki` |
 | 2611 | Garde Active | Active Guard | existant_maj | rdb_inferred | `Garde Active.wiki` |
 | 41101 | Garde Défensive | Steel Presence | existant_maj | rdb_inferred | `Garde Défensive.wiki` |
 | 3803 | Gisement de Cadavres | Corpse Mine | existant_maj | wiki_us_2026-05-08 | `Gisement de Cadavres.wiki` |
 | 63014 | Glissade Enneigée | Snow Slide | existant_maj | rdb_inferred | `Glissade Enneigée.wiki` |
-| 63417 | Griffe Divine | Divine Claw | existant_maj | wiki_us_2026-05-09 | `Griffe Divine.wiki` |
+| 63417 | Griffe Divine | Divine Claw | existant_maj | rdb_inferred | `Griffe Divine.wiki` |
 | 4614 | Griffe du Lion | Lion's Claw | existant_maj | rdb_inferred | `Griffe du Lion.wiki` |
 | 50401 | Grâce de Gaïa | Grace | existant_maj | rdb_inferred | `Grâce de Gaïa.wiki` |
 | 31324 | Guerrier du Temps | Chrono Shift | existant_maj | rdb_inferred | `Guerrier du Temps.wiki` |
@@ -309,7 +309,7 @@
 | 63204 | Guérison Massive | Mass Healing | existant_maj | rdb_inferred | `Guérison Massive.wiki` |
 | 21502 | Guérison Néophyte | Rejuvenating Roar | existant_maj | rdb_inferred | `Guérison Néophyte.wiki` |
 | 21503 | Guérison Néophyte Renforcée | Feral Aspect | existant_maj | rdb_inferred | `Guérison Néophyte Renforcée.wiki` |
-| 64202 | Guérison de Créature | Soothe Creature | existant_maj | wiki_us_2026-05-09 | `Guérison de Créature.wiki` |
+| 64202 | Guérison de Créature | Soothe Creature | existant_maj | rdb_inferred | `Guérison de Créature.wiki` |
 | 3209 | Guérison du Poison | Poison Healing | existant_maj | wiki_us_2026-05-09 | `Guérison du Poison.wiki` |
 | 41502 | Harmonie Interdite de Vie | Soul Harmony | existant_maj | rdb_inferred | `Harmonie Interdite de Vie.wiki` |
 | 41503 | Harmonie Interdite de Vie Renforcée | Deep Connection | existant_maj | rdb_inferred | `Harmonie Interdite de Vie Renforcée.wiki` |
@@ -427,7 +427,7 @@
 | 31301 | Ombre des Apôtres | Apostle of Darkness | existant_maj | rdb_inferred | `Ombre des Apôtres.wiki` |
 | 62012 | Onde de Choc Animale | Beast Shockwave | existant_maj | rdb_inferred | `Onde de Choc Animale.wiki` |
 | 2624 | Oubli | Oblivion | existant_maj | wiki_us_2026-05-24 | `Oubli.wiki` |
-| 64805 | Pacte d'Outre-tombe | Might of the Underworld | existant_maj | wiki_us_2026-05-09 | `Pacte d'Outre-tombe.wiki` |
+| 64805 | Pacte d'Outre-tombe | Might of the Underworld | existant_maj | rdb_inferred | `Pacte d'Outre-tombe.wiki` |
 | 3186 | Paradis Perturbé | Heaven's Breaker | existant_maj | rdb_inferred | `Paradis Perturbé.wiki` |
 | 21316 | Paralysie Temporelle | Binding Ward | existant_maj | rdb_inferred | `Paralysie Temporelle.wiki` |
 | 41517 | Parfaite Force de Vitalité | Sanguine Bond | existant_maj | rdb_inferred | `Parfaite Force de Vitalité.wiki` |
@@ -459,7 +459,7 @@
 | 41318 | Profondeurs Scellées | Earthly Presence | existant_maj | rdb_inferred | `Profondeurs Scellées.wiki` |
 | 21124 | Protection Divine | Godly Protection | existant_maj | wiki_us_2026-05-09 | `Protection Divine.wiki` |
 | 63201 | Protection Eternelle | Eternal Lifeguard | existant_maj | wiki_us_2026-05-09 | `Protection Eternelle.wiki` |
-| 2635 | Provocation | Provocation | existant_maj | wiki_us_2026-05-09 | `Provocation.wiki` |
+| 2635 | Provocation | Provocation | existant_maj | rdb_inferred | `Provocation.wiki` |
 | 41406 | Préparation Circulaire | Lucid Dream | existant_maj | rdb_inferred | `Préparation Circulaire.wiki` |
 | 3411 | Préservation des Ténèbres | Darkness Saver | existant_maj | wiki_us_2026-05-08 | `Préservation des Ténèbres.wiki` |
 | 63444 | Puissance des Ténèbres | Strength of Darkness | existant_maj | rdb_inferred | `Puissance des Ténèbres.wiki` |
@@ -470,18 +470,18 @@
 | 31423 | Pénétration Mentale | Intuition | existant_maj | rdb_inferred | `Pénétration Mentale.wiki` |
 | 31424 | Pénétration Mentale Renforcée | Envision | existant_maj | rdb_inferred | `Pénétration Mentale Renforcée.wiki` |
 | 3751 | Pétrification Désespérée | Deadly Petrification | existant_maj | rdb_inferred | `Pétrification Désespérée.wiki` |
-| 3181 | Racines de Mère Nature | Root of Mother Nature | existant_maj | wiki_us_2026-05-09 | `Racines de Mère Nature.wiki` |
+| 3181 | Racines de Mère Nature | Root of Mother Nature | existant_maj | rdb_inferred | `Racines de Mère Nature.wiki` |
 | 21304 | Rafale d'Energie | Mighty Energy Beat | existant_maj | rdb_inferred | `Rafale d'Energie.wiki` |
 | 2055 | Rafale de Spiracles | Spiracle Cannon | existant_maj | rdb_inferred | `Rafale de Spiracles.wiki` |
 | 3022 | Rafale de Vent | Chainsickle Wind | existant_maj | rdb_inferred | `Rafale de Vent.wiki` |
 | 1451 | Rafraîchisseur de Compétences | Skill Cool Time Reduce | existant_maj | rdb_inferred | `Rafraîchisseur de Compétences.wiki` |
-| 62501 | Rage Barbare | Barbarian Rage | existant_maj | wiki_us_2026-05-08 | `Rage Barbare.wiki` |
+| 62501 | Rage Barbare | Barbarian Rage | existant_maj | rdb_inferred | `Rage Barbare.wiki` |
 | 41520 | Rapidité de la Bête | Overrun | existant_maj | rdb_inferred | `Rapidité de la Bête.wiki` |
 | 4002 | Rappel de Créature | Recall Creature | existant_maj | wiki_us_2026-05-09 | `Rappel de Créature.wiki` |
 | 2333 | Rayon Etourdissant | Stun Shaft | existant_maj | rdb_inferred | `Rayon Etourdissant.wiki` |
 | 41331 | Reflet de l'Irrésistible Apôtre | Mirrored Swiftness | existant_maj | rdb_inferred | `Reflet de l'Irrésistible Apôtre.wiki` |
 | 2018 | Reflet du Bouclier | Shield Smash | existant_maj | rdb_inferred | `Reflet du Bouclier.wiki` |
-| 1831 | Renforcement de Créature | Creature HP Expansion | existant_maj | wiki_us_2026-05-08 | `Renforcement de Créature.wiki` |
+| 1831 | Renforcement de Créature | Creature HP Expansion | existant_maj | rdb_inferred | `Renforcement de Créature.wiki` |
 | 3210 | Restauration | Restoration | existant_maj | rdb_inferred | `Restauration.wiki` |
 | 50101 | Restauration Angélique | Heavenly Restoration | existant_maj | rdb_inferred | `Restauration Angélique.wiki` |
 | 64204 | Restauration de Créature | Creature Restoration | existant_maj | rdb_inferred | `Restauration de Créature.wiki` |
@@ -494,17 +494,17 @@
 | 31420 | Réaction en Chaîne | Stroke of Genius | existant_maj | rdb_inferred | `Réaction en Chaîne.wiki` |
 | 63441 | Réflexion de l'Ame | Reflection of the Soul | existant_maj | rdb_inferred | `Réflexion de l'Ame.wiki` |
 | 63442 | Réflexion du Corps | Gale of Reflection | existant_maj | rdb_inferred | `Réflexion du Corps.wiki` |
-| 63434 | Régénération Massive de HP | Mass HP Regeneration | existant_maj | wiki_us_2026-05-09 | `Régénération Massive de HP.wiki` |
-| 63435 | Régénération Massive de MP | Mass MP Regeneration | existant_maj | wiki_us_2026-05-09 | `Régénération Massive de MP.wiki` |
+| 63434 | Régénération Massive de HP | Mass HP Regeneration | existant_maj | rdb_inferred | `Régénération Massive de HP.wiki` |
+| 63435 | Régénération Massive de MP | Mass MP Regeneration | existant_maj | rdb_inferred | `Régénération Massive de MP.wiki` |
 | 31502 | Régénération Miraculeuse | Miraculous Recovery | existant_maj | rdb_inferred | `Régénération Miraculeuse.wiki` |
 | 31503 | Régénération Miraculeuse Renforcée | Rapid Miracles | existant_maj | rdb_inferred | `Régénération Miraculeuse Renforcée.wiki` |
-| 1851 | Régénération de Créature | Creature Regeneration | existant_maj | wiki_us_2026-05-08 | `Régénération de Créature.wiki` |
+| 1851 | Régénération de Créature | Creature Regeneration | existant_maj | rdb_inferred | `Régénération de Créature.wiki` |
 | 50302 | Résilience | Gaian Resilience | existant_maj | rdb_inferred | `Résilience.wiki` |
-| 63413 | Résistance Bionique | Organic Resistance | existant_maj | wiki_us_2026-05-09 | `Résistance Bionique.wiki` |
-| 63414 | Résistance Inorganique | Inorganic Resistance | existant_maj | wiki_us_2026-05-09 | `Résistance Inorganique.wiki` |
-| 63415 | Résistance Spirituelle | Spirit Resistance | existant_maj | wiki_us_2026-05-09 | `Résistance Spirituelle.wiki` |
+| 63413 | Résistance Bionique | Organic Resistance | existant_maj | rdb_inferred | `Résistance Bionique.wiki` |
+| 63414 | Résistance Inorganique | Inorganic Resistance | existant_maj | rdb_inferred | `Résistance Inorganique.wiki` |
+| 63415 | Résistance Spirituelle | Spirit Resistance | existant_maj | rdb_inferred | `Résistance Spirituelle.wiki` |
 | 63416 | Résistance Élémentaire | Elemental Resistance | existant_maj | rdb_inferred | `Résistance Élémentaire.wiki` |
-| 3205 | Résurrection | Resurrection | existant_maj | wiki_us_2026-05-09 | `Résurrection.wiki` |
+| 3205 | Résurrection | Resurrection | existant_maj | rdb_inferred | `Résurrection.wiki` |
 | 31302 | Rêves de Surate | Crushing Shadows | existant_maj | rdb_inferred | `Rêves de Surate.wiki` |
 | 31303 | Rêves de Surate Renforcés | Suppression | existant_maj | rdb_inferred | `Rêves de Surate Renforcés.wiki` |
 | 21317 | Sablier | Endless Winter | existant_maj | rdb_inferred | `Sablier.wiki` |
@@ -528,7 +528,7 @@
 | 4201 | Soins de Créature | Creature Healing | existant_maj | rdb_inferred | `Soins de Créature.wiki` |
 | 3027 | Sombre Spirale | Dark Spiral | existant_maj | rdb_inferred | `Sombre Spirale.wiki` |
 | 61018 | Sorcellerie Naturelle | Natural Sorcery | existant_maj | rdb_inferred | `Sorcellerie Naturelle.wiki` |
-| 3220 | Sorcellerie de Résurrection | Resurrection Sorcery | existant_maj | wiki_us_2026-05-09 | `Sorcellerie de Résurrection.wiki` |
+| 3220 | Sorcellerie de Résurrection | Resurrection Sorcery | existant_maj | rdb_inferred | `Sorcellerie de Résurrection.wiki` |
 | 3472 | Sorcellerie de l'Ame | Tears of Gaia | existant_maj | wiki_us_2026-05-11 | `Sorcellerie de l'Ame.wiki` |
 | 41315 | Souffle Faucheur | Bleak Squall | existant_maj | rdb_inferred | `Souffle Faucheur.wiki` |
 | 21202 | Souffle Mortel Putride | Deathblow | existant_maj | rdb_inferred | `Souffle Mortel Putride.wiki` |
@@ -538,14 +538,14 @@
 | 41332 | Souffle d'Energie | Breath of Life | existant_maj | rdb_inferred | `Souffle d'Energie.wiki` |
 | 41102 | Souffle de Gaïa | Earth Shatter | existant_maj | rdb_inferred | `Souffle de Gaïa.wiki` |
 | 41103 | Souffle de Gaïa Renforcé | Short Temper | existant_maj | rdb_inferred | `Souffle de Gaïa Renforcé.wiki` |
-| 63431 | Soutien Magique | Magic Support | existant_maj | wiki_us_2026-05-09 | `Soutien Magique.wiki` |
-| 4402 | Soutien Mental | Mental Support | existant_maj | wiki_us_2026-05-09 | `Soutien Mental.wiki` |
-| 63430 | Soutien Spirituel | Spirit Support | existant_maj | wiki_us_2026-05-09 | `Soutien Spirituel.wiki` |
-| 63412 | Soutien d'Intelligence | Intelligence Support | existant_maj | wiki_us_2026-05-09 | `Soutien d'Intelligence.wiki` |
-| 4413 | Soutien de Combat | Combat Support | existant_maj | wiki_us_2026-05-08 | `Soutien de Combat.wiki` |
-| 4412 | Soutien de Force | Power Support | existant_maj | wiki_us_2026-05-09 | `Soutien de Force.wiki` |
-| 63410 | Soutien de Puissance | Strength Support | existant_maj | wiki_us_2026-05-09 | `Soutien de Puissance.wiki` |
-| 63411 | Soutien de Vitalité | Vitality Support | existant_maj | wiki_us_2026-05-09 | `Soutien de Vitalité.wiki` |
+| 63431 | Soutien Magique | Magic Support | existant_maj | rdb_inferred | `Soutien Magique.wiki` |
+| 4402 | Soutien Mental | Mental Support | existant_maj | rdb_inferred | `Soutien Mental.wiki` |
+| 63430 | Soutien Spirituel | Spirit Support | existant_maj | rdb_inferred | `Soutien Spirituel.wiki` |
+| 63412 | Soutien d'Intelligence | Intelligence Support | existant_maj | rdb_inferred | `Soutien d'Intelligence.wiki` |
+| 4413 | Soutien de Combat | Combat Support | existant_maj | rdb_inferred | `Soutien de Combat.wiki` |
+| 4412 | Soutien de Force | Power Support | existant_maj | rdb_inferred | `Soutien de Force.wiki` |
+| 63410 | Soutien de Puissance | Strength Support | existant_maj | rdb_inferred | `Soutien de Puissance.wiki` |
+| 63411 | Soutien de Vitalité | Vitality Support | existant_maj | rdb_inferred | `Soutien de Vitalité.wiki` |
 | 41309 | Soutien de l'Esprit de Bénédiction | Ancestral Vessel | existant_maj | rdb_inferred | `Soutien de l'Esprit de Bénédiction.wiki` |
 | 3431 | Soutien des Vents | Support of Gust | existant_maj | rdb_inferred | `Soutien des Vents.wiki` |
 | 3024 | Sphères d'Eau Cristallisée | Crystalizing Water Spheres | existant_maj | rdb_inferred | `Sphères d'Eau Cristallisée.wiki` |
@@ -554,15 +554,15 @@
 | 2043 | Spiracle de Zeus | Storming Serial Cut | existant_maj | rdb_inferred | `Spiracle de Zeus.wiki` |
 | 2655 | Spiracles Brûlants | Essence of Fire | existant_maj | wiki_us_2026-05-09 | `Spiracles Brûlants.wiki` |
 | 41225 | Spiracles d'Agilité | Spiracle of Agility | existant_maj | rdb_inferred | `Spiracles d'Agilité.wiki` |
-| 2661 | Spiracles d'Invincibilité | Essence of Invulnerability | existant_maj | wiki_us_2026-05-09 | `Spiracles d'Invincibilité.wiki` |
+| 2661 | Spiracles d'Invincibilité | Essence of Invulnerability | existant_maj | rdb_inferred | `Spiracles d'Invincibilité.wiki` |
 | 41224 | Spiracles de Dextérité | Spiracle of Dexterity | existant_maj | rdb_inferred | `Spiracles de Dextérité.wiki` |
 | 41124 | Spiracles de Force | Behemoth Force | existant_maj | rdb_inferred | `Spiracles de Force.wiki` |
 | 2642 | Spiracles de Vitalité | Spiracle of Vitality | existant_maj | rdb_inferred | `Spiracles de Vitalité.wiki` |
 | 4613 | Stabilité de Créature | Creature Stability | existant_maj | wiki_us_2026-05-08 | `Stabilité de Créature.wiki` |
 | 1811 | Stimulation de Créature | Creature Mastery | existant_maj | wiki_us_2026-07-24 | `Stimulation de Créature.wiki` |
-| 2672 | Style Agile | Agile Style | existant_maj | wiki_us_2026-05-08 | `Style Agile.wiki` |
-| 2671 | Style Brûlant | Burning Style | existant_maj | wiki_us_2026-05-08 | `Style Brûlant.wiki` |
-| 2673 | Style du Crépuscule | Dusk Style | existant_maj | wiki_us_2026-05-09 | `Style du Crépuscule.wiki` |
+| 2672 | Style Agile | Agile Style | existant_maj | rdb_inferred | `Style Agile.wiki` |
+| 2671 | Style Brûlant | Burning Style | existant_maj | rdb_inferred | `Style Brûlant.wiki` |
+| 2673 | Style du Crépuscule | Dusk Style | existant_maj | rdb_inferred | `Style du Crépuscule.wiki` |
 | 3040 | Super Nova | Divine Nova | existant_maj | rdb_inferred | `Super Nova.wiki` |
 | 64403 | Suralimentation d'Intelligence | Intelligence Boost | existant_maj | rdb_inferred | `Suralimentation d'Intelligence.wiki` |
 | 64401 | Suralimentation de Force | Strength Boost | existant_maj | rdb_inferred | `Suralimentation de Force.wiki` |
@@ -582,7 +582,7 @@
 | 62005 | Torrent Sauvage | Wild Stream | existant_maj | rdb_inferred | `Torrent Sauvage.wiki` |
 | 31124 | Torsion de Furie | Gloom Aura | existant_maj | rdb_inferred | `Torsion de Furie.wiki` |
 | 2070 | Tranchant Sonique | Sonic Blade | existant_maj | rdb_inferred | `Tranchant Sonique.wiki` |
-| 4012 | Transfert de Douleur | Pass Damage | existant_maj | wiki_us_2026-05-09 | `Transfert de Douleur.wiki` |
+| 4012 | Transfert de Douleur | Pass Damage | existant_maj | rdb_inferred | `Transfert de Douleur.wiki` |
 | 3211 | Transfert de Vie | Life Transfer | existant_maj | rdb_inferred | `Transfert de Vie.wiki` |
 | 41316 | Transmission d'Intelligence | Mental Link | existant_maj | rdb_inferred | `Transmission d'Intelligence.wiki` |
 | 63013 | Tremblement de Terre | Earthquake | existant_maj | rdb_inferred | `Tremblement de Terre.wiki` |
@@ -596,8 +596,8 @@
 | 31403 | Ténèbres Immortelles Renforcées | Epidemic | existant_maj | rdb_inferred | `Ténèbres Immortelles Renforcées.wiki` |
 | 63426 | Union d'Agilité | Unity of Agility | existant_maj | rdb_inferred | `Union d'Agilité.wiki` |
 | 63425 | Union de Dextérité | Unity of Dexterity | existant_maj | rdb_inferred | `Union de Dextérité.wiki` |
-| 63423 | Union de Force | Unity of Force | existant_maj | wiki_us_2026-05-09 | `Union de Force.wiki` |
-| 63424 | Union de Vitalité | Unity of Vitality | existant_maj | wiki_us_2026-05-09 | `Union de Vitalité.wiki` |
+| 63423 | Union de Force | Unity of Force | existant_maj | rdb_inferred | `Union de Force.wiki` |
+| 63424 | Union de Vitalité | Unity of Vitality | existant_maj | rdb_inferred | `Union de Vitalité.wiki` |
 | 41311 | Unité Ardente | Tectonic Spike | existant_maj | rdb_inferred | `Unité Ardente.wiki` |
 | 41312 | Unité Ardente Renforcée | Earth and Fire | existant_maj | rdb_inferred | `Unité Ardente Renforcée.wiki` |
 | 41109 | Unité Défensive Totale | Shield Barrier | existant_maj | rdb_inferred | `Unité Défensive Totale.wiki` |

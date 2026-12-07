@@ -19,19 +19,19 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien de Puissance Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la force et la puissance d'attaque de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien de Puissance Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Terrestre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la force et la puissance d'attaque de la créature ciblée.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 2 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente Force du familier de
+|fx2desc = Augmente Force de
 |fx2magn = 2
 |fx2pLvl = +2
 |fx2card = +1
 
-|fx3desc = Augmente l'[[Att.Phys]] du familier de
+|fx3desc = Augmente [[Att.Phys]] de
 |fx3magn = 10
 |fx3pLvl = +10
 |fx3card = +5
@@ -74,17 +74,17 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 4
-|2fx1 = 6
-|3fx1 = 8
-|4fx1 = 10
-|5fx1 = 12
-|6fx1 = 14
-|7fx1 = 16
-|8fx1 = 18
-|9fx1 = 20
-|10fx1 = 22
-|0fx2 = Augmente Force du familier de
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
+|0fx2 = Augmente Force de
 |1fx2 = 2
 |2fx2 = 4
 |3fx2 = 6
@@ -95,7 +95,7 @@
 |8fx2 = 16
 |9fx2 = 18
 |10fx2 = 20
-|0fx3 = Augmente l'[[Att.Phys]] du familier de
+|0fx3 = Augmente [[Att.Phys]] de
 |1fx3 = 10
 |2fx3 = 20
 |3fx3 = 30

@@ -19,22 +19,27 @@
 |MPpLvl  = MP +30
 |MPcard  = MP -7
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rage Barbare Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux coups consécutifs.<#ffffff><BR><size:6><BR><size:10>Nécessite : Hache ~ Hache à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Rage Barbare Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente les chances d'infliger deux coups consécutifs.<#ffffff><BR><size:6><BR><size:10>Nécessite : Hache ~ Hache à deux mains<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Chances de 2 coups =
-|fx1magn = 11%
-|fx1pLvl = +3.5%
-|fx1card = +1%
+|fx1desc = Chances de double frappe
+|fx1magn = 1540%
+|fx1pLvl = +490%
+|fx1card = +140%
 
-|fx2desc = Durée
-|fx2magn = 335s
-|fx2pLvl = +35s
-|fx2card = +10s
+|fx2desc = Augmente [[Att.Phys]] de
+|fx2magn = 9.1%
+|fx2pLvl = +2.1%
+|fx2card = +0.6%
 
-|fx3desc = Temps de recharge
-|fx3magn = 10min
-|fx3pLvl = -0s
-|fx3card = -36s
+|fx3desc = Durée
+|fx3magn = 335s
+|fx3pLvl = +35s
+|fx3card = +10s
+
+|fx4desc = Temps de recharge
+|fx4magn = 10min
+|fx4pLvl = +0
+|fx4card = -6.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -67,13 +72,24 @@
 | 8mp = 285
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Chances de 2 coups =
-|1fx1 = 11%
-|2fx1 = 14%
-|3fx1 = 18%
-|4fx1 = 21%
-|5fx1 = 25%
-|6fx1 = 28%
+|0fx1 = Chances de double frappe
+|1fx1 = 1540%
+|2fx1 = 2030%
+|3fx1 = 2520%
+|4fx1 = 3010%
+|5fx1 = 3500%
+|6fx1 = 3990%
+|7fx1 = 4480%
+|8fx1 = 4970%
+|0fx2 = Augmente [[Att.Phys]] de
+|1fx2 = 9.1%
+|2fx2 = 11.2%
+|3fx2 = 13.3%
+|4fx2 = 15.4%
+|5fx2 = 17.5%
+|6fx2 = 19.6%
+|7fx2 = 21.7%
+|8fx2 = 23.8%
 
 <!-- prérequis par classe -->
 |preSkill.Mercenaire = [[Avalanche de Pierres]] Lv1

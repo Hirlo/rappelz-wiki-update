@@ -19,27 +19,12 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Eau Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance de l'eau, calmant son esprit pour augmenter son Intelligence et sa Pénétration des Dégâts Magiques tout en réduisant la menace générée par ses attaques. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Eau Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance de l'eau, calmant son esprit pour augmenter son Intelligence et sa Pénétration des Dégâts Magiques tout en réduisant la menace générée par ses attaques. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = -0
-
-|fx2desc = Augmente les dégâts de
-|fx2magn = 16
-|fx2pLvl = +10
-|fx2card = +0
-
-|fx3desc = Chances de récupération de [[MP]]
-|fx3magn = 10%
-|fx3pLvl = +0%
-|fx3card = +0%
-
-|fx4desc = Augmente [[MP]] du lanceur de
-|fx4magn = 15
-|fx4pLvl = +15
-|fx4card = +0
+|fx1magn = 3 MP
+|fx1pLvl = +2 MP
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -97,38 +82,22 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 4
-|2fx1 = 6
-|3fx1 = 8
-|4fx1 = 10
-|5fx1 = 12
-|6fx1 = 14
-|7fx1 = 16
-|8fx1 = 18
-|9fx1 = 20
-|10fx1 = 22
-|0fx2 = Augmente les dégâts de
-|1fx2 = 16
-|2fx2 = 26
-|3fx2 = 36
-|4fx2 = 46
-|5fx2 = 56
-|6fx2 = 66
-|7fx2 = 76
-|8fx2 = 86
-|9fx2 = 96
-|10fx2 = 106
-|0fx4 = Augmente [[MP]] du lanceur de
-|1fx4 = 15
-|2fx4 = 30
-|3fx4 = 45
-|4fx4 = 60
-|5fx4 = 75
-|6fx4 = 90
-|7fx4 = 105
-|8fx4 = 120
-|9fx4 = 135
-|10fx4 = 150
+|1fx1 = 3 MP
+|2fx1 = 5 MP
+|3fx1 = 7 MP
+|4fx1 = 9 MP
+|5fx1 = 11 MP
+|6fx1 = 13 MP
+|7fx1 = 15 MP
+|8fx1 = 17 MP
+|9fx1 = 19 MP
+|10fx1 = 21 MP
+|11fx1 = 23 MP
+|12fx1 = 25 MP
+|13fx1 = 27 MP
+|14fx1 = 29 MP
+|15fx1 = 31 MP
+|16fx1 = 33 MP
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Sorcellerie Naturelle]] Lv1

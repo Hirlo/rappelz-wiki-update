@@ -19,17 +19,17 @@
 |MPpLvl  = MP +7
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des HP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Extrait les HP d'un cadavre pour vous les restaurer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Absorption des HP d'un Cadavre Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Extrait les HP d'un cadavre pour vous les restaurer.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Restaure les [[HP]] de
-|fx1magn = 60
-|fx1pLvl = +60
-|fx1card = +35
+|fx1desc = Restauration [[HP]]
+|fx1magn = 350
+|fx1pLvl = +150
+|fx1card = +60
 
 |fx2desc = Temps de recharge
 |fx2magn = 1min
-|fx2pLvl = -0s
-|fx2card = -1.2s
+|fx2pLvl = +nans
+|fx2card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,17 +98,27 @@
 |20mp = 140
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Restaure les [[HP]] de
-|1fx1 = 60
-|2fx1 = 120
-|3fx1 = 180
-|4fx1 = 240
-|5fx1 = 300
-|6fx1 = 360
-|7fx1 = 420
-|8fx1 = 480
-|9fx1 = 540
-|10fx1 = 600
+|0fx1 = Restauration [[HP]]
+|1fx1 = 350
+|2fx1 = 500
+|3fx1 = 650
+|4fx1 = 800
+|5fx1 = 950
+|6fx1 = 1100
+|7fx1 = 1250
+|8fx1 = 1400
+|9fx1 = 1550
+|10fx1 = 1700
+|11fx1 = 1850
+|12fx1 = 2000
+|13fx1 = 2150
+|14fx1 = 2300
+|15fx1 = 2450
+|16fx1 = 2600
+|17fx1 = 2750
+|18fx1 = 2900
+|19fx1 = 3050
+|20fx1 = 3200
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Peau Fragile]] Lv1

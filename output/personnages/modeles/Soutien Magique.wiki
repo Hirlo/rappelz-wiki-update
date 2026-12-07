@@ -19,14 +19,14 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien Magique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse d'Incantation de vos créatures invoquées. Un seul soutien peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien Magique Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse d'Incantation de vos créatures invoquées. Un seul soutien peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 7
-|fx1pLvl = +3
-|fx1card = -0
+|fx1magn = 3.5 MP
+|fx1pLvl = +1.5 MP
+|fx1card = 
 
-|fx2desc = Augmente Vitesse d'incantation du familier de
+|fx2desc = Augmente Vitesse d'incantation de
 |fx2magn = 7%
 |fx2pLvl = +1%
 |fx2card = +0.4%
@@ -57,13 +57,13 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 7
-|2fx1 = 10
-|3fx1 = 13
-|4fx1 = 16
-|5fx1 = 19
-|6fx1 = 22
-|0fx2 = Augmente Vitesse d'incantation du familier de
+|1fx1 = 3.5 MP
+|2fx1 = 5 MP
+|3fx1 = 6.5 MP
+|4fx1 = 8 MP
+|5fx1 = 9.5 MP
+|6fx1 = 11 MP
+|0fx2 = Augmente Vitesse d'incantation de
 |1fx2 = 7%
 |2fx2 = 8%
 |3fx2 = 9%

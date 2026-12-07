@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Eclair<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Donne une chance d'augmenter la Rapidité d'Attaque et d'Incantation lorsque la santé de l'adversaire attaqué est amoindrie.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 20 MP
+|fx1magn = 40 MP
 |fx1pLvl = +20 MP
 |fx1card = -3.6 MP
 
@@ -58,9 +58,9 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 20 MP
-|2fx1 = 40 MP
-|3fx1 = 60 MP
+|1fx1 = 40 MP
+|2fx1 = 60 MP
+|3fx1 = 80 MP
 |0fx2 = Chances de déclenchement
 |1fx2 = 15%
 |2fx2 = 30%

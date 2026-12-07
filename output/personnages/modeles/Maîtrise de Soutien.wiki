@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Maîtrise de Soutien<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Force, la Vitalité, l'Intelligence, la Sagesse, l'Attaque, l'Attaque magique, la Défense et la Défense magique de vos créatures invoquées.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 2 MP
+|fx1magn = 4 MP
 |fx1pLvl = +2 MP
 |fx1card = 
 
@@ -74,16 +74,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 2 MP
-|2fx1 = 4 MP
-|3fx1 = 6 MP
-|4fx1 = 8 MP
-|5fx1 = 10 MP
-|6fx1 = 12 MP
-|7fx1 = 14 MP
-|8fx1 = 16 MP
-|9fx1 = 18 MP
-|10fx1 = 20 MP
+|1fx1 = 4 MP
+|2fx1 = 6 MP
+|3fx1 = 8 MP
+|4fx1 = 10 MP
+|5fx1 = 12 MP
+|6fx1 = 14 MP
+|7fx1 = 16 MP
+|8fx1 = 18 MP
+|9fx1 = 20 MP
+|10fx1 = 22 MP
 |0fx2 = Augmente Force / Vitalité / Intelligence / Sagesse de
 |1fx2 = 11
 |2fx2 = 12

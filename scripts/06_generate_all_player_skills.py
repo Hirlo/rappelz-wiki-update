@@ -693,6 +693,25 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block("Soin de base", v[2] + v[3], v[3], v[6])
         if v[4] > 0 or v[5] > 0 or v[7] > 0:
             add_block("Soin = [[HP Max]] ×", (v[4] + v[5]) * 100.0, v[5] * 100.0, v[7] * 100.0, is_pct=True)
+    elif et in (511, 512):
+        if v[0] > 0 or v[1] > 0:
+            add_block("Restauration [[HP]]", v[0] + v[1], v[1], v[4])
+        if v[2] > 0 or v[3] > 0:
+            add_block("Restauration [[MP]]", v[2] + v[3], v[3], v[5])
+    elif et == 30501:
+        if v[0] > 0 or v[1] > 0:
+            add_block("[[HP]] restaurés", (v[0] + v[1]) * 100.0, v[1] * 100.0, is_pct=True)
+        if v[2] > 0 or v[3] > 0:
+            add_block("[[MP]] restaurés", (v[2] + v[3]) * 100.0, v[3] * 100.0, is_pct=True)
+        if v[4] > 0 or v[5] > 0:
+            add_block("[[EXP]] restaurée", (v[4] + v[5]) * 100.0, v[5] * 100.0, is_pct=True)
+    elif et == 10032:
+        if v[1] > 0:
+            add_block("Augmente [[HP Max]] du familier de", v[1] * 100.0, v[1] * 100.0, is_pct=True)
+        if v[3] > 0:
+            add_block("Augmente [[MP Max]] du familier de", v[3] * 100.0, v[3] * 100.0, is_pct=True)
+        if v[7] > 0:
+            add_block("Augmente Régénération HP du familier de", v[7] * 100.0, v[7] * 100.0, is_pct=True)
     elif et == 32261:
         if v[0] > 0:
             add_block("Restauration [[HP]] de base", v[0], v[1])
@@ -715,8 +734,8 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 add_block(f"Augmente {st_n} de", (v[offset + 1] + v[offset + 2]) * 100.0, v[offset + 2] * 100.0, is_pct=True)
 
     # 4. Toggle Aura upkeep (701, 702)
-    if et in (701, 702) and v[0] > 0:
-        add_block("Coût d'entretien (MP) par tick", v[0], v[1], v[2], unit=" MP")
+    if et in (701, 702) and (v[0] > 0 or v[1] > 0):
+        add_block("Coût d'entretien (MP) par tick", v[0] + v[1], v[1], v[2], unit=" MP")
 
     # 4b. Passive proc skills (10048..10058): proc chance (v[6] + v[7]*lv) & state duration (v[4] or v[5])
     if et in (10048, 10049, 10050, 10051, 10052, 10053, 10054, 10055, 10056, 10058):
@@ -782,7 +801,7 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block("Bonus secondaire", v[3] * 100.0, v[3] * 100.0, is_pct=True)
     if et == 31003 and v[9] > 0:
         add_block("Vitesse d'incantation", v[9] * 100.0, v[9] * 100.0, is_pct=True)
-    if et in (10032, 10071) and v[1] > 0:
+    if et == 10071 and v[1] > 0:
         add_block("Bonus par niveau", v[1] * 100.0, v[1] * 100.0, is_pct=True)
 
     # 4g. Master-class "Renforcée" skill enhancers (32011): modifiers live in delay/cost/state fields (per skill level)
@@ -867,8 +886,20 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 add_block(f"Régénération [[HP Max]]{t_lbl}", (fv[0] + fv[1] * lv1_s) * 100.0, (fv[1] * slv_p) * 100.0, is_pct=True)
             if abs(fv[3]) > 1e-6 or abs(fv[4]) > 1e-6:
                 add_block(f"Régénération [[MP Max]]{t_lbl}", (fv[3] + fv[4] * lv1_s) * 100.0, (fv[4] * slv_p) * 100.0, is_pct=True)
-        elif setype == 21 and fv[1] > 0:
-            add_block("Chances de double frappe", fv[1] * 100.0, 0.0, is_pct=True)
+        elif setype == 21 and (fv[0] > 0 or fv[1] > 0):
+            slv_b = skill["state_level_base"] if use_slv else 0
+            slv_p = skill["state_level_per_skl"] if use_slv else 1.0
+            slv_c = skill["state_level_per_enhance"] if use_slv else 0.0
+            lv1_s = slv_b + slv_p
+            # If fv[1] < 1 it's a ratio (0.15 -> 15%), if >= 1 it's already a percent per state level
+            mult = 100.0 if (0 < fv[1] < 1) else 1.0
+            add_block("Chances de double frappe", (fv[0] + fv[1] * lv1_s) * mult, (fv[1] * slv_p) * mult, (fv[1] * slv_c) * mult, is_pct=True)
+        elif setype == 22 and (fv[0] > 0 or fv[1] > 0):
+            slv_b = skill["state_level_base"] if use_slv else 0
+            slv_p = skill["state_level_per_skl"] if use_slv else 1.0
+            slv_c = skill["state_level_per_enhance"] if use_slv else 0.0
+            lv1_s = slv_b + slv_p
+            add_block("Dégâts supplémentaires", fv[0] + fv[1] * lv1_s, fv[1] * slv_p, fv[1] * slv_c)
         elif setype == 3071 and fv[2] > 0:
             st_n = decode_stat_mask(fv[12]) or "Dégâts"
             add_block(f"Augmente {st_n} de", fv[2] * 100.0, 0.0, is_pct=True)
@@ -878,9 +909,14 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             add_block("Effet de survie / réduction", fv[3] * 100.0, 0.0, is_pct=True)
         elif setype == 3121 and fv[0] > 0:
             add_block("Bonus", fv[0], 0.0)
-        elif setype == 46 and (0 < fv[1] < 1 or 0 < fv[3] < 1):
-            val_r = max(fv[1], fv[3])
-            add_block("Réduction des dégâts reçus", val_r * 100.0, val_r * 100.0, is_pct=True)
+        elif setype == 46 and (fv[0] > 0 or fv[1] > 0 or fv[2] > 0 or fv[3] > 0):
+            slv_b = skill["state_level_base"] if use_slv else 0
+            slv_p = skill["state_level_per_skl"] if use_slv else 1.0
+            slv_c = skill["state_level_per_enhance"] if use_slv else 0.0
+            lv1_s = slv_b + slv_p
+            base_r = fv[0] if (fv[0] > 0 or fv[1] > 0) else fv[2]
+            per_r = fv[1] if (fv[0] > 0 or fv[1] > 0) else fv[3]
+            add_block("Réduction des dégâts reçus", (base_r + per_r * lv1_s) * 100.0, (per_r * slv_p) * 100.0, (per_r * slv_c) * 100.0, is_pct=True)
 
     for target_state, use_skill_slv, lbl_suf in expanded_states:
         slv_base = skill["state_level_base"]
@@ -1099,10 +1135,11 @@ def build_skill_template(
     # - For other types (exotic buffs/traps/utility), use Wiki US unless it contains '?' placeholders and RDB has decoded blocks.
     # - Always sync any 'Temps de recharge' row with the live 2026 RDB delay_cooltime_cs and strip '?' placeholders.
     RDB_FIRST_EFFECT_TYPES = {
-        3, 4, 10001, 10013, 10021, 10022,
+        3, 4, 10001, 10013, 10021, 10022, 10032,
         231, 232, 235, 261, 262, 263, 271,
-        501,
+        501, 511, 512, 701, 702,
         *range(30001, 30023),
+        30501,
         32011, 32021, 32022, 32062, 32251,
         32261, 32262, 32263, 32264, 32292,
         32301, 32302, 32303, 32304,
@@ -1114,7 +1151,7 @@ def build_skill_template(
     is_rdb_first_buff = (
         skill["effect_type"] in (301, 302, 311)
         and state is not None
-        and state.get("effect_type") in (1, 2, 11, 12, 13, 14)
+        and state.get("effect_type") in (-1, 1, 2, 11, 12, 13, 14, 21, 22, 46)
     )
     if (skill["effect_type"] in RDB_FIRST_EFFECT_TYPES or is_rdb_first_buff) and rdb_blocks:
         inc_blocks, cum_params = rdb_blocks, rdb_cum

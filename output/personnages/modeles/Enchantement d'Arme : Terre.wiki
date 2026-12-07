@@ -19,27 +19,17 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Terre Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance de la terre, lui conférant une force d'âme accrue pour augmenter sa Vitalité et sa Défense physique. Permet aux attaques du lanceur de sorts d'infliger à la cible un poison qui devient de plus en plus mortel en s'accumulant jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Terre Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Terre spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imprègne l'arme du lanceur de sorts de la puissance de la terre, lui conférant une force d'âme accrue pour augmenter sa Vitalité et sa Défense physique. Permet aux attaques du lanceur de sorts d'infliger à la cible un poison qui devient de plus en plus mortel en s'accumulant jusqu'à 10 fois. Ne se cumule pas avec d'autres techniques d'enchantement d'armes.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 2 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente les dégâts de
-|fx2magn = 18
-|fx2pLvl = +10
-|fx2card = +0
-
-|fx3desc = Chances d'empoisonnement ([[DOT]])
-|fx3magn = 10%
-|fx3pLvl = +0
-|fx3card = +0
-
-|fx4desc = Dégâts par tick
-|fx4magn = 57
-|fx4pLvl = +42
-|fx4card = +0
+|fx2desc = Augmente Vitalité de
+|fx2magn = 15
+|fx2pLvl = +15
+|fx2card = +6
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -97,38 +87,39 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 4
-|2fx1 = 6
-|3fx1 = 8
-|4fx1 = 10
-|5fx1 = 12
-|6fx1 = 14
-|7fx1 = 16
-|8fx1 = 18
-|9fx1 = 20
-|10fx1 = 22
-|0fx2 = Augmente les dégâts de
-|1fx2 = 18
-|2fx2 = 28
-|3fx2 = 38
-|4fx2 = 48
-|5fx2 = 58
-|6fx2 = 68
-|7fx2 = 78
-|8fx2 = 88
-|9fx2 = 98
-|10fx2 = 108
-|0fx4 = Dégâts par tick
-|1fx4 = 57
-|2fx4 = 99
-|3fx4 = 141
-|4fx4 = 183
-|5fx4 = 225
-|6fx4 = 267
-|7fx4 = 309
-|8fx4 = 351
-|9fx4 = 393
-|10fx4 = 435
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
+|11fx1 = 12 MP
+|12fx1 = 13 MP
+|13fx1 = 14 MP
+|14fx1 = 15 MP
+|15fx1 = 16 MP
+|16fx1 = 17 MP
+|0fx2 = Augmente Vitalité de
+|1fx2 = 15
+|2fx2 = 30
+|3fx2 = 45
+|4fx2 = 60
+|5fx2 = 75
+|6fx2 = 90
+|7fx2 = 105
+|8fx2 = 120
+|9fx2 = 135
+|10fx2 = 150
+|11fx2 = 165
+|12fx2 = 180
+|13fx2 = 195
+|14fx2 = 210
+|15fx2 = 225
+|16fx2 = 240
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Sorcellerie Naturelle]] Lv1

@@ -19,22 +19,22 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -4
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Electricité Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Éléctricité spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imbues the caster's weapon with the power of lightning, sharpening their reflexes to increase their Agility and Evasion. Enables the caster's attacks to Stun the target or leave them shocked reducing their Attack Speed and Moverment Speed. Does not stack with other Enchant Weapon techniques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Enchantement d'Arme : Electricité Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>#@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Éléctricité spell#@detail@#<BR><size:6><BR><size:10><#ffffcc>Imbues the caster's weapon with the power of lightning, sharpening their reflexes to increase their Agility and Evasion. Enables the caster's attacks to Stun the target or leave them shocked reducing their Attack Speed and Moverment Speed. Does not stack with other Enchant Weapon techniques.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 2 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
-|fx2desc = Augmente les dégâts de
-|fx2magn = 16
-|fx2pLvl = +10
-|fx2card = +0
+|fx2desc = Chances de déclenchement
+|fx2magn = 2%
+|fx2pLvl = +0
+|fx2card = 
 
-|fx3desc = Chances d'étourdissement
-|fx3magn = 10%
-|fx3pLvl = +0%
-|fx3card = +0%
+|fx3desc = Durée de l'effet
+|fx3magn = 2s
+|fx3pLvl = +0
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -92,27 +92,56 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 4
-|2fx1 = 6
-|3fx1 = 8
-|4fx1 = 10
-|5fx1 = 12
-|6fx1 = 14
-|7fx1 = 16
-|8fx1 = 18
-|9fx1 = 20
-|10fx1 = 22
-|0fx2 = Augmente les dégâts de
-|1fx2 = 16
-|2fx2 = 26
-|3fx2 = 36
-|4fx2 = 46
-|5fx2 = 56
-|6fx2 = 66
-|7fx2 = 76
-|8fx2 = 86
-|9fx2 = 96
-|10fx2 = 106
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
+|11fx1 = 12 MP
+|12fx1 = 13 MP
+|13fx1 = 14 MP
+|14fx1 = 15 MP
+|15fx1 = 16 MP
+|16fx1 = 17 MP
+|0fx2 = Chances de déclenchement
+|1fx2 = 2%
+|2fx2 = 2%
+|3fx2 = 2%
+|4fx2 = 2%
+|5fx2 = 2%
+|6fx2 = 2%
+|7fx2 = 2%
+|8fx2 = 2%
+|9fx2 = 2%
+|10fx2 = 2%
+|11fx2 = 2%
+|12fx2 = 2%
+|13fx2 = 2%
+|14fx2 = 2%
+|15fx2 = 2%
+|16fx2 = 2%
+|0fx3 = Durée de l'effet
+|1fx3 = 2s
+|2fx3 = 2s
+|3fx3 = 2s
+|4fx3 = 2s
+|5fx3 = 2s
+|6fx3 = 2s
+|7fx3 = 2s
+|8fx3 = 2s
+|9fx3 = 2s
+|10fx3 = 2s
+|11fx3 = 2s
+|12fx3 = 2s
+|13fx3 = 2s
+|14fx3 = 2s
+|15fx3 = 2s
+|16fx3 = 2s
 
 <!-- prérequis par classe -->
 |preSkill.Mystique = [[Sorcellerie Naturelle]] Lv1

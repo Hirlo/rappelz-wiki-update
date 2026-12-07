@@ -19,22 +19,22 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie de Résurrection Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite un membre du groupe en restituant une partie de l'expérience perdue.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Sorcellerie de Résurrection Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Ressuscite un membre du groupe en restituant une partie de l'expérience perdue.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = [[HP]] et [[MP]] de la cible restaurés
+|fx1desc = [[HP]] restaurés
 |fx1magn = 22%
 |fx1pLvl = +2%
-|fx1card = +0
+|fx1card = 
 
-|fx2desc = [[EXP]] de la cible restaurée
-|fx2magn = 21%
-|fx2pLvl = +1%
-|fx2card = +1%
+|fx2desc = [[MP]] restaurés
+|fx2magn = 22%
+|fx2pLvl = +2%
+|fx2card = 
 
-|fx3desc = Temps d'incantation
-|fx3magn = 6s
-|fx3pLvl = -0s
-|fx3card = -0.2s
+|fx3desc = [[EXP]] restaurée
+|fx3magn = 21%
+|fx3pLvl = +1%
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -58,18 +58,24 @@
 | 5mp = 295
 
 <!-- effets cumulés par niveau -->
-|0fx1 = [[HP]] et [[MP]] de la cible restaurés
+|0fx1 = [[HP]] restaurés
 |1fx1 = 22%
 |2fx1 = 24%
 |3fx1 = 26%
 |4fx1 = 28%
 |5fx1 = 30%
-|0fx2 = [[EXP]] de la cible restaurée
-|1fx2 = 21%
-|2fx2 = 22%
-|3fx2 = 23%
-|4fx2 = 24%
-|5fx2 = 25%
+|0fx2 = [[MP]] restaurés
+|1fx2 = 22%
+|2fx2 = 24%
+|3fx2 = 26%
+|4fx2 = 28%
+|5fx2 = 30%
+|0fx3 = [[EXP]] restaurée
+|1fx3 = 21%
+|2fx3 = 22%
+|3fx3 = 23%
+|4fx3 = 24%
+|5fx3 = 25%
 
 <!-- prérequis par classe -->
 |preSkill.Druide = [[Sorcellerie de l'Ame]] Lv1

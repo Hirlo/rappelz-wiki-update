@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Garde Défensive<God of fight(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait Magique#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitalité, le Max HP et la Menace.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 1 MP
+|fx1magn = 2 MP
 |fx1pLvl = +1 MP
 |fx1card = 
 
@@ -53,9 +53,9 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 1 MP
-|2fx1 = 2 MP
-|3fx1 = 3 MP
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
 |0fx2 = Augmente [[HP Max]] de
 |1fx2 = 40%
 |2fx2 = 70%

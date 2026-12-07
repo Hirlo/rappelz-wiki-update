@@ -19,17 +19,12 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Provocation Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2> <BR><size:10><#ffffff><OFFSET:44>Sort d'attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque un monstre dans le but d'augmenter votre niveau de menace contre la cible, tout en augmentant vos propres HP max.<size:6><#ffffff><BR><BR><size:10><#ffffcc><#ffffff><BR><size:6><size:10><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Provocation Lv#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2> <BR><size:10><#ffffff><OFFSET:44>Sort d'attaque#@detail@#<BR><size:6><BR><size:10><#ffffcc>Provoque un monstre dans le but d'augmenter votre niveau de menace contre la cible, tout en augmentant vos propres HP max.<size:6><#ffffff><BR><BR><size:10><#ffffcc><#ffffff><BR><size:6><size:10><BR>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmentation permanente de la menace
-|fx1magn = +800
-|fx1pLvl = +800
-|fx1card = +216
-
-|fx2desc = Augmentation temporaire de la menace
-|fx2magn = +110K
-|fx2pLvl = +10K
-|fx2card = +0
+|fx1desc = Coût d'entretien (MP) par tick
+|fx1magn = 75 MP
+|fx1pLvl = -5 MP
+|fx1card = -0.9 MP
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,20 +63,17 @@
 |10mp = 100
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmentation permanente de la menace
-|1fx1 = 800
-|2fx1 = 1600
-|3fx1 = 2400
-|4fx1 = 3200
-|5fx1 = 4000
-|6fx1 = 4800
-|0fx2 = Augmentation temporaire de la menace
-|1fx2 = 110K
-|2fx2 = 120K
-|3fx2 = 130K
-|4fx2 = 140K
-|5fx2 = 150K
-|6fx2 = 160K
+|0fx1 = Coût d'entretien (MP) par tick
+|1fx1 = 75 MP
+|2fx1 = 70 MP
+|3fx1 = 65 MP
+|4fx1 = 60 MP
+|5fx1 = 55 MP
+|6fx1 = 50 MP
+|7fx1 = 45 MP
+|8fx1 = 40 MP
+|9fx1 = 35 MP
+|10fx1 = 30 MP
 
 <!-- prérequis par classe -->
 |preSkill.Chevalier = 

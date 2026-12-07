@@ -21,15 +21,20 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Aura de Protection<Archmage(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Eau#@detail@#<BR><size:6><BR><size:10><#ffffcc>Immunise temporairement les membres de votre groupe à portée contre les attaques physiques.<br>Ne protège pas des dégâts sur le temps.<Change to higher level skill><#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Durée
-|fx1magn = 5s
+|fx1desc = Réduction des dégâts reçus
+|fx1magn = 100%
 |fx1pLvl = +0
-|fx1card = +0.3s
+|fx1card = 
 
-|fx2desc = Temps de recharge
-|fx2magn = 5min
+|fx2desc = Durée
+|fx2magn = 5s
 |fx2pLvl = +0
-|fx2card = -3.0%
+|fx2card = +0.3s
+
+|fx3desc = Temps de recharge
+|fx3magn = 5min
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -39,6 +44,10 @@
 
 <!-- coût en MP par utilisation -->
 | 1mp = 1230
+
+<!-- effets cumulés par niveau -->
+|0fx1 = Réduction des dégâts reçus
+|1fx1 = 100%
 
 <!-- prérequis par classe -->
 |preSkill.Erudit = [[Formule Soignante]] Lv2

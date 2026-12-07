@@ -19,19 +19,19 @@
 |MPpLvl  = MP +5
 |MPcard  = MP -2
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien Spirituel Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance des incantations et les MP de vos créatures invoquées. Un seul soutien peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien Spirituel Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la puissance des incantations et les MP de vos créatures invoquées. Un seul soutien peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 2.5
-|fx1pLvl = +2.5
-|fx1card = -0
+|fx1magn = 1.25 MP
+|fx1pLvl = +1.25 MP
+|fx1card = 
 
-|fx2desc = Augmente l'[[Att.Mag]] du familier de
+|fx2desc = Augmente [[Att.Mag]] de
 |fx2magn = 5
 |fx2pLvl = +5
 |fx2card = +5
 
-|fx3desc = Augmente les [[MP Max]] du familier de
+|fx3desc = Augmente [[MP Max]] de
 |fx3magn = 30
 |fx3pLvl = +30
 |fx3card = +30
@@ -104,27 +104,27 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 2.5
-|2fx1 = 5
-|3fx1 = 7.5
-|4fx1 = 10
-|5fx1 = 12.5
-|6fx1 = 15
-|7fx1 = 17.5
-|8fx1 = 20
-|9fx1 = 22.5
-|10fx1 = 25
-|11fx1 = 27.5
-|12fx1 = 30
-|13fx1 = 32.5
-|14fx1 = 35
-|15fx1 = 37.5
-|16fx1 = 40
-|17fx1 = 42.5
-|18fx1 = 45
-|19fx1 = 47.5
-|20fx1 = 50
-|0fx2 = Augmente l'[[Att.Mag]] du familier de
+|1fx1 = 1.25 MP
+|2fx1 = 2.5 MP
+|3fx1 = 3.75 MP
+|4fx1 = 5 MP
+|5fx1 = 6.25 MP
+|6fx1 = 7.5 MP
+|7fx1 = 8.75 MP
+|8fx1 = 10 MP
+|9fx1 = 11.25 MP
+|10fx1 = 12.5 MP
+|11fx1 = 13.75 MP
+|12fx1 = 15 MP
+|13fx1 = 16.25 MP
+|14fx1 = 17.5 MP
+|15fx1 = 18.75 MP
+|16fx1 = 20 MP
+|17fx1 = 21.25 MP
+|18fx1 = 22.5 MP
+|19fx1 = 23.75 MP
+|20fx1 = 25 MP
+|0fx2 = Augmente [[Att.Mag]] de
 |1fx2 = 5
 |2fx2 = 10
 |3fx2 = 15
@@ -145,7 +145,7 @@
 |18fx2 = 90
 |19fx2 = 95
 |20fx2 = 100
-|0fx3 = Augmente les [[MP Max]] du familier de
+|0fx3 = Augmente [[MP Max]] de
 |1fx3 = 30
 |2fx3 = 60
 |3fx3 = 90

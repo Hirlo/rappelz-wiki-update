@@ -19,17 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Corruption Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enveloppe la cible d'une énergie néfaste qui lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Corruption Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Incantation d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Enveloppe la cible d'une énergie néfaste qui lui inflige des dégâts sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Dégâts par tick = 5% × [[Att.Mag]] +
-|fx1magn = 34
-|fx1pLvl = +34
-|fx1card = +15
+|fx1desc = Dégâts périodiques / 2s (×)
+|fx1magn = 65%
+|fx1pLvl = +15%
+|fx1card = +25%
 
-|fx2desc = Augmente la menace de
-|fx2magn = 300
-|fx2pLvl = +50
-|fx2card = +0
+|fx2desc = Dégâts périodiques fixes / 2s
+|fx2magn = 60
+|fx2pLvl = +60
+|fx2card = +100
+
+|fx3desc = Temps de recharge
+|fx3magn = 30s
+|fx3pLvl = +nans
+|fx3card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -98,17 +103,48 @@
 |20mp = 415
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Dégâts par tick = 5% × [[Att.Mag]] +
-|1fx1 = 34
-|2fx1 = 68
-|3fx1 = 102
-|4fx1 = 136
-|5fx1 = 170
-|6fx1 = 204
-|7fx1 = 238
-|8fx1 = 272
-|9fx1 = 306
-|10fx1 = 340
+|0fx1 = Dégâts périodiques / 2s (×)
+|1fx1 = 65%
+|2fx1 = 80%
+|3fx1 = 95%
+|4fx1 = 110%
+|5fx1 = 125%
+|6fx1 = 140%
+|7fx1 = 155%
+|8fx1 = 170%
+|9fx1 = 185%
+|10fx1 = 200%
+|11fx1 = 215%
+|12fx1 = 230%
+|13fx1 = 245%
+|14fx1 = 260%
+|15fx1 = 275%
+|16fx1 = 290%
+|17fx1 = 305%
+|18fx1 = 320%
+|19fx1 = 335%
+|20fx1 = 350%
+|0fx2 = Dégâts périodiques fixes / 2s
+|1fx2 = 60
+|2fx2 = 120
+|3fx2 = 180
+|4fx2 = 240
+|5fx2 = 300
+|6fx2 = 360
+|7fx2 = 420
+|8fx2 = 480
+|9fx2 = 540
+|10fx2 = 600
+|11fx2 = 660
+|12fx2 = 720
+|13fx2 = 780
+|14fx2 = 840
+|15fx2 = 900
+|16fx2 = 960
+|17fx2 = 1020
+|18fx2 = 1080
+|19fx2 = 1140
+|20fx2 = 1200
 
 <!-- prérequis par classe -->
 |preSkill.Mage = [[Absorption des MP d'un Cadavre]] Lv1

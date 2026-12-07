@@ -19,27 +19,27 @@
 |MPpLvl  = MP +44
 |MPcard  = MP -20
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Aura Maitresse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une aura puissante autour des créatures de votre groupe qui sont à proximité. Augmente tous les statuts. Un seul bienfait de groupe peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Créature Aura Maitresse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Invoque une aura puissante autour des créatures de votre groupe qui sont à proximité. Augmente tous les statuts. Un seul bienfait de groupe peut être actif à la fois.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 14
-|fx1pLvl = +3
-|fx1card = -0
+|fx1magn = 7 MP
+|fx1pLvl = +1.5 MP
+|fx1card = 
 
-|fx2desc = Augmente Force,Vitalité,Agilité du familier de
-|fx2magn = 22
-|fx2pLvl = +2
-|fx2card = +2
+|fx2desc = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse de
+|fx2magn = 5.4%
+|fx2pLvl = +0.9%
+|fx2card = +0.4%
 
-|fx3desc = Augmente Intelligence,Sagesse,Dextérité du familier de
-|fx3magn = 22
-|fx3pLvl = +2
-|fx3card = +2
+|fx3desc = Augmente Chance de
+|fx3magn = 1.9%
+|fx3pLvl = +0.9%
+|fx3card = +0.4%
 
-|fx4desc = Augmente [[Luck]] du familier de
-|fx4magn = 5.5
-|fx4pLvl = +0.5
-|fx4card = +0.5
+|fx4desc = Augmente Taux régénération MP de
+|fx4magn = 1.8%
+|fx4pLvl = +1.8%
+|fx4card = +0.8%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -58,21 +58,21 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 14
-|2fx1 = 17
-|3fx1 = 20
-|0fx2 = Augmente Force,Vitalité,Agilité du familier de
-|1fx2 = 22
-|2fx2 = 24
-|3fx2 = 26
-|0fx3 = Augmente Intelligence,Sagesse,Dextérité du familier de
-|1fx3 = 22
-|2fx3 = 24
-|3fx3 = 26
-|0fx4 = Augmente [[Luck]] du familier de
-|1fx4 = 5.5
-|2fx4 = 6.0
-|3fx4 = 6.5
+|1fx1 = 7 MP
+|2fx1 = 8.5 MP
+|3fx1 = 10 MP
+|0fx2 = Augmente Force / Vitalité / Dextérité / Agilité / Intelligence / Sagesse de
+|1fx2 = 5.4%
+|2fx2 = 6.3%
+|3fx2 = 7.2%
+|0fx3 = Augmente Chance de
+|1fx3 = 1.9%
+|2fx3 = 2.8%
+|3fx3 = 3.7%
+|0fx4 = Augmente Taux régénération MP de
+|1fx4 = 1.8%
+|2fx4 = 3.6%
+|3fx4 = 5.4%
 
 <!-- prérequis par classe -->
 |preSkill.Cabaliste = [[Contrôle de Créature]] Lv4

@@ -32,7 +32,7 @@
 |fx2card = 
 
 |fx3desc = Réduction des dégâts reçus
-|fx3magn = 3%
+|fx3magn = 13%
 |fx3pLvl = +3%
 |fx3card = 
 
@@ -84,16 +84,16 @@
 |9fx2 = 3.4s
 |10fx2 = 3.4s
 |0fx3 = Réduction des dégâts reçus
-|1fx3 = 3%
-|2fx3 = 6%
-|3fx3 = 9%
-|4fx3 = 12%
-|5fx3 = 15%
-|6fx3 = 18%
-|7fx3 = 21%
-|8fx3 = 24%
-|9fx3 = 27%
-|10fx3 = 30%
+|1fx3 = 13%
+|2fx3 = 16%
+|3fx3 = 19%
+|4fx3 = 22%
+|5fx3 = 25%
+|6fx3 = 28%
+|7fx3 = 31%
+|8fx3 = 34%
+|9fx3 = 37%
+|10fx3 = 40%
 
 <!-- prérequis par classe -->
 |preSkill.Oracle = [[Malice d'Ange]] Lv1

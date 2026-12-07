@@ -19,17 +19,22 @@
 |MPpLvl  = MP +90
 |MPcard  = MP -99
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Caresse de la Déesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure un certain pourcentage des HP des joueurs à proximité et régénère leurs HP sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Caresse de la Déesse Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Restaure un certain pourcentage des HP des joueurs à proximité et régénère leurs HP sur le temps.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Soin du groupe par tick = 6% × [[Att.Mag]] +
-|fx1magn = 520
-|fx1pLvl = +40
-|fx1card = +70
+|fx1desc = Soin HP / 3s ([[Att.Mag]] ×)
+|fx1magn = 20%
+|fx1pLvl = +0
+|fx1card = 
 
-|fx2desc = 
-|fx2magn = 
-|fx2pLvl = 
-|fx2card = 
+|fx2desc = Soin HP fixe / 3s
+|fx2magn = 480 HP
+|fx2pLvl = +80 HP
+|fx2card = +140 HP
+
+|fx3desc = Durée
+|fx3magn = 30s
+|fx3pLvl = +0
+|fx3card = +0.9s
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -71,18 +76,30 @@
 |11mp = 1890
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Soin du groupe par tick = 6% × [[Att.Mag]] +
-|1fx1 = 440
-|2fx1 = 480
-|3fx1 = 520
-|4fx1 = 560
-|5fx1 = 600
-|0fx2 = party's [[HP]] increase par tick = 15%* MAtk +
-|1fx2 = 220
-|2fx2 = 240
-|3fx2 = 260
-|4fx2 = 280
-|5fx2 = 300
+|0fx1 = Soin HP / 3s ([[Att.Mag]] ×)
+|1fx1 = 20%
+|2fx1 = 20%
+|3fx1 = 20%
+|4fx1 = 20%
+|5fx1 = 20%
+|6fx1 = 20%
+|7fx1 = 20%
+|8fx1 = 20%
+|9fx1 = 20%
+|10fx1 = 20%
+|11fx1 = 20%
+|0fx2 = Soin HP fixe / 3s
+|1fx2 = 480 HP
+|2fx2 = 560 HP
+|3fx2 = 640 HP
+|4fx2 = 720 HP
+|5fx2 = 800 HP
+|6fx2 = 880 HP
+|7fx2 = 960 HP
+|8fx2 = 1040 HP
+|9fx2 = 1120 HP
+|10fx2 = 1200 HP
+|11fx2 = 1280 HP
 
 <!-- prérequis par classe -->
 |preSkill.Prêtre = [[Restauration]] Lv6

@@ -19,14 +19,14 @@
 |MPpLvl  = MP +15
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien de Combat Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque de vos créatures invoquées. Un seul soutien à la fois peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Soutien de Combat Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait de Feu#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Rapidité d'Attaque de vos créatures invoquées. Un seul soutien à la fois peut être actif.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 7
-|fx1pLvl = +3
-|fx1card = -0
+|fx1magn = 5 MP
+|fx1pLvl = +4 MP
+|fx1card = 
 
-|fx2desc = Augmente Vitesse d'attaque du familier de
+|fx2desc = Augmente Vitesse d'attaque de
 |fx2magn = 7%
 |fx2pLvl = +1%
 |fx2card = +0.4%
@@ -57,13 +57,13 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 10
-|2fx1 = 18
-|3fx1 = 26
-|4fx1 = 34
-|5fx1 = 42
-|6fx1 = 50
-|0fx2 = Augmente Vitesse d'attaque du familier de
+|1fx1 = 5 MP
+|2fx1 = 9 MP
+|3fx1 = 13 MP
+|4fx1 = 17 MP
+|5fx1 = 21 MP
+|6fx1 = 25 MP
+|0fx2 = Augmente Vitesse d'attaque de
 |1fx2 = 7%
 |2fx2 = 8%
 |3fx2 = 9%

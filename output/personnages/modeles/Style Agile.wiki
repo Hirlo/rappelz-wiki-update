@@ -19,32 +19,22 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style Agile Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse de Déplacement, l'Esquive et la Rapidité d'Attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style Agile Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Vent#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitesse de Déplacement, l'Esquive et la Rapidité d'Attaque.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 13
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 13 MP
+|fx1pLvl = +2 MP
+|fx1card = 
 
-|fx2desc = Augmente la vitesse de déplacement de
-|fx2magn = 6%
-|fx2pLvl = +1%
-|fx2card = +0
+|fx2desc = Augmente Esquive / Résistance Magique de
+|fx2magn = 0.5%
+|fx2pLvl = +0.5%
+|fx2card = +0.5%
 
-|fx3desc = Augmente l'esquive de
-|fx3magn = 6%
-|fx3pLvl = +1%
-|fx3card = +0
-
-|fx4desc = Réduit [[Att.Phys]] de
-|fx4magn = 3.5%
-|fx4pLvl = +0.5%
-|fx4card = +0
-
-|fx5desc = Temps de recharge
-|fx5magn = 20s
-|fx5pLvl = -0s
-|fx5card = -1s
+|fx3desc = Temps de recharge
+|fx3magn = 20s
+|fx3pLvl = +0
+|fx3card = -5.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -81,29 +71,25 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 13
-|2fx1 = 15
-|3fx1 = 17
-|4fx1 = 19
-|5fx1 = 21
-|0fx2 = Augmente la vitesse de déplacement de
-|1fx2 = 6%
-|2fx2 = 7%
-|3fx2 = 8%
-|4fx2 = 9%
-|5fx2 = 10%
-|0fx3 = Augmente l'esquive de
-|1fx3 = 6%
-|2fx3 = 7%
-|3fx3 = 8%
-|4fx3 = 9%
-|5fx3 = 10%
-|0fx4 = Réduit [[Att.Phys]] de
-|1fx4 = 3.5%
-|2fx4 = 4.0%
-|3fx4 = 4.5%
-|4fx4 = 5.0%
-|5fx4 = 5.5%
+|1fx1 = 13 MP
+|2fx1 = 15 MP
+|3fx1 = 17 MP
+|4fx1 = 19 MP
+|5fx1 = 21 MP
+|6fx1 = 23 MP
+|7fx1 = 25 MP
+|8fx1 = 27 MP
+|9fx1 = 29 MP
+|0fx2 = Augmente Esquive / Résistance Magique de
+|1fx2 = 0.5%
+|2fx2 = 1%
+|3fx2 = 1.5%
+|4fx2 = 2%
+|5fx2 = 2.5%
+|6fx2 = 3%
+|7fx2 = 3.5%
+|8fx2 = 4%
+|9fx2 = 4.5%
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Expert de l'Arbalète]] Lv6

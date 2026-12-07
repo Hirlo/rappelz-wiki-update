@@ -19,19 +19,19 @@
 |MPpLvl  = MP +29
 |MPcard  = MP -17
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pacte d'Outre-tombe Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe et vous transmet une partie de la force et de la vitalité de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Pacte d'Outre-tombe Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe et vous transmet une partie de la force et de la vitalité de vos créatures.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 8
-|fx1pLvl = +3
-|fx1card = -0
+|fx1magn = 4 MP
+|fx1pLvl = +1.5 MP
+|fx1card = 
 
-|fx2desc = Augmente Force et Vitalité du lanceur de
+|fx2desc = Augmente Force de
 |fx2magn = 21%
 |fx2pLvl = +1%
 |fx2card = +1%
 
-|fx3desc = Réduit Force et Vitalité du familier de
+|fx3desc = Augmente Vitalité de
 |fx3magn = 21%
 |fx3pLvl = +1%
 |fx3card = +1%
@@ -71,23 +71,35 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 8
-|2fx1 = 11
-|3fx1 = 14
-|4fx1 = 17
-|5fx1 = 20
-|0fx2 = Augmente Force et Vitalité du lanceur de
+|1fx1 = 4 MP
+|2fx1 = 5.5 MP
+|3fx1 = 7 MP
+|4fx1 = 8.5 MP
+|5fx1 = 10 MP
+|6fx1 = 11.5 MP
+|7fx1 = 13 MP
+|8fx1 = 14.5 MP
+|9fx1 = 16 MP
+|0fx2 = Augmente Force de
 |1fx2 = 21%
 |2fx2 = 22%
 |3fx2 = 23%
 |4fx2 = 24%
 |5fx2 = 25%
-|0fx3 = Réduit Force et Vitalité du familier de
+|6fx2 = 26%
+|7fx2 = 27%
+|8fx2 = 28%
+|9fx2 = 29%
+|0fx3 = Augmente Vitalité de
 |1fx3 = 21%
 |2fx3 = 22%
 |3fx3 = 23%
 |4fx3 = 24%
 |5fx3 = 25%
+|6fx3 = 26%
+|7fx3 = 27%
+|8fx3 = 28%
+|9fx3 = 29%
 
 <!-- prérequis par classe -->
 |preSkill.Cabaliste = [[Double Fureur]] Lv1

@@ -22,7 +22,7 @@
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Unité d'Agilité Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait d'Air#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente votre Intelligence et celui de votre créature.<br>Ne peut être utilisé avec Unité de Dextérité.<BR><size:6><BR><size:10><#ffffcc>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 1 MP
+|fx1magn = 2 MP
 |fx1pLvl = +1 MP
 |fx1card = 
 
@@ -69,16 +69,16 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 1 MP
-|2fx1 = 2 MP
-|3fx1 = 3 MP
-|4fx1 = 4 MP
-|5fx1 = 5 MP
-|6fx1 = 6 MP
-|7fx1 = 7 MP
-|8fx1 = 8 MP
-|9fx1 = 9 MP
-|10fx1 = 10 MP
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
 |0fx2 = Augmente Dextérité de
 |1fx2 = 3%
 |2fx2 = 6%

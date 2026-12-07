@@ -19,37 +19,27 @@
 |MPpLvl  = MP +20
 |MPcard  = MP -12
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style du Crépuscule Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de l'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitalité et le max HP, mais diminue la Dextérité et l'Agilité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Style du Crépuscule Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de l'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitalité et le max HP, mais diminue la Dextérité et l'Agilité.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 13
-|fx1pLvl = +2
-|fx1card = -0
+|fx1magn = 13 MP
+|fx1pLvl = +2 MP
+|fx1card = 
 
-|fx2desc = Augmente Vitesse d'incantation de
-|fx2magn = 5%
-|fx2pLvl = +2%
-|fx2card = +0
+|fx2desc = Augmente Vitalité / [[HP Max]] de
+|fx2magn = 16%
+|fx2pLvl = +1%
+|fx2card = +1%
 
-|fx3desc = Augmente Précision de
-|fx3magn = 6%
+|fx3desc = Réduit Dextérité / Agilité de
+|fx3magn = 31%
 |fx3pLvl = +1%
-|fx3card = +0
+|fx3card = +1%
 
-|fx4desc = Réduit menace de
-|fx4magn = 30%
-|fx4pLvl = +30%
-|fx4card = +0
-
-|fx5desc = Réduit [[HP Max]] de
-|fx5magn = 2.5%
-|fx5pLvl = -0.5%
-|fx5card = -0
-
-|fx6desc = Temps de recharge
-|fx6magn = 20s
-|fx6pLvl = -0s
-|fx6card = -1s
+|fx4desc = Temps de recharge
+|fx4magn = 20s
+|fx4pLvl = +0
+|fx4card = -5.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -86,35 +76,35 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 13
-|2fx1 = 15
-|3fx1 = 17
-|4fx1 = 19
-|5fx1 = 21
-|0fx2 = Augmente Vitesse d'incantation de
-|1fx2 = 5%
-|2fx2 = 7%
-|3fx2 = 9%
-|4fx2 = 11%
-|5fx2 = 13%
-|0fx3 = Augmente Précision de
-|1fx3 = 6%
-|2fx3 = 7%
-|3fx3 = 8%
-|4fx3 = 9%
-|5fx3 = 10%
-|0fx4 = Réduit menace de
-|1fx4 = 30%
-|2fx4 = 60%
-|3fx4 = 90%
-|4fx4 = 120%
-|5fx4 = 150%
-|0fx5 = Réduit [[HP Max]] de
-|1fx5 = 2.5%
-|2fx5 = 2.0%
-|3fx5 = 1.5%
-|4fx5 = 1.0%
-|5fx5 = 0.5%
+|1fx1 = 13 MP
+|2fx1 = 15 MP
+|3fx1 = 17 MP
+|4fx1 = 19 MP
+|5fx1 = 21 MP
+|6fx1 = 23 MP
+|7fx1 = 25 MP
+|8fx1 = 27 MP
+|9fx1 = 29 MP
+|0fx2 = Augmente Vitalité / [[HP Max]] de
+|1fx2 = 16%
+|2fx2 = 17%
+|3fx2 = 18%
+|4fx2 = 19%
+|5fx2 = 20%
+|6fx2 = 21%
+|7fx2 = 22%
+|8fx2 = 23%
+|9fx2 = 24%
+|0fx3 = Réduit Dextérité / Agilité de
+|1fx3 = 31%
+|2fx3 = 32%
+|3fx3 = 33%
+|4fx3 = 34%
+|5fx3 = 35%
+|6fx3 = 36%
+|7fx3 = 37%
+|8fx3 = 38%
+|9fx3 = 39%
 
 <!-- prérequis par classe -->
 |preSkill.Traqueur = [[Expert de l'Arbalète]] Lv6

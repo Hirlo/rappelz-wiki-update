@@ -19,9 +19,9 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Assagissement de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente d'un certain % le Max MP des créatures.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Assagissement de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente d'un certain % le Max MP des créatures.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente les [[MP Max]] du familier de
+|fx1desc = Augmente [[MP Max]] du familier de
 |fx1magn = 6%
 |fx1pLvl = +6%
 |fx1card = 
@@ -41,7 +41,7 @@
 | 5jp = 28800
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente les [[MP Max]] du familier de
+|0fx1 = Augmente [[MP Max]] du familier de
 |1fx1 = 6%
 |2fx1 = 12%
 |3fx1 = 18%

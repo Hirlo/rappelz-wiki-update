@@ -19,12 +19,12 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -6
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise 5 spiracles afin de brièvement réduire une partie des dégâts reçus.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Bouclier de Spiracles Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Auto-Bienfait de Lumière#@detail@#<BR><size:6><BR><size:10><#ffffcc>Utilise 5 spiracles afin de brièvement réduire une partie des dégâts reçus.<#ffffff><BR><size:6><BR><size:10>Nécessite : Bouclier<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Réduit les dégâts subis de
-|fx1magn = 53%
-|fx1pLvl = +3%
-|fx1card = 0
+|fx1desc = Réduction des dégâts reçus
+|fx1magn = 2%
+|fx1pLvl = +2%
+|fx1card = 
 
 |fx2desc = Durée
 |fx2magn = 10s
@@ -33,8 +33,8 @@
 
 |fx3desc = Temps de recharge
 |fx3magn = 5min
-|fx3pLvl = -0s
-|fx3card = -18s
+|fx3pLvl = +0
+|fx3card = -3.0%
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -70,12 +70,16 @@
 | 9mp = 140
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Réduit les dégâts subis de
-|1fx1 = 53%
-|2fx1 = 56%
-|3fx1 = 59%
-|4fx1 = 62%
-|5fx1 = 65%
+|0fx1 = Réduction des dégâts reçus
+|1fx1 = 2%
+|2fx1 = 4%
+|3fx1 = 6%
+|4fx1 = 8%
+|5fx1 = 10%
+|6fx1 = 12%
+|7fx1 = 14%
+|8fx1 = 16%
+|9fx1 = 18%
 
 <!-- prérequis par classe -->
 |preSkill.Sagittaire = [[Spiracles de Vitalité]] Lv4

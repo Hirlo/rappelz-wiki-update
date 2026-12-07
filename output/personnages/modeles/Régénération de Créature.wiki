@@ -19,17 +19,12 @@
 |MPpLvl  = 
 |MPcard  = 
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Régénération de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la restauration des HP-MP de vos créatures.<#ffffff><BR><size:6><BR><size:10> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Régénération de Créature Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la restauration des HP-MP de vos créatures.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Récupération HP du familier de
+|fx1desc = Augmente Régénération HP du familier de
 |fx1magn = 10%
 |fx1pLvl = +10%
 |fx1card = 
-
-|fx2desc = Augmente [[MP.Recov]] du familier de
-|fx2magn = 10%
-|fx2pLvl = +10%
-|fx2card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -56,7 +51,7 @@
 |10jp = 289000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Récupération HP du familier de
+|0fx1 = Augmente Régénération HP du familier de
 |1fx1 = 10%
 |2fx1 = 20%
 |3fx1 = 30%
@@ -67,17 +62,6 @@
 |8fx1 = 80%
 |9fx1 = 90%
 |10fx1 = 100%
-|0fx2 = Augmente [[MP.Recov]] du familier de
-|1fx2 = 10%
-|2fx2 = 20%
-|3fx2 = 30%
-|4fx2 = 40%
-|5fx2 = 50%
-|6fx2 = 60%
-|7fx2 = 70%
-|8fx2 = 80%
-|9fx2 = 90%
-|10fx2 = 100%
 
 <!-- prérequis par classe -->
 |preSkill.Charmeur = [[Assagissement de Créature]] Lv1

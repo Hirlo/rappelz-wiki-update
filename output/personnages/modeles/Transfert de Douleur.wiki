@@ -19,17 +19,12 @@
 |MPpLvl  = MP +10
 |MPcard  = MP -3
 
-<!-- Source effets: wiki_us_2026-05-09 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Transfert de Douleur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet à la créature de l'utilisateur de recevoir les dégâts à sa place. Draine continuellement des MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Transfert de Douleur Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait#@detail@#<BR><size:6><BR><size:10><#ffffcc>Permet à la créature de l'utilisateur de recevoir les dégâts à sa place. Draine continuellement des MP pour la durée du bienfait.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
 |fx1desc = Coût d'entretien (MP) par tick
-|fx1magn = 4
-|fx1pLvl = +2
-|fx1card = 0
-
-|fx2desc = Dégâts reçus transférés au familier
-|fx2magn = 17%
-|fx2pLvl = +2%
-|fx2card = +1%
+|fx1magn = 2 MP
+|fx1pLvl = +1 MP
+|fx1card = 
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -87,33 +82,22 @@
 
 <!-- effets cumulés par niveau -->
 |0fx1 = Coût d'entretien (MP) par tick
-|1fx1 = 2
-|2fx1 = 3
-|3fx1 = 4
-|4fx1 = 5
-|5fx1 = 6
-|6fx1 = 7
-|7fx1 = 8
-|8fx1 = 9
-|9fx1 = 10
-|10fx1 = 11
-|11fx1 = 12
-|12fx1 = 13
-|13fx1 = 14
-|14fx1 = 15
-|15fx1 = 16
-|16fx1 = 17
-|0fx2 = Dégâts reçus transférés au familier
-|1fx2 = 17%
-|2fx2 = 19%
-|3fx2 = 21%
-|4fx2 = 23%
-|5fx2 = 25%
-|6fx2 = 27%
-|7fx2 = 29%
-|8fx2 = 31%
-|9fx2 = 33%
-|10fx2 = 35%
+|1fx1 = 2 MP
+|2fx1 = 3 MP
+|3fx1 = 4 MP
+|4fx1 = 5 MP
+|5fx1 = 6 MP
+|6fx1 = 7 MP
+|7fx1 = 8 MP
+|8fx1 = 9 MP
+|9fx1 = 10 MP
+|10fx1 = 11 MP
+|11fx1 = 12 MP
+|12fx1 = 13 MP
+|13fx1 = 14 MP
+|14fx1 = 15 MP
+|15fx1 = 16 MP
+|16fx1 = 17 MP
 
 <!-- prérequis par classe -->
 |preSkill.Charmeur = [[Contrôle de Créature]] Lv2

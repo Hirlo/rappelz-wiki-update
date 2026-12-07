@@ -19,17 +19,12 @@
 |MPpLvl  = MP +56
 |MPcard  = MP -8
 
-<!-- Source effets: wiki_us_2026-05-08 | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de HP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe une partie des HP de la créature ciblée pour restaurer vos HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
+<!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Extraction de HP Niv.#@level@#<BR><size:6><BR><size:10>#@attribute_icon@#<OFFSET:44>MP #@mp@# <#17f39c>#@decrease_mp@#<#ffffff><OFFSET:200>Invocation : #@casting_time@# <#17f39c>#@decrease_casting_time@#<BR><size:2><BR><size:10><#ffffff><OFFSET:44>Bienfait d'Ombre#@detail@#<BR><size:6><BR><size:10><#ffffcc>Absorbe une partie des HP de la créature ciblée pour restaurer vos HP.<#ffffff><BR><size:6><BR><size:10>#@cooltime@#<#17f39c>#@decrease_cooltime@#<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[HP]] du lanceur de
+|fx1desc = Restauration [[HP]]
 |fx1magn = 88
 |fx1pLvl = +56
 |fx1card = +35
-
-|fx2desc = Réduit [[HP]] du familier de
-|fx2magn = 88
-|fx2pLvl = +56
-|fx2card = +35
 
 <!-- niveaux de compétence -->
 | 1lv = 1
@@ -68,7 +63,7 @@
 |10mp = 592
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[HP]] du lanceur de
+|0fx1 = Restauration [[HP]]
 |1fx1 = 88
 |2fx1 = 144
 |3fx1 = 200
@@ -79,17 +74,6 @@
 |8fx1 = 480
 |9fx1 = 536
 |10fx1 = 592
-|0fx2 = Réduit [[HP]] du familier de
-|1fx2 = 88
-|2fx2 = 144
-|3fx2 = 200
-|4fx2 = 256
-|5fx2 = 312
-|6fx2 = 368
-|7fx2 = 424
-|8fx2 = 480
-|9fx2 = 536
-|10fx2 = 592
 
 <!-- prérequis par classe -->
 |preSkill.Invocateur = [[Griffe du Lion]] Lv1
