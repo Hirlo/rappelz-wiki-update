@@ -21,12 +21,12 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement de la Bête<Beast Master(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Vitalité et la Force de vos créatures.<35%><BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences.<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Force de
+|fx1desc = Augmente Force de la créature (% de Force du maître)
 |fx1magn = 3.5%
 |fx1pLvl = +3.5%
 |fx1card = 
 
-|fx2desc = Augmente Vitalité de
+|fx2desc = Augmente Vitalité de la créature (% de Vitalité du maître)
 |fx2magn = 3.5%
 |fx2pLvl = +3.5%
 |fx2card = 
@@ -56,7 +56,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Force de
+|0fx1 = Augmente Force de la créature (% de Force du maître)
 |1fx1 = 3.5%
 |2fx1 = 7%
 |3fx1 = 10.5%
@@ -67,7 +67,7 @@
 |8fx1 = 28%
 |9fx1 = 31.5%
 |10fx1 = 35%
-|0fx2 = Augmente Vitalité de
+|0fx2 = Augmente Vitalité de la créature (% de Vitalité du maître)
 |1fx2 = 3.5%
 |2fx2 = 7%
 |3fx2 = 10.5%

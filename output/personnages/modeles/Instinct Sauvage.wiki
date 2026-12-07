@@ -21,14 +21,14 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Instinct Sauvage<Night Stalker(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Max HP en fonction de l'Agilité et de la Dextérité du personnage.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[HP Max]] de
-|fx1magn = 4
-|fx1pLvl = +4
+|fx1desc = Augmente [[HP Max]] (% de Dextérité)
+|fx1magn = 400%
+|fx1pLvl = +400%
 |fx1card = 
 
-|fx2desc = Augmente [[HP Max]] de
-|fx2magn = 4
-|fx2pLvl = +4
+|fx2desc = Augmente [[HP Max]] (% de Agilité)
+|fx2magn = 400%
+|fx2pLvl = +400%
 |fx2card = 
 
 <!-- niveaux de compétence -->
@@ -42,14 +42,14 @@
 | 3jp = 1 PT
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[HP Max]] de
-|1fx1 = 4
-|2fx1 = 8
-|3fx1 = 12
-|0fx2 = Augmente [[HP Max]] de
-|1fx2 = 4
-|2fx2 = 8
-|3fx2 = 12
+|0fx1 = Augmente [[HP Max]] (% de Dextérité)
+|1fx1 = 400%
+|2fx1 = 800%
+|3fx1 = 1200%
+|0fx2 = Augmente [[HP Max]] (% de Agilité)
+|1fx2 = 400%
+|2fx2 = 800%
+|3fx2 = 1200%
 
 <!-- prérequis par classe -->
 |preSkill.Prédateur = 

@@ -21,12 +21,12 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Empreinte du Bestiaire<Maestro(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Force et l'Intelligence des créatures invoquées en fonction de vos Statistiques.<25%><#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Force de
+|fx1desc = Augmente Force de la créature (% de Force du maître)
 |fx1magn = 2.5%
 |fx1pLvl = +2.5%
 |fx1card = 
 
-|fx2desc = Augmente Intelligence de
+|fx2desc = Augmente Intelligence de la créature (% de Intelligence du maître)
 |fx2magn = 2.5%
 |fx2pLvl = +2.5%
 |fx2card = 
@@ -56,7 +56,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Force de
+|0fx1 = Augmente Force de la créature (% de Force du maître)
 |1fx1 = 2.5%
 |2fx1 = 5%
 |3fx1 = 7.5%
@@ -67,7 +67,7 @@
 |8fx1 = 20%
 |9fx1 = 22.5%
 |10fx1 = 25%
-|0fx2 = Augmente Intelligence de
+|0fx2 = Augmente Intelligence de la créature (% de Intelligence du maître)
 |1fx2 = 2.5%
 |2fx2 = 5%
 |3fx2 = 7.5%

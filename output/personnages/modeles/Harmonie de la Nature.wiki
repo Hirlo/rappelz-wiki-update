@@ -21,12 +21,12 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Harmonie de la Nature<Great Kahuna(version:7.3)>  Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente la Défense en fonction de votre Attaque et la Défense Magique en fonction de votre Attaque Magique. -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Déf.Phys]] de
+|fx1desc = Augmente [[Déf.Phys]] (% de [[Att.Phys]])
 |fx1magn = 0.5%
 |fx1pLvl = +0.5%
 |fx1card = 
 
-|fx2desc = Augmente [[Déf.Phys]] de
+|fx2desc = Augmente [[Déf.Phys]] (% de [[Att.Mag]])
 |fx2magn = 0.75%
 |fx2pLvl = +0.75%
 |fx2card = 
@@ -56,7 +56,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Déf.Phys]] de
+|0fx1 = Augmente [[Déf.Phys]] (% de [[Att.Phys]])
 |1fx1 = 0.5%
 |2fx1 = 1%
 |3fx1 = 1.5%
@@ -67,7 +67,7 @@
 |8fx1 = 4%
 |9fx1 = 4.5%
 |10fx1 = 5%
-|0fx2 = Augmente [[Déf.Phys]] de
+|0fx2 = Augmente [[Déf.Phys]] (% de [[Att.Mag]])
 |1fx2 = 0.75%
 |2fx2 = 1.5%
 |3fx2 = 2.25%

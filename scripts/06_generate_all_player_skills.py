@@ -330,8 +330,8 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
             val = lv1_val + per_lv * (lv - 1)
             cum[f"{lv}fx{idx}"] = f"{fmt_num(val)}{suf}"
 
-    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022, 32301, 32302) — all slots (0, 3, 6, 9)
-    if et in (3, 4, 10021, 10022, 32301, 32302):
+    # 1. Passive parameter increase / amplify (3, 4, 10021, 10022) — all slots (0, 3, 6, 9)
+    if et in (3, 4, 10021, 10022):
         for offset in (0, 3, 6, 9):
             if offset + 2 >= len(v):
                 break
@@ -343,6 +343,35 @@ def infer_rdb_fx_blocks(skill: dict, state: dict | None, max_lv: int, states_by_
                 plv = v[offset + 2] * mult
                 verb = "Augmente" if lv1 >= 0 else "Réduit"
                 add_block(f"{verb} {stat_name} de", abs(lv1), abs(plv), is_pct=is_amp)
+
+    # 1b. Stat conversion passives (32301 = perso, 32302 = maître -> créature)
+    # Slot A: low mask v[0] (v[1], v[2]) / high mask v[3] (v[4], v[5]), source v[12] / v[13]
+    # Slot B: low mask v[6] (v[7], v[8]) / high mask v[9] (v[10], v[11]), source v[14] / v[15]
+    elif et in (32301, 32302):
+        HIGH_BITMASK_FR = {
+            1 << 28: "Force Critique",
+            1 << 10: "Précision",
+        }
+        pet_lbl = " de la créature" if et == 32302 else ""
+        src_lbl_suf = " du maître" if et == 32302 else ""
+        for dst_lo, b_lo, p_lo, dst_hi, b_hi, p_hi, src_lo, src_hi in (
+            (0, 1, 2, 3, 4, 5, 12, 13),
+            (6, 7, 8, 9, 10, 11, 14, 15),
+        ):
+            dst_name = decode_stat_mask(v[dst_lo])
+            b_val, p_val = v[b_lo], v[p_lo]
+            if not dst_name and v[dst_hi] > 0:
+                dst_name = HIGH_BITMASK_FR.get(int(round(v[dst_hi])), "")
+                b_val, p_val = v[b_hi], v[p_hi]
+            src_name = decode_stat_mask(v[src_lo]) or HIGH_BITMASK_FR.get(int(round(v[src_hi])), "")
+            if dst_name and (abs(b_val) > 1e-6 or abs(p_val) > 1e-6):
+                lv1 = (b_val + p_val) * 100.0
+                plv = p_val * 100.0
+                if src_name:
+                    desc = f"Augmente {dst_name}{pet_lbl} (% de {src_name}{src_lbl_suf})"
+                else:
+                    desc = f"Augmente {dst_name}{pet_lbl} de"
+                add_block(desc, abs(lv1), abs(plv), is_pct=True)
 
     # 2. Weapon Mastery (10001)
     elif et == 10001 and (v[0] > 0 or v[1] > 0):

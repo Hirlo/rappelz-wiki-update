@@ -21,12 +21,12 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Entraînement Poussé<Master Archer(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Attaque en fonction de votre Dextérité.<br>Augmente les Dégâts Pénétrants en fonction de votre Agilité.<#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente [[Att.Phys]] de
+|fx1desc = Augmente [[Att.Phys]] (% de Agilité)
 |fx1magn = 82%
 |fx1pLvl = +2%
 |fx1card = 
 
-|fx2desc = Augmente Vitalité de
+|fx2desc = Augmente Vitalité (% de Agilité)
 |fx2magn = 6%
 |fx2pLvl = +1%
 |fx2card = 
@@ -56,7 +56,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente [[Att.Phys]] de
+|0fx1 = Augmente [[Att.Phys]] (% de Agilité)
 |1fx1 = 82%
 |2fx1 = 84%
 |3fx1 = 86%
@@ -67,7 +67,7 @@
 |8fx1 = 96%
 |9fx1 = 98%
 |10fx1 = 100%
-|0fx2 = Augmente Vitalité de
+|0fx2 = Augmente Vitalité (% de Agilité)
 |1fx2 = 6%
 |2fx2 = 7%
 |3fx2 = 8%

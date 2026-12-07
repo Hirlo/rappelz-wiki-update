@@ -21,7 +21,7 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Lien Sacré<Maestro 9.6> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Force Critique de la créature en fonction de celle de son maître.<BR><size:6><BR><size:10><#ffffcc> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Taux régénération MP de
+|fx1desc = Augmente Force Critique de la créature (% de Force Critique du maître)
 |fx1magn = 15%
 |fx1pLvl = +5%
 |fx1card = 
@@ -39,7 +39,7 @@
 | 4jp = 15997000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Taux régénération MP de
+|0fx1 = Augmente Force Critique de la créature (% de Force Critique du maître)
 |1fx1 = 15%
 |2fx1 = 20%
 |3fx1 = 25%

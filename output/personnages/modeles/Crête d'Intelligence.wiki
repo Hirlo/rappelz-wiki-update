@@ -21,7 +21,7 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Crête d'Intelligence<Gilgamesh(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente l'Intelligence de la créature en fonction de celle de son maître.<30%><#ffffff><BR><size:6><BR><size:10> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Intelligence de
+|fx1desc = Augmente Intelligence de la créature (% de Intelligence du maître)
 |fx1magn = 10%
 |fx1pLvl = +10%
 |fx1card = 
@@ -51,7 +51,7 @@
 |10jp = 36348000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Intelligence de
+|0fx1 = Augmente Intelligence de la créature (% de Intelligence du maître)
 |1fx1 = 10%
 |2fx1 = 20%
 |3fx1 = 30%

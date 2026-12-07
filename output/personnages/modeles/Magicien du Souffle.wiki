@@ -21,12 +21,12 @@
 
 <!-- Source effets: rdb_inferred | Tooltip FR: <#17f39c><B><size:13>#@skill_enhance@#<#ffffff>Magicien du Souffle<Great Kahuna(version:7.3)> Niv.#@level@#<BR><size:6><BR><size:10>Passif#@detail@#<BR><size:6><BR><size:10><#ffffcc>Augmente le Taux de Critique en fonction de votre Chance. Augmente la Précision M. en fonction de votre Précision P.<BR><size:6><BR><size:10><#ffffcc>Cette compétence est affectée par les objets et autres compétences<#ffffff> -->
 <!-- effets incrémentaux -->
-|fx1desc = Augmente Taux critique de
+|fx1desc = Augmente Taux critique (% de Chance)
 |fx1magn = 12%
 |fx1pLvl = +2%
 |fx1card = 
 
-|fx2desc = Augmente Précision Magique de
+|fx2desc = Augmente Précision Magique (% de Précision)
 |fx2magn = 12%
 |fx2pLvl = +2%
 |fx2card = 
@@ -44,12 +44,12 @@
 | 4jp = 56940000
 
 <!-- effets cumulés par niveau -->
-|0fx1 = Augmente Taux critique de
+|0fx1 = Augmente Taux critique (% de Chance)
 |1fx1 = 12%
 |2fx1 = 14%
 |3fx1 = 16%
 |4fx1 = 18%
-|0fx2 = Augmente Précision Magique de
+|0fx2 = Augmente Précision Magique (% de Précision)
 |1fx2 = 12%
 |2fx2 = 14%
 |3fx2 = 16%
