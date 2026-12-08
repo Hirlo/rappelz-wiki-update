@@ -74,4 +74,22 @@ function p.zone(frame)
     return renderTable(rows)
 end
 
+function p.carte(frame)
+    local c = frame.args[1] or frame.args.carte or ""
+    if c == "" then
+        return "''Aucune carte spécifiée.''"
+    end
+    local target = c:match("^Carte:") and c or ("Carte:" .. c)
+    local rows = {}
+    for _, row in ipairs(data) do
+        if row[8] == target then
+            table.insert(rows, row)
+        end
+    end
+    if #rows == 0 then
+        return "''Aucun PNJ recensé pour cette carte.''"
+    end
+    return renderTable(rows)
+end
+
 return p
