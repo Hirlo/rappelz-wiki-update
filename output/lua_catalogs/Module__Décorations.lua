@@ -13,8 +13,7 @@ function p.render(frame)
         table.insert(out, '| style="text-align:center;" | ' .. ic .. " || " .. r.s .. " || " .. r.n .. " || " .. r.st)
     end
     table.insert(out, "|}")
-    return table.concat(out, "
-")
+    return table.concat(out, "\n")
 end
 
 return p
