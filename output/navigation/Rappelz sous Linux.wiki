@@ -63,7 +63,7 @@ Dans '''Propriétés → Général → Options de lancement''', vous pouvez comb
 |-
 | '''Retour bureau (`Alt+Tab`) figé''' || Passez le jeu en mode '''Fenêtré''' ou '''Fenêtré sans bordure''' dans les options graphiques de Rappelz (voir aussi [[Résolution personnalisée]]).
 |-
-| '''Lanceur bloqué ou texte illisible''' || Installez les polices Windows de base dans le préfixe via `protontricks <APPID> corefonts` (paquet ''protontricks'').
+| '''Lanceur bloqué ou texte illisible''' || Installez la police '''Tahoma''' (utilisée par l'interface du jeu) dans le préfixe via <code>protontricks &lt;APPID&gt; tahoma</code> (paquet ''protontricks''). Si besoin, complétez avec <code>corefonts</code>.
 |-
 | '''Anti-triche / GameGuard''' || Assurez-vous d'utiliser une version récente de Proton / GE-Proton ; certains anciens noyaux ou environnements sandboxés (Flatpak sans permissions) peuvent bloquer le lancement.
 |-
