@@ -119,6 +119,16 @@ def collect_equipment_icon_stems() -> list[str]:
             if ic:
                 stems.add(ic)
 
+    # Also include all Combinaisons result items
+    comb_lua = BASE_DIR / "output/lua_catalogs/Module__Combinaisons__data.lua"
+    if comb_lua.exists():
+        name_to_icon = build_name_to_icon()
+        r_names = [n.replace('\\"', '"') for n in re.findall(r'r="((?:[^"\\]|\\.)*)"', comb_lua.read_text(encoding="utf-8"))]
+        for nm in r_names:
+            ic = name_to_icon.get(nm.lower())
+            if ic:
+                stems.add(ic)
+
     return sorted(stems)
 
 
