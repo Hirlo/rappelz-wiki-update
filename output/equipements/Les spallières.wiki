@@ -1,0 +1,4 @@
+{{#invoke:Équipements|spallieres}}
+
+[[Catégorie:Équipements]]
+[[Catégorie:Décorations]]

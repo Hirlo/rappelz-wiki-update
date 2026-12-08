@@ -211,4 +211,42 @@ function p.legendaires(frame)
     return table.concat(out, "\n")
 end
 
+-- {{#invoke:Équipements|spallieres}}
+function p.spallieres(frame)
+    local data = mw.loadData("Module:Équipements/spallieres")
+    local sacs, ailes = {}, {}
+    for _, sp in ipairs(data) do
+        if sp.cat == "ailes" then
+            table.insert(ailes, sp)
+        else
+            table.insert(sacs, sp)
+        end
+    end
+    local out = {
+        "Cette page recense les '''" .. tlen(data) .. " spallières, sacs et ailes dorsales''' de Rappelz avec leurs statistiques et effets spéciaux.",
+        "",
+        "Voir aussi : [[Décorations]] | [[Armures]] | [[Accessoires]]",
+        "",
+    }
+    local function addTable(heading, rows)
+        table.insert(out, "== " .. heading .. " (" .. tlen(rows) .. ") ==")
+        table.insert(out, '{| class="wikitable sortable" style="width:100%;"')
+        table.insert(out, '! class="unsortable" style="width:4%;" | Icône !! style="width:24%;" | Nom !! style="width:36%;" | Statistiques !! style="width:36%;" | Effet spécial')
+        for _, sp in ipairs(rows) do
+            table.insert(out, "|-")
+            table.insert(out,
+                '| style="text-align:center;" | ' .. iconCell(sp.ic)
+                .. " || '''" .. sp.n .. "'''"
+                .. " || " .. sp.st
+                .. " || " .. sp.eff
+            )
+        end
+        table.insert(out, "|}")
+        table.insert(out, "")
+    end
+    addTable("Spallières, sacs et armes dorsales", sacs)
+    addTable("Ailes et plumes dorsales", ailes)
+    return table.concat(out, "\n")
+end
+
 return p

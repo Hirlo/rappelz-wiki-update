@@ -269,6 +269,44 @@ function p.legendaires(frame)
     return table.concat(out, "\n")
 end
 
+-- {{#invoke:Équipements|spallieres}}
+function p.spallieres(frame)
+    local data = mw.loadData("Module:Équipements/spallieres")
+    local sacs, ailes = {}, {}
+    for _, sp in ipairs(data) do
+        if sp.cat == "ailes" then
+            table.insert(ailes, sp)
+        else
+            table.insert(sacs, sp)
+        end
+    end
+    local out = {
+        "Cette page recense les '''" .. tlen(data) .. " spallières, sacs et ailes dorsales''' de Rappelz avec leurs statistiques et effets spéciaux.",
+        "",
+        "Voir aussi : [[Décorations]] | [[Armures]] | [[Accessoires]]",
+        "",
+    }
+    local function addTable(heading, rows)
+        table.insert(out, "== " .. heading .. " (" .. tlen(rows) .. ") ==")
+        table.insert(out, '{| class="wikitable sortable" style="width:100%;"')
+        table.insert(out, '! class="unsortable" style="width:4%;" | Icône !! style="width:24%;" | Nom !! style="width:36%;" | Statistiques !! style="width:36%;" | Effet spécial')
+        for _, sp in ipairs(rows) do
+            table.insert(out, "|-")
+            table.insert(out,
+                '| style="text-align:center;" | ' .. iconCell(sp.ic)
+                .. " || '''" .. sp.n .. "'''"
+                .. " || " .. sp.st
+                .. " || " .. sp.eff
+            )
+        end
+        table.insert(out, "|}")
+        table.insert(out, "")
+    end
+    addTable("Spallières, sacs et armes dorsales", sacs)
+    addTable("Ailes et plumes dorsales", ailes)
+    return table.concat(out, "\n")
+end
+
 return p
 """
 
@@ -581,6 +619,79 @@ def main():
     # Standalone dynamic page Les armes légendaires.wiki
     (OUT_DIR / "Les armes légendaires.wiki").write_text(
         "{{#invoke:Équipements|legendaires}}\n\n[[Catégorie:Armes]]\n[[Catégorie:Équipements]]\n",
+        encoding="utf-8",
+    )
+
+    # 5b. Module:Équipements/spallieres (grp=110, cls=607)
+    sp_seen = {}
+    for i in range(icnt):
+        rec = ibody[i * 352:(i + 1) * 352]
+        code, name_id, itype, grp, icls, set_id, set_part, rank = _struct.unpack_from("<8i", rec, 0)
+        if grp != 110 or icls != 607:
+            continue
+        raw_nm = str_fr.get(name_id, {}).get("value", "")
+        if p18.INTERNAL_TAG_RE.search(raw_nm):
+            continue
+        nm = p18.clean_name(raw_nm)
+        if not nm or nm.startswith(("?", "test", "Test", "DEV", "GM")) or "??" in nm:
+            continue
+        eff_id = _struct.unpack_from("<i", rec, 184)[0]
+        bt = _struct.unpack_from("<4h", rec, 104)
+        bv1 = _struct.unpack_from("<4f", rec, 112)
+        ot = _struct.unpack_from("<4h", rec, 144)
+        ov1 = _struct.unpack_from("<4f", rec, 152)
+        ov2 = _struct.unpack_from("<4f", rec, 168)
+        st_list = []
+        for t, v in zip(bt, bv1):
+            if t > 0 and abs(v) > 1e-4:
+                st_list.append(f"{p15.OPT_TYPE_FR.get(t, f'Stat #{t}')} +{p15.fmt_num(v)}")
+        for t, v1, v2 in zip(ot, ov1, ov2):
+            s_opt = p15.format_opt_bonus(t, v1, v2)
+            if s_opt and not s_opt.startswith("Stat #"):
+                st_list.append(s_opt)
+        st_list += eff_stats.get(eff_id, [])
+
+        raw_effs = effs.get(eff_id, [])
+        clean_effs = []
+        for ef in raw_effs:
+            for part in _re.split(r"\s*/\s*", ef):
+                part = part.strip()
+                if not part:
+                    continue
+                if _re.match(r"^(?:Strength|Dexterity|Wisdom|Intelligence|Vitality|Agility|Luck|HP|MP|P\.Atk|M\.Atk|Decrease|Increase|Cast Spd|Atk Spd|Ignore|Max HP|Max MP)", part, _re.I):
+                    continue
+                if "— ep" in part.lower() or "ep7" in part.lower():
+                    continue
+                clean_effs.append(part)
+        for pn in eff_proc_notes.get(eff_id, []):
+            clean_effs.append(f"''({pn})''")
+
+        st_str = "<br>".join(dict.fromkeys(st_list)) if st_list else "—"
+        eff_str = "<br>".join(dict.fromkeys(clean_effs)) if clean_effs else "—"
+        score = len(st_list) * 2 + (3 if clean_effs else 0) + (1 if eff_id > 0 else 0)
+        cat = "ailes" if any(k in nm.lower() for k in ("aile", "plume", "cape")) else "sacs"
+        key = nm.lower()
+        if key not in sp_seen or score > sp_seen[key]["score"]:
+            sp_seen[key] = {
+                "ic": get_wiki_icon(code),
+                "cat": cat,
+                "n": nm,
+                "st": st_str,
+                "eff": eff_str,
+                "score": score,
+            }
+
+    sp_rows = sorted(sp_seen.values(), key=lambda x: (x["cat"], x["n"].lower()))
+    sp_lines = ["-- Données des spallières, sacs et ailes dorsales de Rappelz", "return {"]
+    for sp in sp_rows:
+        sp_lines.append(
+            f"  {{ic={lua_str(sp['ic'])}, cat={lua_str(sp['cat'])}, n={lua_str(sp['n'])}, "
+            f"st={lua_str(sp['st'])}, eff={lua_str(sp['eff'])}}},"
+        )
+    sp_lines.append("}")
+    (MOD_DIR / "Équipements__spallieres.lua").write_text("\n".join(sp_lines) + "\n", encoding="utf-8")
+    (OUT_DIR / "Les spallières.wiki").write_text(
+        "{{#invoke:Équipements|spallieres}}\n\n[[Catégorie:Équipements]]\n[[Catégorie:Décorations]]\n",
         encoding="utf-8",
     )
 
