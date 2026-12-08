@@ -61,22 +61,27 @@ end
 -- {{#invoke:Bestiaire|donjons}}
 function p.donjons(frame)
     local out = {
-        '{| class="article-table sortable" style="width:100%; font-size:95%;"',
-        '! Donjon / Instance !! Type !! Niveaux des monstres !! Boss principaux'
+        '{| class="article-table sortable" style="width:100%; font-size:93%;"',
+        '! Donjon / Instance !! Type !! Accès / Prérequis !! Niveaux des monstres !! Siège (UTC) & Bienfait !! Boss principaux'
     }
 
     for _, d in ipairs(data.donjons) do
         local sort_lv = string.format('%04d', d.lv_min)
         local lv_txt = (d.lv_min == d.lv_max) and tostring(d.lv_min) or (tostring(d.lv_min) .. '–' .. tostring(d.lv_max))
+        local acces = d.acces or '—'
+        local siege = d.siege or '—'
         out[#out + 1] = '|-'
         out[#out + 1] = '| ' .. d.nom
             .. ' || ' .. d.dtype
+            .. ' || ' .. acces
             .. ' || data-sort-value="' .. sort_lv .. '" style="text-align:center;" | ' .. lv_txt
+            .. ' || ' .. siege
             .. ' || ' .. d.boss
     end
 
     out[#out + 1] = '|}'
-    return table.concat(out, '\n')
+    return table.concat(out, '
+')
 end
 
 return p
