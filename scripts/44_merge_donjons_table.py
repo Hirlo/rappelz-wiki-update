@@ -324,7 +324,7 @@ end"""
 
     new_mod_txt, n2 = re.subn(
         r"-- \{\{#invoke:Bestiaire\|donjons\}\}.*?^end",
-        new_p_donjons,
+        lambda _: new_p_donjons,
         mod_txt,
         count=1,
         flags=re.S | re.M,

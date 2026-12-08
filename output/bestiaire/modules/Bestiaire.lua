@@ -80,8 +80,7 @@ function p.donjons(frame)
     end
 
     out[#out + 1] = '|}'
-    return table.concat(out, '
-')
+    return table.concat(out, '\n')
 end
 
 return p
