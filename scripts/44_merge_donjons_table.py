@@ -297,7 +297,7 @@ def main():
 
     # 2. Mettre à jour Bestiaire.lua (p.donjons avec les 6 colonnes unifiées)
     mod_txt = MOD_LUA.read_text(encoding="utf-8")
-    new_p_donjons = """-- {{#invoke:Bestiaire|donjons}}
+    new_p_donjons = r"""-- {{#invoke:Bestiaire|donjons}}
 function p.donjons(frame)
     local out = {
         '{| class="article-table sortable" style="width:100%; font-size:93%;"',
@@ -319,7 +319,7 @@ function p.donjons(frame)
     end
 
     out[#out + 1] = '|}'
-    return table.concat(out, '\\n')
+    return table.concat(out, '\n')
 end"""
 
     new_mod_txt, n2 = re.subn(
