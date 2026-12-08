@@ -1,0 +1,47 @@
+Les '''altérations d'état''' (aussi appelées ''effets négatifs'', ''débuffs'' ou ''contrôles de foule / CC'') sont des effets temporaires appliqués par les compétences des joueurs, des familiers ou des monstres.
+
+Voir aussi : [[Les Statistiques]] | [[Les compétences]] | [[Les Boss]]
+
+== Contrôles de foule (CC) ==
+{| class="wikitable" style="width:100%;"
+! style="width:20%;" | Altération !! style="width:18%;" | Terme courant !! style="width:62%;" | Effet en combat
+|-
+| '''Étourdissement''' || ''Stun'' || Empêche la cible de se déplacer, d'attaquer et de lancer des compétences pendant la durée de l'effet. Ne se brise pas lorsque la cible subit des dégâts.
+|-
+| '''Endormissement''' || ''Sleep'' || Plonge la cible dans le sommeil (incapable d'agir). L'effet est immédiatement rompu dès que la cible subit des dégâts.
+|-
+| '''Peur''' || ''Fear'' || Force la cible à fuir de manière incontrôlée sans pouvoir attaquer ni lancer de compétences.
+|-
+| '''Pétrification''' || ''Petrify'' || Transforme la cible en pierre : elle ne peut plus agir, mais sa défense augmente souvent ou elle est protégée de certains effets.
+|-
+| '''Enracinement / Immobilisation''' || ''Root / Hold'' || Empêche tout déplacement, mais la cible peut toujours attaquer à portée et utiliser ses compétences.
+|-
+| '''Silence / Sceau''' || ''Silence / Seal'' || Empêche l'utilisation des compétences magiques (ou de toutes les compétences selon le sort), tout en laissant les déplacements et attaques de base possibles.
+|-
+| '''Aveuglement''' || ''Blind'' || Réduit fortement la Précision physique et/ou magique de la cible, augmentant fortement son taux d'échec.
+|-
+| '''Ralentissement''' || ''Slow'' || Réduit la Vitesse de déplacement et/ou la Vitesse d'attaque de la cible.
+|-
+| '''Cauchemar''' || ''Nightmare'' || Endort la cible tout en réduisant sa Défense Magique pendant la durée du sommeil.
+|}
+
+== Dégâts sur la durée (DoT) ==
+{| class="wikitable" style="width:100%;"
+! style="width:20%;" | Altération !! style="width:18%;" | Terme courant !! style="width:62%;" | Effet en combat
+|-
+| '''Poison''' || ''Poison'' || Inflige périodiquement des dégâts (souvent cumulables) toutes les quelques secondes. Peut être dissipé par [[Antidote]] ou [[Guérison du Poison]].
+|-
+| '''Saignement / Plaie ouverte''' || ''Bleed'' || Inflige des dégâts physiques périodiques à la cible.
+|-
+| '''Brûlure / Flammes''' || ''Burn'' || Inflige des dégâts magiques de feu périodiques.
+|-
+| '''Malédiction / Ombre''' || ''Curse / DoT Ombre'' || Inflige des dégâts d'ombre périodiques, souvent accompagnés d'une réduction de défense ou d'attaque.
+|}
+
+== Affaiblissements (Débuffs) ==
+* '''Réduction d'Attaque / Attaque Magique''' : diminue les dégâts infligés par la cible.
+* '''Réduction de Défense / Défense Magique''' : augmente les dégâts subis par la cible (ex. [[Peau Fragile]], [[Esprit en Crise]], [[Atrophie de l'Ombre]]).
+* '''Arrêt de régénération HP / MP''' : bloque temporairement la régénération naturelle de la cible.
+
+[[Catégorie:Guide]]
+[[Catégorie:Compétence]]

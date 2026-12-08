@@ -547,6 +547,71 @@ function p.comparatif(frame)
     return table.concat(out, "\\n")
 end
 
+-- {{#invoke:Créatures|index}}
+function p.index(frame)
+    local skills = mw.loadData("Module:Créatures/skills")
+    local actives, passives, seenA, seenP = {}, {}, {}, {}
+    for _, sk in pairs(skills) do
+        local nm = sk.n or ""
+        if nm ~= "" and not nm:find("^__") then
+            if sk.p == 1 then
+                if not seenP[nm] then
+                    seenP[nm] = true
+                    table.insert(passives, sk)
+                end
+            else
+                if not seenA[nm] then
+                    seenA[nm] = true
+                    table.insert(actives, sk)
+                end
+            end
+        end
+    end
+    table.sort(actives, function(a, b) return a.n < b.n end)
+    table.sort(passives, function(a, b) return a.n < b.n end)
+
+    local total = #actives + #passives
+    local out = {
+        "Index complet des '''" .. total .. " compétences de familiers''' de Rappelz.",
+        "",
+        "* [[Liste des Unités de Familiers]]",
+        "* [[Liste des Compétences de Ceinture]]",
+        "* [[Skill de famille]] (compétences raciales niv. 20 et 120)",
+        "* [[Unités : Reliques et Esprits]] (matrice des familiers spirituels)",
+        "",
+        "== Compétences actives (" .. #actives .. ") ==",
+        '{| class="wikitable sortable" style="width:100%;"',
+        '! class="unsortable" style="width:4%;" | Icône !! style="width:22%;" | Compétence !! style="width:10%;" | Incantation !! style="width:10%;" | Recharge !! style="width:54%;" | Description',
+    }
+    for _, sk in ipairs(actives) do
+        local ic = (sk.ic and sk.ic ~= "") and ("[[Fichier:" .. sk.ic .. "|32px|link=" .. sk.n .. "]]") or "—"
+        table.insert(out, "|-")
+        table.insert(out,
+            '| style="text-align:center;" | ' .. ic
+            .. " || [[" .. sk.n .. "]]"
+            .. ' || style="text-align:center;" | ' .. ((sk.ct and sk.ct ~= "") and sk.ct or "Instantané")
+            .. ' || style="text-align:center;" | ' .. ((sk.cd and sk.cd ~= "") and sk.cd or "—")
+            .. " || " .. (sk.d or "")
+        )
+    end
+    table.insert(out, "|}")
+    table.insert(out, "")
+    table.insert(out, "== Compétences passives (" .. #passives .. ") ==")
+    table.insert(out, '{| class="wikitable sortable" style="width:100%;"')
+    table.insert(out, '! class="unsortable" style="width:4%;" | Icône !! style="width:24%;" | Compétence !! style="width:72%;" | Description')
+    for _, sk in ipairs(passives) do
+        local ic = (sk.ic and sk.ic ~= "") and ("[[Fichier:" .. sk.ic .. "|32px|link=" .. sk.n .. "]]") or "—"
+        table.insert(out, "|-")
+        table.insert(out,
+            '| style="text-align:center;" | ' .. ic
+            .. " || [[" .. sk.n .. "]]"
+            .. " || " .. (sk.d or "")
+        )
+    end
+    table.insert(out, "|}")
+    return table.concat(out, "\\n")
+end
+
 return p
 """.replace("__STADAGE_NOTE__", stadage_note)
 

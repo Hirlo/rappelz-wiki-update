@@ -262,11 +262,29 @@ function p.arbre(frame)
         return "''Arbre de compétences introuvable pour « " .. cname .. " ».''"
     end
 
-    local out = {
-        "== Arbre de compétences — " .. cname .. " ==",
-        "''Cliquez sur une icône de l'arbre pour accéder directement à son résumé ci-dessous, ou cliquez sur son nom pour ouvrir sa fiche complète par niveau.''",
-        "",
-    }
+    -- Class evolution breadcrumb (e.g. Adepte -> Mage -> Sorcier -> Nécromancien)
+    local trail = {}
+    for i = 1, 4 do
+        local jn = a.ch and a.ch[i]
+        if jn and jn ~= "" and jn ~= "none" then
+            local fixed = fixClassName(jn)
+            if fixed == cname then
+                table.insert(trail, "'''" .. fixed .. "'''")
+            else
+                table.insert(trail, "[[" .. fixed .. "]]")
+            end
+        end
+    end
+
+    local out = {}
+    if #trail > 0 then
+        table.insert(out, '<div style="padding:7px 12px; margin-bottom:10px; background:rgba(128,128,128,0.10); border:1px solid rgba(128,128,128,0.28); border-radius:6px; font-size:0.95em;">'
+            .. "'''Évolution de classe :''' " .. table.concat(trail, " → ")
+            .. ' &nbsp;·&nbsp; [[Classes|Toutes les classes]]</div>')
+    end
+    table.insert(out, "== Arbre de compétences — " .. cname .. " ==")
+    table.insert(out, "''Cliquez sur une icône de l'arbre pour accéder directement à son résumé ci-dessous, ou cliquez sur son nom pour ouvrir sa fiche complète par niveau.''")
+    table.insert(out, "")
 
     -- Clickable imagemap preserving the exact 5x9 grid coordinates
     if a.img ~= "" then
