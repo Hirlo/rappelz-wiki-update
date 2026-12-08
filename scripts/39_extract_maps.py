@@ -111,7 +111,7 @@ def build_world_map(mod, by_name) -> dict:
             placed += 1
 
     out_file = OUT_MAPS / "Carte_Monde_Rappelz.jpg"
-    canvas.save(out_file, "JPEG", quality=92, optimize=True)
+    canvas.save(out_file, "JPEG", quality=80, optimize=True, progressive=True)
     print(f"Carte du monde : {out_file.name} ({w}x{h} px, {placed} tuiles, {out_file.stat().st_size // 1024} Ko)")
 
     return {
@@ -178,7 +178,7 @@ def build_city_map(mod, by_name, key: str, title: str, wiki_image: str, tx: int,
     cropped = canvas.crop((cx0, cy0, cx1, cy1))
     cw, ch = cropped.size
     out_file = OUT_MAPS / wiki_image
-    cropped.save(out_file, "JPEG", quality=92, optimize=True)
+    cropped.save(out_file, "JPEG", quality=80, optimize=True, progressive=True)
 
     # Calcul exact des bornes monde correspondant au rectangle recadré
     world_x_min = wx0 + (cx0 * TILE_SIZE) / full_sz
