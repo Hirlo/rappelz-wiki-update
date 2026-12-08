@@ -1,0 +1,110 @@
+{
+  "maps": {
+    "world": {
+      "key": "world",
+      "title": "Monde de Rappelz",
+      "wiki_map_page": "Carte:Monde de Rappelz",
+      "wiki_image": "Carte_Monde_Rappelz.jpg",
+      "width": 1536,
+      "height": 1792,
+      "world_x_min": 80640,
+      "world_x_max": 177408,
+      "world_y_min": 48384,
+      "world_y_max": 161280
+    },
+    "horizon": {
+      "key": "horizon",
+      "title": "Horizon",
+      "wiki_map_page": "Carte:Horizon",
+      "wiki_image": "Carte_Horizon.jpg",
+      "tile_x": 9,
+      "tile_y": 4,
+      "width": 1430,
+      "height": 1113,
+      "world_x_min": 145435.5,
+      "world_x_max": 156696.75,
+      "world_y_min": 71670.375,
+      "world_y_max": 80435.25
+    },
+    "katan": {
+      "key": "katan",
+      "title": "Katan",
+      "wiki_map_page": "Carte:Katan",
+      "wiki_image": "Carte_Katan.jpg",
+      "tile_x": 7,
+      "tile_y": 3,
+      "width": 1064,
+      "height": 1248,
+      "world_x_min": 112903.875,
+      "world_x_max": 121282.875,
+      "world_y_min": 51376.5,
+      "world_y_max": 61204.5
+    },
+    "laksy": {
+      "key": "laksy",
+      "title": "Laksy",
+      "wiki_map_page": "Carte:Laksy",
+      "wiki_image": "Carte_Laksy.jpg",
+      "tile_x": 0,
+      "tile_y": 0,
+      "width": 1024,
+      "height": 1024,
+      "world_x_min": 3953.25,
+      "world_x_max": 12017.25,
+      "world_y_min": 3622.5,
+      "world_y_max": 11686.5
+    },
+    "rondo": {
+      "key": "rondo",
+      "title": "Rondo",
+      "wiki_map_page": "Carte:Rondo",
+      "wiki_image": "Carte_Rondo.jpg",
+      "tile_x": 8,
+      "tile_y": 6,
+      "width": 1639,
+      "height": 1196,
+      "world_x_min": 129024.0,
+      "world_x_max": 141931.125,
+      "world_y_min": 101130.75,
+      "world_y_max": 110549.25
+    },
+    "apprentis": {
+      "key": "apprentis",
+      "title": "Île des Apprentis",
+      "wiki_map_page": "Carte:Île des Apprentis",
+      "wiki_image": "Carte_Ile_des_Apprentis.jpg",
+      "tile_x": 10,
+      "tile_y": 3,
+      "width": 1719,
+      "height": 2048,
+      "world_x_min": 163485.0,
+      "world_x_max": 177022.125,
+      "world_y_min": 48384.0,
+      "world_y_max": 64512.0
+    },
+    "village_cache": {
+      "key": "village_cache",
+      "title": "Village Caché",
+      "wiki_map_page": "Carte:Village Caché",
+      "wiki_image": "Carte_Village_Cache.jpg",
+      "tile_x": 13,
+      "tile_y": 1,
+      "width": 1024,
+      "height": 1024,
+      "world_x_min": 217728.0,
+      "world_x_max": 225792.0,
+      "world_y_min": 16309.125,
+      "world_y_max": 24373.125
+    }
+  },
+  "icons": {
+    "teleporter": "Icone_pnj_teleporteur.png",
+    "merchant": "Icone_pnj_marchand.png",
+    "bank": "Icone_pnj_banquier.png",
+    "craft": "Icone_pnj_forgeron.png",
+    "pet": "Icone_pnj_invocateur.png",
+    "guild_class": "Icone_pnj_guilde.png",
+    "quest_guide": "Icone_pnj_quete.png",
+    "other": "Icone_pnj_autre.png"
+  }
+}

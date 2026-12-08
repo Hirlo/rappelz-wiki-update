@@ -1,0 +1,536 @@
+{
+  "mapImage": "Carte_Katan.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1064,
+      1248
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": false,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "2005",
+      "categoryId": "teleporter",
+      "position": [
+        496.7,
+        864.4
+      ],
+      "popup": {
+        "title": "Asmond",
+        "description": "Téléporteur — Katan (X : 116815, Y : 58184)"
+      }
+    },
+    {
+      "id": "2088",
+      "categoryId": "merchant",
+      "position": [
+        492.1,
+        763.4
+      ],
+      "popup": {
+        "title": "Babas",
+        "description": "Epicier — Katan (X : 116779, Y : 57388)"
+      }
+    },
+    {
+      "id": "2004",
+      "categoryId": "guild_class",
+      "position": [
+        397.5,
+        683.7
+      ],
+      "popup": {
+        "title": "Berze",
+        "description": "Promoteur de Classe — Katan (X : 116034, Y : 56761)"
+      }
+    },
+    {
+      "id": "2016",
+      "categoryId": "teleporter",
+      "position": [
+        568.0,
+        955.9
+      ],
+      "popup": {
+        "title": "Chris",
+        "description": "Téléporteur du Village Caché — Katan (X : 117377, Y : 58904)"
+      }
+    },
+    {
+      "id": "9991",
+      "categoryId": "bank",
+      "position": [
+        414.9,
+        923.2
+      ],
+      "popup": {
+        "title": "Claire",
+        "description": "Commissaire-priseur — Katan (X : 116171, Y : 58647)"
+      }
+    },
+    {
+      "id": "11845",
+      "categoryId": "other",
+      "position": [
+        552.4,
+        953.1
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Katan (X : 117254, Y : 58882)"
+      }
+    },
+    {
+      "id": "2002",
+      "categoryId": "merchant",
+      "position": [
+        298.8,
+        906.2
+      ],
+      "popup": {
+        "title": "Destino",
+        "description": "Marchand d'Armure — Katan (X : 115257, Y : 58513)"
+      }
+    },
+    {
+      "id": "13076",
+      "categoryId": "other",
+      "position": [
+        457.3,
+        790.4
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Katan (X : 116505, Y : 57601)"
+      }
+    },
+    {
+      "id": "2022",
+      "categoryId": "quest_guide",
+      "position": [
+        461.3,
+        851.0
+      ],
+      "popup": {
+        "title": "Firia",
+        "description": "Guide d'Aventure — Katan (X : 116537, Y : 58078)"
+      }
+    },
+    {
+      "id": "2009",
+      "categoryId": "bank",
+      "position": [
+        496.4,
+        770.3
+      ],
+      "popup": {
+        "title": "Hieon",
+        "description": "Banquier — Katan (X : 116813, Y : 57443)"
+      }
+    },
+    {
+      "id": "15128",
+      "categoryId": "quest_guide",
+      "position": [
+        221.0,
+        671.3
+      ],
+      "popup": {
+        "title": "Hirlorwin",
+        "description": "Apprenti Prêtre — Katan (X : 114644, Y : 56663)"
+      }
+    },
+    {
+      "id": "2024",
+      "categoryId": "guild_class",
+      "position": [
+        483.8,
+        849.7
+      ],
+      "popup": {
+        "title": "Ingrid",
+        "description": "Maître de quête — Katan (X : 116714, Y : 58068)"
+      }
+    },
+    {
+      "id": "2017",
+      "categoryId": "teleporter",
+      "position": [
+        383.5,
+        953.6
+      ],
+      "popup": {
+        "title": "Irioso",
+        "description": "Téléporteur — Katan (X : 115924, Y : 58886)"
+      }
+    },
+    {
+      "id": "11777",
+      "categoryId": "quest_guide",
+      "position": [
+        459.1,
+        588.6
+      ],
+      "popup": {
+        "title": "Isla",
+        "description": "Chef de la Garde — Katan (X : 116519, Y : 56012)"
+      }
+    },
+    {
+      "id": "2081",
+      "categoryId": "quest_guide",
+      "position": [
+        254.0,
+        1014.3
+      ],
+      "popup": {
+        "title": "Jen",
+        "description": "Messager du Presbytère — Katan (X : 114904, Y : 59364)"
+      }
+    },
+    {
+      "id": "11406",
+      "categoryId": "other",
+      "position": [
+        643.7,
+        983.3
+      ],
+      "popup": {
+        "title": "Karlik",
+        "description": "Magistère — Katan (X : 117973, Y : 59120)"
+      }
+    },
+    {
+      "id": "2015",
+      "categoryId": "merchant",
+      "position": [
+        532.0,
+        922.6
+      ],
+      "popup": {
+        "title": "Lapis",
+        "description": "Marchand de Laks — Katan (X : 117093, Y : 58642)"
+      }
+    },
+    {
+      "id": "9992",
+      "categoryId": "bank",
+      "position": [
+        457.7,
+        770.2
+      ],
+      "popup": {
+        "title": "Laura",
+        "description": "Commissaire-priseur — Katan (X : 116508, Y : 57442)"
+      }
+    },
+    {
+      "id": "9990",
+      "categoryId": "bank",
+      "position": [
+        547.3,
+        938.6
+      ],
+      "popup": {
+        "title": "Lauren",
+        "description": "Commissaire-priseur — Katan (X : 117214, Y : 58768)"
+      }
+    },
+    {
+      "id": "2007",
+      "categoryId": "merchant",
+      "position": [
+        666.9,
+        916.6
+      ],
+      "popup": {
+        "title": "Lunerteon",
+        "description": "Marchand — Katan (X : 118156, Y : 58595)"
+      }
+    },
+    {
+      "id": "2012",
+      "categoryId": "guild_class",
+      "position": [
+        533.9,
+        673.2
+      ],
+      "popup": {
+        "title": "Léviathan",
+        "description": "Responsable des Guildes — Katan (X : 117108, Y : 56678)"
+      }
+    },
+    {
+      "id": "2085",
+      "categoryId": "craft",
+      "position": [
+        376.1,
+        904.4
+      ],
+      "popup": {
+        "title": "Martine",
+        "description": "Artisan de Pierre d'âme — Katan (X : 115866, Y : 58499)"
+      }
+    },
+    {
+      "id": "2086",
+      "categoryId": "quest_guide",
+      "position": [
+        845.0,
+        220.0
+      ],
+      "popup": {
+        "title": "Marvell",
+        "description": "Guérisseur — Katan (X : 119558, Y : 53109)"
+      }
+    },
+    {
+      "id": "2008",
+      "categoryId": "quest_guide",
+      "position": [
+        474.0,
+        883.0
+      ],
+      "popup": {
+        "title": "Mephist",
+        "description": "Guide — Katan (X : 116637, Y : 58330)"
+      }
+    },
+    {
+      "id": "11633",
+      "categoryId": "other",
+      "position": [
+        462.9,
+        860.6
+      ],
+      "popup": {
+        "title": "Pirque",
+        "description": "Membre du Haut Conseil de Gaïa — Katan (X : 116549, Y : 58154)"
+      }
+    },
+    {
+      "id": "11933",
+      "categoryId": "teleporter",
+      "position": [
+        566.4,
+        974.8
+      ],
+      "popup": {
+        "title": "Poscapo",
+        "description": "Téléporteur — Katan (X : 117364, Y : 59053)"
+      }
+    },
+    {
+      "id": "2003",
+      "categoryId": "craft",
+      "position": [
+        585.7,
+        1027.6
+      ],
+      "popup": {
+        "title": "Pyron",
+        "description": "Forgeron — Katan (X : 117516, Y : 59469)"
+      }
+    },
+    {
+      "id": "2010",
+      "categoryId": "bank",
+      "position": [
+        566.5,
+        901.8
+      ],
+      "popup": {
+        "title": "Riko",
+        "description": "Banquier — Katan (X : 117365, Y : 58478)"
+      }
+    },
+    {
+      "id": "2011",
+      "categoryId": "bank",
+      "position": [
+        393.0,
+        894.8
+      ],
+      "popup": {
+        "title": "Rino",
+        "description": "Banquier — Katan (X : 115999, Y : 58423)"
+      }
+    },
+    {
+      "id": "2001",
+      "categoryId": "pet",
+      "position": [
+        464.7,
+        658.6
+      ],
+      "popup": {
+        "title": "Schweinatz",
+        "description": "Invocateur — Katan (X : 116563, Y : 56563)"
+      }
+    },
+    {
+      "id": "11123",
+      "categoryId": "teleporter",
+      "position": [
+        491.8,
+        777.5
+      ],
+      "popup": {
+        "title": "Siam",
+        "description": "Gardien du Bazar — Katan (X : 116777, Y : 57499)"
+      }
+    },
+    {
+      "id": "15117",
+      "categoryId": "quest_guide",
+      "position": [
+        309.9,
+        975.0
+      ],
+      "popup": {
+        "title": "Sirkka",
+        "description": "Prêtre — Katan (X : 115344, Y : 59055)"
+      }
+    },
+    {
+      "id": "2013",
+      "categoryId": "merchant",
+      "position": [
+        365.9,
+        1020.0
+      ],
+      "popup": {
+        "title": "Soren",
+        "description": "Marchand d'Armes — Katan (X : 115785, Y : 59409)"
+      }
+    },
+    {
+      "id": "10021",
+      "categoryId": "guild_class",
+      "position": [
+        432.7,
+        868.5
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Katan (X : 116311, Y : 58216)"
+      }
+    },
+    {
+      "id": "15074",
+      "categoryId": "craft",
+      "position": [
+        284.1,
+        914.6
+      ],
+      "popup": {
+        "title": "Tarun",
+        "description": "Forgeron — Katan (X : 115141, Y : 58579)"
+      }
+    },
+    {
+      "id": "2087",
+      "categoryId": "merchant",
+      "position": [
+        840.0,
+        219.9
+      ],
+      "popup": {
+        "title": "Tirayne",
+        "description": "Marchand — Katan (X : 119519, Y : 53108)"
+      }
+    },
+    {
+      "id": "11896",
+      "categoryId": "other",
+      "position": [
+        446.9,
+        833.6
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Katan (X : 116423, Y : 57941)"
+      }
+    },
+    {
+      "id": "13082",
+      "categoryId": "teleporter",
+      "position": [
+        532.8,
+        713.8
+      ],
+      "popup": {
+        "title": "de Katan",
+        "description": "Enquêteur Spécial — Katan (X : 117100, Y : 56998)"
+      }
+    },
+    {
+      "id": "11018",
+      "categoryId": "merchant",
+      "position": [
+        446.2,
+        892.6
+      ],
+      "popup": {
+        "title": "de Runes",
+        "description": "Marchand — Katan (X : 116418, Y : 58406)"
+      }
+    }
+  ]
+}

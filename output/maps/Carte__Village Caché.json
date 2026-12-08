@@ -1,0 +1,440 @@
+{
+  "mapImage": "Carte_Village_Cache.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1024,
+      1024
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": false,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "11238",
+      "categoryId": "teleporter",
+      "position": [
+        563.3,
+        490.7
+      ],
+      "popup": {
+        "title": "Aimgie",
+        "description": "Téléporteur — Village Caché (X : 222164, Y : 20173)"
+      }
+    },
+    {
+      "id": "11407",
+      "categoryId": "other",
+      "position": [
+        750.2,
+        481.9
+      ],
+      "popup": {
+        "title": "Brownie",
+        "description": "Magistère — Village Caché (X : 223636, Y : 20104)"
+      }
+    },
+    {
+      "id": "11127",
+      "categoryId": "teleporter",
+      "position": [
+        592.3,
+        412.7
+      ],
+      "popup": {
+        "title": "Burman",
+        "description": "Gardien du Bazar — Village Caché (X : 222392, Y : 19559)"
+      }
+    },
+    {
+      "id": "7025",
+      "categoryId": "other",
+      "position": [
+        611.2,
+        510.7
+      ],
+      "popup": {
+        "title": "Busuzima",
+        "description": "Buff — Village Caché (X : 222541, Y : 20331)"
+      }
+    },
+    {
+      "id": "7022",
+      "categoryId": "quest_guide",
+      "position": [
+        607.9,
+        342.7
+      ],
+      "popup": {
+        "title": "Cane",
+        "description": "Guide d'Aventure — Village Caché (X : 222515, Y : 19008)"
+      }
+    },
+    {
+      "id": "11240",
+      "categoryId": "teleporter",
+      "position": [
+        592.5,
+        644.8
+      ],
+      "popup": {
+        "title": "Corett",
+        "description": "Gardien du Bazar — Village Caché (X : 222394, Y : 21387)"
+      }
+    },
+    {
+      "id": "11746",
+      "categoryId": "other",
+      "position": [
+        607.6,
+        429.4
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Village Caché (X : 222513, Y : 19691)"
+      }
+    },
+    {
+      "id": "7015",
+      "categoryId": "merchant",
+      "position": [
+        411.8,
+        528.0
+      ],
+      "popup": {
+        "title": "Djenn",
+        "description": "Marchand de Laks — Village Caché (X : 220971, Y : 20467)"
+      }
+    },
+    {
+      "id": "7046",
+      "categoryId": "merchant",
+      "position": [
+        637.8,
+        542.7
+      ],
+      "popup": {
+        "title": "Dre",
+        "description": "Marchand d'Accessoires — Village Caché (X : 222751, Y : 20583)"
+      }
+    },
+    {
+      "id": "13080",
+      "categoryId": "other",
+      "position": [
+        597.6,
+        419.7
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Village Caché (X : 222434, Y : 19614)"
+      }
+    },
+    {
+      "id": "11237",
+      "categoryId": "teleporter",
+      "position": [
+        576.9,
+        490.7
+      ],
+      "popup": {
+        "title": "Foxy",
+        "description": "Téléporteur — Village Caché (X : 222271, Y : 20173)"
+      }
+    },
+    {
+      "id": "10001",
+      "categoryId": "bank",
+      "position": [
+        494.0,
+        480.7
+      ],
+      "popup": {
+        "title": "Frat",
+        "description": "Commissaire-priseur — Village Caché (X : 221618, Y : 20095)"
+      }
+    },
+    {
+      "id": "10000",
+      "categoryId": "bank",
+      "position": [
+        528.6,
+        443.7
+      ],
+      "popup": {
+        "title": "Giselle",
+        "description": "Commissaire-priseur — Village Caché (X : 221891, Y : 19803)"
+      }
+    },
+    {
+      "id": "7003",
+      "categoryId": "craft",
+      "position": [
+        413.0,
+        496.9
+      ],
+      "popup": {
+        "title": "Géon",
+        "description": "Forgeron — Village Caché (X : 220980, Y : 20222)"
+      }
+    },
+    {
+      "id": "11936",
+      "categoryId": "teleporter",
+      "position": [
+        606.0,
+        443.0
+      ],
+      "popup": {
+        "title": "Hans",
+        "description": "Téléporteur — Village Caché (X : 222500, Y : 19798)"
+      }
+    },
+    {
+      "id": "7010",
+      "categoryId": "merchant",
+      "position": [
+        634.8,
+        546.5
+      ],
+      "popup": {
+        "title": "Karman",
+        "description": "Esthéticienne — Village Caché (X : 222727, Y : 20613)"
+      }
+    },
+    {
+      "id": "7004",
+      "categoryId": "guild_class",
+      "position": [
+        555.3,
+        680.2
+      ],
+      "popup": {
+        "title": "Kira",
+        "description": "Promoteur de Classe — Village Caché (X : 222101, Y : 21666)"
+      }
+    },
+    {
+      "id": "11595",
+      "categoryId": "other",
+      "position": [
+        459.9,
+        532.2
+      ],
+      "popup": {
+        "title": "LeBuff",
+        "description": "Franck — Village Caché (X : 221350, Y : 20500)"
+      }
+    },
+    {
+      "id": "9999",
+      "categoryId": "bank",
+      "position": [
+        539.4,
+        432.7
+      ],
+      "popup": {
+        "title": "Lini",
+        "description": "Commissaire-priseur — Village Caché (X : 221976, Y : 19717)"
+      }
+    },
+    {
+      "id": "7007",
+      "categoryId": "merchant",
+      "position": [
+        533.2,
+        573.1
+      ],
+      "popup": {
+        "title": "Lukin",
+        "description": "Marchand — Village Caché (X : 221927, Y : 20822)"
+      }
+    },
+    {
+      "id": "7042",
+      "categoryId": "craft",
+      "position": [
+        570.7,
+        553.3
+      ],
+      "popup": {
+        "title": "Nanoa",
+        "description": "Artisan de Pierre d'âme — Village Caché (X : 222222, Y : 20666)"
+      }
+    },
+    {
+      "id": "7001",
+      "categoryId": "pet",
+      "position": [
+        750.1,
+        465.3
+      ],
+      "popup": {
+        "title": "Neville",
+        "description": "Invocateur — Village Caché (X : 223635, Y : 19973)"
+      }
+    },
+    {
+      "id": "11184",
+      "categoryId": "merchant",
+      "position": [
+        529.1,
+        569.0
+      ],
+      "popup": {
+        "title": "Patou",
+        "description": "Marchand de Parchemin — Village Caché (X : 221895, Y : 20790)"
+      }
+    },
+    {
+      "id": "7002",
+      "categoryId": "merchant",
+      "position": [
+        636.2,
+        544.5
+      ],
+      "popup": {
+        "title": "Rahu",
+        "description": "Armurier — Village Caché (X : 222738, Y : 20597)"
+      }
+    },
+    {
+      "id": "7009",
+      "categoryId": "bank",
+      "position": [
+        586.3,
+        405.3
+      ],
+      "popup": {
+        "title": "Socialfaîl",
+        "description": "Banquier — Village Caché (X : 222345, Y : 19501)"
+      }
+    },
+    {
+      "id": "7024",
+      "categoryId": "guild_class",
+      "position": [
+        552.4,
+        414.7
+      ],
+      "popup": {
+        "title": "Syah",
+        "description": "Maître de Quêtes — Village Caché (X : 222078, Y : 19575)"
+      }
+    },
+    {
+      "id": "7008",
+      "categoryId": "quest_guide",
+      "position": [
+        571.3,
+        498.8
+      ],
+      "popup": {
+        "title": "Tammy",
+        "description": "Guide — Village Caché (X : 222227, Y : 20237)"
+      }
+    },
+    {
+      "id": "11239",
+      "categoryId": "bank",
+      "position": [
+        618.4,
+        653.4
+      ],
+      "popup": {
+        "title": "Veid",
+        "description": "Banquier — Village Caché (X : 222598, Y : 21455)"
+      }
+    },
+    {
+      "id": "7044",
+      "categoryId": "merchant",
+      "position": [
+        526.2,
+        511.6
+      ],
+      "popup": {
+        "title": "Yuna",
+        "description": "Epicier — Village Caché (X : 221872, Y : 20338)"
+      }
+    },
+    {
+      "id": "7013",
+      "categoryId": "merchant",
+      "position": [
+        620.4,
+        566.0
+      ],
+      "popup": {
+        "title": "Zeke",
+        "description": "Marchand d'Armes — Village Caché (X : 222614, Y : 20766)"
+      }
+    },
+    {
+      "id": "13086",
+      "categoryId": "teleporter",
+      "position": [
+        723.2,
+        423.1
+      ],
+      "popup": {
+        "title": "du Village Caché",
+        "description": "Enquêteur Spécial — Village Caché (X : 223423, Y : 19641)"
+      }
+    }
+  ]
+}

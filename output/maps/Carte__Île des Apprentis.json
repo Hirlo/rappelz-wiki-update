@@ -1,0 +1,416 @@
+{
+  "mapImage": "Carte_Ile_des_Apprentis.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1719,
+      2048
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": false,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "10041",
+      "categoryId": "quest_guide",
+      "position": [
+        1474.3,
+        1851.6
+      ],
+      "popup": {
+        "title": "Alexia",
+        "description": "Petite — Ville des Apprentis (X : 175095, Y : 62965)"
+      }
+    },
+    {
+      "id": "3012",
+      "categoryId": "quest_guide",
+      "position": [
+        624.4,
+        754.4
+      ],
+      "popup": {
+        "title": "Arocel",
+        "description": "Guide — Ville des Apprentis (X : 168402, Y : 54325)"
+      }
+    },
+    {
+      "id": "3005",
+      "categoryId": "teleporter",
+      "position": [
+        1098.0,
+        464.5
+      ],
+      "popup": {
+        "title": "Authier",
+        "description": "Téléporteur — Ville des Apprentis (X : 172132, Y : 52042)"
+      }
+    },
+    {
+      "id": "3013",
+      "categoryId": "quest_guide",
+      "position": [
+        220.7,
+        149.3
+      ],
+      "popup": {
+        "title": "Canopus",
+        "description": "Guide — Ville des Apprentis (X : 165223, Y : 49560)"
+      }
+    },
+    {
+      "id": "3022",
+      "categoryId": "quest_guide",
+      "position": [
+        1204.8,
+        570.7
+      ],
+      "popup": {
+        "title": "Créa",
+        "description": "Guide d'Aventure — Ville des Apprentis (X : 172973, Y : 52878)"
+      }
+    },
+    {
+      "id": "3019",
+      "categoryId": "guild_class",
+      "position": [
+        1247.2,
+        419.6
+      ],
+      "popup": {
+        "title": "Deneb",
+        "description": "Promoteur de Classe — Ville des Apprentis (X : 173307, Y : 51688)"
+      }
+    },
+    {
+      "id": "3011",
+      "categoryId": "quest_guide",
+      "position": [
+        220.3,
+        516.8
+      ],
+      "popup": {
+        "title": "Eusys",
+        "description": "Guide — Ville des Apprentis (X : 165220, Y : 52454)"
+      }
+    },
+    {
+      "id": "10037",
+      "categoryId": "quest_guide",
+      "position": [
+        1220.7,
+        1543.4
+      ],
+      "popup": {
+        "title": "Fedora",
+        "description": "Capitaine — Ville des Apprentis (X : 173098, Y : 60538)"
+      }
+    },
+    {
+      "id": "3015",
+      "categoryId": "other",
+      "position": [
+        1174.7,
+        506.7
+      ],
+      "popup": {
+        "title": "Gildas",
+        "description": "Entraîneur Intermédiaire — Ville des Apprentis (X : 172736, Y : 52374)"
+      }
+    },
+    {
+      "id": "3026",
+      "categoryId": "merchant",
+      "position": [
+        1050.4,
+        559.1
+      ],
+      "popup": {
+        "title": "Green",
+        "description": "Epicier — Ville des Apprentis (X : 171757, Y : 52787)"
+      }
+    },
+    {
+      "id": "10038",
+      "categoryId": "quest_guide",
+      "position": [
+        1224.9,
+        385.4
+      ],
+      "popup": {
+        "title": "Immaculé",
+        "description": "Apprenti Prêtre — Ville des Apprentis (X : 173131, Y : 51419)"
+      }
+    },
+    {
+      "id": "10036",
+      "categoryId": "quest_guide",
+      "position": [
+        1034.9,
+        816.6
+      ],
+      "popup": {
+        "title": "Isis",
+        "description": "Apprenti — Ville des Apprentis (X : 171635, Y : 54815)"
+      }
+    },
+    {
+      "id": "3018",
+      "categoryId": "merchant",
+      "position": [
+        1190.5,
+        538.7
+      ],
+      "popup": {
+        "title": "Kachua",
+        "description": "Armurier — Ville des Apprentis (X : 172860, Y : 52626)"
+      }
+    },
+    {
+      "id": "3016",
+      "categoryId": "other",
+      "position": [
+        1207.4,
+        1541.2
+      ],
+      "popup": {
+        "title": "Lancelot",
+        "description": "Entraîneur Avancé — Ville des Apprentis (X : 172993, Y : 60521)"
+      }
+    },
+    {
+      "id": "3021",
+      "categoryId": "merchant",
+      "position": [
+        1181.0,
+        434.5
+      ],
+      "popup": {
+        "title": "Liaka",
+        "description": "Marchand d'Armes — Ville des Apprentis (X : 172785, Y : 51806)"
+      }
+    },
+    {
+      "id": "3009",
+      "categoryId": "bank",
+      "position": [
+        1250.4,
+        531.4
+      ],
+      "popup": {
+        "title": "Maniel",
+        "description": "Banquier — Ville des Apprentis (X : 173332, Y : 52569)"
+      }
+    },
+    {
+      "id": "3027",
+      "categoryId": "other",
+      "position": [
+        1213.2,
+        569.4
+      ],
+      "popup": {
+        "title": "Montable",
+        "description": "Ornitho — Ville des Apprentis (X : 173039, Y : 52868)"
+      }
+    },
+    {
+      "id": "10046",
+      "categoryId": "quest_guide",
+      "position": [
+        1499.7,
+        1813.3
+      ],
+      "popup": {
+        "title": "Pont",
+        "description": "Gardien du — Ville des Apprentis (X : 175295, Y : 62664)"
+      }
+    },
+    {
+      "id": "3024",
+      "categoryId": "teleporter",
+      "position": [
+        1111.9,
+        478.5
+      ],
+      "popup": {
+        "title": "Ria",
+        "description": "Téléporteur du Village Caché — Ville des Apprentis (X : 172241, Y : 52152)"
+      }
+    },
+    {
+      "id": "10034",
+      "categoryId": "quest_guide",
+      "position": [
+        891.2,
+        1547.7
+      ],
+      "popup": {
+        "title": "Rubin",
+        "description": "Evêque — Ville des Apprentis (X : 170503, Y : 60572)"
+      }
+    },
+    {
+      "id": "3025",
+      "categoryId": "pet",
+      "position": [
+        1237.5,
+        552.6
+      ],
+      "popup": {
+        "title": "Rudmiyu",
+        "description": "Invocateur — Ville des Apprentis (X : 173230, Y : 52736)"
+      }
+    },
+    {
+      "id": "3023",
+      "categoryId": "merchant",
+      "position": [
+        1190.9,
+        585.5
+      ],
+      "popup": {
+        "title": "Schrire",
+        "description": "Marchand de Laks — Ville des Apprentis (X : 172863, Y : 52995)"
+      }
+    },
+    {
+      "id": "10035",
+      "categoryId": "quest_guide",
+      "position": [
+        891.6,
+        1539.3
+      ],
+      "popup": {
+        "title": "Shull",
+        "description": "Magicien — Ville des Apprentis (X : 170506, Y : 60506)"
+      }
+    },
+    {
+      "id": "3014",
+      "categoryId": "other",
+      "position": [
+        568.9,
+        385.3
+      ],
+      "popup": {
+        "title": "Sistina",
+        "description": "Entraîneur Débutant — Ville des Apprentis (X : 167965, Y : 51418)"
+      }
+    },
+    {
+      "id": "3003",
+      "categoryId": "craft",
+      "position": [
+        1178.5,
+        355.3
+      ],
+      "popup": {
+        "title": "Thanael",
+        "description": "Forgeron — Ville des Apprentis (X : 172766, Y : 51182)"
+      }
+    },
+    {
+      "id": "3020",
+      "categoryId": "other",
+      "position": [
+        1453.0,
+        1281.4
+      ],
+      "popup": {
+        "title": "Tristan",
+        "description": "Entraîneur — Ville des Apprentis (X : 174927, Y : 58475)"
+      }
+    },
+    {
+      "id": "3017",
+      "categoryId": "merchant",
+      "position": [
+        1185.0,
+        403.6
+      ],
+      "popup": {
+        "title": "Zapang",
+        "description": "Marchand — Ville des Apprentis (X : 172817, Y : 51562)"
+      }
+    },
+    {
+      "id": "10039",
+      "categoryId": "quest_guide",
+      "position": [
+        1487.7,
+        1568.0
+      ],
+      "popup": {
+        "title": "l'Embarcadère",
+        "description": "Gardien de — Ville des Apprentis (X : 175201, Y : 60732)"
+      }
+    },
+    {
+      "id": "10040",
+      "categoryId": "quest_guide",
+      "position": [
+        1494.9,
+        1568.5
+      ],
+      "popup": {
+        "title": "l'Embarcadère",
+        "description": "Gardien de — Ville des Apprentis (X : 175257, Y : 60736)"
+      }
+    }
+  ]
+}

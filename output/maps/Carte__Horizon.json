@@ -1,0 +1,524 @@
+{
+  "mapImage": "Carte_Horizon.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1430,
+      1113
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": false,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "11634",
+      "categoryId": "other",
+      "position": [
+        957.8,
+        625.6
+      ],
+      "popup": {
+        "title": "Aeinsae",
+        "description": "Membre du Haut Conseil de Gaïa — Horizon (X : 152978, Y : 76597)"
+      }
+    },
+    {
+      "id": "4013",
+      "categoryId": "merchant",
+      "position": [
+        970.0,
+        512.2
+      ],
+      "popup": {
+        "title": "Albirea",
+        "description": "Marchand d'Armes — Horizon (X : 153074, Y : 75704)"
+      }
+    },
+    {
+      "id": "4001",
+      "categoryId": "pet",
+      "position": [
+        1003.0,
+        547.5
+      ],
+      "popup": {
+        "title": "Aleia",
+        "description": "Invocateur — Horizon (X : 153334, Y : 75982)"
+      }
+    },
+    {
+      "id": "4094",
+      "categoryId": "merchant",
+      "position": [
+        672.1,
+        221.0
+      ],
+      "popup": {
+        "title": "Alunga",
+        "description": "Marchand — Horizon (X : 150728, Y : 73411)"
+      }
+    },
+    {
+      "id": "4093",
+      "categoryId": "quest_guide",
+      "position": [
+        698.9,
+        219.8
+      ],
+      "popup": {
+        "title": "Bétil",
+        "description": "Guérisseur — Horizon (X : 150939, Y : 73401)"
+      }
+    },
+    {
+      "id": "4007",
+      "categoryId": "merchant",
+      "position": [
+        847.4,
+        552.3
+      ],
+      "popup": {
+        "title": "Darby",
+        "description": "Marchand — Horizon (X : 152109, Y : 76020)"
+      }
+    },
+    {
+      "id": "11846",
+      "categoryId": "other",
+      "position": [
+        1007.2,
+        716.4
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Horizon (X : 153367, Y : 77312)"
+      }
+    },
+    {
+      "id": "4081",
+      "categoryId": "merchant",
+      "position": [
+        991.0,
+        640.0
+      ],
+      "popup": {
+        "title": "Elmin",
+        "description": "Marchand — Horizon (X : 153240, Y : 76710)"
+      }
+    },
+    {
+      "id": "4024",
+      "categoryId": "guild_class",
+      "position": [
+        928.3,
+        637.3
+      ],
+      "popup": {
+        "title": "Ewan",
+        "description": "Maître de quête — Horizon (X : 152746, Y : 76689)"
+      }
+    },
+    {
+      "id": "13077",
+      "categoryId": "other",
+      "position": [
+        881.7,
+        748.7
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Horizon (X : 152379, Y : 77566)"
+      }
+    },
+    {
+      "id": "4091",
+      "categoryId": "quest_guide",
+      "position": [
+        873.0,
+        561.0
+      ],
+      "popup": {
+        "title": "Garder",
+        "description": "Directeur d'Union — Horizon (X : 152310, Y : 76088)"
+      }
+    },
+    {
+      "id": "4083",
+      "categoryId": "craft",
+      "position": [
+        934.5,
+        508.9
+      ],
+      "popup": {
+        "title": "Genaron",
+        "description": "Artisan de pierre d'âme — Horizon (X : 152795, Y : 75678)"
+      }
+    },
+    {
+      "id": "15118",
+      "categoryId": "quest_guide",
+      "position": [
+        928.8,
+        620.5
+      ],
+      "popup": {
+        "title": "Holtan",
+        "description": "Archevêque — Horizon (X : 152750, Y : 76557)"
+      }
+    },
+    {
+      "id": "4016",
+      "categoryId": "teleporter",
+      "position": [
+        1006.2,
+        739.6
+      ],
+      "popup": {
+        "title": "Jess",
+        "description": "Téléporteur du Village Caché — Horizon (X : 153359, Y : 77495)"
+      }
+    },
+    {
+      "id": "5085",
+      "categoryId": "quest_guide",
+      "position": [
+        220.6,
+        265.9
+      ],
+      "popup": {
+        "title": "Ken",
+        "description": "Chasseur — Horizon (X : 147173, Y : 73764)"
+      }
+    },
+    {
+      "id": "4004",
+      "categoryId": "guild_class",
+      "position": [
+        1005.4,
+        603.1
+      ],
+      "popup": {
+        "title": "Kyrie",
+        "description": "Promoteur de Classe — Horizon (X : 153353, Y : 76420)"
+      }
+    },
+    {
+      "id": "4015",
+      "categoryId": "merchant",
+      "position": [
+        894.3,
+        769.2
+      ],
+      "popup": {
+        "title": "Lantis",
+        "description": "Marchand de Laks — Horizon (X : 152478, Y : 77728)"
+      }
+    },
+    {
+      "id": "4084",
+      "categoryId": "merchant",
+      "position": [
+        981.8,
+        576.2
+      ],
+      "popup": {
+        "title": "Leeho",
+        "description": "Epicier — Horizon (X : 153167, Y : 76208)"
+      }
+    },
+    {
+      "id": "4002",
+      "categoryId": "merchant",
+      "position": [
+        885.4,
+        512.2
+      ],
+      "popup": {
+        "title": "Libby",
+        "description": "Armurier — Horizon (X : 152408, Y : 75704)"
+      }
+    },
+    {
+      "id": "9988",
+      "categoryId": "bank",
+      "position": [
+        842.9,
+        509.2
+      ],
+      "popup": {
+        "title": "Louise",
+        "description": "Commissaire-priseur — Horizon (X : 152073, Y : 75680)"
+      }
+    },
+    {
+      "id": "4009",
+      "categoryId": "bank",
+      "position": [
+        1015.6,
+        508.8
+      ],
+      "popup": {
+        "title": "Marica",
+        "description": "Banquier — Horizon (X : 153433, Y : 75677)"
+      }
+    },
+    {
+      "id": "4003",
+      "categoryId": "craft",
+      "position": [
+        927.0,
+        509.4
+      ],
+      "popup": {
+        "title": "Mille-Fille",
+        "description": "Forgeron — Horizon (X : 152736, Y : 75682)"
+      }
+    },
+    {
+      "id": "4011",
+      "categoryId": "bank",
+      "position": [
+        834.5,
+        509.2
+      ],
+      "popup": {
+        "title": "Mimilim",
+        "description": "Banquier — Horizon (X : 152007, Y : 75680)"
+      }
+    },
+    {
+      "id": "4012",
+      "categoryId": "guild_class",
+      "position": [
+        846.9,
+        601.9
+      ],
+      "popup": {
+        "title": "Oveli",
+        "description": "Responsable des Guildes — Horizon (X : 152105, Y : 76410)"
+      }
+    },
+    {
+      "id": "11122",
+      "categoryId": "teleporter",
+      "position": [
+        842.0,
+        697.9
+      ],
+      "popup": {
+        "title": "Persian",
+        "description": "Gardien du Bazar — Horizon (X : 152066, Y : 77166)"
+      }
+    },
+    {
+      "id": "15006",
+      "categoryId": "other",
+      "position": [
+        935.2,
+        717.3
+      ],
+      "popup": {
+        "title": "Pierrot",
+        "description": "Sans Nom — Horizon (X : 152800, Y : 77319)"
+      }
+    },
+    {
+      "id": "4005",
+      "categoryId": "teleporter",
+      "position": [
+        1025.7,
+        702.6
+      ],
+      "popup": {
+        "title": "Rivendel",
+        "description": "Téléporteur — Horizon (X : 153513, Y : 77203)"
+      }
+    },
+    {
+      "id": "4010",
+      "categoryId": "bank",
+      "position": [
+        828.6,
+        698.4
+      ],
+      "popup": {
+        "title": "Roswell",
+        "description": "Banquier — Horizon (X : 151961, Y : 77170)"
+      }
+    },
+    {
+      "id": "15127",
+      "categoryId": "other",
+      "position": [
+        1211.0,
+        892.0
+      ],
+      "popup": {
+        "title": "Sagaroth",
+        "description": "Officier — Horizon (X : 154972, Y : 78695)"
+      }
+    },
+    {
+      "id": "4008",
+      "categoryId": "quest_guide",
+      "position": [
+        928.1,
+        696.1
+      ],
+      "popup": {
+        "title": "Sage",
+        "description": "Guide — Horizon (X : 152744, Y : 77152)"
+      }
+    },
+    {
+      "id": "4022",
+      "categoryId": "quest_guide",
+      "position": [
+        965.4,
+        767.7
+      ],
+      "popup": {
+        "title": "Schrire",
+        "description": "Guide d'Aventure — Horizon (X : 153038, Y : 77716)"
+      }
+    },
+    {
+      "id": "11405",
+      "categoryId": "other",
+      "position": [
+        1034.3,
+        602.7
+      ],
+      "popup": {
+        "title": "Sub",
+        "description": "Magistère — Horizon (X : 153581, Y : 76417)"
+      }
+    },
+    {
+      "id": "10020",
+      "categoryId": "guild_class",
+      "position": [
+        926.2,
+        624.3
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Horizon (X : 152729, Y : 76587)"
+      }
+    },
+    {
+      "id": "9987",
+      "categoryId": "bank",
+      "position": [
+        1006.7,
+        511.2
+      ],
+      "popup": {
+        "title": "Tiel",
+        "description": "Commissaire-priseur — Horizon (X : 153363, Y : 75696)"
+      }
+    },
+    {
+      "id": "4098",
+      "categoryId": "teleporter",
+      "position": [
+        842.5,
+        707.1
+      ],
+      "popup": {
+        "title": "Udindel",
+        "description": "Téléporteur — Horizon (X : 152070, Y : 77239)"
+      }
+    },
+    {
+      "id": "11932",
+      "categoryId": "teleporter",
+      "position": [
+        993.6,
+        727.6
+      ],
+      "popup": {
+        "title": "Walson",
+        "description": "Téléporteur — Horizon (X : 153260, Y : 77400)"
+      }
+    },
+    {
+      "id": "13083",
+      "categoryId": "teleporter",
+      "position": [
+        798.2,
+        526.8
+      ],
+      "popup": {
+        "title": "d'Horizon",
+        "description": "Enquêteur Spécial — Horizon (X : 151721, Y : 75819)"
+      }
+    },
+    {
+      "id": "11897",
+      "categoryId": "other",
+      "position": [
+        891.5,
+        627.5
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Horizon (X : 152456, Y : 76612)"
+      }
+    }
+  ]
+}

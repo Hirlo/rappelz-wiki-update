@@ -1,0 +1,3908 @@
+{
+  "mapImage": "Carte_Monde_Rappelz.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1536,
+      1792
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": true,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "1082",
+      "categoryId": "quest_guide",
+      "position": [
+        876.1,
+        1703.6
+      ],
+      "popup": {
+        "title": "Eran",
+        "description": "Garde Forestier — Bois des Fées (X : 135837, Y : 155713)"
+      }
+    },
+    {
+      "id": "1085",
+      "categoryId": "quest_guide",
+      "position": [
+        861.8,
+        1624.4
+      ],
+      "popup": {
+        "title": "Nedlock",
+        "description": "Chercheur — Bois des Fées (X : 134933, Y : 150724)"
+      }
+    },
+    {
+      "id": "1006",
+      "categoryId": "teleporter",
+      "position": [
+        671.5,
+        1426.1
+      ],
+      "popup": {
+        "title": "Audrey",
+        "description": "Téléporteur — Camp d'Entraînement (X : 122943, Y : 138228)"
+      }
+    },
+    {
+      "id": "1084",
+      "categoryId": "quest_guide",
+      "position": [
+        694.7,
+        1358.8
+      ],
+      "popup": {
+        "title": "Crow",
+        "description": "Bûcheron — Camp d'Entraînement (X : 124403, Y : 133988)"
+      }
+    },
+    {
+      "id": "11069",
+      "categoryId": "teleporter",
+      "position": [
+        635.9,
+        1502.1
+      ],
+      "popup": {
+        "title": "Eclaireur",
+        "description": "Espion — Camp d'Entraînement (X : 120703, Y : 143018)"
+      }
+    },
+    {
+      "id": "1089",
+      "categoryId": "merchant",
+      "position": [
+        619.5,
+        1451.9
+      ],
+      "popup": {
+        "title": "June",
+        "description": "Marchand — Camp d'Entraînement (X : 119666, Y : 139856)"
+      }
+    },
+    {
+      "id": "1022",
+      "categoryId": "quest_guide",
+      "position": [
+        667.2,
+        1423.0
+      ],
+      "popup": {
+        "title": "Remire",
+        "description": "Guide d'Aventure — Camp d'Entraînement (X : 122674, Y : 138032)"
+      }
+    },
+    {
+      "id": "1088",
+      "categoryId": "quest_guide",
+      "position": [
+        620.1,
+        1452.0
+      ],
+      "popup": {
+        "title": "Tiner",
+        "description": "Guérisseur — Camp d'Entraînement (X : 119706, Y : 139859)"
+      }
+    },
+    {
+      "id": "15126",
+      "categoryId": "other",
+      "position": [
+        565.1,
+        1473.8
+      ],
+      "popup": {
+        "title": "Wantmytip",
+        "description": "Historien — Camp d'Entraînement (X : 116244, Y : 141235)"
+      }
+    },
+    {
+      "id": "11228",
+      "categoryId": "quest_guide",
+      "position": [
+        729.6,
+        859.4
+      ],
+      "popup": {
+        "title": ", chien de Jucci",
+        "description": "Reinke — Citadelle de Rondo (X : 126606, Y : 102526)"
+      }
+    },
+    {
+      "id": "11202",
+      "categoryId": "quest_guide",
+      "position": [
+        729.5,
+        859.5
+      ],
+      "popup": {
+        "title": ", de la Ferme Rouge",
+        "description": "Jucci — Citadelle de Rondo (X : 126596, Y : 102530)"
+      }
+    },
+    {
+      "id": "15105",
+      "categoryId": "quest_guide",
+      "position": [
+        764.1,
+        956.9
+      ],
+      "popup": {
+        "title": "Ruth",
+        "description": "Messager de Luciad — Citadelle de Rondo (X : 128781, Y : 108667)"
+      }
+    },
+    {
+      "id": "6044",
+      "categoryId": "merchant",
+      "position": [
+        765.1,
+        960.3
+      ],
+      "popup": {
+        "title": "Sam",
+        "description": "Marchand Général — Citadelle de Rondo (X : 128840, Y : 108880)"
+      }
+    },
+    {
+      "id": "6043",
+      "categoryId": "quest_guide",
+      "position": [
+        762.9,
+        962.2
+      ],
+      "popup": {
+        "title": "Sarah",
+        "description": "Guérisseur — Citadelle de Rondo (X : 128700, Y : 109000)"
+      }
+    },
+    {
+      "id": "11192",
+      "categoryId": "quest_guide",
+      "position": [
+        545.4,
+        843.1
+      ],
+      "popup": {
+        "title": "Trishu",
+        "description": "Bûcheron — Citadelle de Rondo (X : 114999, Y : 101498)"
+      }
+    },
+    {
+      "id": "11784",
+      "categoryId": "quest_guide",
+      "position": [
+        848.0,
+        1215.1
+      ],
+      "popup": {
+        "title": "Hira",
+        "description": "Membre de l'Avant-garde — Coral Harrlaih (X : 134063, Y : 124935)"
+      }
+    },
+    {
+      "id": "11783",
+      "categoryId": "quest_guide",
+      "position": [
+        849.3,
+        1216.9
+      ],
+      "popup": {
+        "title": "Jericho",
+        "description": "Membre de l'Avant-garde — Coral Harrlaih (X : 134148, Y : 125049)"
+      }
+    },
+    {
+      "id": "11815",
+      "categoryId": "teleporter",
+      "position": [
+        825.8,
+        1265.0
+      ],
+      "popup": {
+        "title": "Jinsu",
+        "description": "Avant-garde — Coral Harrlaih (X : 132667, Y : 128076)"
+      }
+    },
+    {
+      "id": "11782",
+      "categoryId": "quest_guide",
+      "position": [
+        848.3,
+        1216.5
+      ],
+      "popup": {
+        "title": "Lahomu",
+        "description": "Membre de l'Avant-garde — Coral Harrlaih (X : 134086, Y : 125023)"
+      }
+    },
+    {
+      "id": "11785",
+      "categoryId": "quest_guide",
+      "position": [
+        943.5,
+        1235.0
+      ],
+      "popup": {
+        "title": "Membre des Troupes de la Sorcière",
+        "description": "Wary — Coral Harrlaih (X : 140083, Y : 126191)"
+      }
+    },
+    {
+      "id": "11781",
+      "categoryId": "quest_guide",
+      "position": [
+        848.9,
+        1215.6
+      ],
+      "popup": {
+        "title": "Miele",
+        "description": "Capitaine de l'Avant-garde — Coral Harrlaih (X : 134122, Y : 124966)"
+      }
+    },
+    {
+      "id": "11003",
+      "categoryId": "teleporter",
+      "position": [
+        1069.3,
+        1393.0
+      ],
+      "popup": {
+        "title": "Gale",
+        "description": "Chasseur d'Elite — Côte Est (X : 148004, Y : 136141)"
+      }
+    },
+    {
+      "id": "11002",
+      "categoryId": "teleporter",
+      "position": [
+        1254.2,
+        1378.7
+      ],
+      "popup": {
+        "title": "Johns",
+        "description": "Chasseur d'Elite — Côte Est (X : 159657, Y : 135245)"
+      }
+    },
+    {
+      "id": "11382",
+      "categoryId": "quest_guide",
+      "position": [
+        1306.0,
+        1317.3
+      ],
+      "popup": {
+        "title": "Kisha",
+        "description": "Charmeuse — Côte Est (X : 162915, Y : 131371)"
+      }
+    },
+    {
+      "id": "11367",
+      "categoryId": "quest_guide",
+      "position": [
+        1040.6,
+        1385.1
+      ],
+      "popup": {
+        "title": "Molly",
+        "description": "Exploratrice — Côte Est (X : 146195, Y : 135643)"
+      }
+    },
+    {
+      "id": "7028",
+      "categoryId": "bank",
+      "position": [
+        1297.4,
+        1317.0
+      ],
+      "popup": {
+        "title": "Ormin",
+        "description": "Banquier — Côte Est (X : 162379, Y : 131358)"
+      }
+    },
+    {
+      "id": "7026",
+      "categoryId": "merchant",
+      "position": [
+        1299.6,
+        1325.7
+      ],
+      "popup": {
+        "title": "Resak",
+        "description": "Marchand — Côte Est (X : 162514, Y : 131901)"
+      }
+    },
+    {
+      "id": "7027",
+      "categoryId": "teleporter",
+      "position": [
+        1303.3,
+        1319.4
+      ],
+      "popup": {
+        "title": "Simun",
+        "description": "Téléporteur du Village caché — Côte Est (X : 162751, Y : 131509)"
+      }
+    },
+    {
+      "id": "11791",
+      "categoryId": "quest_guide",
+      "position": [
+        252.4,
+        839.2
+      ],
+      "popup": {
+        "title": "Dong-Su",
+        "description": "Ingénieur — Côte de Cristal (X : 96541, Y : 101251)"
+      }
+    },
+    {
+      "id": "11794",
+      "categoryId": "quest_guide",
+      "position": [
+        253.3,
+        839.9
+      ],
+      "popup": {
+        "title": "Heather",
+        "description": "Superviseur — Côte de Cristal (X : 96598, Y : 101299)"
+      }
+    },
+    {
+      "id": "11193",
+      "categoryId": "quest_guide",
+      "position": [
+        61.8,
+        854.4
+      ],
+      "popup": {
+        "title": "Kerva",
+        "description": "Druide — Côte de Cristal (X : 84531, Y : 102213)"
+      }
+    },
+    {
+      "id": "11792",
+      "categoryId": "quest_guide",
+      "position": [
+        251.9,
+        838.9
+      ],
+      "popup": {
+        "title": "Merpina",
+        "description": "Ingénieur — Côte de Cristal (X : 96507, Y : 101232)"
+      }
+    },
+    {
+      "id": "11793",
+      "categoryId": "quest_guide",
+      "position": [
+        252.2,
+        838.7
+      ],
+      "popup": {
+        "title": "Oderk",
+        "description": "Ingénieur — Côte de Cristal (X : 96528, Y : 101219)"
+      }
+    },
+    {
+      "id": "11790",
+      "categoryId": "quest_guide",
+      "position": [
+        252.8,
+        839.5
+      ],
+      "popup": {
+        "title": "Shell",
+        "description": "Ingénieur — Côte de Cristal (X : 96565, Y : 101275)"
+      }
+    },
+    {
+      "id": "11780",
+      "categoryId": "quest_guide",
+      "position": [
+        569.6,
+        656.4
+      ],
+      "popup": {
+        "title": "Blab",
+        "description": "Archéologue — Désert de Ceriu (X : 116525, Y : 89736)"
+      }
+    },
+    {
+      "id": "11241",
+      "categoryId": "quest_guide",
+      "position": [
+        638.7,
+        611.5
+      ],
+      "popup": {
+        "title": "Elenoir",
+        "description": "Sentinelle du Désert — Désert de Ceriu (X : 120880, Y : 86906)"
+      }
+    },
+    {
+      "id": "5081",
+      "categoryId": "guild_class",
+      "position": [
+        518.7,
+        635.0
+      ],
+      "popup": {
+        "title": "Laugle",
+        "description": "Aventurier Première Classe — Désert de Ceriu (X : 113320, Y : 88387)"
+      }
+    },
+    {
+      "id": "5082",
+      "categoryId": "quest_guide",
+      "position": [
+        518.4,
+        634.8
+      ],
+      "popup": {
+        "title": "Mio",
+        "description": "Equipe d'Investigation — Désert de Ceriu (X : 113300, Y : 88376)"
+      }
+    },
+    {
+      "id": "5083",
+      "categoryId": "merchant",
+      "position": [
+        519.5,
+        635.8
+      ],
+      "popup": {
+        "title": "Seisia",
+        "description": "Marchand — Désert de Ceriu (X : 113371, Y : 88442)"
+      }
+    },
+    {
+      "id": "15174",
+      "categoryId": "craft",
+      "position": [
+        1153.3,
+        1001.9
+      ],
+      "popup": {
+        "title": "Elara",
+        "description": "Forgeron — Entrée d'Alcatraz (X : 153296, Y : 111504)"
+      }
+    },
+    {
+      "id": "15173",
+      "categoryId": "other",
+      "position": [
+        1151.8,
+        1004.0
+      ],
+      "popup": {
+        "title": "Kael",
+        "description": "Sorcier — Entrée d'Alcatraz (X : 153205, Y : 111634)"
+      }
+    },
+    {
+      "id": "11813",
+      "categoryId": "teleporter",
+      "position": [
+        1193.5,
+        877.2
+      ],
+      "popup": {
+        "title": "Kraig",
+        "description": "Avant-garde — Entrée d'Alcatraz (X : 155833, Y : 103650)"
+      }
+    },
+    {
+      "id": "4092",
+      "categoryId": "quest_guide",
+      "position": [
+        1198.9,
+        810.6
+      ],
+      "popup": {
+        "title": "Tune",
+        "description": "Survivant — Entrée d'Alcatraz (X : 156168, Y : 99452)"
+      }
+    },
+    {
+      "id": "11368",
+      "categoryId": "quest_guide",
+      "position": [
+        1266.7,
+        1267.7
+      ],
+      "popup": {
+        "title": "Benny",
+        "description": "Garde — Forêt Obscure (X : 160441, Y : 128250)"
+      }
+    },
+    {
+      "id": "11789",
+      "categoryId": "quest_guide",
+      "position": [
+        1345.0,
+        1154.7
+      ],
+      "popup": {
+        "title": "Heyir",
+        "description": "Gardien Sylvestre — Forêt Obscure (X : 165374, Y : 121129)"
+      }
+    },
+    {
+      "id": "11788",
+      "categoryId": "quest_guide",
+      "position": [
+        1343.6,
+        1155.5
+      ],
+      "popup": {
+        "title": "Hir",
+        "description": "Gardien Sylvestre — Forêt Obscure (X : 165289, Y : 121181)"
+      }
+    },
+    {
+      "id": "11786",
+      "categoryId": "quest_guide",
+      "position": [
+        1344.5,
+        1154.9
+      ],
+      "popup": {
+        "title": "Mahibub",
+        "description": "Esprit de la Forêt — Forêt Obscure (X : 165345, Y : 121143)"
+      }
+    },
+    {
+      "id": "13004",
+      "categoryId": "other",
+      "position": [
+        1307.1,
+        1076.3
+      ],
+      "popup": {
+        "title": "Maximus",
+        "description": "Membre — Forêt Obscure (X : 162985, Y : 116188)"
+      }
+    },
+    {
+      "id": "11787",
+      "categoryId": "quest_guide",
+      "position": [
+        1343.7,
+        1154.9
+      ],
+      "popup": {
+        "title": "Ro",
+        "description": "Gardien Sylvestre — Forêt Obscure (X : 165295, Y : 121141)"
+      }
+    },
+    {
+      "id": "13001",
+      "categoryId": "quest_guide",
+      "position": [
+        1308.9,
+        1077.6
+      ],
+      "popup": {
+        "title": "Soyu",
+        "description": "Chef — Forêt Obscure (X : 163098, Y : 116270)"
+      }
+    },
+    {
+      "id": "13002",
+      "categoryId": "other",
+      "position": [
+        1308.5,
+        1079.4
+      ],
+      "popup": {
+        "title": "Teo",
+        "description": "Membre — Forêt Obscure (X : 163073, Y : 116385)"
+      }
+    },
+    {
+      "id": "13003",
+      "categoryId": "other",
+      "position": [
+        1305.4,
+        1077.6
+      ],
+      "popup": {
+        "title": "Tesker",
+        "description": "Membre — Forêt Obscure (X : 162882, Y : 116272)"
+      }
+    },
+    {
+      "id": "11634",
+      "categoryId": "other",
+      "position": [
+        1148.2,
+        447.8
+      ],
+      "popup": {
+        "title": "Aeinsae",
+        "description": "Membre du Haut Conseil de Gaïa — Horizon (X : 152978, Y : 76597)"
+      }
+    },
+    {
+      "id": "4013",
+      "categoryId": "merchant",
+      "position": [
+        1149.7,
+        433.7
+      ],
+      "popup": {
+        "title": "Albirea",
+        "description": "Marchand d'Armes — Horizon (X : 153074, Y : 75704)"
+      }
+    },
+    {
+      "id": "4001",
+      "categoryId": "pet",
+      "position": [
+        1153.9,
+        438.1
+      ],
+      "popup": {
+        "title": "Aleia",
+        "description": "Invocateur — Horizon (X : 153334, Y : 75982)"
+      }
+    },
+    {
+      "id": "4094",
+      "categoryId": "merchant",
+      "position": [
+        1112.5,
+        397.3
+      ],
+      "popup": {
+        "title": "Alunga",
+        "description": "Marchand — Horizon (X : 150728, Y : 73411)"
+      }
+    },
+    {
+      "id": "4093",
+      "categoryId": "quest_guide",
+      "position": [
+        1115.9,
+        397.1
+      ],
+      "popup": {
+        "title": "Bétil",
+        "description": "Guérisseur — Horizon (X : 150939, Y : 73401)"
+      }
+    },
+    {
+      "id": "4007",
+      "categoryId": "merchant",
+      "position": [
+        1134.4,
+        438.7
+      ],
+      "popup": {
+        "title": "Darby",
+        "description": "Marchand — Horizon (X : 152109, Y : 76020)"
+      }
+    },
+    {
+      "id": "11846",
+      "categoryId": "other",
+      "position": [
+        1154.4,
+        459.2
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Horizon (X : 153367, Y : 77312)"
+      }
+    },
+    {
+      "id": "4081",
+      "categoryId": "merchant",
+      "position": [
+        1152.4,
+        449.6
+      ],
+      "popup": {
+        "title": "Elmin",
+        "description": "Marchand — Horizon (X : 153240, Y : 76710)"
+      }
+    },
+    {
+      "id": "4024",
+      "categoryId": "guild_class",
+      "position": [
+        1144.5,
+        449.3
+      ],
+      "popup": {
+        "title": "Ewan",
+        "description": "Maître de quête — Horizon (X : 152746, Y : 76689)"
+      }
+    },
+    {
+      "id": "13077",
+      "categoryId": "other",
+      "position": [
+        1138.7,
+        463.2
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Horizon (X : 152379, Y : 77566)"
+      }
+    },
+    {
+      "id": "4091",
+      "categoryId": "quest_guide",
+      "position": [
+        1137.6,
+        439.7
+      ],
+      "popup": {
+        "title": "Garder",
+        "description": "Directeur d'Union — Horizon (X : 152310, Y : 76088)"
+      }
+    },
+    {
+      "id": "4083",
+      "categoryId": "craft",
+      "position": [
+        1145.3,
+        433.2
+      ],
+      "popup": {
+        "title": "Genaron",
+        "description": "Artisan de pierre d'âme — Horizon (X : 152795, Y : 75678)"
+      }
+    },
+    {
+      "id": "15118",
+      "categoryId": "quest_guide",
+      "position": [
+        1144.6,
+        447.2
+      ],
+      "popup": {
+        "title": "Holtan",
+        "description": "Archevêque — Horizon (X : 152750, Y : 76557)"
+      }
+    },
+    {
+      "id": "4016",
+      "categoryId": "teleporter",
+      "position": [
+        1154.3,
+        462.1
+      ],
+      "popup": {
+        "title": "Jess",
+        "description": "Téléporteur du Village Caché — Horizon (X : 153359, Y : 77495)"
+      }
+    },
+    {
+      "id": "5085",
+      "categoryId": "quest_guide",
+      "position": [
+        1056.1,
+        402.9
+      ],
+      "popup": {
+        "title": "Ken",
+        "description": "Chasseur — Horizon (X : 147173, Y : 73764)"
+      }
+    },
+    {
+      "id": "4004",
+      "categoryId": "guild_class",
+      "position": [
+        1154.2,
+        445.0
+      ],
+      "popup": {
+        "title": "Kyrie",
+        "description": "Promoteur de Classe — Horizon (X : 153353, Y : 76420)"
+      }
+    },
+    {
+      "id": "4015",
+      "categoryId": "merchant",
+      "position": [
+        1140.3,
+        465.8
+      ],
+      "popup": {
+        "title": "Lantis",
+        "description": "Marchand de Laks — Horizon (X : 152478, Y : 77728)"
+      }
+    },
+    {
+      "id": "4084",
+      "categoryId": "merchant",
+      "position": [
+        1151.2,
+        441.7
+      ],
+      "popup": {
+        "title": "Leeho",
+        "description": "Epicier — Horizon (X : 153167, Y : 76208)"
+      }
+    },
+    {
+      "id": "4002",
+      "categoryId": "merchant",
+      "position": [
+        1139.2,
+        433.7
+      ],
+      "popup": {
+        "title": "Libby",
+        "description": "Armurier — Horizon (X : 152408, Y : 75704)"
+      }
+    },
+    {
+      "id": "9988",
+      "categoryId": "bank",
+      "position": [
+        1133.9,
+        433.3
+      ],
+      "popup": {
+        "title": "Louise",
+        "description": "Commissaire-priseur — Horizon (X : 152073, Y : 75680)"
+      }
+    },
+    {
+      "id": "4009",
+      "categoryId": "bank",
+      "position": [
+        1155.4,
+        433.2
+      ],
+      "popup": {
+        "title": "Marica",
+        "description": "Banquier — Horizon (X : 153433, Y : 75677)"
+      }
+    },
+    {
+      "id": "4003",
+      "categoryId": "craft",
+      "position": [
+        1144.4,
+        433.3
+      ],
+      "popup": {
+        "title": "Mille-Fille",
+        "description": "Forgeron — Horizon (X : 152736, Y : 75682)"
+      }
+    },
+    {
+      "id": "4011",
+      "categoryId": "bank",
+      "position": [
+        1132.8,
+        433.3
+      ],
+      "popup": {
+        "title": "Mimilim",
+        "description": "Banquier — Horizon (X : 152007, Y : 75680)"
+      }
+    },
+    {
+      "id": "4012",
+      "categoryId": "guild_class",
+      "position": [
+        1134.4,
+        444.9
+      ],
+      "popup": {
+        "title": "Oveli",
+        "description": "Responsable des Guildes — Horizon (X : 152105, Y : 76410)"
+      }
+    },
+    {
+      "id": "11122",
+      "categoryId": "teleporter",
+      "position": [
+        1133.7,
+        456.9
+      ],
+      "popup": {
+        "title": "Persian",
+        "description": "Gardien du Bazar — Horizon (X : 152066, Y : 77166)"
+      }
+    },
+    {
+      "id": "15006",
+      "categoryId": "other",
+      "position": [
+        1145.4,
+        459.3
+      ],
+      "popup": {
+        "title": "Pierrot",
+        "description": "Sans Nom — Horizon (X : 152800, Y : 77319)"
+      }
+    },
+    {
+      "id": "4005",
+      "categoryId": "teleporter",
+      "position": [
+        1156.7,
+        457.4
+      ],
+      "popup": {
+        "title": "Rivendel",
+        "description": "Téléporteur — Horizon (X : 153513, Y : 77203)"
+      }
+    },
+    {
+      "id": "4010",
+      "categoryId": "bank",
+      "position": [
+        1132.1,
+        456.9
+      ],
+      "popup": {
+        "title": "Roswell",
+        "description": "Banquier — Horizon (X : 151961, Y : 77170)"
+      }
+    },
+    {
+      "id": "15127",
+      "categoryId": "other",
+      "position": [
+        1179.9,
+        481.1
+      ],
+      "popup": {
+        "title": "Sagaroth",
+        "description": "Officier — Horizon (X : 154972, Y : 78695)"
+      }
+    },
+    {
+      "id": "4008",
+      "categoryId": "quest_guide",
+      "position": [
+        1144.5,
+        456.6
+      ],
+      "popup": {
+        "title": "Sage",
+        "description": "Guide — Horizon (X : 152744, Y : 77152)"
+      }
+    },
+    {
+      "id": "4022",
+      "categoryId": "quest_guide",
+      "position": [
+        1149.2,
+        465.6
+      ],
+      "popup": {
+        "title": "Schrire",
+        "description": "Guide d'Aventure — Horizon (X : 153038, Y : 77716)"
+      }
+    },
+    {
+      "id": "11405",
+      "categoryId": "other",
+      "position": [
+        1157.8,
+        445.0
+      ],
+      "popup": {
+        "title": "Sub",
+        "description": "Magistère — Horizon (X : 153581, Y : 76417)"
+      }
+    },
+    {
+      "id": "10020",
+      "categoryId": "guild_class",
+      "position": [
+        1144.3,
+        447.7
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Horizon (X : 152729, Y : 76587)"
+      }
+    },
+    {
+      "id": "9987",
+      "categoryId": "bank",
+      "position": [
+        1154.3,
+        433.5
+      ],
+      "popup": {
+        "title": "Tiel",
+        "description": "Commissaire-priseur — Horizon (X : 153363, Y : 75696)"
+      }
+    },
+    {
+      "id": "4098",
+      "categoryId": "teleporter",
+      "position": [
+        1133.8,
+        458.0
+      ],
+      "popup": {
+        "title": "Udindel",
+        "description": "Téléporteur — Horizon (X : 152070, Y : 77239)"
+      }
+    },
+    {
+      "id": "11932",
+      "categoryId": "teleporter",
+      "position": [
+        1152.7,
+        460.6
+      ],
+      "popup": {
+        "title": "Walson",
+        "description": "Téléporteur — Horizon (X : 153260, Y : 77400)"
+      }
+    },
+    {
+      "id": "13083",
+      "categoryId": "teleporter",
+      "position": [
+        1128.3,
+        435.5
+      ],
+      "popup": {
+        "title": "d'Horizon",
+        "description": "Enquêteur Spécial — Horizon (X : 151721, Y : 75819)"
+      }
+    },
+    {
+      "id": "11897",
+      "categoryId": "other",
+      "position": [
+        1139.9,
+        448.1
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Horizon (X : 152456, Y : 76612)"
+      }
+    },
+    {
+      "id": "11227",
+      "categoryId": "quest_guide",
+      "position": [
+        920.2,
+        425.0
+      ],
+      "popup": {
+        "title": ", le Héros",
+        "description": "Hecktor — Horizon ~ Ouest (X : 138614, Y : 75157)"
+      }
+    },
+    {
+      "id": "2083",
+      "categoryId": "quest_guide",
+      "position": [
+        853.5,
+        375.5
+      ],
+      "popup": {
+        "title": "Sypherd",
+        "description": "Charpentier — Horizon ~ Ouest (X : 134411, Y : 72038)"
+      }
+    },
+    {
+      "id": "11464",
+      "categoryId": "other",
+      "position": [
+        214.3,
+        1233.7
+      ],
+      "popup": {
+        "title": "Agaden",
+        "description": "Infirmière — Ile Perdue (X : 94140, Y : 126106)"
+      }
+    },
+    {
+      "id": "11422",
+      "categoryId": "quest_guide",
+      "position": [
+        216.9,
+        1234.2
+      ],
+      "popup": {
+        "title": "Alousniep",
+        "description": "Commandant — Ile Perdue (X : 94302, Y : 126137)"
+      }
+    },
+    {
+      "id": "11478",
+      "categoryId": "other",
+      "position": [
+        380.4,
+        1315.0
+      ],
+      "popup": {
+        "title": "Balloon",
+        "description": "Homéopathe — Ile Perdue (X : 104608, Y : 131230)"
+      }
+    },
+    {
+      "id": "11419",
+      "categoryId": "other",
+      "position": [
+        215.0,
+        1234.4
+      ],
+      "popup": {
+        "title": "Benen",
+        "description": "Soldat — Ile Perdue (X : 94188, Y : 126149)"
+      }
+    },
+    {
+      "id": "11428",
+      "categoryId": "quest_guide",
+      "position": [
+        216.0,
+        1229.9
+      ],
+      "popup": {
+        "title": "Codia",
+        "description": "Explorateur des Neiges — Ile Perdue (X : 94249, Y : 125867)"
+      }
+    },
+    {
+      "id": "11421",
+      "categoryId": "other",
+      "position": [
+        217.8,
+        1235.5
+      ],
+      "popup": {
+        "title": "Collbei",
+        "description": "Soldat — Ile Perdue (X : 94363, Y : 126223)"
+      }
+    },
+    {
+      "id": "11465",
+      "categoryId": "other",
+      "position": [
+        215.3,
+        1230.5
+      ],
+      "popup": {
+        "title": "Détective des Neiges",
+        "description": "Derrick — Ile Perdue (X : 94203, Y : 125906)"
+      }
+    },
+    {
+      "id": "11477",
+      "categoryId": "other",
+      "position": [
+        148.8,
+        1132.2
+      ],
+      "popup": {
+        "title": "Esther",
+        "description": "Gardienne du Nid de Dragons — Ile Perdue (X : 90012, Y : 119714)"
+      }
+    },
+    {
+      "id": "11417",
+      "categoryId": "other",
+      "position": [
+        215.7,
+        1231.9
+      ],
+      "popup": {
+        "title": "Jada",
+        "description": "Chercheur — Ile Perdue (X : 94232, Y : 125992)"
+      }
+    },
+    {
+      "id": "11416",
+      "categoryId": "quest_guide",
+      "position": [
+        211.7,
+        1165.2
+      ],
+      "popup": {
+        "title": "Kaydog",
+        "description": "Garde — Ile Perdue (X : 93975, Y : 121789)"
+      }
+    },
+    {
+      "id": "11429",
+      "categoryId": "quest_guide",
+      "position": [
+        218.0,
+        1237.2
+      ],
+      "popup": {
+        "title": "Kechikan",
+        "description": "Explorateur des Neiges — Ile Perdue (X : 94375, Y : 126328)"
+      }
+    },
+    {
+      "id": "11411",
+      "categoryId": "quest_guide",
+      "position": [
+        53.3,
+        1072.4
+      ],
+      "popup": {
+        "title": "Ketec",
+        "description": "Chasseur — Ile Perdue (X : 83996, Y : 115946)"
+      }
+    },
+    {
+      "id": "11442",
+      "categoryId": "other",
+      "position": [
+        269.7,
+        1456.6
+      ],
+      "popup": {
+        "title": "Kine",
+        "description": "Fée Dorée des Neiges — Ile Perdue (X : 97628, Y : 140149)"
+      }
+    },
+    {
+      "id": "11420",
+      "categoryId": "other",
+      "position": [
+        216.3,
+        1234.3
+      ],
+      "popup": {
+        "title": "Lasca",
+        "description": "Soldat — Ile Perdue (X : 94265, Y : 126148)"
+      }
+    },
+    {
+      "id": "11412",
+      "categoryId": "quest_guide",
+      "position": [
+        148.1,
+        1131.2
+      ],
+      "popup": {
+        "title": "Liap",
+        "description": "Prêtresse — Ile Perdue (X : 89969, Y : 119652)"
+      }
+    },
+    {
+      "id": "11480",
+      "categoryId": "other",
+      "position": [
+        292.3,
+        1441.7
+      ],
+      "popup": {
+        "title": "Miriel",
+        "description": "Fée à la Poussière de Rêve — Ile Perdue (X : 99054, Y : 139210)"
+      }
+    },
+    {
+      "id": "11690",
+      "categoryId": "other",
+      "position": [
+        288.9,
+        1282.8
+      ],
+      "popup": {
+        "title": "Mulguru",
+        "description": "Cube Vivant — Ile Perdue (X : 98841, Y : 129203)"
+      }
+    },
+    {
+      "id": "11423",
+      "categoryId": "other",
+      "position": [
+        214.0,
+        1232.3
+      ],
+      "popup": {
+        "title": "Nakibu",
+        "description": "Marduka des Neiges — Ile Perdue (X : 94125, Y : 126022)"
+      }
+    },
+    {
+      "id": "11410",
+      "categoryId": "quest_guide",
+      "position": [
+        52.0,
+        1071.2
+      ],
+      "popup": {
+        "title": "Narcitec",
+        "description": "Chasseur — Ile Perdue (X : 83916, Y : 115869)"
+      }
+    },
+    {
+      "id": "11414",
+      "categoryId": "quest_guide",
+      "position": [
+        54.1,
+        1213.5
+      ],
+      "popup": {
+        "title": "Nokiloff",
+        "description": "Chasseur — Ile Perdue (X : 84050, Y : 124836)"
+      }
+    },
+    {
+      "id": "11413",
+      "categoryId": "quest_guide",
+      "position": [
+        146.9,
+        1130.3
+      ],
+      "popup": {
+        "title": "Rav",
+        "description": "Guide — Ile Perdue (X : 89894, Y : 119596)"
+      }
+    },
+    {
+      "id": "11415",
+      "categoryId": "other",
+      "position": [
+        211.7,
+        1164.7
+      ],
+      "popup": {
+        "title": "Shika",
+        "description": "Chercheur de Monstres — Ile Perdue (X : 93975, Y : 121760)"
+      }
+    },
+    {
+      "id": "11418",
+      "categoryId": "other",
+      "position": [
+        215.3,
+        1233.0
+      ],
+      "popup": {
+        "title": "Sitkatis",
+        "description": "Chercheur — Ile Perdue (X : 94206, Y : 126064)"
+      }
+    },
+    {
+      "id": "11409",
+      "categoryId": "quest_guide",
+      "position": [
+        52.9,
+        1070.8
+      ],
+      "popup": {
+        "title": "Troph",
+        "description": "Chasseur — Ile Perdue (X : 83971, Y : 115847)"
+      }
+    },
+    {
+      "id": "15034",
+      "categoryId": "other",
+      "position": [
+        1497.5,
+        1639.4
+      ],
+      "popup": {
+        "title": "Matelot",
+        "description": "Apprenti — Ile des Dieux Déchus (X : 174982, Y : 151669)"
+      }
+    },
+    {
+      "id": "15035",
+      "categoryId": "other",
+      "position": [
+        1497.1,
+        1639.9
+      ],
+      "popup": {
+        "title": "Matelot",
+        "description": "Apprenti — Ile des Dieux Déchus (X : 174955, Y : 151697)"
+      }
+    },
+    {
+      "id": "15037",
+      "categoryId": "other",
+      "position": [
+        1497.8,
+        1640.5
+      ],
+      "popup": {
+        "title": "Matelot",
+        "description": "Expérimenté — Ile des Dieux Déchus (X : 175002, Y : 151734)"
+      }
+    },
+    {
+      "id": "15031",
+      "categoryId": "quest_guide",
+      "position": [
+        1495.8,
+        1637.6
+      ],
+      "popup": {
+        "title": "Mc Clee",
+        "description": "Capitaine — Ile des Dieux Déchus (X : 174873, Y : 151553)"
+      }
+    },
+    {
+      "id": "15042",
+      "categoryId": "other",
+      "position": [
+        1494.0,
+        1640.0
+      ],
+      "popup": {
+        "title": "Milly",
+        "description": "Exploratrice — Ile des Dieux Déchus (X : 174765, Y : 151704)"
+      }
+    },
+    {
+      "id": "15040",
+      "categoryId": "other",
+      "position": [
+        1494.7,
+        1639.7
+      ],
+      "popup": {
+        "title": "Sally",
+        "description": "Exploratrice — Ile des Dieux Déchus (X : 174808, Y : 151685)"
+      }
+    },
+    {
+      "id": "11439",
+      "categoryId": "other",
+      "position": [
+        109.1,
+        1472.6
+      ],
+      "popup": {
+        "title": "Poyo",
+        "description": "Yéti des Neiges — Ile perdue (X : 87516, Y : 141160)"
+      }
+    },
+    {
+      "id": "2005",
+      "categoryId": "teleporter",
+      "position": [
+        574.2,
+        155.6
+      ],
+      "popup": {
+        "title": "Asmond",
+        "description": "Téléporteur — Katan (X : 116815, Y : 58184)"
+      }
+    },
+    {
+      "id": "2088",
+      "categoryId": "merchant",
+      "position": [
+        573.6,
+        142.9
+      ],
+      "popup": {
+        "title": "Babas",
+        "description": "Epicier — Katan (X : 116779, Y : 57388)"
+      }
+    },
+    {
+      "id": "2004",
+      "categoryId": "guild_class",
+      "position": [
+        561.8,
+        133.0
+      ],
+      "popup": {
+        "title": "Berze",
+        "description": "Promoteur de Classe — Katan (X : 116034, Y : 56761)"
+      }
+    },
+    {
+      "id": "2016",
+      "categoryId": "teleporter",
+      "position": [
+        583.1,
+        167.0
+      ],
+      "popup": {
+        "title": "Chris",
+        "description": "Téléporteur du Village Caché — Katan (X : 117377, Y : 58904)"
+      }
+    },
+    {
+      "id": "9991",
+      "categoryId": "bank",
+      "position": [
+        564.0,
+        162.9
+      ],
+      "popup": {
+        "title": "Claire",
+        "description": "Commissaire-priseur — Katan (X : 116171, Y : 58647)"
+      }
+    },
+    {
+      "id": "11845",
+      "categoryId": "other",
+      "position": [
+        581.2,
+        166.6
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Katan (X : 117254, Y : 58882)"
+      }
+    },
+    {
+      "id": "2002",
+      "categoryId": "merchant",
+      "position": [
+        549.5,
+        160.8
+      ],
+      "popup": {
+        "title": "Destino",
+        "description": "Marchand d'Armure — Katan (X : 115257, Y : 58513)"
+      }
+    },
+    {
+      "id": "13076",
+      "categoryId": "other",
+      "position": [
+        569.3,
+        146.3
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Katan (X : 116505, Y : 57601)"
+      }
+    },
+    {
+      "id": "2022",
+      "categoryId": "quest_guide",
+      "position": [
+        569.8,
+        153.9
+      ],
+      "popup": {
+        "title": "Firia",
+        "description": "Guide d'Aventure — Katan (X : 116537, Y : 58078)"
+      }
+    },
+    {
+      "id": "2009",
+      "categoryId": "bank",
+      "position": [
+        574.2,
+        143.8
+      ],
+      "popup": {
+        "title": "Hieon",
+        "description": "Banquier — Katan (X : 116813, Y : 57443)"
+      }
+    },
+    {
+      "id": "15128",
+      "categoryId": "quest_guide",
+      "position": [
+        539.7,
+        131.4
+      ],
+      "popup": {
+        "title": "Hirlorwin",
+        "description": "Apprenti Prêtre — Katan (X : 114644, Y : 56663)"
+      }
+    },
+    {
+      "id": "2024",
+      "categoryId": "guild_class",
+      "position": [
+        572.6,
+        153.7
+      ],
+      "popup": {
+        "title": "Ingrid",
+        "description": "Maître de quête — Katan (X : 116714, Y : 58068)"
+      }
+    },
+    {
+      "id": "2017",
+      "categoryId": "teleporter",
+      "position": [
+        560.1,
+        166.7
+      ],
+      "popup": {
+        "title": "Irioso",
+        "description": "Téléporteur — Katan (X : 115924, Y : 58886)"
+      }
+    },
+    {
+      "id": "11777",
+      "categoryId": "quest_guide",
+      "position": [
+        569.5,
+        121.1
+      ],
+      "popup": {
+        "title": "Isla",
+        "description": "Chef de la Garde — Katan (X : 116519, Y : 56012)"
+      }
+    },
+    {
+      "id": "2081",
+      "categoryId": "quest_guide",
+      "position": [
+        543.9,
+        174.3
+      ],
+      "popup": {
+        "title": "Jen",
+        "description": "Messager du Presbytère — Katan (X : 114904, Y : 59364)"
+      }
+    },
+    {
+      "id": "11406",
+      "categoryId": "other",
+      "position": [
+        592.6,
+        170.4
+      ],
+      "popup": {
+        "title": "Karlik",
+        "description": "Magistère — Katan (X : 117973, Y : 59120)"
+      }
+    },
+    {
+      "id": "2015",
+      "categoryId": "merchant",
+      "position": [
+        578.6,
+        162.8
+      ],
+      "popup": {
+        "title": "Lapis",
+        "description": "Marchand de Laks — Katan (X : 117093, Y : 58642)"
+      }
+    },
+    {
+      "id": "9992",
+      "categoryId": "bank",
+      "position": [
+        569.3,
+        143.8
+      ],
+      "popup": {
+        "title": "Laura",
+        "description": "Commissaire-priseur — Katan (X : 116508, Y : 57442)"
+      }
+    },
+    {
+      "id": "9990",
+      "categoryId": "bank",
+      "position": [
+        580.5,
+        164.8
+      ],
+      "popup": {
+        "title": "Lauren",
+        "description": "Commissaire-priseur — Katan (X : 117214, Y : 58768)"
+      }
+    },
+    {
+      "id": "2007",
+      "categoryId": "merchant",
+      "position": [
+        595.5,
+        162.1
+      ],
+      "popup": {
+        "title": "Lunerteon",
+        "description": "Marchand — Katan (X : 118156, Y : 58595)"
+      }
+    },
+    {
+      "id": "2012",
+      "categoryId": "guild_class",
+      "position": [
+        578.9,
+        131.7
+      ],
+      "popup": {
+        "title": "Léviathan",
+        "description": "Responsable des Guildes — Katan (X : 117108, Y : 56678)"
+      }
+    },
+    {
+      "id": "2085",
+      "categoryId": "craft",
+      "position": [
+        559.1,
+        160.6
+      ],
+      "popup": {
+        "title": "Martine",
+        "description": "Artisan de Pierre d'âme — Katan (X : 115866, Y : 58499)"
+      }
+    },
+    {
+      "id": "2086",
+      "categoryId": "quest_guide",
+      "position": [
+        617.7,
+        75.0
+      ],
+      "popup": {
+        "title": "Marvell",
+        "description": "Guérisseur — Katan (X : 119558, Y : 53109)"
+      }
+    },
+    {
+      "id": "2008",
+      "categoryId": "quest_guide",
+      "position": [
+        571.4,
+        157.9
+      ],
+      "popup": {
+        "title": "Mephist",
+        "description": "Guide — Katan (X : 116637, Y : 58330)"
+      }
+    },
+    {
+      "id": "11633",
+      "categoryId": "other",
+      "position": [
+        570.0,
+        155.1
+      ],
+      "popup": {
+        "title": "Pirque",
+        "description": "Membre du Haut Conseil de Gaïa — Katan (X : 116549, Y : 58154)"
+      }
+    },
+    {
+      "id": "11933",
+      "categoryId": "teleporter",
+      "position": [
+        582.9,
+        169.3
+      ],
+      "popup": {
+        "title": "Poscapo",
+        "description": "Téléporteur — Katan (X : 117364, Y : 59053)"
+      }
+    },
+    {
+      "id": "2003",
+      "categoryId": "craft",
+      "position": [
+        585.3,
+        176.0
+      ],
+      "popup": {
+        "title": "Pyron",
+        "description": "Forgeron — Katan (X : 117516, Y : 59469)"
+      }
+    },
+    {
+      "id": "2010",
+      "categoryId": "bank",
+      "position": [
+        582.9,
+        160.2
+      ],
+      "popup": {
+        "title": "Riko",
+        "description": "Banquier — Katan (X : 117365, Y : 58478)"
+      }
+    },
+    {
+      "id": "2011",
+      "categoryId": "bank",
+      "position": [
+        561.3,
+        159.3
+      ],
+      "popup": {
+        "title": "Rino",
+        "description": "Banquier — Katan (X : 115999, Y : 58423)"
+      }
+    },
+    {
+      "id": "2001",
+      "categoryId": "pet",
+      "position": [
+        570.2,
+        129.8
+      ],
+      "popup": {
+        "title": "Schweinatz",
+        "description": "Invocateur — Katan (X : 116563, Y : 56563)"
+      }
+    },
+    {
+      "id": "11123",
+      "categoryId": "teleporter",
+      "position": [
+        573.6,
+        144.7
+      ],
+      "popup": {
+        "title": "Siam",
+        "description": "Gardien du Bazar — Katan (X : 116777, Y : 57499)"
+      }
+    },
+    {
+      "id": "15117",
+      "categoryId": "quest_guide",
+      "position": [
+        550.9,
+        169.4
+      ],
+      "popup": {
+        "title": "Sirkka",
+        "description": "Prêtre — Katan (X : 115344, Y : 59055)"
+      }
+    },
+    {
+      "id": "2013",
+      "categoryId": "merchant",
+      "position": [
+        557.9,
+        175.0
+      ],
+      "popup": {
+        "title": "Soren",
+        "description": "Marchand d'Armes — Katan (X : 115785, Y : 59409)"
+      }
+    },
+    {
+      "id": "10021",
+      "categoryId": "guild_class",
+      "position": [
+        566.2,
+        156.1
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Katan (X : 116311, Y : 58216)"
+      }
+    },
+    {
+      "id": "15074",
+      "categoryId": "craft",
+      "position": [
+        547.6,
+        161.8
+      ],
+      "popup": {
+        "title": "Tarun",
+        "description": "Forgeron — Katan (X : 115141, Y : 58579)"
+      }
+    },
+    {
+      "id": "2087",
+      "categoryId": "merchant",
+      "position": [
+        617.1,
+        75.0
+      ],
+      "popup": {
+        "title": "Tirayne",
+        "description": "Marchand — Katan (X : 119519, Y : 53108)"
+      }
+    },
+    {
+      "id": "11896",
+      "categoryId": "other",
+      "position": [
+        568.0,
+        151.7
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Katan (X : 116423, Y : 57941)"
+      }
+    },
+    {
+      "id": "13082",
+      "categoryId": "teleporter",
+      "position": [
+        578.7,
+        136.7
+      ],
+      "popup": {
+        "title": "de Katan",
+        "description": "Enquêteur Spécial — Katan (X : 117100, Y : 56998)"
+      }
+    },
+    {
+      "id": "11018",
+      "categoryId": "merchant",
+      "position": [
+        567.9,
+        159.1
+      ],
+      "popup": {
+        "title": "de Runes",
+        "description": "Marchand — Katan (X : 116418, Y : 58406)"
+      }
+    },
+    {
+      "id": "11060",
+      "categoryId": "teleporter",
+      "position": [
+        459.3,
+        159.5
+      ],
+      "popup": {
+        "title": "Eclaireur",
+        "description": "Espion — Katan ~ Ouest (X : 109576, Y : 58434)"
+      }
+    },
+    {
+      "id": "11466",
+      "categoryId": "quest_guide",
+      "position": [
+        309.1,
+        1144.5
+      ],
+      "popup": {
+        "title": "Chesha",
+        "description": "Explorateur — Lac Kainen (X : 100114, Y : 120488)"
+      }
+    },
+    {
+      "id": "11440",
+      "categoryId": "quest_guide",
+      "position": [
+        369.8,
+        1267.9
+      ],
+      "popup": {
+        "title": "Chinic",
+        "description": "Explorateur — Lac Kainen (X : 103935, Y : 128263)"
+      }
+    },
+    {
+      "id": "11437",
+      "categoryId": "quest_guide",
+      "position": [
+        368.7,
+        1268.7
+      ],
+      "popup": {
+        "title": "Kane",
+        "description": "Chef d'Exploration — Lac Kainen (X : 103871, Y : 128310)"
+      }
+    },
+    {
+      "id": "11427",
+      "categoryId": "quest_guide",
+      "position": [
+        415.8,
+        1174.9
+      ],
+      "popup": {
+        "title": "Kinzique",
+        "description": "Explorateur des Neiges — Lac Kainen (X : 106835, Y : 122403)"
+      }
+    },
+    {
+      "id": "11425",
+      "categoryId": "quest_guide",
+      "position": [
+        368.9,
+        1270.0
+      ],
+      "popup": {
+        "title": "Letep",
+        "description": "Explorateur — Lac Kainen (X : 103883, Y : 128393)"
+      }
+    },
+    {
+      "id": "11441",
+      "categoryId": "quest_guide",
+      "position": [
+        368.9,
+        1267.8
+      ],
+      "popup": {
+        "title": "Martez",
+        "description": "Explorateur — Lac Kainen (X : 103883, Y : 128255)"
+      }
+    },
+    {
+      "id": "11424",
+      "categoryId": "other",
+      "position": [
+        285.2,
+        1254.0
+      ],
+      "popup": {
+        "title": "Nuz",
+        "description": "Vieillard — Lac Kainen (X : 98606, Y : 127388)"
+      }
+    },
+    {
+      "id": "11426",
+      "categoryId": "quest_guide",
+      "position": [
+        434.8,
+        1099.5
+      ],
+      "popup": {
+        "title": "Peniesula",
+        "description": "Explorateur des Neiges — Lac Kainen (X : 108031, Y : 117651)"
+      }
+    },
+    {
+      "id": "11438",
+      "categoryId": "other",
+      "position": [
+        370.1,
+        1268.7
+      ],
+      "popup": {
+        "title": "Ruelley",
+        "description": "Secouriste — Lac Kainen (X : 103958, Y : 128309)"
+      }
+    },
+    {
+      "id": "11243",
+      "categoryId": "guild_class",
+      "position": [
+        826.0,
+        1455.1
+      ],
+      "popup": {
+        "title": "Heingel Walker",
+        "description": "Instructeur — Laksy ~ Est (X : 132679, Y : 140056)"
+      }
+    },
+    {
+      "id": "11226",
+      "categoryId": "quest_guide",
+      "position": [
+        924.8,
+        1493.0
+      ],
+      "popup": {
+        "title": "Lucian",
+        "description": "Pape — Laksy ~ Est (X : 138902, Y : 142445)"
+      }
+    },
+    {
+      "id": "1083",
+      "categoryId": "quest_guide",
+      "position": [
+        926.6,
+        1495.7
+      ],
+      "popup": {
+        "title": "Oyu",
+        "description": "Templier — Laksy ~ Est (X : 139018, Y : 142611)"
+      }
+    },
+    {
+      "id": "1086",
+      "categoryId": "quest_guide",
+      "position": [
+        636.3,
+        1687.6
+      ],
+      "popup": {
+        "title": "Bernard",
+        "description": "Garde de la Tour d'Ivoire — Laksy ~ Nord (X : 120730, Y : 154703)"
+      }
+    },
+    {
+      "id": "11245",
+      "categoryId": "quest_guide",
+      "position": [
+        647.8,
+        1658.5
+      ],
+      "popup": {
+        "title": "Penant",
+        "description": "Commandant — Laksy ~ Nord (X : 121452, Y : 152868)"
+      }
+    },
+    {
+      "id": "11064",
+      "categoryId": "teleporter",
+      "position": [
+        771.3,
+        725.0
+      ],
+      "popup": {
+        "title": "Eclaireur",
+        "description": "Espion — Mine de Sel (X : 129235, Y : 94058)"
+      }
+    },
+    {
+      "id": "11812",
+      "categoryId": "teleporter",
+      "position": [
+        831.0,
+        612.9
+      ],
+      "popup": {
+        "title": "Jack",
+        "description": "Avant-garde — Mine de Sel (X : 132994, Y : 86999)"
+      }
+    },
+    {
+      "id": "4082",
+      "categoryId": "quest_guide",
+      "position": [
+        943.9,
+        588.1
+      ],
+      "popup": {
+        "title": "Ryuen",
+        "description": "Mercenaire — Mine de Sel (X : 140105, Y : 85434)"
+      }
+    },
+    {
+      "id": "6042",
+      "categoryId": "other",
+      "position": [
+        450.8,
+        864.4
+      ],
+      "popup": {
+        "title": "Cay",
+        "description": "Agent — Montagne de Cristal (X : 109042, Y : 102842)"
+      }
+    },
+    {
+      "id": "11007",
+      "categoryId": "teleporter",
+      "position": [
+        258.3,
+        840.3
+      ],
+      "popup": {
+        "title": "Elken",
+        "description": "Chasseur d'Elite — Montagne de Cristal (X : 96915, Y : 101323)"
+      }
+    },
+    {
+      "id": "5084",
+      "categoryId": "quest_guide",
+      "position": [
+        484.9,
+        881.6
+      ],
+      "popup": {
+        "title": "Harold",
+        "description": "Forcené — Montagne de Cristal (X : 111191, Y : 103926)"
+      }
+    },
+    {
+      "id": "11814",
+      "categoryId": "teleporter",
+      "position": [
+        359.8,
+        825.0
+      ],
+      "popup": {
+        "title": "Side",
+        "description": "Avant-garde — Montagne de Cristal (X : 103310, Y : 100358)"
+      }
+    },
+    {
+      "id": "11481",
+      "categoryId": "other",
+      "position": [
+        670.0,
+        1164.9
+      ],
+      "popup": {
+        "title": "Orne",
+        "description": "Bellic — Rivage (X : 122849, Y : 121773)"
+      }
+    },
+    {
+      "id": "11244",
+      "categoryId": "quest_guide",
+      "position": [
+        746.4,
+        1156.2
+      ],
+      "popup": {
+        "title": "Siahpe",
+        "description": "Elohim — Rivage (X : 127662, Y : 121223)"
+      }
+    },
+    {
+      "id": "11479",
+      "categoryId": "other",
+      "position": [
+        670.2,
+        1164.8
+      ],
+      "popup": {
+        "title": "Silpineu",
+        "description": "Voyageur — Rivage (X : 122864, Y : 121769)"
+      }
+    },
+    {
+      "id": "15116",
+      "categoryId": "other",
+      "position": [
+        903.3,
+        901.7
+      ],
+      "popup": {
+        "title": "Ahn-Lee",
+        "description": "Roi du Quiz — Rondo (X : 137548, Y : 105190)"
+      }
+    },
+    {
+      "id": "6020",
+      "categoryId": "other",
+      "position": [
+        926.3,
+        889.7
+      ],
+      "popup": {
+        "title": "Ailrena",
+        "description": "Maire de Rondo — Rondo (X : 138997, Y : 104438)"
+      }
+    },
+    {
+      "id": "6007",
+      "categoryId": "merchant",
+      "position": [
+        883.0,
+        908.4
+      ],
+      "popup": {
+        "title": "Ake",
+        "description": "Marchand — Rondo (X : 136268, Y : 105614)"
+      }
+    },
+    {
+      "id": "15142",
+      "categoryId": "other",
+      "position": [
+        902.4,
+        905.9
+      ],
+      "popup": {
+        "title": "Assistant",
+        "description": "Événement d'automne — Rondo (X : 137494, Y : 105458)"
+      }
+    },
+    {
+      "id": "6002",
+      "categoryId": "merchant",
+      "position": [
+        899.1,
+        890.8
+      ],
+      "popup": {
+        "title": "Brandon",
+        "description": "Armurier — Rondo (X : 137282, Y : 104502)"
+      }
+    },
+    {
+      "id": "11566",
+      "categoryId": "other",
+      "position": [
+        886.6,
+        923.2
+      ],
+      "popup": {
+        "title": "Bril",
+        "description": "Ji — Rondo (X : 136494, Y : 106545)"
+      }
+    },
+    {
+      "id": "6018",
+      "categoryId": "other",
+      "position": [
+        886.0,
+        887.3
+      ],
+      "popup": {
+        "title": "Chirio",
+        "description": "Gangster de Rue — Rondo (X : 136455, Y : 104287)"
+      }
+    },
+    {
+      "id": "6015",
+      "categoryId": "merchant",
+      "position": [
+        906.7,
+        901.8
+      ],
+      "popup": {
+        "title": "Chiyou",
+        "description": "Marchand de Laks — Rondo (X : 137762, Y : 105197)"
+      }
+    },
+    {
+      "id": "11935",
+      "categoryId": "teleporter",
+      "position": [
+        906.6,
+        902.5
+      ],
+      "popup": {
+        "title": "Christofer",
+        "description": "Téléporteur — Rondo (X : 137755, Y : 105240)"
+      }
+    },
+    {
+      "id": "11563",
+      "categoryId": "other",
+      "position": [
+        887.4,
+        922.8
+      ],
+      "popup": {
+        "title": "Chrys",
+        "description": "Dawn — Rondo (X : 136545, Y : 106518)"
+      }
+    },
+    {
+      "id": "15120",
+      "categoryId": "other",
+      "position": [
+        906.0,
+        898.3
+      ],
+      "popup": {
+        "title": "Collecteur",
+        "description": "Inconnu — Rondo (X : 137717, Y : 104980)"
+      }
+    },
+    {
+      "id": "6035",
+      "categoryId": "guild_class",
+      "position": [
+        885.2,
+        919.0
+      ],
+      "popup": {
+        "title": "Dabune",
+        "description": "Membre de guilde — Rondo (X : 136405, Y : 106283)"
+      }
+    },
+    {
+      "id": "11843",
+      "categoryId": "other",
+      "position": [
+        899.5,
+        933.3
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Rondo (X : 137311, Y : 107182)"
+      }
+    },
+    {
+      "id": "13078",
+      "categoryId": "other",
+      "position": [
+        900.2,
+        905.1
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Rondo (X : 137350, Y : 105404)"
+      }
+    },
+    {
+      "id": "11619",
+      "categoryId": "other",
+      "position": [
+        906.6,
+        900.5
+      ],
+      "popup": {
+        "title": "Franz",
+        "description": "Membre du Haut Conseil de Gaïa — Rondo (X : 137753, Y : 105118)"
+      }
+    },
+    {
+      "id": "6040",
+      "categoryId": "other",
+      "position": [
+        916.8,
+        886.0
+      ],
+      "popup": {
+        "title": "Garde",
+        "description": "Hôtel de Ville ~ — Rondo (X : 138396, Y : 104203)"
+      }
+    },
+    {
+      "id": "6041",
+      "categoryId": "other",
+      "position": [
+        916.3,
+        887.3
+      ],
+      "popup": {
+        "title": "Garde",
+        "description": "Hôtel de Ville ~ — Rondo (X : 138368, Y : 104287)"
+      }
+    },
+    {
+      "id": "6014",
+      "categoryId": "teleporter",
+      "position": [
+        932.3,
+        911.3
+      ],
+      "popup": {
+        "title": "Genie",
+        "description": "Téléporteur — Rondo (X : 139375, Y : 105797)"
+      }
+    },
+    {
+      "id": "11564",
+      "categoryId": "craft",
+      "position": [
+        892.4,
+        888.8
+      ],
+      "popup": {
+        "title": "Henry",
+        "description": "Forgeron — Rondo (X : 136860, Y : 104381)"
+      }
+    },
+    {
+      "id": "6013",
+      "categoryId": "merchant",
+      "position": [
+        902.7,
+        888.0
+      ],
+      "popup": {
+        "title": "Hewiss",
+        "description": "Marchand d'Armes — Rondo (X : 137509, Y : 104325)"
+      }
+    },
+    {
+      "id": "6045",
+      "categoryId": "craft",
+      "position": [
+        904.6,
+        882.3
+      ],
+      "popup": {
+        "title": "Hudson",
+        "description": "Artisan de Pierre d'âme — Rondo (X : 137631, Y : 103970)"
+      }
+    },
+    {
+      "id": "11716",
+      "categoryId": "merchant",
+      "position": [
+        921.9,
+        885.3
+      ],
+      "popup": {
+        "title": "Jeanne d'Arc",
+        "description": "Marchand du Colisée — Rondo (X : 138721, Y : 104157)"
+      }
+    },
+    {
+      "id": "6037",
+      "categoryId": "other",
+      "position": [
+        913.2,
+        930.3
+      ],
+      "popup": {
+        "title": "Jena",
+        "description": "Amoureux — Rondo (X : 138173, Y : 106995)"
+      }
+    },
+    {
+      "id": "6004",
+      "categoryId": "guild_class",
+      "position": [
+        920.9,
+        921.7
+      ],
+      "popup": {
+        "title": "Jenny",
+        "description": "Assistant de Classe — Rondo (X : 138655, Y : 106448)"
+      }
+    },
+    {
+      "id": "6038",
+      "categoryId": "other",
+      "position": [
+        913.1,
+        930.2
+      ],
+      "popup": {
+        "title": "Kayle",
+        "description": "Amoureux — Rondo (X : 138166, Y : 106984)"
+      }
+    },
+    {
+      "id": "11565",
+      "categoryId": "quest_guide",
+      "position": [
+        874.1,
+        919.7
+      ],
+      "popup": {
+        "title": "Khan",
+        "description": "Commandant — Rondo (X : 135711, Y : 106326)"
+      }
+    },
+    {
+      "id": "6032",
+      "categoryId": "quest_guide",
+      "position": [
+        883.3,
+        929.7
+      ],
+      "popup": {
+        "title": "Kudun",
+        "description": "Capitaine de la Garde — Rondo (X : 136287, Y : 106956)"
+      }
+    },
+    {
+      "id": "6033",
+      "categoryId": "other",
+      "position": [
+        870.0,
+        913.6
+      ],
+      "popup": {
+        "title": "Kuralinne",
+        "description": "Milliardaire — Rondo (X : 135448, Y : 105940)"
+      }
+    },
+    {
+      "id": "6017",
+      "categoryId": "other",
+      "position": [
+        890.4,
+        877.0
+      ],
+      "popup": {
+        "title": "Lacard",
+        "description": "Travailleur du Syndicat — Rondo (X : 136736, Y : 103633)"
+      }
+    },
+    {
+      "id": "6005",
+      "categoryId": "teleporter",
+      "position": [
+        868.9,
+        892.5
+      ],
+      "popup": {
+        "title": "Lekou",
+        "description": "Téléporteur — Rondo (X : 135380, Y : 104614)"
+      }
+    },
+    {
+      "id": "6001",
+      "categoryId": "pet",
+      "position": [
+        892.2,
+        913.8
+      ],
+      "popup": {
+        "title": "Mars",
+        "description": "Invocateur — Rondo (X : 136848, Y : 105952)"
+      }
+    },
+    {
+      "id": "6022",
+      "categoryId": "quest_guide",
+      "position": [
+        911.9,
+        915.7
+      ],
+      "popup": {
+        "title": "Marvin",
+        "description": "Guide d'Aventure — Rondo (X : 138092, Y : 106070)"
+      }
+    },
+    {
+      "id": "6010",
+      "categoryId": "bank",
+      "position": [
+        908.4,
+        902.5
+      ],
+      "popup": {
+        "title": "May",
+        "description": "Banquier — Rondo (X : 137867, Y : 105239)"
+      }
+    },
+    {
+      "id": "6036",
+      "categoryId": "other",
+      "position": [
+        898.8,
+        907.5
+      ],
+      "popup": {
+        "title": "Minoa",
+        "description": "Astrologue — Rondo (X : 137266, Y : 105555)"
+      }
+    },
+    {
+      "id": "6021",
+      "categoryId": "merchant",
+      "position": [
+        926.0,
+        890.0
+      ],
+      "popup": {
+        "title": "Mirune",
+        "description": "Maître Marchand — Rondo (X : 138979, Y : 104456)"
+      }
+    },
+    {
+      "id": "15110",
+      "categoryId": "other",
+      "position": [
+        777.5,
+        959.2
+      ],
+      "popup": {
+        "title": "Officier Exécutif",
+        "description": "Luciad — Rondo (X : 129620, Y : 108814)"
+      }
+    },
+    {
+      "id": "6019",
+      "categoryId": "other",
+      "position": [
+        885.6,
+        888.1
+      ],
+      "popup": {
+        "title": "Padu",
+        "description": "Mollasson — Rondo (X : 136430, Y : 104337)"
+      }
+    },
+    {
+      "id": "6039",
+      "categoryId": "quest_guide",
+      "position": [
+        869.9,
+        913.2
+      ],
+      "popup": {
+        "title": "Papuga",
+        "description": "Garde du Corps — Rondo (X : 135441, Y : 105914)"
+      }
+    },
+    {
+      "id": "11125",
+      "categoryId": "teleporter",
+      "position": [
+        908.4,
+        902.0
+      ],
+      "popup": {
+        "title": "Poupée de Chiffon",
+        "description": "Gardien du Bazar — Rondo (X : 137867, Y : 105207)"
+      }
+    },
+    {
+      "id": "11467",
+      "categoryId": "other",
+      "position": [
+        945.5,
+        864.7
+      ],
+      "popup": {
+        "title": "Proprio du Refuge",
+        "description": "Sonja — Rondo (X : 140205, Y : 102858)"
+      }
+    },
+    {
+      "id": "6003",
+      "categoryId": "craft",
+      "position": [
+        892.8,
+        887.8
+      ],
+      "popup": {
+        "title": "Rashumu",
+        "description": "Forgeron — Rondo (X : 136886, Y : 104316)"
+      }
+    },
+    {
+      "id": "6012",
+      "categoryId": "guild_class",
+      "position": [
+        915.7,
+        917.2
+      ],
+      "popup": {
+        "title": "Resha",
+        "description": "Responsable des Guildes — Rondo (X : 138328, Y : 106169)"
+      }
+    },
+    {
+      "id": "7023",
+      "categoryId": "guild_class",
+      "position": [
+        905.4,
+        904.2
+      ],
+      "popup": {
+        "title": "Sarah",
+        "description": "Maître de quête — Rondo (X : 137679, Y : 105348)"
+      }
+    },
+    {
+      "id": "6009",
+      "categoryId": "bank",
+      "position": [
+        890.5,
+        915.7
+      ],
+      "popup": {
+        "title": "Sarene",
+        "description": "Banquier — Rondo (X : 136744, Y : 106071)"
+      }
+    },
+    {
+      "id": "9997",
+      "categoryId": "bank",
+      "position": [
+        907.8,
+        906.7
+      ],
+      "popup": {
+        "title": "Stella",
+        "description": "Commissaire-priseur — Rondo (X : 137829, Y : 105509)"
+      }
+    },
+    {
+      "id": "10023",
+      "categoryId": "guild_class",
+      "position": [
+        909.5,
+        903.1
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Rondo (X : 137937, Y : 105278)"
+      }
+    },
+    {
+      "id": "6016",
+      "categoryId": "teleporter",
+      "position": [
+        899.8,
+        932.5
+      ],
+      "popup": {
+        "title": "Tian",
+        "description": "Téléporteur du Village Caché — Rondo (X : 137328, Y : 107132)"
+      }
+    },
+    {
+      "id": "6023",
+      "categoryId": "quest_guide",
+      "position": [
+        926.2,
+        889.3
+      ],
+      "popup": {
+        "title": "Torha",
+        "description": "Chasseur d'Ombre — Rondo (X : 138992, Y : 104412)"
+      }
+    },
+    {
+      "id": "6011",
+      "categoryId": "bank",
+      "position": [
+        893.3,
+        890.0
+      ],
+      "popup": {
+        "title": "Van",
+        "description": "Banquier — Rondo (X : 136918, Y : 104457)"
+      }
+    },
+    {
+      "id": "6046",
+      "categoryId": "merchant",
+      "position": [
+        880.7,
+        907.9
+      ],
+      "popup": {
+        "title": "Virtue",
+        "description": "Epicier — Rondo (X : 136122, Y : 105581)"
+      }
+    },
+    {
+      "id": "7005",
+      "categoryId": "teleporter",
+      "position": [
+        908.1,
+        899.5
+      ],
+      "popup": {
+        "title": "Yurie",
+        "description": "Téléporteur — Rondo (X : 137853, Y : 105051)"
+      }
+    },
+    {
+      "id": "6034",
+      "categoryId": "guild_class",
+      "position": [
+        884.7,
+        919.2
+      ],
+      "popup": {
+        "title": "Zbaqu",
+        "description": "Membre de guilde — Rondo (X : 136376, Y : 106294)"
+      }
+    },
+    {
+      "id": "11898",
+      "categoryId": "other",
+      "position": [
+        907.5,
+        901.2
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Rondo (X : 137810, Y : 105162)"
+      }
+    },
+    {
+      "id": "13084",
+      "categoryId": "teleporter",
+      "position": [
+        893.7,
+        906.0
+      ],
+      "popup": {
+        "title": "de Rondo",
+        "description": "Enquêteur Spécial — Rondo (X : 136943, Y : 105460)"
+      }
+    },
+    {
+      "id": "11019",
+      "categoryId": "merchant",
+      "position": [
+        907.2,
+        903.0
+      ],
+      "popup": {
+        "title": "de Runes",
+        "description": "Marchand — Rondo (X : 137794, Y : 105271)"
+      }
+    },
+    {
+      "id": "6024",
+      "categoryId": "other",
+      "position": [
+        915.1,
+        872.6
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 138292, Y : 103355)"
+      }
+    },
+    {
+      "id": "6025",
+      "categoryId": "other",
+      "position": [
+        917.7,
+        873.3
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 138453, Y : 103401)"
+      }
+    },
+    {
+      "id": "6026",
+      "categoryId": "other",
+      "position": [
+        871.2,
+        892.2
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 135527, Y : 104593)"
+      }
+    },
+    {
+      "id": "6027",
+      "categoryId": "other",
+      "position": [
+        872.1,
+        889.6
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 135583, Y : 104430)"
+      }
+    },
+    {
+      "id": "6028",
+      "categoryId": "other",
+      "position": [
+        931.6,
+        908.2
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 139329, Y : 105600)"
+      }
+    },
+    {
+      "id": "6029",
+      "categoryId": "other",
+      "position": [
+        930.8,
+        910.1
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 139278, Y : 105722)"
+      }
+    },
+    {
+      "id": "6030",
+      "categoryId": "other",
+      "position": [
+        894.0,
+        940.2
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 136959, Y : 107615)"
+      }
+    },
+    {
+      "id": "6031",
+      "categoryId": "other",
+      "position": [
+        896.0,
+        940.8
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 137085, Y : 107652)"
+      }
+    },
+    {
+      "id": "11242",
+      "categoryId": "guild_class",
+      "position": [
+        455.8,
+        372.7
+      ],
+      "popup": {
+        "title": "Bansky",
+        "description": "Instructeur — Ruines de Sirag (X : 109355, Y : 71865)"
+      }
+    },
+    {
+      "id": "15125",
+      "categoryId": "other",
+      "position": [
+        318.7,
+        339.1
+      ],
+      "popup": {
+        "title": "Citebe",
+        "description": "Magicienne — Ruines de Sirag (X : 100718, Y : 69747)"
+      }
+    },
+    {
+      "id": "15016",
+      "categoryId": "quest_guide",
+      "position": [
+        442.4,
+        444.6
+      ],
+      "popup": {
+        "title": "Harvey",
+        "description": "Garde Militaire — Ruines de Sirag (X : 108514, Y : 76392)"
+      }
+    },
+    {
+      "id": "2084",
+      "categoryId": "quest_guide",
+      "position": [
+        330.4,
+        339.5
+      ],
+      "popup": {
+        "title": "Ramil",
+        "description": "Assassin — Ruines de Sirag (X : 101454, Y : 69774)"
+      }
+    },
+    {
+      "id": "11246",
+      "categoryId": "quest_guide",
+      "position": [
+        347.6,
+        364.1
+      ],
+      "popup": {
+        "title": "Richard",
+        "description": "Commandant — Ruines de Sirag (X : 102540, Y : 71322)"
+      }
+    },
+    {
+      "id": "2082",
+      "categoryId": "quest_guide",
+      "position": [
+        628.5,
+        375.1
+      ],
+      "popup": {
+        "title": "Jena",
+        "description": "Charmeuse — Site du Bûcher (X : 120234, Y : 72014)"
+      }
+    },
+    {
+      "id": "11778",
+      "categoryId": "quest_guide",
+      "position": [
+        701.3,
+        332.5
+      ],
+      "popup": {
+        "title": "du Régiment d'Investigation",
+        "description": "Krua — Site du Bûcher (X : 124821, Y : 69334)"
+      }
+    },
+    {
+      "id": "11779",
+      "categoryId": "quest_guide",
+      "position": [
+        701.0,
+        332.6
+      ],
+      "popup": {
+        "title": "du Régiment d'Investigation",
+        "description": "Nik — Site du Bûcher (X : 124802, Y : 69340)"
+      }
+    },
+    {
+      "id": "10041",
+      "categoryId": "quest_guide",
+      "position": [
+        1499.3,
+        231.4
+      ],
+      "popup": {
+        "title": "Alexia",
+        "description": "Petite — Ville des Apprentis (X : 175095, Y : 62965)"
+      }
+    },
+    {
+      "id": "3012",
+      "categoryId": "quest_guide",
+      "position": [
+        1393.0,
+        94.3
+      ],
+      "popup": {
+        "title": "Arocel",
+        "description": "Guide — Ville des Apprentis (X : 168402, Y : 54325)"
+      }
+    },
+    {
+      "id": "3005",
+      "categoryId": "teleporter",
+      "position": [
+        1452.3,
+        58.1
+      ],
+      "popup": {
+        "title": "Authier",
+        "description": "Téléporteur — Ville des Apprentis (X : 172132, Y : 52042)"
+      }
+    },
+    {
+      "id": "3013",
+      "categoryId": "quest_guide",
+      "position": [
+        1342.6,
+        18.7
+      ],
+      "popup": {
+        "title": "Canopus",
+        "description": "Guide — Ville des Apprentis (X : 165223, Y : 49560)"
+      }
+    },
+    {
+      "id": "3022",
+      "categoryId": "quest_guide",
+      "position": [
+        1465.6,
+        71.3
+      ],
+      "popup": {
+        "title": "Créa",
+        "description": "Guide d'Aventure — Ville des Apprentis (X : 172973, Y : 52878)"
+      }
+    },
+    {
+      "id": "3019",
+      "categoryId": "guild_class",
+      "position": [
+        1470.9,
+        52.4
+      ],
+      "popup": {
+        "title": "Deneb",
+        "description": "Promoteur de Classe — Ville des Apprentis (X : 173307, Y : 51688)"
+      }
+    },
+    {
+      "id": "3011",
+      "categoryId": "quest_guide",
+      "position": [
+        1342.5,
+        64.6
+      ],
+      "popup": {
+        "title": "Eusys",
+        "description": "Guide — Ville des Apprentis (X : 165220, Y : 52454)"
+      }
+    },
+    {
+      "id": "10037",
+      "categoryId": "quest_guide",
+      "position": [
+        1467.6,
+        192.9
+      ],
+      "popup": {
+        "title": "Fedora",
+        "description": "Capitaine — Ville des Apprentis (X : 173098, Y : 60538)"
+      }
+    },
+    {
+      "id": "3015",
+      "categoryId": "other",
+      "position": [
+        1461.8,
+        63.3
+      ],
+      "popup": {
+        "title": "Gildas",
+        "description": "Entraîneur Intermédiaire — Ville des Apprentis (X : 172736, Y : 52374)"
+      }
+    },
+    {
+      "id": "3026",
+      "categoryId": "merchant",
+      "position": [
+        1446.3,
+        69.9
+      ],
+      "popup": {
+        "title": "Green",
+        "description": "Epicier — Ville des Apprentis (X : 171757, Y : 52787)"
+      }
+    },
+    {
+      "id": "10038",
+      "categoryId": "quest_guide",
+      "position": [
+        1468.1,
+        48.2
+      ],
+      "popup": {
+        "title": "Immaculé",
+        "description": "Apprenti Prêtre — Ville des Apprentis (X : 173131, Y : 51419)"
+      }
+    },
+    {
+      "id": "10036",
+      "categoryId": "quest_guide",
+      "position": [
+        1444.4,
+        102.1
+      ],
+      "popup": {
+        "title": "Isis",
+        "description": "Apprenti — Ville des Apprentis (X : 171635, Y : 54815)"
+      }
+    },
+    {
+      "id": "3018",
+      "categoryId": "merchant",
+      "position": [
+        1463.8,
+        67.3
+      ],
+      "popup": {
+        "title": "Kachua",
+        "description": "Armurier — Ville des Apprentis (X : 172860, Y : 52626)"
+      }
+    },
+    {
+      "id": "3016",
+      "categoryId": "other",
+      "position": [
+        1465.9,
+        192.7
+      ],
+      "popup": {
+        "title": "Lancelot",
+        "description": "Entraîneur Avancé — Ville des Apprentis (X : 172993, Y : 60521)"
+      }
+    },
+    {
+      "id": "3021",
+      "categoryId": "merchant",
+      "position": [
+        1462.6,
+        54.3
+      ],
+      "popup": {
+        "title": "Liaka",
+        "description": "Marchand d'Armes — Ville des Apprentis (X : 172785, Y : 51806)"
+      }
+    },
+    {
+      "id": "3009",
+      "categoryId": "bank",
+      "position": [
+        1471.3,
+        66.4
+      ],
+      "popup": {
+        "title": "Maniel",
+        "description": "Banquier — Ville des Apprentis (X : 173332, Y : 52569)"
+      }
+    },
+    {
+      "id": "3027",
+      "categoryId": "other",
+      "position": [
+        1466.7,
+        71.2
+      ],
+      "popup": {
+        "title": "Montable",
+        "description": "Ornitho — Ville des Apprentis (X : 173039, Y : 52868)"
+      }
+    },
+    {
+      "id": "10046",
+      "categoryId": "quest_guide",
+      "position": [
+        1502.5,
+        226.7
+      ],
+      "popup": {
+        "title": "Pont",
+        "description": "Gardien du — Ville des Apprentis (X : 175295, Y : 62664)"
+      }
+    },
+    {
+      "id": "3024",
+      "categoryId": "teleporter",
+      "position": [
+        1454.0,
+        59.8
+      ],
+      "popup": {
+        "title": "Ria",
+        "description": "Téléporteur du Village Caché — Ville des Apprentis (X : 172241, Y : 52152)"
+      }
+    },
+    {
+      "id": "10034",
+      "categoryId": "quest_guide",
+      "position": [
+        1426.4,
+        193.5
+      ],
+      "popup": {
+        "title": "Rubin",
+        "description": "Evêque — Ville des Apprentis (X : 170503, Y : 60572)"
+      }
+    },
+    {
+      "id": "3025",
+      "categoryId": "pet",
+      "position": [
+        1469.7,
+        69.1
+      ],
+      "popup": {
+        "title": "Rudmiyu",
+        "description": "Invocateur — Ville des Apprentis (X : 173230, Y : 52736)"
+      }
+    },
+    {
+      "id": "3023",
+      "categoryId": "merchant",
+      "position": [
+        1463.9,
+        73.2
+      ],
+      "popup": {
+        "title": "Schrire",
+        "description": "Marchand de Laks — Ville des Apprentis (X : 172863, Y : 52995)"
+      }
+    },
+    {
+      "id": "10035",
+      "categoryId": "quest_guide",
+      "position": [
+        1426.4,
+        192.4
+      ],
+      "popup": {
+        "title": "Shull",
+        "description": "Magicien — Ville des Apprentis (X : 170506, Y : 60506)"
+      }
+    },
+    {
+      "id": "3014",
+      "categoryId": "other",
+      "position": [
+        1386.1,
+        48.2
+      ],
+      "popup": {
+        "title": "Sistina",
+        "description": "Entraîneur Débutant — Ville des Apprentis (X : 167965, Y : 51418)"
+      }
+    },
+    {
+      "id": "3003",
+      "categoryId": "craft",
+      "position": [
+        1462.3,
+        44.4
+      ],
+      "popup": {
+        "title": "Thanael",
+        "description": "Forgeron — Ville des Apprentis (X : 172766, Y : 51182)"
+      }
+    },
+    {
+      "id": "3020",
+      "categoryId": "other",
+      "position": [
+        1496.6,
+        160.2
+      ],
+      "popup": {
+        "title": "Tristan",
+        "description": "Entraîneur — Ville des Apprentis (X : 174927, Y : 58475)"
+      }
+    },
+    {
+      "id": "3017",
+      "categoryId": "merchant",
+      "position": [
+        1463.1,
+        50.4
+      ],
+      "popup": {
+        "title": "Zapang",
+        "description": "Marchand — Ville des Apprentis (X : 172817, Y : 51562)"
+      }
+    },
+    {
+      "id": "10039",
+      "categoryId": "quest_guide",
+      "position": [
+        1501.0,
+        196.0
+      ],
+      "popup": {
+        "title": "l'Embarcadère",
+        "description": "Gardien de — Ville des Apprentis (X : 175201, Y : 60732)"
+      }
+    },
+    {
+      "id": "10040",
+      "categoryId": "quest_guide",
+      "position": [
+        1501.9,
+        196.1
+      ],
+      "popup": {
+        "title": "l'Embarcadère",
+        "description": "Gardien de — Ville des Apprentis (X : 175257, Y : 60736)"
+      }
+    },
+    {
+      "id": "7041",
+      "categoryId": "quest_guide",
+      "position": [
+        1141.9,
+        1637.3
+      ],
+      "popup": {
+        "title": "Aryl",
+        "description": "Guide d'Aventure — Ville en Ruine (X : 152578, Y : 151531)"
+      }
+    },
+    {
+      "id": "7035",
+      "categoryId": "bank",
+      "position": [
+        1157.3,
+        1627.0
+      ],
+      "popup": {
+        "title": "Baygeld",
+        "description": "Banquier — Ville en Ruine (X : 153547, Y : 150888)"
+      }
+    },
+    {
+      "id": "11381",
+      "categoryId": "quest_guide",
+      "position": [
+        1148.2,
+        1620.2
+      ],
+      "popup": {
+        "title": "Britna",
+        "description": "Chef Explorateur — Ville en Ruine (X : 152974, Y : 150458)"
+      }
+    },
+    {
+      "id": "7043",
+      "categoryId": "craft",
+      "position": [
+        1146.6,
+        1617.6
+      ],
+      "popup": {
+        "title": "Coyna",
+        "description": "Artisan de Pierre d'âme — Ville en Ruine (X : 152876, Y : 150294)"
+      }
+    },
+    {
+      "id": "15007",
+      "categoryId": "teleporter",
+      "position": [
+        1146.3,
+        1626.7
+      ],
+      "popup": {
+        "title": "Dun",
+        "description": "Téléporteur — Ville en Ruine (X : 152860, Y : 150864)"
+      }
+    },
+    {
+      "id": "11126",
+      "categoryId": "teleporter",
+      "position": [
+        1138.5,
+        1621.2
+      ],
+      "popup": {
+        "title": "Exzo",
+        "description": "Gardien du Bazar — Ville en Ruine (X : 152363, Y : 150517)"
+      }
+    },
+    {
+      "id": "13079",
+      "categoryId": "other",
+      "position": [
+        1155.9,
+        1618.2
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Ville en Ruine (X : 153462, Y : 150333)"
+      }
+    },
+    {
+      "id": "7029",
+      "categoryId": "pet",
+      "position": [
+        1158.2,
+        1619.3
+      ],
+      "popup": {
+        "title": "Guesso",
+        "description": "Invocateur — Ville en Ruine (X : 153604, Y : 150401)"
+      }
+    },
+    {
+      "id": "15014",
+      "categoryId": "other",
+      "position": [
+        1163.5,
+        1626.2
+      ],
+      "popup": {
+        "title": "Hecktor",
+        "description": "Guerrier — Ville en Ruine (X : 153940, Y : 150835)"
+      }
+    },
+    {
+      "id": "7033",
+      "categoryId": "teleporter",
+      "position": [
+        1145.2,
+        1626.2
+      ],
+      "popup": {
+        "title": "Igan",
+        "description": "Téléporteur — Ville en Ruine (X : 152787, Y : 150833)"
+      }
+    },
+    {
+      "id": "7036",
+      "categoryId": "bank",
+      "position": [
+        1140.1,
+        1620.9
+      ],
+      "popup": {
+        "title": "Kennya",
+        "description": "Banquier — Ville en Ruine (X : 152467, Y : 150499)"
+      }
+    },
+    {
+      "id": "7040",
+      "categoryId": "teleporter",
+      "position": [
+        1146.7,
+        1625.6
+      ],
+      "popup": {
+        "title": "Lancoff",
+        "description": "Téléporteur du Village Caché — Ville en Ruine (X : 152885, Y : 150795)"
+      }
+    },
+    {
+      "id": "7038",
+      "categoryId": "merchant",
+      "position": [
+        1151.5,
+        1618.9
+      ],
+      "popup": {
+        "title": "Laschen",
+        "description": "Marchand d'Armes — Ville en Ruine (X : 153186, Y : 150372)"
+      }
+    },
+    {
+      "id": "13087",
+      "categoryId": "bank",
+      "position": [
+        1154.4,
+        1628.3
+      ],
+      "popup": {
+        "title": "Laura",
+        "description": "Commissaire-Priseur — Ville en Ruine (X : 153369, Y : 150967)"
+      }
+    },
+    {
+      "id": "15032",
+      "categoryId": "other",
+      "position": [
+        1186.4,
+        1604.5
+      ],
+      "popup": {
+        "title": "Matelot",
+        "description": "Apprenti — Ville en Ruine (X : 155384, Y : 149470)"
+      }
+    },
+    {
+      "id": "15033",
+      "categoryId": "other",
+      "position": [
+        1186.7,
+        1605.1
+      ],
+      "popup": {
+        "title": "Matelot",
+        "description": "Apprenti — Ville en Ruine (X : 155401, Y : 149506)"
+      }
+    },
+    {
+      "id": "15036",
+      "categoryId": "other",
+      "position": [
+        1187.6,
+        1604.4
+      ],
+      "popup": {
+        "title": "Matelot",
+        "description": "Expérimenté — Ville en Ruine (X : 155459, Y : 149462)"
+      }
+    },
+    {
+      "id": "15030",
+      "categoryId": "quest_guide",
+      "position": [
+        1184.2,
+        1605.6
+      ],
+      "popup": {
+        "title": "Mc Clee",
+        "description": "Capitaine — Ville en Ruine (X : 155245, Y : 149539)"
+      }
+    },
+    {
+      "id": "15041",
+      "categoryId": "other",
+      "position": [
+        1184.5,
+        1605.9
+      ],
+      "popup": {
+        "title": "Milly",
+        "description": "Exploratrice — Ville en Ruine (X : 155262, Y : 149557)"
+      }
+    },
+    {
+      "id": "7045",
+      "categoryId": "merchant",
+      "position": [
+        1146.5,
+        1635.4
+      ],
+      "popup": {
+        "title": "Mina",
+        "description": "Epicier — Ville en Ruine (X : 152871, Y : 151417)"
+      }
+    },
+    {
+      "id": "15043",
+      "categoryId": "other",
+      "position": [
+        1192.3,
+        1609.3
+      ],
+      "popup": {
+        "title": "Notinger",
+        "description": "Gardien du Phare — Ville en Ruine (X : 155755, Y : 149768)"
+      }
+    },
+    {
+      "id": "15119",
+      "categoryId": "quest_guide",
+      "position": [
+        1162.4,
+        1610.6
+      ],
+      "popup": {
+        "title": "Prin",
+        "description": "Prêtre errant — Ville en Ruine (X : 153869, Y : 149854)"
+      }
+    },
+    {
+      "id": "7031",
+      "categoryId": "craft",
+      "position": [
+        1152.3,
+        1632.8
+      ],
+      "popup": {
+        "title": "Rashumu",
+        "description": "Forgeron — Ville en Ruine (X : 153234, Y : 151252)"
+      }
+    },
+    {
+      "id": "7032",
+      "categoryId": "guild_class",
+      "position": [
+        1156.0,
+        1613.1
+      ],
+      "popup": {
+        "title": "Reelane",
+        "description": "Promoteur de Classe — Ville en Ruine (X : 153468, Y : 150011)"
+      }
+    },
+    {
+      "id": "15044",
+      "categoryId": "other",
+      "position": [
+        1186.1,
+        1612.1
+      ],
+      "popup": {
+        "title": "Ruth",
+        "description": "Envoyé de la Société de Luciad — Ville en Ruine (X : 155363, Y : 149945)"
+      }
+    },
+    {
+      "id": "15039",
+      "categoryId": "other",
+      "position": [
+        1184.2,
+        1605.2
+      ],
+      "popup": {
+        "title": "Sally",
+        "description": "Exploratrice — Ville en Ruine (X : 155244, Y : 149513)"
+      }
+    },
+    {
+      "id": "7030",
+      "categoryId": "merchant",
+      "position": [
+        1153.8,
+        1626.4
+      ],
+      "popup": {
+        "title": "Schurana",
+        "description": "Armurier — Ville en Ruine (X : 153327, Y : 150847)"
+      }
+    },
+    {
+      "id": "7034",
+      "categoryId": "merchant",
+      "position": [
+        1153.2,
+        1624.5
+      ],
+      "popup": {
+        "title": "Seez",
+        "description": "Marchand — Ville en Ruine (X : 153292, Y : 150728)"
+      }
+    },
+    {
+      "id": "7037",
+      "categoryId": "guild_class",
+      "position": [
+        1163.9,
+        1628.8
+      ],
+      "popup": {
+        "title": "Tenman",
+        "description": "Responsable des Guildes — Ville en Ruine (X : 153966, Y : 150999)"
+      }
+    },
+    {
+      "id": "7039",
+      "categoryId": "merchant",
+      "position": [
+        1145.3,
+        1621.1
+      ],
+      "popup": {
+        "title": "Tire",
+        "description": "Marchand de Laks — Ville en Ruine (X : 152794, Y : 150513)"
+      }
+    },
+    {
+      "id": "15015",
+      "categoryId": "other",
+      "position": [
+        1163.9,
+        1627.2
+      ],
+      "popup": {
+        "title": "Xabi",
+        "description": "L'Enfant de la Sorcière — Ville en Ruine (X : 153968, Y : 150898)"
+      }
+    },
+    {
+      "id": "15038",
+      "categoryId": "quest_guide",
+      "position": [
+        1185.9,
+        1606.6
+      ],
+      "popup": {
+        "title": "Yarn",
+        "description": "Guide — Ville en Ruine (X : 155354, Y : 149601)"
+      }
+    },
+    {
+      "id": "13085",
+      "categoryId": "teleporter",
+      "position": [
+        1151.0,
+        1612.2
+      ],
+      "popup": {
+        "title": "de la Ville en Ruine",
+        "description": "Enquêteur Spécial — Ville en Ruine (X : 153153, Y : 149953)"
+      }
+    }
+  ]
+}

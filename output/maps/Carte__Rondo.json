@@ -1,0 +1,824 @@
+{
+  "mapImage": "Carte_Rondo.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1639,
+      1196
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": false,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "15116",
+      "categoryId": "other",
+      "position": [
+        1082.4,
+        515.5
+      ],
+      "popup": {
+        "title": "Ahn-Lee",
+        "description": "Roi du Quiz — Rondo (X : 137548, Y : 105190)"
+      }
+    },
+    {
+      "id": "6020",
+      "categoryId": "other",
+      "position": [
+        1266.4,
+        420.0
+      ],
+      "popup": {
+        "title": "Ailrena",
+        "description": "Maire de Rondo — Rondo (X : 138997, Y : 104438)"
+      }
+    },
+    {
+      "id": "6007",
+      "categoryId": "merchant",
+      "position": [
+        919.9,
+        569.3
+      ],
+      "popup": {
+        "title": "Ake",
+        "description": "Marchand — Rondo (X : 136268, Y : 105614)"
+      }
+    },
+    {
+      "id": "15142",
+      "categoryId": "other",
+      "position": [
+        1075.6,
+        549.5
+      ],
+      "popup": {
+        "title": "Assistant",
+        "description": "Événement d'automne — Rondo (X : 137494, Y : 105458)"
+      }
+    },
+    {
+      "id": "6002",
+      "categoryId": "merchant",
+      "position": [
+        1048.6,
+        428.1
+      ],
+      "popup": {
+        "title": "Brandon",
+        "description": "Armurier — Rondo (X : 137282, Y : 104502)"
+      }
+    },
+    {
+      "id": "11566",
+      "categoryId": "other",
+      "position": [
+        948.6,
+        687.5
+      ],
+      "popup": {
+        "title": "Bril",
+        "description": "Ji — Rondo (X : 136494, Y : 106545)"
+      }
+    },
+    {
+      "id": "6018",
+      "categoryId": "other",
+      "position": [
+        943.6,
+        400.8
+      ],
+      "popup": {
+        "title": "Chirio",
+        "description": "Gangster de Rue — Rondo (X : 136455, Y : 104287)"
+      }
+    },
+    {
+      "id": "6015",
+      "categoryId": "merchant",
+      "position": [
+        1109.6,
+        516.3
+      ],
+      "popup": {
+        "title": "Chiyou",
+        "description": "Marchand de Laks — Rondo (X : 137762, Y : 105197)"
+      }
+    },
+    {
+      "id": "11935",
+      "categoryId": "teleporter",
+      "position": [
+        1108.7,
+        521.8
+      ],
+      "popup": {
+        "title": "Christofer",
+        "description": "Téléporteur — Rondo (X : 137755, Y : 105240)"
+      }
+    },
+    {
+      "id": "11563",
+      "categoryId": "other",
+      "position": [
+        955.0,
+        684.1
+      ],
+      "popup": {
+        "title": "Chrys",
+        "description": "Dawn — Rondo (X : 136545, Y : 106518)"
+      }
+    },
+    {
+      "id": "15120",
+      "categoryId": "other",
+      "position": [
+        1103.9,
+        488.8
+      ],
+      "popup": {
+        "title": "Collecteur",
+        "description": "Inconnu — Rondo (X : 137717, Y : 104980)"
+      }
+    },
+    {
+      "id": "6035",
+      "categoryId": "guild_class",
+      "position": [
+        937.3,
+        654.3
+      ],
+      "popup": {
+        "title": "Dabune",
+        "description": "Membre de guilde — Rondo (X : 136405, Y : 106283)"
+      }
+    },
+    {
+      "id": "11843",
+      "categoryId": "other",
+      "position": [
+        1052.3,
+        768.4
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Rondo (X : 137311, Y : 107182)"
+      }
+    },
+    {
+      "id": "13078",
+      "categoryId": "other",
+      "position": [
+        1057.3,
+        542.6
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Rondo (X : 137350, Y : 105404)"
+      }
+    },
+    {
+      "id": "11619",
+      "categoryId": "other",
+      "position": [
+        1108.4,
+        506.3
+      ],
+      "popup": {
+        "title": "Franz",
+        "description": "Membre du Haut Conseil de Gaïa — Rondo (X : 137753, Y : 105118)"
+      }
+    },
+    {
+      "id": "6040",
+      "categoryId": "other",
+      "position": [
+        1190.1,
+        390.1
+      ],
+      "popup": {
+        "title": "Garde",
+        "description": "Hôtel de Ville ~ — Rondo (X : 138396, Y : 104203)"
+      }
+    },
+    {
+      "id": "6041",
+      "categoryId": "other",
+      "position": [
+        1186.5,
+        400.8
+      ],
+      "popup": {
+        "title": "Garde",
+        "description": "Hôtel de Ville ~ — Rondo (X : 138368, Y : 104287)"
+      }
+    },
+    {
+      "id": "6014",
+      "categoryId": "teleporter",
+      "position": [
+        1314.4,
+        592.5
+      ],
+      "popup": {
+        "title": "Genie",
+        "description": "Téléporteur — Rondo (X : 139375, Y : 105797)"
+      }
+    },
+    {
+      "id": "11564",
+      "categoryId": "craft",
+      "position": [
+        995.0,
+        412.7
+      ],
+      "popup": {
+        "title": "Henry",
+        "description": "Forgeron — Rondo (X : 136860, Y : 104381)"
+      }
+    },
+    {
+      "id": "6013",
+      "categoryId": "merchant",
+      "position": [
+        1077.5,
+        405.6
+      ],
+      "popup": {
+        "title": "Hewiss",
+        "description": "Marchand d'Armes — Rondo (X : 137509, Y : 104325)"
+      }
+    },
+    {
+      "id": "6045",
+      "categoryId": "craft",
+      "position": [
+        1093.0,
+        360.5
+      ],
+      "popup": {
+        "title": "Hudson",
+        "description": "Artisan de Pierre d'âme — Rondo (X : 137631, Y : 103970)"
+      }
+    },
+    {
+      "id": "11716",
+      "categoryId": "merchant",
+      "position": [
+        1231.4,
+        384.3
+      ],
+      "popup": {
+        "title": "Jeanne d'Arc",
+        "description": "Marchand du Colisée — Rondo (X : 138721, Y : 104157)"
+      }
+    },
+    {
+      "id": "6037",
+      "categoryId": "other",
+      "position": [
+        1161.8,
+        744.7
+      ],
+      "popup": {
+        "title": "Jena",
+        "description": "Amoureux — Rondo (X : 138173, Y : 106995)"
+      }
+    },
+    {
+      "id": "6004",
+      "categoryId": "guild_class",
+      "position": [
+        1223.0,
+        675.2
+      ],
+      "popup": {
+        "title": "Jenny",
+        "description": "Assistant de Classe — Rondo (X : 138655, Y : 106448)"
+      }
+    },
+    {
+      "id": "6038",
+      "categoryId": "other",
+      "position": [
+        1160.9,
+        743.3
+      ],
+      "popup": {
+        "title": "Kayle",
+        "description": "Amoureux — Rondo (X : 138166, Y : 106984)"
+      }
+    },
+    {
+      "id": "11565",
+      "categoryId": "quest_guide",
+      "position": [
+        849.1,
+        659.7
+      ],
+      "popup": {
+        "title": "Khan",
+        "description": "Commandant — Rondo (X : 135711, Y : 106326)"
+      }
+    },
+    {
+      "id": "6032",
+      "categoryId": "quest_guide",
+      "position": [
+        922.3,
+        739.7
+      ],
+      "popup": {
+        "title": "Kudun",
+        "description": "Capitaine de la Garde — Rondo (X : 136287, Y : 106956)"
+      }
+    },
+    {
+      "id": "6033",
+      "categoryId": "other",
+      "position": [
+        815.7,
+        610.7
+      ],
+      "popup": {
+        "title": "Kuralinne",
+        "description": "Milliardaire — Rondo (X : 135448, Y : 105940)"
+      }
+    },
+    {
+      "id": "6017",
+      "categoryId": "other",
+      "position": [
+        979.3,
+        317.7
+      ],
+      "popup": {
+        "title": "Lacard",
+        "description": "Travailleur du Syndicat — Rondo (X : 136736, Y : 103633)"
+      }
+    },
+    {
+      "id": "6005",
+      "categoryId": "teleporter",
+      "position": [
+        807.1,
+        442.3
+      ],
+      "popup": {
+        "title": "Lekou",
+        "description": "Téléporteur — Rondo (X : 135380, Y : 104614)"
+      }
+    },
+    {
+      "id": "6001",
+      "categoryId": "pet",
+      "position": [
+        993.5,
+        612.2
+      ],
+      "popup": {
+        "title": "Mars",
+        "description": "Invocateur — Rondo (X : 136848, Y : 105952)"
+      }
+    },
+    {
+      "id": "6022",
+      "categoryId": "quest_guide",
+      "position": [
+        1151.5,
+        627.2
+      ],
+      "popup": {
+        "title": "Marvin",
+        "description": "Guide d'Aventure — Rondo (X : 138092, Y : 106070)"
+      }
+    },
+    {
+      "id": "6010",
+      "categoryId": "bank",
+      "position": [
+        1122.9,
+        521.7
+      ],
+      "popup": {
+        "title": "May",
+        "description": "Banquier — Rondo (X : 137867, Y : 105239)"
+      }
+    },
+    {
+      "id": "6036",
+      "categoryId": "other",
+      "position": [
+        1046.6,
+        561.8
+      ],
+      "popup": {
+        "title": "Minoa",
+        "description": "Astrologue — Rondo (X : 137266, Y : 105555)"
+      }
+    },
+    {
+      "id": "6021",
+      "categoryId": "merchant",
+      "position": [
+        1264.1,
+        422.3
+      ],
+      "popup": {
+        "title": "Mirune",
+        "description": "Maître Marchand — Rondo (X : 138979, Y : 104456)"
+      }
+    },
+    {
+      "id": "15110",
+      "categoryId": "other",
+      "position": [
+        75.7,
+        975.7
+      ],
+      "popup": {
+        "title": "Officier Exécutif",
+        "description": "Luciad — Rondo (X : 129620, Y : 108814)"
+      }
+    },
+    {
+      "id": "6019",
+      "categoryId": "other",
+      "position": [
+        940.4,
+        407.1
+      ],
+      "popup": {
+        "title": "Padu",
+        "description": "Mollasson — Rondo (X : 136430, Y : 104337)"
+      }
+    },
+    {
+      "id": "6039",
+      "categoryId": "quest_guide",
+      "position": [
+        814.9,
+        607.4
+      ],
+      "popup": {
+        "title": "Papuga",
+        "description": "Garde du Corps — Rondo (X : 135441, Y : 105914)"
+      }
+    },
+    {
+      "id": "11125",
+      "categoryId": "teleporter",
+      "position": [
+        1122.9,
+        517.6
+      ],
+      "popup": {
+        "title": "Poupée de Chiffon",
+        "description": "Gardien du Bazar — Rondo (X : 137867, Y : 105207)"
+      }
+    },
+    {
+      "id": "11467",
+      "categoryId": "other",
+      "position": [
+        1419.8,
+        219.3
+      ],
+      "popup": {
+        "title": "Proprio du Refuge",
+        "description": "Sonja — Rondo (X : 140205, Y : 102858)"
+      }
+    },
+    {
+      "id": "6003",
+      "categoryId": "craft",
+      "position": [
+        998.3,
+        404.5
+      ],
+      "popup": {
+        "title": "Rashumu",
+        "description": "Forgeron — Rondo (X : 136886, Y : 104316)"
+      }
+    },
+    {
+      "id": "6012",
+      "categoryId": "guild_class",
+      "position": [
+        1181.5,
+        639.8
+      ],
+      "popup": {
+        "title": "Resha",
+        "description": "Responsable des Guildes — Rondo (X : 138328, Y : 106169)"
+      }
+    },
+    {
+      "id": "7023",
+      "categoryId": "guild_class",
+      "position": [
+        1099.0,
+        535.5
+      ],
+      "popup": {
+        "title": "Sarah",
+        "description": "Maître de quête — Rondo (X : 137679, Y : 105348)"
+      }
+    },
+    {
+      "id": "6009",
+      "categoryId": "bank",
+      "position": [
+        980.3,
+        627.3
+      ],
+      "popup": {
+        "title": "Sarene",
+        "description": "Banquier — Rondo (X : 136744, Y : 106071)"
+      }
+    },
+    {
+      "id": "9997",
+      "categoryId": "bank",
+      "position": [
+        1118.1,
+        556.0
+      ],
+      "popup": {
+        "title": "Stella",
+        "description": "Commissaire-priseur — Rondo (X : 137829, Y : 105509)"
+      }
+    },
+    {
+      "id": "10023",
+      "categoryId": "guild_class",
+      "position": [
+        1131.8,
+        526.6
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Rondo (X : 137937, Y : 105278)"
+      }
+    },
+    {
+      "id": "6016",
+      "categoryId": "teleporter",
+      "position": [
+        1054.5,
+        762.1
+      ],
+      "popup": {
+        "title": "Tian",
+        "description": "Téléporteur du Village Caché — Rondo (X : 137328, Y : 107132)"
+      }
+    },
+    {
+      "id": "6023",
+      "categoryId": "quest_guide",
+      "position": [
+        1265.8,
+        416.7
+      ],
+      "popup": {
+        "title": "Torha",
+        "description": "Chasseur d'Ombre — Rondo (X : 138992, Y : 104412)"
+      }
+    },
+    {
+      "id": "6011",
+      "categoryId": "bank",
+      "position": [
+        1002.4,
+        422.4
+      ],
+      "popup": {
+        "title": "Van",
+        "description": "Banquier — Rondo (X : 136918, Y : 104457)"
+      }
+    },
+    {
+      "id": "6046",
+      "categoryId": "merchant",
+      "position": [
+        901.3,
+        565.1
+      ],
+      "popup": {
+        "title": "Virtue",
+        "description": "Epicier — Rondo (X : 136122, Y : 105581)"
+      }
+    },
+    {
+      "id": "7005",
+      "categoryId": "teleporter",
+      "position": [
+        1121.1,
+        497.8
+      ],
+      "popup": {
+        "title": "Yurie",
+        "description": "Téléporteur — Rondo (X : 137853, Y : 105051)"
+      }
+    },
+    {
+      "id": "6034",
+      "categoryId": "guild_class",
+      "position": [
+        933.6,
+        655.7
+      ],
+      "popup": {
+        "title": "Zbaqu",
+        "description": "Membre de guilde — Rondo (X : 136376, Y : 106294)"
+      }
+    },
+    {
+      "id": "11898",
+      "categoryId": "other",
+      "position": [
+        1115.7,
+        511.9
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Rondo (X : 137810, Y : 105162)"
+      }
+    },
+    {
+      "id": "13084",
+      "categoryId": "teleporter",
+      "position": [
+        1005.6,
+        549.7
+      ],
+      "popup": {
+        "title": "de Rondo",
+        "description": "Enquêteur Spécial — Rondo (X : 136943, Y : 105460)"
+      }
+    },
+    {
+      "id": "11019",
+      "categoryId": "merchant",
+      "position": [
+        1113.7,
+        525.7
+      ],
+      "popup": {
+        "title": "de Runes",
+        "description": "Marchand — Rondo (X : 137794, Y : 105271)"
+      }
+    },
+    {
+      "id": "6024",
+      "categoryId": "other",
+      "position": [
+        1176.9,
+        282.4
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 138292, Y : 103355)"
+      }
+    },
+    {
+      "id": "6025",
+      "categoryId": "other",
+      "position": [
+        1197.3,
+        288.3
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 138453, Y : 103401)"
+      }
+    },
+    {
+      "id": "6026",
+      "categoryId": "other",
+      "position": [
+        825.8,
+        439.7
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 135527, Y : 104593)"
+      }
+    },
+    {
+      "id": "6027",
+      "categoryId": "other",
+      "position": [
+        832.9,
+        419.0
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 135583, Y : 104430)"
+      }
+    },
+    {
+      "id": "6028",
+      "categoryId": "other",
+      "position": [
+        1308.6,
+        567.5
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 139329, Y : 105600)"
+      }
+    },
+    {
+      "id": "6029",
+      "categoryId": "other",
+      "position": [
+        1302.1,
+        583.0
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 139278, Y : 105722)"
+      }
+    },
+    {
+      "id": "6030",
+      "categoryId": "other",
+      "position": [
+        1007.6,
+        823.4
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 136959, Y : 107615)"
+      }
+    },
+    {
+      "id": "6031",
+      "categoryId": "other",
+      "position": [
+        1023.6,
+        828.1
+      ],
+      "popup": {
+        "title": "~ Garde",
+        "description": "Rondo — Rondo (X : 137085, Y : 107652)"
+      }
+    }
+  ]
+}

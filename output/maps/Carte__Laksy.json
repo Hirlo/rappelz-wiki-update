@@ -1,0 +1,452 @@
+{
+  "mapImage": "Carte_Laksy.jpg",
+  "mapBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1024,
+      1024
+    ]
+  ],
+  "coordinateOrder": "xy",
+  "origin": "bottom-left",
+  "useMarkerClustering": false,
+  "categories": [
+    {
+      "id": "teleporter",
+      "name": "Téléporteurs",
+      "color": "#38bdf8",
+      "icon": "Icone_pnj_teleporteur.png"
+    },
+    {
+      "id": "merchant",
+      "name": "Marchands & Équipements",
+      "color": "#f59e0b",
+      "icon": "Icone_pnj_marchand.png"
+    },
+    {
+      "id": "bank",
+      "name": "Banquiers & Hôtel des Ventes",
+      "color": "#eab308",
+      "icon": "Icone_pnj_banquier.png"
+    },
+    {
+      "id": "craft",
+      "name": "Forgerons & Artisans",
+      "color": "#f97316",
+      "icon": "Icone_pnj_forgeron.png"
+    },
+    {
+      "id": "pet",
+      "name": "Invocateurs & Familiers",
+      "color": "#a855f7",
+      "icon": "Icone_pnj_invocateur.png"
+    },
+    {
+      "id": "guild_class",
+      "name": "Guildes & Classes",
+      "color": "#ec4899",
+      "icon": "Icone_pnj_guilde.png"
+    },
+    {
+      "id": "quest_guide",
+      "name": "Guides & Quêtes",
+      "color": "#22c55e",
+      "icon": "Icone_pnj_quete.png"
+    },
+    {
+      "id": "other",
+      "name": "Autres PNJ",
+      "color": "#94a3b8",
+      "icon": "Icone_pnj_autre.png"
+    }
+  ],
+  "markers": [
+    {
+      "id": "9993",
+      "categoryId": "bank",
+      "position": [
+        414.3,
+        484.8
+      ],
+      "popup": {
+        "title": "Aby",
+        "description": "Commissaire-priseur — Laksy (X : 7216, Y : 7440)"
+      }
+    },
+    {
+      "id": "11632",
+      "categoryId": "other",
+      "position": [
+        308.5,
+        412.3
+      ],
+      "popup": {
+        "title": "Alponso",
+        "description": "Membre du Haut Conseil de Gaïa — Laksy (X : 6383, Y : 6869)"
+      }
+    },
+    {
+      "id": "1001",
+      "categoryId": "pet",
+      "position": [
+        555.8,
+        450.1
+      ],
+      "popup": {
+        "title": "Andariel",
+        "description": "Invocateur — Laksy (X : 8330, Y : 7167)"
+      }
+    },
+    {
+      "id": "11124",
+      "categoryId": "teleporter",
+      "position": [
+        318.8,
+        413.8
+      ],
+      "popup": {
+        "title": "Angora",
+        "description": "Gardien du Bazar — Laksy (X : 6464, Y : 6881)"
+      }
+    },
+    {
+      "id": "1012",
+      "categoryId": "guild_class",
+      "position": [
+        441.6,
+        523.1
+      ],
+      "popup": {
+        "title": "Ces",
+        "description": "Responsable des Guildes — Laksy (X : 7431, Y : 7742)"
+      }
+    },
+    {
+      "id": "1007",
+      "categoryId": "merchant",
+      "position": [
+        552.7,
+        412.6
+      ],
+      "popup": {
+        "title": "Christe",
+        "description": "Marchand — Laksy (X : 8306, Y : 6872)"
+      }
+    },
+    {
+      "id": "11844",
+      "categoryId": "other",
+      "position": [
+        518.7,
+        383.8
+      ],
+      "popup": {
+        "title": "De Fontenez",
+        "description": "Duchesse — Laksy (X : 8038, Y : 6645)"
+      }
+    },
+    {
+      "id": "1090",
+      "categoryId": "merchant",
+      "position": [
+        716.4,
+        556.6
+      ],
+      "popup": {
+        "title": "Dios",
+        "description": "Epicier — Laksy (X : 9595, Y : 8006)"
+      }
+    },
+    {
+      "id": "13075",
+      "categoryId": "other",
+      "position": [
+        392.3,
+        473.2
+      ],
+      "popup": {
+        "title": "Famille Nostra",
+        "description": "Trafiquant — Laksy (X : 7043, Y : 7349)"
+      }
+    },
+    {
+      "id": "1005",
+      "categoryId": "teleporter",
+      "position": [
+        329.2,
+        420.8
+      ],
+      "popup": {
+        "title": "Gabriel",
+        "description": "Téléporteur — Laksy (X : 6546, Y : 6936)"
+      }
+    },
+    {
+      "id": "1002",
+      "categoryId": "merchant",
+      "position": [
+        471.8,
+        329.1
+      ],
+      "popup": {
+        "title": "Justice",
+        "description": "Armurier — Laksy (X : 7669, Y : 6214)"
+      }
+    },
+    {
+      "id": "9994",
+      "categoryId": "bank",
+      "position": [
+        454.1,
+        381.0
+      ],
+      "popup": {
+        "title": "Kate",
+        "description": "Commissaire-priseur — Laksy (X : 7529, Y : 6623)"
+      }
+    },
+    {
+      "id": "1081",
+      "categoryId": "quest_guide",
+      "position": [
+        497.0,
+        556.3
+      ],
+      "popup": {
+        "title": "Largal",
+        "description": "Grand Prêtre — Laksy (X : 7867, Y : 8003)"
+      }
+    },
+    {
+      "id": "1013",
+      "categoryId": "merchant",
+      "position": [
+        557.2,
+        371.7
+      ],
+      "popup": {
+        "title": "Lippen",
+        "description": "Marchand d'Armes — Laksy (X : 8341, Y : 6550)"
+      }
+    },
+    {
+      "id": "1011",
+      "categoryId": "bank",
+      "position": [
+        413.3,
+        504.7
+      ],
+      "popup": {
+        "title": "Lucie",
+        "description": "Banquier — Laksy (X : 7208, Y : 7597)"
+      }
+    },
+    {
+      "id": "1015",
+      "categoryId": "merchant",
+      "position": [
+        403.7,
+        430.5
+      ],
+      "popup": {
+        "title": "Marine",
+        "description": "Marchand de Laks — Laksy (X : 7132, Y : 7013)"
+      }
+    },
+    {
+      "id": "11774",
+      "categoryId": "quest_guide",
+      "position": [
+        397.8,
+        365.1
+      ],
+      "popup": {
+        "title": "Megho",
+        "description": "Messager — Laksy (X : 7086, Y : 6498)"
+      }
+    },
+    {
+      "id": "11934",
+      "categoryId": "teleporter",
+      "position": [
+        328.5,
+        436.8
+      ],
+      "popup": {
+        "title": "Olaf",
+        "description": "Téléporteur — Laksy (X : 6540, Y : 7062)"
+      }
+    },
+    {
+      "id": "1008",
+      "categoryId": "quest_guide",
+      "position": [
+        352.9,
+        427.5
+      ],
+      "popup": {
+        "title": "Prometh",
+        "description": "Guide — Laksy (X : 6732, Y : 6989)"
+      }
+    },
+    {
+      "id": "11404",
+      "categoryId": "other",
+      "position": [
+        481.6,
+        692.1
+      ],
+      "popup": {
+        "title": "Rami",
+        "description": "Magistère — Laksy (X : 7746, Y : 9073)"
+      }
+    },
+    {
+      "id": "1024",
+      "categoryId": "guild_class",
+      "position": [
+        432.0,
+        445.3
+      ],
+      "popup": {
+        "title": "Rohas",
+        "description": "Maître de quête — Laksy (X : 7355, Y : 7129)"
+      }
+    },
+    {
+      "id": "1016",
+      "categoryId": "teleporter",
+      "position": [
+        518.6,
+        376.7
+      ],
+      "popup": {
+        "title": "Rollei",
+        "description": "Téléporteur du Village Caché — Laksy (X : 8037, Y : 6589)"
+      }
+    },
+    {
+      "id": "1014",
+      "categoryId": "teleporter",
+      "position": [
+        694.4,
+        520.1
+      ],
+      "popup": {
+        "title": "Ruriel",
+        "description": "Téléporteur — Laksy (X : 9422, Y : 7718)"
+      }
+    },
+    {
+      "id": "10022",
+      "categoryId": "guild_class",
+      "position": [
+        335.3,
+        440.2
+      ],
+      "popup": {
+        "title": "Sélomé",
+        "description": "Espionne — Laksy (X : 6594, Y : 7089)"
+      }
+    },
+    {
+      "id": "1003",
+      "categoryId": "craft",
+      "position": [
+        515.7,
+        329.1
+      ],
+      "popup": {
+        "title": "Tiriel",
+        "description": "Forgeron — Laksy (X : 8014, Y : 6214)"
+      }
+    },
+    {
+      "id": "1087",
+      "categoryId": "craft",
+      "position": [
+        470.6,
+        343.0
+      ],
+      "popup": {
+        "title": "Tuesinur",
+        "description": "Artisan de Pierre d'âme — Laksy (X : 7659, Y : 6324)"
+      }
+    },
+    {
+      "id": "1004",
+      "categoryId": "guild_class",
+      "position": [
+        636.3,
+        572.6
+      ],
+      "popup": {
+        "title": "Uriel",
+        "description": "Promoteur de Classe — Laksy (X : 8964, Y : 8132)"
+      }
+    },
+    {
+      "id": "1009",
+      "categoryId": "bank",
+      "position": [
+        695.2,
+        575.8
+      ],
+      "popup": {
+        "title": "Wayna",
+        "description": "Banquier — Laksy (X : 9428, Y : 8157)"
+      }
+    },
+    {
+      "id": "1010",
+      "categoryId": "bank",
+      "position": [
+        438.3,
+        342.5
+      ],
+      "popup": {
+        "title": "Wayne",
+        "description": "Banquier — Laksy (X : 7405, Y : 6320)"
+      }
+    },
+    {
+      "id": "11895",
+      "categoryId": "other",
+      "position": [
+        316.7,
+        392.1
+      ],
+      "popup": {
+        "title": "de JB le Magnifique",
+        "description": "Bureau de Change — Laksy (X : 6447, Y : 6710)"
+      }
+    },
+    {
+      "id": "13081",
+      "categoryId": "teleporter",
+      "position": [
+        366.8,
+        360.7
+      ],
+      "popup": {
+        "title": "de Laksy",
+        "description": "Enquêteur Spécial — Laksy (X : 6842, Y : 6463)"
+      }
+    },
+    {
+      "id": "11016",
+      "categoryId": "merchant",
+      "position": [
+        336.5,
+        436.0
+      ],
+      "popup": {
+        "title": "de Runes",
+        "description": "Marchand — Laksy (X : 6603, Y : 7056)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Cet inventaire recense les '''525 PNJ''' du jeu avec leur nom, leur type de service, leur zone et leurs coordonnées exactes. Cliquez sur un lien de la colonne '''Localisation''' pour ouvrir directement la carte interactive centrée sur le PNJ choisi.
+
+== Cartes interactives ==
+* '''[[Carte:Monde de Rappelz]]''' — Carte complète du continent de Gaïa (320 PNJ géolocalisés)
+* '''Cartes détaillées des villes principales''' :
+** [[Carte:Horizon]] (38 PNJ) · [[Carte:Katan]] (39 PNJ) · [[Carte:Laksy]] (32 PNJ) · [[Carte:Rondo]] (63 PNJ) · [[Carte:Île des Apprentis]] (29 PNJ) · [[Carte:Village Caché]] (31 PNJ)
+
+== Inventaire complet des PNJ ==
+''Astuce : cliquez sur l'en-tête d'une colonne (Nom, Service, Catégorie, Zone) pour trier le tableau.''
+
+{{#invoke:PNJ|liste}}
+
+[[Catégorie:PNJ]]
+[[Catégorie:Guide]]
