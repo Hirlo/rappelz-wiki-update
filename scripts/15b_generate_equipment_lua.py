@@ -307,6 +307,65 @@ function p.spallieres(frame)
     return table.concat(out, "\n")
 end
 
+-- {{#invoke:Équipements|sacs}}
+function p.sacs(frame)
+    local data = mw.loadData("Module:Équipements/sacs")
+    local inv, deco = {}, {}
+    for _, s in ipairs(data) do
+        if s.cat == "deco" then table.insert(deco, s) else table.insert(inv, s) end
+    end
+    local out = {
+        "Cette page recense les '''" .. tlen(data) .. " sacs''' de Rappelz (sacs d'inventaire augmentant le poids maximal et sacs décoratifs à statistiques).",
+        "",
+        "Voir aussi : [[Les spallières]] | [[Décorations]] | [[Accessoires]]",
+        "",
+    }
+    local function addTable(heading, rows)
+        table.insert(out, "== " .. heading .. " (" .. tlen(rows) .. ") ==")
+        table.insert(out, '{| class="wikitable sortable" style="width:100%;"')
+        table.insert(out, '! class="unsortable" style="width:4%;" | Icône !! style="width:28%;" | Nom !! style="width:14%;" | Poids max !! style="width:30%;" | Statistiques !! style="width:24%;" | Effet spécial')
+        for _, s in ipairs(rows) do
+            table.insert(out, "|-")
+            table.insert(out,
+                '| style="text-align:center;" | ' .. iconCell(s.ic)
+                .. " || '''" .. s.n .. "'''"
+                .. ' || data-sort-value="' .. s.w .. '" style="text-align:center;" | +' .. s.w
+                .. " || " .. s.st
+                .. " || " .. s.eff
+            )
+        end
+        table.insert(out, "|}")
+        table.insert(out, "")
+    end
+    addTable("Sacs d'inventaire", inv)
+    addTable("Sacs décoratifs à statistiques", deco)
+    return table.concat(out, "\n")
+end
+
+-- {{#invoke:Équipements|emblemes}}
+function p.emblemes(frame)
+    local data = mw.loadData("Module:Équipements/emblemes")
+    local out = {
+        "Cette page recense les '''" .. tlen(data) .. " emblèmes''' de Rappelz avec leurs statistiques et effets spéciaux.",
+        "",
+        "Voir aussi : [[Accessoires]] | [[Les spallières]] | [[Décorations]]",
+        "",
+        '{| class="wikitable sortable" style="width:100%;"',
+        '! class="unsortable" style="width:4%;" | Icône !! style="width:30%;" | Nom !! style="width:34%;" | Statistiques !! style="width:32%;" | Effet spécial',
+    }
+    for _, e in ipairs(data) do
+        table.insert(out, "|-")
+        table.insert(out,
+            '| style="text-align:center;" | ' .. iconCell(e.ic)
+            .. " || '''" .. e.n .. "'''"
+            .. " || " .. e.st
+            .. " || " .. e.eff
+        )
+    end
+    table.insert(out, "|}")
+    return table.concat(out, "\n")
+end
+
 return p
 """
 
@@ -692,6 +751,135 @@ def main():
     (MOD_DIR / "Équipements__spallieres.lua").write_text("\n".join(sp_lines) + "\n", encoding="utf-8")
     (OUT_DIR / "Les spallières.wiki").write_text(
         "{{#invoke:Équipements|spallieres}}\n\n[[Catégorie:Équipements]]\n[[Catégorie:Décorations]]\n",
+        encoding="utf-8",
+    )
+
+    # 5c. Module:Équipements/sacs (grp=17 inventory bags, grp=19 decorative stat bags)
+    sac_seen = {}
+    for i in range(icnt):
+        rec = ibody[i * 352:(i + 1) * 352]
+        code, name_id, itype, grp, icls, set_id, set_part, rank = _struct.unpack_from("<8i", rec, 0)
+        if itype != 1 or grp not in (17, 19):
+            continue
+        raw_nm = str_fr.get(name_id, {}).get("value", "")
+        if p18.INTERNAL_TAG_RE.search(raw_nm):
+            continue
+        nm = p18.clean_name(raw_nm)
+        if not nm or nm.startswith(("?", "test", "Test", "DEV", "GM")) or "??" in nm or _re.match(r"^\d+\s*bag$", nm, _re.I):
+            continue
+        eff_id = _struct.unpack_from("<i", rec, 184)[0]
+        bt = _struct.unpack_from("<4h", rec, 104)
+        bv1 = _struct.unpack_from("<4f", rec, 112)
+        ot = _struct.unpack_from("<4h", rec, 144)
+        ov1 = _struct.unpack_from("<4f", rec, 152)
+        ov2 = _struct.unpack_from("<4f", rec, 168)
+        weight_val = 0
+        st_list = []
+        for t, v in zip(bt, bv1):
+            if t > 0 and abs(v) > 1e-4:
+                if t == 25:  # Poids Max
+                    weight_val = max(weight_val, int(round(v)))
+                else:
+                    st_list.append(f"{p15.OPT_TYPE_FR.get(t, f'Stat #{t}')} +{p15.fmt_num(v)}")
+        for t, v1, v2 in zip(ot, ov1, ov2):
+            s_opt = p15.format_opt_bonus(t, v1, v2)
+            if s_opt and not s_opt.startswith("Stat #"):
+                m_w = _re.match(r"^Poids Max \+(\d+)$", s_opt)
+                if m_w:
+                    weight_val = max(weight_val, int(m_w.group(1)))
+                else:
+                    st_list.append(s_opt)
+        st_list += eff_stats.get(eff_id, [])
+        clean_effs = []
+        for ef in effs.get(eff_id, []):
+            ef_s = ef.strip()
+            if not ef_s or ef_s.lower() == "empty" or "aura for " in ef_s.lower() or ef_s.endswith(("Per", "Fixed")):
+                continue
+            clean_effs.append(ef_s)
+        for pn in eff_proc_notes.get(eff_id, []):
+            clean_effs.append(f"''({pn})''")
+        st_str = "<br>".join(dict.fromkeys(st_list)) if st_list else "—"
+        eff_str = "<br>".join(dict.fromkeys(clean_effs)) if clean_effs else "—"
+        cat = "deco" if grp == 19 else "inv"
+        score = weight_val + len(st_list) * 100 + (50 if clean_effs else 0)
+        key = (nm.lower(), cat)
+        if key not in sac_seen or score > sac_seen[key]["score"]:
+            sac_seen[key] = {
+                "ic": get_wiki_icon(code), "cat": cat, "n": nm,
+                "w": weight_val, "st": st_str, "eff": eff_str, "score": score,
+            }
+
+    sac_rows = sorted(sac_seen.values(), key=lambda x: (x["cat"], x["w"], x["n"].lower()))
+    sac_lines = ["-- Données des sacs de Rappelz", "return {"]
+    for s in sac_rows:
+        sac_lines.append(
+            f"  {{ic={lua_str(s['ic'])}, cat={lua_str(s['cat'])}, n={lua_str(s['n'])}, "
+            f"w={s['w']}, st={lua_str(s['st'])}, eff={lua_str(s['eff'])}}},"
+        )
+    sac_lines.append("}")
+    (MOD_DIR / "Équipements__sacs.lua").write_text("\n".join(sac_lines) + "\n", encoding="utf-8")
+    (OUT_DIR / "Les sacs.wiki").write_text(
+        "{{#invoke:Équipements|sacs}}\n\n[[Catégorie:Équipements]]\n",
+        encoding="utf-8",
+    )
+
+    # 5d. Module:Équipements/emblemes (grp=25)
+    emb_seen = {}
+    for i in range(icnt):
+        rec = ibody[i * 352:(i + 1) * 352]
+        code, name_id, itype, grp, icls, set_id, set_part, rank = _struct.unpack_from("<8i", rec, 0)
+        if itype != 1 or grp != 25:
+            continue
+        raw_nm = str_fr.get(name_id, {}).get("value", "")
+        if p18.INTERNAL_TAG_RE.search(raw_nm):
+            continue
+        nm = p18.clean_name(raw_nm)
+        if not nm or nm.startswith(("?", "test", "Test", "DEV", "GM")) or "??" in nm or "ME Event" in nm:
+            continue
+        eff_id = _struct.unpack_from("<i", rec, 184)[0]
+        bt = _struct.unpack_from("<4h", rec, 104)
+        bv1 = _struct.unpack_from("<4f", rec, 112)
+        ot = _struct.unpack_from("<4h", rec, 144)
+        ov1 = _struct.unpack_from("<4f", rec, 152)
+        ov2 = _struct.unpack_from("<4f", rec, 168)
+        st_list = []
+        for t, v in zip(bt, bv1):
+            if t > 0 and abs(v) > 1e-4:
+                st_list.append(f"{p15.OPT_TYPE_FR.get(t, f'Stat #{t}')} +{p15.fmt_num(v)}")
+        for t, v1, v2 in zip(ot, ov1, ov2):
+            s_opt = p15.format_opt_bonus(t, v1, v2)
+            if s_opt and not s_opt.startswith("Stat #"):
+                st_list.append(s_opt)
+        st_list += eff_stats.get(eff_id, [])
+        clean_effs = []
+        for ef in effs.get(eff_id, []):
+            ef_s = ef.strip()
+            if not ef_s or ef_s.lower() == "empty" or "— ep" in ef_s.lower():
+                continue
+            clean_effs.append(ef_s)
+        for pn in eff_proc_notes.get(eff_id, []):
+            clean_effs.append(f"''({pn})''")
+        st_str = "<br>".join(dict.fromkeys(st_list)) if st_list else "—"
+        eff_str = "<br>".join(dict.fromkeys(clean_effs)) if clean_effs else "—"
+        score = len(st_list) * 2 + (3 if clean_effs else 0) + (1 if eff_id > 0 else 0)
+        key = nm.lower()
+        if key not in emb_seen or score > emb_seen[key]["score"]:
+            emb_seen[key] = {
+                "ic": get_wiki_icon(code), "n": nm,
+                "st": st_str, "eff": eff_str, "score": score,
+            }
+
+    emb_rows = sorted(emb_seen.values(), key=lambda x: (0 if (x["st"] != "—" or x["eff"] != "—") else 1, x["n"].lower()))
+    emb_lines = ["-- Données des emblèmes de Rappelz", "return {"]
+    for e in emb_rows:
+        emb_lines.append(
+            f"  {{ic={lua_str(e['ic'])}, n={lua_str(e['n'])}, "
+            f"st={lua_str(e['st'])}, eff={lua_str(e['eff'])}}},"
+        )
+    emb_lines.append("}")
+    (MOD_DIR / "Équipements__emblemes.lua").write_text("\n".join(emb_lines) + "\n", encoding="utf-8")
+    (OUT_DIR / "Les emblèmes.wiki").write_text(
+        "{{#invoke:Équipements|emblemes}}\n\n[[Catégorie:Équipements]]\n",
         encoding="utf-8",
     )
 

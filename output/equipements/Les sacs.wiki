@@ -1,0 +1,3 @@
+{{#invoke:Équipements|sacs}}
+
+[[Catégorie:Équipements]]

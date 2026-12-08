@@ -104,6 +104,11 @@ def collect_equipment_icon_stems() -> list[str]:
     all_eq = weapons + armors + accs
     stems = {code_to_icon[it["code"]] for it in all_eq if it["code"] in code_to_icon}
 
+    # Also include all bags (grp 17, 19) and emblems (grp 25)
+    for it in items:
+        if it["group"] in (17, 19, 25) and it["code"] in code_to_icon:
+            stems.add(code_to_icon[it["code"]])
+
     # Also include all Décorations (costumes, spallières, sacs, ailes, coiffes, etc.)
     deco_lua = BASE_DIR / "output/lua_catalogs/Module__Décorations__data.lua"
     if deco_lua.exists():

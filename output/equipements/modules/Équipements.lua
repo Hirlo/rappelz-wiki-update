@@ -249,4 +249,63 @@ function p.spallieres(frame)
     return table.concat(out, "\n")
 end
 
+-- {{#invoke:Équipements|sacs}}
+function p.sacs(frame)
+    local data = mw.loadData("Module:Équipements/sacs")
+    local inv, deco = {}, {}
+    for _, s in ipairs(data) do
+        if s.cat == "deco" then table.insert(deco, s) else table.insert(inv, s) end
+    end
+    local out = {
+        "Cette page recense les '''" .. tlen(data) .. " sacs''' de Rappelz (sacs d'inventaire augmentant le poids maximal et sacs décoratifs à statistiques).",
+        "",
+        "Voir aussi : [[Les spallières]] | [[Décorations]] | [[Accessoires]]",
+        "",
+    }
+    local function addTable(heading, rows)
+        table.insert(out, "== " .. heading .. " (" .. tlen(rows) .. ") ==")
+        table.insert(out, '{| class="wikitable sortable" style="width:100%;"')
+        table.insert(out, '! class="unsortable" style="width:4%;" | Icône !! style="width:28%;" | Nom !! style="width:14%;" | Poids max !! style="width:30%;" | Statistiques !! style="width:24%;" | Effet spécial')
+        for _, s in ipairs(rows) do
+            table.insert(out, "|-")
+            table.insert(out,
+                '| style="text-align:center;" | ' .. iconCell(s.ic)
+                .. " || '''" .. s.n .. "'''"
+                .. ' || data-sort-value="' .. s.w .. '" style="text-align:center;" | +' .. s.w
+                .. " || " .. s.st
+                .. " || " .. s.eff
+            )
+        end
+        table.insert(out, "|}")
+        table.insert(out, "")
+    end
+    addTable("Sacs d'inventaire", inv)
+    addTable("Sacs décoratifs à statistiques", deco)
+    return table.concat(out, "\n")
+end
+
+-- {{#invoke:Équipements|emblemes}}
+function p.emblemes(frame)
+    local data = mw.loadData("Module:Équipements/emblemes")
+    local out = {
+        "Cette page recense les '''" .. tlen(data) .. " emblèmes''' de Rappelz avec leurs statistiques et effets spéciaux.",
+        "",
+        "Voir aussi : [[Accessoires]] | [[Les spallières]] | [[Décorations]]",
+        "",
+        '{| class="wikitable sortable" style="width:100%;"',
+        '! class="unsortable" style="width:4%;" | Icône !! style="width:30%;" | Nom !! style="width:34%;" | Statistiques !! style="width:32%;" | Effet spécial',
+    }
+    for _, e in ipairs(data) do
+        table.insert(out, "|-")
+        table.insert(out,
+            '| style="text-align:center;" | ' .. iconCell(e.ic)
+            .. " || '''" .. e.n .. "'''"
+            .. " || " .. e.st
+            .. " || " .. e.eff
+        )
+    end
+    table.insert(out, "|}")
+    return table.concat(out, "\n")
+end
+
 return p
