@@ -5,43 +5,64 @@ Voir aussi : [[Trucs & Astuces]] | [[Résolution personnalisée]] | [[Problemes|
 == Prérequis ==
 * '''Steam''' installé sur votre distribution Linux (paquet natif de préférence, ou Flatpak).
 * '''Pilotes graphiques à jour''' avec prise en charge de '''Vulkan''' (pilotes ''Mesa'' pour AMD/Intel, pilotes propriétaires pour NVIDIA).
+* '''Protontricks''' installé (paquet <code>protontricks</code> de votre distribution ou Flatpak) — indispensable pour corriger l'affichage des polices et éviter un crash au chargement du serveur.
 * '''Steam Play (Proton) activé''' :
 *# Ouvrez '''Steam''' → '''Paramètres''' → '''Compatibilité'''.
 *# Activez '''« Activer Steam Play pour tous les autres titres »'''.
-*# Sélectionnez '''Proton Experimental''' (ou la dernière version stable de Proton, ex. ''Proton 9.0'') puis redémarrez Steam si demandé.
+*# Sélectionnez '''Proton Experimental''' puis redémarrez Steam si demandé.
 
 == Méthode 1 : Installer le client officiel via Steam (Jeu non-Steam) ==
 C'est la méthode la plus fiable pour utiliser le client officiel FR directement depuis Steam tout en profitant de Proton.
 
 === 1. Lancer l'installeur avec Proton ===
-# Téléchargez l'installeur Windows officiel du client Rappelz (`.exe`).
-# Dans Steam, cliquez sur '''Jeux''' (en haut) → '''Ajouter un jeu non-Steam à ma bibliothèque…''' → '''Parcourir…''' et sélectionnez l'installeur `.exe`.
+# Téléchargez l'installeur Windows officiel du client Rappelz (<code>.exe</code>).
+# Dans Steam, cliquez sur '''Jeux''' (en haut) → '''Ajouter un jeu non-Steam à ma bibliothèque…''' → '''Parcourir…''' et sélectionnez l'installeur <code>.exe</code>.
 # Faites un clic droit sur l'installeur dans votre bibliothèque Steam → '''Propriétés''' → '''Compatibilité'''.
 # Cochez '''« Forcer l'utilisation d'un outil de compatibilité Steam Play spécifique »''' et choisissez '''Proton Experimental''' (ou '''GE-Proton''' installé via ''ProtonUp-Qt'').
-# Cliquez sur '''Jouer''' : l'assistant d'installation Windows s'ouvre. Installez le jeu à l'emplacement proposé par défaut (dans le disque virtuel `C:\` du préfixe Proton).
+# Cliquez sur '''Jouer''' : l'assistant d'installation Windows s'ouvre. Installez le jeu à l'emplacement proposé par défaut (dans le disque virtuel <code>C:\</code> du préfixe Proton).
 
 === 2. Pointer l'entrée Steam vers le lanceur du jeu ===
 Une fois l'installation terminée, ne supprimez pas l'entrée Steam (cela supprimerait le préfixe Proton contenant le jeu). Modifiez simplement sa cible :
 # Repérez le dossier du jeu installé dans votre préfixe Proton :
-#: `~/.local/share/Steam/steamapps/compatdata/<APPID>/pfx/drive_c/...`
-#: ''(Astuce : triez le dossier `compatdata` par date de modification pour trouver immédiatement le `<APPID>` créé à l'étape 1.)''
+#: <code>~/.local/share/Steam/steamapps/compatdata/&lt;APPID&gt;/pfx/drive_c/...</code>
+#: ''(Astuce : triez le dossier <code>compatdata</code> par date de modification pour trouver immédiatement le <code>&lt;APPID&gt;</code> créé à l'étape 1, ou lancez <code>protontricks -l</code> dans un terminal.)''
 # Faites un clic droit sur votre entrée dans Steam → '''Propriétés''' → '''Raccourci'''.
-# Changez '''Cible''' (''Target'') pour pointer vers `Launcher.exe` (entre guillemets).
-# Changez '''Démarrer dans''' (''Start in'') pour pointer vers le dossier contenant `Launcher.exe`.
+# Changez '''Cible''' (''Target'') pour pointer vers <code>Launcher.exe</code> (entre guillemets).
+# Changez '''Démarrer dans''' (''Start in'') pour pointer vers le dossier contenant <code>Launcher.exe</code>.
 # Renommez le raccourci en '''Rappelz'''.
 
-=== 3. Lancer et mettre à jour ===
-Cliquez sur '''Jouer''' dans Steam : le lanceur Rappelz démarre, télécharge les mises à jour puis lance le jeu.
-
 == Méthode 2 : Utiliser une installation Windows existante ==
-Si vous disposez déjà d'un dossier `Rappelz` complet (copié depuis Windows ou un autre disque) :
+Si vous disposez déjà d'un dossier <code>Rappelz</code> complet (copié depuis Windows ou un autre disque) :
 # Placez le dossier du jeu dans un répertoire accessible en lecture/écriture (évitez les partitions NTFS montées sans droits d'exécution).
-# Dans Steam : '''Jeux → Ajouter un jeu non-Steam à ma bibliothèque…''' → sélectionnez directement `Launcher.exe`.
+# Dans Steam : '''Jeux → Ajouter un jeu non-Steam à ma bibliothèque…''' → sélectionnez directement <code>Launcher.exe</code>.
 # Dans '''Propriétés → Compatibilité''', forcez '''Proton Experimental''' (ou '''GE-Proton''').
-# Cliquez sur '''Jouer'''.
+# Lancez le jeu une première fois pour initialiser le préfixe Proton, puis refermez-le afin d'appliquer les correctifs ci-dessous.
 
-== Options de lancement utiles ==
-Dans '''Propriétés → Général → Options de lancement''', vous pouvez combiner certaines variables avant `%command%` :
+== Configuration indispensable (polices & anti-crash) ==
+Deux réglages sont nécessaires sur la plupart des configurations Linux pour obtenir un texte net et éviter un crash juste avant d'entrer sur le serveur. Remplacez <code>&lt;APPID&gt;</code> par l'identifiant du jeu affiché par <code>protontricks -l</code> (assurez-vous que Rappelz est fermé avant d'exécuter ces commandes) :
+
+=== 1. Installer la police Tahoma (et éviter <code>corefonts</code>) ===
+Rappelz utilise '''Tahoma''' comme police d'interface par défaut. Sans elle, le texte en jeu apparaît haché ou dédoublé.
+
+<pre>protontricks <APPID> -q tahoma</pre>
+
+* '''Attention : n'installez pas <code>corefonts</code> !''' Contrairement aux guides Proton génériques, le paquet <code>corefonts</code> est inutile pour Rappelz et ajoute de nombreuses entrées <code>FontSubstitutes</code> dans le registre Wine qui provoquent des plantages avec Wine Gecko (<code>xul.dll</code>) ou lors d'un changement de version de Proton.
+* Copier simplement <code>tahoma.ttf</code> dans <code>drive_c/windows/Fonts/</code> ne suffit pas : l'enregistrement dans le registre effectué par <code>protontricks</code> est nécessaire.
+* L'option <code>-q</code> lance l'installation en mode silencieux (sans avoir à valider manuellement les avertissements <code>wineserver -w</code>).
+
+=== 2. Désactiver <code>mshtml</code> uniquement pour <code>SFrame.exe</code> ===
+Une fois la police installée, le jeu peut planter avec une '''« Erreur inattendue »''' au moment d'entrer sur le serveur. Il ne s'agit pas de GameGuard, mais d'un crash de '''Wine Gecko''' (<code>ieframe.dll</code> → <code>mshtml.dll</code> → <code>xul.dll</code>) lorsque <code>SFrame.exe</code> ouvre sa vue web embarquée.
+
+'''Ne bloquez pas <code>mshtml</code> ou <code>ieframe</code> dans les options de lancement Steam''' : <code>Launcher.exe</code> en a besoin (sinon le lanceur ne démarre pas ou reste sur un écran blanc). Désactivez <code>mshtml</code> '''uniquement pour <code>SFrame.exe</code>''' dans le registre du préfixe :
+
+<pre>protontricks -c 'wine reg add "HKCU\Software\Wine\AppDefaults\SFrame.exe\DllOverrides" /v mshtml /t REG_SZ /d "" /f' <APPID></pre>
+
+''(Optionnel : si un crash persiste dans <code>ieframe.dll</code> côté jeu, exécutez la même commande en remplaçant <code>/v mshtml</code> par <code>/v ieframe</code>.)''
+
+Laissez ensuite les '''Options de lancement''' Steam vides et cliquez sur '''Jouer''' : le lanceur démarre et se met à jour normalement, et le client entre en jeu sans plantage.
+
+== Options de lancement utiles (optionnelles) ==
+Dans '''Propriétés → Général → Options de lancement''', vous pouvez combiner certaines variables avant <code>%command%</code> si besoin :
 
 {| class="wikitable" style="width:100%;"
 ! style="width:38%;" | Option de lancement !! style="width:62%;" | Utilité
@@ -50,7 +71,9 @@ Dans '''Propriétés → Général → Options de lancement''', vous pouvez comb
 |-
 | <code>DXVK_ASYNC=1 %command%</code> || Réduit les micro-saccades liées à la compilation de shaders (avec GE-Proton).
 |-
-| <code>PROTON_USE_WINED3D=1 %command%</code> || Solution de secours en OpenGL si votre carte graphique ne supporte pas Vulkan / DXVK.
+| <code>PROTON_LOG=1 %command%</code> || Génère un fichier <code>~/steam-&lt;APPID&gt;.log</code> utile pour diagnostiquer un crash.
+|-
+| <code>PROTON_USE_WINED3D=1 %command%</code> || '''Dernier recours uniquement''' (OpenGL) si votre GPU ne supporte pas Vulkan/DXVK : sur Rappelz, WineD3D peut provoquer une ''« Erreur inattendue »'' au chargement du monde 3D.
 |-
 | <code>LC_ALL=fr_FR.UTF-8 %command%</code> || Force la locale française si certains accents s'affichent mal.
 |}
@@ -59,13 +82,15 @@ Dans '''Propriétés → Général → Options de lancement''', vous pouvez comb
 {| class="wikitable" style="width:100%;"
 ! style="width:32%;" | Problème !! style="width:68%;" | Solution recommandée
 |-
-| '''Écran noir ou crash au lancement''' || Testez une autre version de Proton ('''Proton Experimental''', '''Proton 9.0''' ou '''GE-Proton''' via ''ProtonUp-Qt''). En dernier recours, ajoutez `PROTON_USE_WINED3D=1 %command%`.
+| '''Texte haché, dédoublé ou illisible''' || Installez uniquement la police '''Tahoma''' via <code>protontricks &lt;APPID&gt; -q tahoma</code> (voir section ci-dessus). '''Évitez <code>corefonts</code>'''.
 |-
-| '''Retour bureau (`Alt+Tab`) figé''' || Passez le jeu en mode '''Fenêtré''' ou '''Fenêtré sans bordure''' dans les options graphiques de Rappelz (voir aussi [[Résolution personnalisée]]).
+| '''« Erreur inattendue » avant d'entrer sur le serveur''' || Crash classique de Wine Gecko (<code>ieframe.dll → mshtml.dll → xul.dll</code>, visible dans <code>SFrame YYYY-MM-DD.txt</code> dans le dossier du jeu). Appliquez le correctif <code>AppDefaults\SFrame.exe\DllOverrides</code> pour <code>mshtml</code> (voir ci-dessus). Retirez aussi <code>PROTON_USE_WINED3D=1</code> si vous l'aviez activé.
 |-
-| '''Lanceur bloqué ou texte illisible''' || Installez la police '''Tahoma''' (utilisée par l'interface du jeu) dans le préfixe via <code>protontricks &lt;APPID&gt; tahoma</code> (paquet ''protontricks''). Si besoin, complétez avec <code>corefonts</code>.
+| '''Lanceur sur écran blanc ou ne démarre pas''' || Vérifiez que vous n'avez '''pas''' mis <code>WINEDLLOVERRIDES="mshtml=d"</code> ou <code>ieframe=d</code> dans les options de lancement Steam : <code>Launcher.exe</code> a besoin de ces DLL. Utilisez la clé de registre ciblée sur <code>SFrame.exe</code>.
 |-
-| '''Anti-triche / GameGuard''' || Assurez-vous d'utiliser une version récente de Proton / GE-Proton ; certains anciens noyaux ou environnements sandboxés (Flatpak sans permissions) peuvent bloquer le lancement.
+| '''Fermeture silencieuse après le login (changement de Proton / après <code>corefonts</code>)''' || Changer de version de Proton sur un préfixe déjà modifié par <code>corefonts</code> peut provoquer un crash 32 bits (<code>libgcc_s.so.1</code>). Renommez <code>~/.local/share/Steam/steamapps/compatdata/&lt;APPID&gt;</code> en <code>.bak</code> pour repartir sur un préfixe '''Proton Experimental''' vierge, puis appliquez uniquement <code>tahoma</code> + le correctif <code>mshtml</code> pour <code>SFrame.exe</code>.
+|-
+| '''Retour bureau (<code>Alt+Tab</code>) figé''' || Passez le jeu en mode '''Fenêtré''' ou '''Fenêtré sans bordure''' dans les options graphiques de Rappelz (voir aussi [[Résolution personnalisée]]).
 |-
 | '''Crash mémoire après un long jeu''' || Comme sous Windows, le client 32 bits peut saturer à 2 Go de RAM : voir [[LargeAdressAware|la modification LAA]].
 |}
