@@ -28,6 +28,7 @@ from importlib import import_module
 p01 = import_module("01_extract_data_index")
 p02 = import_module("02_parse_rdb")
 p15 = import_module("15_generate_equipment")
+p18 = import_module("18_generate_boss_cards_consumables")
 p18c = import_module("18c_generate_consumables_table")
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -74,6 +75,24 @@ def build_code_to_icon() -> dict[int, str]:
     return out
 
 
+def build_name_to_icon() -> dict[str, str]:
+    str_fr = p02.parse_string_rdb(RDB_DIR / "db_string_fr.rdb")
+    refs = p18c.load_item_refs()
+    b = (RDB_DIR / "db_item.rdb").read_bytes()
+    cnt = struct.unpack_from("<I", b, 128)[0]
+    body = b[132:]
+    out = {}
+    for i in range(cnt):
+        rec = body[i * 352 : (i + 1) * 352]
+        code, name_id = struct.unpack_from("<2i", rec, 0)
+        icon_idx = struct.unpack_from("<H", rec, 258)[0]
+        if 0 <= icon_idx < len(refs) and refs[icon_idx]:
+            nm = p18.clean_name(str_fr.get(name_id, {}).get("value", ""))
+            if nm and nm.lower() not in out:
+                out[nm.lower()] = refs[icon_idx]
+    return out
+
+
 def collect_equipment_icon_stems() -> list[str]:
     str_fr = p02.parse_string_rdb(RDB_DIR / "db_string_fr.rdb")
     items = p15.parse_items(str_fr)
@@ -82,10 +101,20 @@ def collect_equipment_icon_stems() -> list[str]:
     weapons = p15.dedup_items([it for it in items if it["group"] == 1 and it["class"] in p15.WEAPON_CLASS_FR])
     armors = p15.dedup_items([it for it in items if it["group"] in p15.ARMOR_GROUP_FR])
     accs = p15.dedup_items([it for it in items if it["group"] in (9, 10) and it["class"] in p15.ACC_CLASS_FR])
-    # Also include legendary weapons (group=1, rank>=7 or any in items with group==1)
     all_eq = weapons + armors + accs
-    stems = sorted({code_to_icon[it["code"]] for it in all_eq if it["code"] in code_to_icon})
-    return stems
+    stems = {code_to_icon[it["code"]] for it in all_eq if it["code"] in code_to_icon}
+
+    # Also include all Décorations (costumes, spallières, sacs, ailes, coiffes, etc.)
+    deco_lua = BASE_DIR / "output/lua_catalogs/Module__Décorations__data.lua"
+    if deco_lua.exists():
+        name_to_icon = build_name_to_icon()
+        names = [n.replace('\\"', '"') for n in re.findall(r'n="((?:[^"\\]|\\.)*)"', deco_lua.read_text(encoding="utf-8"))]
+        for nm in names:
+            ic = name_to_icon.get(nm.lower())
+            if ic:
+                stems.add(ic)
+
+    return sorted(stems)
 
 
 def extract_icon_png(entries: dict, icon_stem: str, dst: Path) -> bool:
