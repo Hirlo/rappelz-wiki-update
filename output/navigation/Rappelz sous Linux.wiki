@@ -1,0 +1,75 @@
+Ce guide explique comment installer et lancer '''Rappelz''' sur '''Linux''' (Ubuntu, Debian, Fedora, Arch, Mint, SteamOS / Steam Deck…) en utilisant '''Steam''' et sa couche de compatibilité '''Proton''', sans avoir besoin de machine virtuelle Windows.
+
+Voir aussi : [[Trucs & Astuces]] | [[Résolution personnalisée]] | [[Problemes|Problèmes connus]]
+
+== Prérequis ==
+* '''Steam''' installé sur votre distribution Linux (paquet natif de préférence, ou Flatpak).
+* '''Pilotes graphiques à jour''' avec prise en charge de '''Vulkan''' (pilotes ''Mesa'' pour AMD/Intel, pilotes propriétaires pour NVIDIA).
+* '''Steam Play (Proton) activé''' :
+*# Ouvrez '''Steam''' → '''Paramètres''' → '''Compatibilité'''.
+*# Activez '''« Activer Steam Play pour tous les autres titres »'''.
+*# Sélectionnez '''Proton Experimental''' (ou la dernière version stable de Proton, ex. ''Proton 9.0'') puis redémarrez Steam si demandé.
+
+== Méthode 1 : Installer le client officiel via Steam (Jeu non-Steam) ==
+C'est la méthode la plus fiable pour utiliser le client officiel FR directement depuis Steam tout en profitant de Proton.
+
+=== 1. Lancer l'installeur avec Proton ===
+# Téléchargez l'installeur Windows officiel du client Rappelz (`.exe`).
+# Dans Steam, cliquez sur '''Jeux''' (en haut) → '''Ajouter un jeu non-Steam à ma bibliothèque…''' → '''Parcourir…''' et sélectionnez l'installeur `.exe`.
+# Faites un clic droit sur l'installeur dans votre bibliothèque Steam → '''Propriétés''' → '''Compatibilité'''.
+# Cochez '''« Forcer l'utilisation d'un outil de compatibilité Steam Play spécifique »''' et choisissez '''Proton Experimental''' (ou '''GE-Proton''' installé via ''ProtonUp-Qt'').
+# Cliquez sur '''Jouer''' : l'assistant d'installation Windows s'ouvre. Installez le jeu à l'emplacement proposé par défaut (dans le disque virtuel `C:\` du préfixe Proton).
+
+=== 2. Pointer l'entrée Steam vers le lanceur du jeu ===
+Une fois l'installation terminée, ne supprimez pas l'entrée Steam (cela supprimerait le préfixe Proton contenant le jeu). Modifiez simplement sa cible :
+# Repérez le dossier du jeu installé dans votre préfixe Proton :
+#: `~/.local/share/Steam/steamapps/compatdata/<APPID>/pfx/drive_c/...`
+#: ''(Astuce : triez le dossier `compatdata` par date de modification pour trouver immédiatement le `<APPID>` créé à l'étape 1.)''
+# Faites un clic droit sur votre entrée dans Steam → '''Propriétés''' → '''Raccourci'''.
+# Changez '''Cible''' (''Target'') pour pointer vers `Launcher.exe` (entre guillemets).
+# Changez '''Démarrer dans''' (''Start in'') pour pointer vers le dossier contenant `Launcher.exe`.
+# Renommez le raccourci en '''Rappelz'''.
+
+=== 3. Lancer et mettre à jour ===
+Cliquez sur '''Jouer''' dans Steam : le lanceur Rappelz démarre, télécharge les mises à jour puis lance le jeu.
+
+== Méthode 2 : Utiliser une installation Windows existante ==
+Si vous disposez déjà d'un dossier `Rappelz` complet (copié depuis Windows ou un autre disque) :
+# Placez le dossier du jeu dans un répertoire accessible en lecture/écriture (évitez les partitions NTFS montées sans droits d'exécution).
+# Dans Steam : '''Jeux → Ajouter un jeu non-Steam à ma bibliothèque…''' → sélectionnez directement `Launcher.exe`.
+# Dans '''Propriétés → Compatibilité''', forcez '''Proton Experimental''' (ou '''GE-Proton''').
+# Cliquez sur '''Jouer'''.
+
+== Options de lancement utiles ==
+Dans '''Propriétés → Général → Options de lancement''', vous pouvez combiner certaines variables avant `%command%` :
+
+{| class="wikitable" style="width:100%;"
+! style="width:38%;" | Option de lancement !! style="width:62%;" | Utilité
+|-
+| <code>gamemoderun %command%</code> || Active ''Feral GameMode'' (si installé) pour améliorer la stabilité des FPS.
+|-
+| <code>DXVK_ASYNC=1 %command%</code> || Réduit les micro-saccades liées à la compilation de shaders (avec GE-Proton).
+|-
+| <code>PROTON_USE_WINED3D=1 %command%</code> || Solution de secours en OpenGL si votre carte graphique ne supporte pas Vulkan / DXVK.
+|-
+| <code>LC_ALL=fr_FR.UTF-8 %command%</code> || Force la locale française si certains accents s'affichent mal.
+|}
+
+== Dépannage courant ==
+{| class="wikitable" style="width:100%;"
+! style="width:32%;" | Problème !! style="width:68%;" | Solution recommandée
+|-
+| '''Écran noir ou crash au lancement''' || Testez une autre version de Proton ('''Proton Experimental''', '''Proton 9.0''' ou '''GE-Proton''' via ''ProtonUp-Qt''). En dernier recours, ajoutez `PROTON_USE_WINED3D=1 %command%`.
+|-
+| '''Retour bureau (`Alt+Tab`) figé''' || Passez le jeu en mode '''Fenêtré''' ou '''Fenêtré sans bordure''' dans les options graphiques de Rappelz (voir aussi [[Résolution personnalisée]]).
+|-
+| '''Lanceur bloqué ou texte illisible''' || Installez les polices Windows de base dans le préfixe via `protontricks <APPID> corefonts` (paquet ''protontricks'').
+|-
+| '''Anti-triche / GameGuard''' || Assurez-vous d'utiliser une version récente de Proton / GE-Proton ; certains anciens noyaux ou environnements sandboxés (Flatpak sans permissions) peuvent bloquer le lancement.
+|-
+| '''Crash mémoire après un long jeu''' || Comme sous Windows, le client 32 bits peut saturer à 2 Go de RAM : voir [[LargeAdressAware|la modification LAA]].
+|}
+
+[[Catégorie:Guide]]
+[[Catégorie:Truc]]
+[[Catégorie:Astuce]]
