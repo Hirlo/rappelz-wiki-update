@@ -16,8 +16,8 @@ Encyclopédie francophone du MMORPG gratuit '''Rappelz''', alimentée à partir 
 == [[Races et Classes]] ==
 * [[Stats de base des classes]]
 * [[Table d'expérience]]
-* [[Titres]]
-* [[Statistiques]]
+* [[Titres]] • [[Liste complète des titres]]
+* [[Les Statistiques|Statistiques]] • [[Altérations d'état]]
 
 {{TableauDesClasses}}
 
@@ -31,6 +31,7 @@ Encyclopédie francophone du MMORPG gratuit '''Rappelz''', alimentée à partir 
 * [[Basiques]] • [[Communs]] • [[Communs-rares]] • [[Rares]] • [[Légendaires]] • [[Uniques]] • [[Epiques|Épiques]]
 * [[Stats de base des familiers]] • [[Table d'expérience des familiers]]
 * [[Combinaisons de familiers]]
+* [[Index des Compétences de Familiers|Compétences de familiers]] • [[Liste des Unités de Familiers|Unités]] • [[Liste des Compétences de Ceinture|Ceinture]]
 * [[Familiers ramasseurs]] • [[Ferme aux créatures]]
 
 === [[Familiers Spirituels]] ===
@@ -41,7 +42,7 @@ Encyclopédie francophone du MMORPG gratuit '''Rappelz''', alimentée à partir 
 == [[Équipements]] ==
 * [[Armes]] • [[Les armes légendaires|Armes légendaires]]
 * [[Armures]] • [[Accessoires]] • [[Décorations]]
-* [[Sets d'équipements]]
+* [[Les spallières|Spallières & Ailes]] • [[Les sacs|Sacs]] • [[Les emblèmes|Emblèmes]] • [[Sets d'équipements]]
 * [[Améliorations]] : [[Enchantement de l'équipement|Enchantement]] • [[Combinaisons]] • [[Démontage]] • [[Les Pierres d'âme|Pierres d'âme]] • [[Le Système d'Éveil|Éveil]]
 * [[Les Cartes de Boss]] • [[Les consommables|Consommables]]
 
