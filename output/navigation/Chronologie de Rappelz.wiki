@@ -1,4 +1,4 @@
-Cette page retrace la '''chronologie de Rappelz''' en France et en Europe : les changements d'éditeurs successifs ainsi que les dates de déploiement des différentes extensions ('''Epics''').
+Cette page retrace la '''chronologie de Rappelz''' en France et en Europe : les changements d'éditeurs successifs, l'histoire des serveurs français (ouvertures et fusions), les premiers joueurs à atteindre le niveau maximum par serveur ainsi que les dates de déploiement des extensions ('''Epics''').
 
 Voir aussi : [[Wiki Rappelz France]] | [[Donjons]] | [[Les Classes]]
 
@@ -15,29 +15,76 @@ Voir aussi : [[Wiki Rappelz France]] | [[Donjons]] | [[Les Classes]]
 | '''Depuis le 31 mai 2023''' || '''Gala Lab Corp.''' ''(portail Play2Bit)'' || Transfert officiel de la gestion du portail '''Play2Bit''' de Metabora vers le développeur originel du jeu, '''Gala Lab Corp.''', le '''31 mai 2023'''.
 |}
 
+== Serveurs français : ouvertures et fusions ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:18%;" | Date !! style="width:24%;" | Serveur(s) !! style="width:16%;" | Type !! style="width:42%;" | Événement
+|-
+| data-sort-value="2008-01-30" | '''30 janvier 2008''' || Bêta française || — || Ouverture de la bêta ouverte francophone.
+|-
+| data-sort-value="2008-02-14" | '''14 février 2008''' || '''Pyroxia''' || JcJ / PK || Ouverture du 1<sup>er</sup> serveur officiel français lors du lancement commercial.
+|-
+| data-sort-value="2008-03-13" | '''13 mars 2008''' || '''Kentauros''' || JcJ / PK || Ouverture du 2<sup>e</sup> serveur français.
+|-
+| data-sort-value="2008-06-09" | '''9 juin 2008''' || '''Loreleï''' || Non-PK (JcE) || Ouverture du 3<sup>e</sup> serveur français (premier serveur non-PK).
+|-
+| data-sort-value="2009-02-24" | '''24 février 2009''' || '''Cerberus''' || JcJ / PK || Ouverture du 4<sup>e</sup> serveur français.
+|-
+| data-sort-value="2009-10-27" | '''27 octobre 2009''' || '''Bahamut''' || Non-PK (JcE) || Ouverture du 5<sup>e</sup> serveur français.
+|-
+| data-sort-value="2013-06-01" | '''Juin 2013''' || '''Kentauros + Cerberus''' → '''Séraphin''' || Fusion || Fusion des serveurs JcJ/PK historiques vers un serveur unifié (regroupement ultérieur des communautés FR sous ''Séraphin'' / ''Joker'', puis fusions européennes Webzen).
+|-
+| data-sort-value="2023-07-01" | '''Été 2023''' || Serveurs FR / DE / EU / US || Fusion globale || Regroupement mondial des serveurs officiels opéré par Play2Bit / Gala Lab pour réunir les communautés.
+|}
+
+== Premiers « max level » et records historiques (serveurs FR) ==
+''Données issues des archives communautaires (Rappelz.france.free.fr) :''
+{| class="wikitable sortable" style="width:100%;"
+! style="width:18%;" | Date !! style="width:20%;" | Joueur !! style="width:16%;" | Serveur !! style="width:46%;" | Record / Palier atteint
+|-
+| data-sort-value="2008-07-08" | '''8 juillet 2008''' || '''Bartonf''' || Pyroxia || 1<sup>er</sup> joueur à atteindre le '''niveau 130''' sur Pyroxia.
+|-
+| data-sort-value="2008-08-28" | '''28 août 2008''' || '''Celestrale''' || Kentauros || 1<sup>er</sup> joueur à atteindre le '''niveau 130''' sur Kentauros.
+|-
+| data-sort-value="2008-09-22" | '''22 septembre 2008''' || '''LoprinceKreol''' || Loreleï || 1<sup>er</sup> joueur à atteindre le '''niveau 130''' sur Loreleï.
+|-
+| data-sort-value="2009-01-08" | '''8 janvier 2009''' || '''Goran''' || Pyroxia || 1<sup>er</sup> joueur à atteindre le '''niveau 150''' sur Pyroxia.
+|-
+| data-sort-value="2009-02-19" | '''19 février 2009''' || '''Kayla''' || Kentauros || 1<sup>er</sup> joueur à atteindre le '''niveau 150''' sur Kentauros.
+|-
+| data-sort-value="2009-05-05" | '''5 mai 2009''' || '''Yavanha''' || Cerberus || 1<sup>re</sup> joueuse à atteindre le '''niveau 130''' sur Cerberus.
+|-
+| data-sort-value="2009-05-13" | '''13 mai 2009''' || '''Anko''' || Kentauros || 1<sup>er</sup> joueur à capturer un '''Dragon Blanc''' sur les serveurs français.
+|-
+| data-sort-value="2009-05-13" | '''13 mai 2009''' || '''Alde''' (pour Kyrari) & '''Aelys''' || Loreleï / Kentauros || Premiers '''Cerbères''' capturés sur les serveurs français.
+|-
+| data-sort-value="2009-07-01" | '''1<sup>er</sup> juillet 2009''' || '''Yuffie''' || Loreleï || 1<sup>er</sup> joueur à acquérir un '''Carbuncle'''.
+|-
+| data-sort-value="2011-03-01" | '''Mars 2011''' || '''Justdoit''' || — || 1<sup>er</sup> joueur à atteindre le '''niveau 160''' (tous serveurs FR confondus).
+|}
+
 == Chronologie des Epics et mises à jour majeures ==
 {| class="wikitable sortable" style="width:100%;"
 ! style="width:16%;" | Date (FR / EU) !! style="width:24%;" | Version / Epic !! style="width:16%;" | Éditeur !! style="width:44%;" | Nouveautés principales
 |-
 | data-sort-value="2008-02-14" | '''14 février 2008''' || '''Lancement FR (Epic 4)''' || gPotato || Sortie officielle de Rappelz en français (serveur ''Pyroxia''). Les 3 peuples ([[Deva]], [[Asura]], [[Gaïa]]), [[Le Temple du clair de lune]], [[Les Mines Oubliées]], [[La Vallée de cristal]], [[Le Plateau de Palmir]].
 |-
-| data-sort-value="2008-06-10" | '''10 juin 2008''' || '''Epic 5.1 : Dragonic Age''' || gPotato || Nouveaux familiers dragons, ajustements de donjons et quêtes d'évolution.
+| data-sort-value="2008-07-15" | '''15 juillet 2008''' || '''Epic 5.1 : Dragonic Age''' || gPotato || Nouveaux familiers dragons, ajustements de donjons et quêtes d'évolution.
 |-
-| data-sort-value="2008-10-17" | '''Octobre 2008''' || '''Epic 5.2 : Dragonic Age (Part 2)''' || gPotato || [[Les Ruines d'El Kassia]], nouveaux boss et équipements haut niveau.
+| data-sort-value="2008-10-21" | '''21 octobre 2008''' || '''Epic 5.2 : Dragonic Age (Part 2)''' || gPotato || [[Les Ruines d'El Kassia]], nouveaux boss et équipements haut niveau.
 |-
-| data-sort-value="2009-05-05" | '''5 mai 2009''' || '''Epic 6.1 : Navis Lamia''' || gPotato || Île Perdue, Navire Fantôme ([[L'île des Dieux Déchus|Île des Dieux Déchus]] / quêtes Navis Lamia), nouveaux familiers (Sirène, Fée Bleue…).
+| data-sort-value="2009-05-08" | '''8 mai 2009''' || '''Epic 6.1 : Navis Lamia''' || gPotato || Île Perdue, Navire Fantôme ([[L'île des Dieux Déchus|Île des Dieux Déchus]] / quêtes Navis Lamia), nouveaux familiers (Loup Bleu, Harpie…).
 |-
-| data-sort-value="2009-10-13" | '''13 octobre 2009''' || '''Epic 6.2 : Golden Monarch''' || gPotato || Donjons cachés, boss « Koala », refonte des récompenses et nouveaux familiers uniques.
+| data-sort-value="2009-09-29" | '''29 septembre 2009''' || '''Epic 6.2 : The Golden Monarch''' || gPotato || Donjons cachés, boss « Koala », nouveaux familiers (Kraken, Tafari…) et refonte des récompenses.
 |-
-| data-sort-value="2010-03-09" | '''9 mars 2010''' || '''Epic 6.3 : Resurrection''' || gPotato || Refonte de l'[[Ville des Apprentis|Île des Apprentis]], nouvelles quêtes de démarrage et améliorations d'interface.
+| data-sort-value="2010-03-09" | '''9 mars 2010''' || '''Epic 6.3 : Resurrection''' || gPotato || Refonte de la [[Ville des Apprentis]], nouvelles quêtes de démarrage et 3 familiers (Licornes Blanche/Noire…).
 |-
-| data-sort-value="2010-09-28" | '''28 septembre 2010''' || '''Epic 7.1 : Breath of Darkness''' || gPotato || [[L'Antre des Dragons]], [[L'Antre de la Griffe-Noire]], [[Le Repaire de Brise-Dune]], objets éthérés et système d'enchantement étendu.
+| data-sort-value="2010-09-28" | '''28 septembre 2010''' || '''Epic 7.1 : Breath of Darkness''' || gPotato || [[L'Antre des Dragons]], [[L'Antre de la Griffe-Noire]], [[Le Repaire de Brise-Dune]], objets éthérés et Tyran de la Mort.
 |-
-| data-sort-value="2011-03-29" | '''29 mars 2011''' || '''Epic 7.2 : Obsession''' || gPotato || Nouveau système de ceinture à plusieurs emplacements, familiers de ceinture et compétences passives associées.
+| data-sort-value="2011-03-29" | '''29 mars 2011''' || '''Epic 7.2 : Obsession''' || gPotato || Nouveau système de ceinture à plusieurs emplacements, familiers de ceinture et [[Le Donjon Espoir|Donjon Espoir]].
 |-
-| data-sort-value="2011-11-22" | '''22 novembre 2011''' || '''Epic 7.3 : The Trial''' || gPotato || Arrivée des '''[[Les Classes|Classes Maîtres]]''' (3<sup>e</sup> changement de classe au niveau 148+), [[Cubric]] et Points de Talent (PT).
+| data-sort-value="2011-11-22" | '''22 novembre 2011''' || '''Epic 7.3 : The Trial''' || gPotato || Arrivée des '''[[Les Classes|Classes Maîtres]]''' (3<sup>e</sup> changement de classe au niveau 148+), [[Cubric]], Points de Talent (PT) et familier Cube.
 |-
-| data-sort-value="2012-05-15" | '''Mai 2012''' || '''Epic 7.4 : Ancien Héritage''' || gPotato || [[Les Cavernes Ardentes]] (donjon solo adaptatif de Vulcanos) et refonte des quêtes d'accès.
+| data-sort-value="2012-05-22" | '''22 mai 2012''' || '''Epic 7.4 : Ancient Héritage''' || gPotato || [[Les Cavernes Ardentes]] (donjon solo adaptatif de Vulcanos), familier Lydian et refonte des quêtes d'accès.
 |-
 | data-sort-value="2012-11-07" | '''7 novembre 2012''' || '''Epic 8.1 : Rage du Guerrier''' || gPotato || Rééquilibrage majeur des classes Maîtres, nouveaux familiers et améliorations JcJ.
 |-
