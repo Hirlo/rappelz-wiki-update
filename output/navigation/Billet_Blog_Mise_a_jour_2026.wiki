@@ -1,28 +1,59 @@
-Le '''Wiki Rappelz France''' vient de recevoir une très importante mise à jour de contenu et de modernisation, basée sur les données officielles françaises les plus récentes du jeu. Voici un tour d'horizon de toutes les nouveautés désormais en ligne !
+Le '''Wiki Rappelz France''' vient de bénéficier d'une '''refonte majeure de fond en comble''' — la plus importante depuis la création du wiki — afin de l'actualiser avec les données officielles françaises 2026 et de moderniser toute son architecture.
 
-== 1. Cartes interactives & Inventaire complet des PNJ ==
-* '''[[Liste des PNJ]]''' : un nouvel inventaire complet et triable recensant les '''525 PNJ actifs''' du jeu avec leur zone, leurs coordonnées exactes et un lien direct vers leur emplacement sur la carte.
-* '''411 fiches PNJ individuelles''' : chaque PNJ (en regroupant sur une même page ceux présents dans plusieurs villes) dispose désormais de sa propre fiche indiquant :
-** ses '''localisations''' et liens directs vers les cartes interactives,
-** le tableau des '''quêtes''' qu'il propose ou valide (niveau requis, EXP, CP, Rupys, récompenses),
+Voici le récapitulatif complet de tout ce qui a été refondu, ajouté et modernisé ces derniers jours :
+
+== 1. Nouvelle architecture des données & modernisation technique ==
+* '''Nouveau format dynamique centralisé''' : les anciens tableaux statiques et modèles redondants ont été remplacés par un format de données structuré et dynamique (compétences personnages, compétences de familiers, quêtes, équipements, décorations, combinaisons, titres, boss et PNJ). Résultat : des pages plus rapides, des tableaux triables cohérents et des valeurs calculées fiables.
+* '''Grand nettoyage & maintenance''' :
+** suppression de plus de '''630 anciens modèles de compétences obsolètes''',
+** fusion et redirection de pages en doublon,
+** catégorisation de plus de '''600 pages''' jusqu'alors sans catégorie,
+** réparation complète de tous les liens d'images brisés ('''0 erreur''' restante sur le wiki).
+
+== 2. Compétences des personnages & Arbres de classes (2026) ==
+* '''637 compétences de personnages''' intégralement révisées et passées aux données officielles 2026 (incantations, temps de recharge, durées, coûts en MP/PT, dégâts, boucliers, auras, bonus par carte d'amélioration).
+* '''Traduction 100 % française''' de tous les libellés d'effets et descriptions qui étaient encore en anglais.
+* '''42 arbres de classes''' mis à jour (incluant les '''24 compétences aléatoires des Classes Maîtres'''), enrichis d'un '''fil d'Ariane d'évolution de classe''' permettant de naviguer instantanément de la classe de base jusqu'à la Classe Maître.
+
+== 3. Familiers & Créatures ==
+* '''672 compétences de familiers''' refondues dans le nouveau format structuré (compétences actives, passives, unités et ceinture).
+* Mise à jour et refonte complète des catalogues :
+** [[Index des Compétences de Familiers]]
+** [[Liste des Unités de Familiers]]
+** [[Liste des Compétences de Ceinture]]
+** [[Familiers ramasseurs]]
+** [[Compétences aléatoires (Familiers Spirituels)]] (avec icônes et infobulles)
+** [[La Ferme des Créatures|Ferme des Créatures]] et [[Table d'expérience des familiers]].
+
+== 4. Équipements, Décorations, Consommables & Artisanat ==
+* Extraction et ajout de '''1 631 icônes officielles''' sur l'ensemble des catalogues d'équipement :
+** [[Les armes|Armes]], [[Les armures|Armures]], [[Les accessoires|Accessoires]] et [[Équipements légendaires]],
+** Création des catalogues complets [[Les spallières]] (108 objets), [[Les sacs]] (21 sacs) et [[Les emblèmes]] (82 emblèmes).
+* Ajout des icônes officielles sur '''[[Décorations]]''' (1 910 objets) et '''[[Combinaisons]]''' (518 recettes).
+* Mise à jour des guides d'[[Enchantement et Artisanat|Enchantement & Artisanat]], de '''[[Les consommables|Consommables]]''' (icônes, niveaux, durées et effets détaillés) et de '''[[Les Cartes de Boss]]'''.
+
+== 5. Quêtes, Titres, Classes & Systèmes ==
+* '''[[Quêtes]]''' : refonte complète des '''956 quêtes officielles''' classées en '''89 séries''' + hors-série (donneurs de quêtes, niveaux, prérequis et récompenses).
+* '''[[Titres]]''' et '''[[Liste complète des titres]]''' : migration vers des tableaux triables complets avec conditions de déblocage et bonus.
+* Mise à jour des '''[[Les Classes|statistiques de classes]]''' et des '''[[Table d'expérience|tables d'expérience]]''', et création de la page '''[[Altérations d'état]]'''.
+
+== 6. Inventaire des PNJ & 33 Cartes interactives ==
+* '''[[Liste des PNJ]]''' : nouvel inventaire complet et triable des '''525 PNJ actifs''' du jeu avec zone, coordonnées exactes et lien direct vers la carte.
+* '''411 fiches PNJ individuelles''' (regroupant les PNJ présents dans plusieurs villes) avec :
+** toutes leurs '''localisations''' et liens vers les cartes,
+** le tableau de leurs '''quêtes''' (niveau, EXP, CP, Rupys, récompenses),
 ** le tableau des '''objets vendus''' pour les marchands,
-** ses '''dialogues officiels''' en français.
-* '''33 cartes interactives''' ([[Carte:Monde de Rappelz|Carte du Monde]], les 6 grandes villes — [[Horizon]], [[Katan]], [[Laksy]], [[Rondo]], [[Village Caché]], [[Ville des Apprentis]] — ainsi que le [[Carte:Domaine de Maître|Domaine de Maître]], les donjons et les zones spéciales), avec filtres par catégorie de PNJ et recherche intégrée.
-* Les 6 pages de villes affichent désormais directement leur carte interactive et la liste filtrée de leurs PNJ.
+** leurs '''dialogues officiels''' en français.
+* '''33 cartes interactives''' ([[Carte:Monde de Rappelz|Monde de Rappelz]], les 6 grandes villes — [[Horizon]], [[Katan]], [[Laksy]], [[Rondo]], [[Village Caché]], [[Ville des Apprentis]] — le [[Carte:Domaine de Maître|Domaine de Maître]], les donjons et les zones spéciales), avec filtres par catégorie et intégration directe sur les 6 pages de villes.
 
-== 2. Donjons & Cartes officielles ==
-* La page '''[[Donjons]]''' a été réorganisée avec '''un seul tableau triable unifié''' (31 donjons, versions cachées, sous-sols et instances HL) croisant prérequis d'accès, niveaux des monstres, horaires de siège, bienfaits de possession et boss principaux.
-* Ajout d'une galerie de '''26 cartes officielles des donjons''', également intégrées sur les fiches individuelles des donjons (notamment [[Les Cavernes Ardentes]], qui ne disposait d'aucune carte jusqu'ici).
+== 7. Donjons & Cartes officielles ==
+* Refonte de '''[[Donjons]]''' avec '''un seul tableau triable unifié''' (31 entrées croisant prérequis, niveaux des monstres, horaires de siège, bienfaits de possession et boss principaux) et mise à jour de '''[[Les Boss]]'''.
+* Extraction et ajout d'une galerie de '''26 cartes officielles des donjons''', également intégrées sur les fiches individuelles des donjons (dont [[Les Cavernes Ardentes]], qui n'avait aucune carte jusqu'ici).
 
-== 3. Compétences, Classes & Équipements ==
-* '''Compétences & Arbres de classes''' : mise à jour en français des '''637 compétences de personnages''' et des '''42 arbres de classes''' (données rééquilibrées, ajout des 24 compétences aléatoires des Classes Maîtres et fil d'Ariane d'évolution des classes).
-* '''Équipements & Objets''' : ajout de '''1 631 icônes officielles''' sur l'ensemble des catalogues ([[Les armes|Armes]], [[Les armures|Armures]], [[Les accessoires|Accessoires]], [[Équipements légendaires]], [[Les spallières]], [[Les sacs]], [[Les emblèmes]], [[Décorations]] et [[Combinaisons]]).
-* '''Familiers, Titres & Systèmes''' : refonte des pages [[Titres]], [[Liste complète des titres]], [[Index des Compétences de Familiers]], [[Familiers ramasseurs]], [[Compétences aléatoires (Familiers Spirituels)]], [[Les Cartes de Boss]], [[Liste des Unités de Familiers]], [[Liste des Compétences de Ceinture]], et création de la page [[Altérations d'état]].
-
-== 4. Nouveaux guides & Chronologie du jeu ==
-* '''[[Chronologie de Rappelz]]''' : retrace l'histoire complète du jeu en France et en Europe — changements d'éditeurs (''gPotato → Webzen → Way2Bit/Bora → Gala Lab / Play2Bit''), ouvertures et fusions des serveurs français (''Pyroxia, Kentauros, Loreleï, Cerberus, Bahamut, Séraphin…''), premiers joueurs à avoir atteint les paliers de niveau maximum, et dates de sortie de tous les '''Epics''' (de 2008 à 2025).
-* '''[[Rappelz sous Linux]]''' (rattaché à [[Trucs & Astuces]]) : guide complet pour installer et lancer Rappelz sur Linux via Steam / Proton avec les correctifs vérifiés pour les polices et la stabilité du client.
+== 8. Nouveaux guides & Histoire du jeu ==
+* '''[[Chronologie de Rappelz]]''' : historique complet du jeu en France et en Europe — éditeurs successifs (''gPotato → Webzen → Way2Bit/Bora → Gala Lab / Play2Bit''), ouvertures et fusions des serveurs FR (''Pyroxia, Kentauros, Loreleï, Cerberus, Bahamut, Séraphin…''), premiers joueurs « max level » et dates officielles de tous les '''Epics''' (2008–2025).
+* '''[[Rappelz sous Linux]]''' (rattaché à [[Trucs & Astuces]]) : guide complet pour installer et lancer Rappelz sous Linux via Steam / Proton avec les correctifs vérifiés.
 
 ---
 
-Merci à toute la communauté qui fait vivre le wiki depuis 2008 ! N'hésitez pas à parcourir les nouvelles pages et à signaler toute remarque en discussion. Bon jeu sur Gaïa !
+Merci à toute la communauté qui fait vivre le wiki depuis 2008 ! Bonne exploration des nouvelles pages et bon jeu sur Gaïa !
