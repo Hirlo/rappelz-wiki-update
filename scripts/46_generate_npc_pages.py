@@ -16,12 +16,38 @@ DATA_DIR = ROOT / "data"
 OUT_NAV = ROOT / "output" / "navigation"
 
 CITY_TILES = {
-    (9, 4):  "Carte:Horizon",
-    (7, 3):  "Carte:Katan",
-    (0, 0):  "Carte:Laksy",
-    (8, 6):  "Carte:Rondo",
-    (10, 3): "Carte:Île des Apprentis",
-    (13, 1): "Carte:Village Caché",
+    (9, 4):   "Carte:Horizon",
+    (7, 3):   "Carte:Katan",
+    (0, 0):   "Carte:Laksy",
+    (8, 6):   "Carte:Rondo",
+    (10, 3):  "Carte:Île des Apprentis",
+    (13, 1):  "Carte:Village Caché",
+    (1, 2):   "Carte:Domaine de Maître",
+    (4, 1):   "Carte:Sous-Monde Crépusculaire",
+    (6, 1):   "Carte:Cubric",
+    (11, 2):  "Carte:Cale",
+    (12, 4):  "Carte:Grand Bazar",
+    (1, 3):   "Carte:Devildom",
+    (1, 6):   "Carte:La Forteresse Céleste",
+    (1, 1):   "Carte:Donjon Espoir",
+    (5, 0):   "Carte:Repaire des Ours",
+    (2, 7):   "Carte:Grande Forêt Sombre",
+    (12, 9):  "Carte:Antre de la Griffe-Noire",
+    (12, 10): "Carte:Antre des Dragons",
+    (7, 0):   "Carte:Cimetière des Nécromanciens",
+    (13, 6):  "Carte:Deuxième Mine Oubliée",
+    (13, 5):  "Carte:Deuxième Vallée de Cristal",
+    (12, 7):  "Carte:El Kassia",
+    (4, 0):   "Carte:Labyrinthe des Éclairés",
+    (12, 0):  "Carte:Monde Magique d'Halloween (1)",
+    (10, 0):  "Carte:Monde Magique d'Halloween (2)",
+    (13, 0):  "Carte:Première Mine Oubliée",
+    (13, 3):  "Carte:Première Vallée de Cristal",
+    (12, 8):  "Carte:Repaire de Brise-Dune",
+    (13, 8):  "Carte:Sanctuaire de Palmir 1",
+    (13, 9):  "Carte:Sanctuaire de Palmir 2",
+    (13, 4):  "Carte:Temple du Clair de Lune 1",
+    (13, 7):  "Carte:Temple du Clair de Lune 2",
 }
 
 LORE_NOTES = {
@@ -36,7 +62,7 @@ LORE_NOTES = {
         "(administration technique et rédaction sur ''History of Rappelz'' / ''HofCrew'', radio et animation communautaire)."
     ),
     "Apprenti Prêtre Hirlorwin": (
-        "Ce PNJ exclusif à la version francophone rend hommage à '''Hirlorwin''', "
+        "Ce PNJ exclusif à la version francophone rend hommage à '''[[Utilisateur:Hirlorwin|Hirlorwin]]''', "
         "joueur et contributeur actif de la communauté Rappelz FR "
         "(guides, vidéos, wiki francophone, sites communautaires et événements en jeu)."
     ),
