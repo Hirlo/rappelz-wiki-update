@@ -1,0 +1,70 @@
+Cette page retrace la '''chronologie de Rappelz''' en France et en Europe : les changements d'éditeurs successifs ainsi que les dates de déploiement des différentes extensions ('''Epics''').
+
+Voir aussi : [[Wiki Rappelz France]] | [[Donjons]] | [[Les Classes]]
+
+== Évolution des éditeurs (France / Europe) ==
+{| class="wikitable" style="width:100%;"
+! style="width:20%;" | Période !! style="width:26%;" | Éditeur / Portail !! style="width:54%;" | Événements marquants
+|-
+| '''Fév. 2008 – 2013''' || '''gPotato''' ''(Gala Networks Europe)'' || Lancement officiel de la version française le '''14 février 2008''' sur le portail ''gPotato.eu'' (avec l'ouverture du premier serveur FR, ''Pyroxia'').
+|-
+| '''Fév. 2013 – Sept. 2020''' || '''Webzen''' ''(Webzen Dublin)'' || Rachat de Gala-Net par Webzen le '''15 février 2013''', renommage de Gala Networks Europe en ''Webzen Dublin'' le '''9 mai 2013''', puis fusion du portail ''gPotato.eu'' vers ''WEBZEN.com'' au '''printemps 2014'''.
+|-
+| '''Sept. 2020 – Mai 2023''' || '''Way2Bit / Metabora''' ''(Bora / Play2Bit)'' || Fin du service chez Webzen en '''septembre 2020''' et migration des comptes vers la plateforme '''Bora''' / '''Way2Bit''' (date limite de transfert : '''22 septembre 2020'''), puis intégration au portail '''Play2Bit''' (2021).
+|-
+| '''Depuis le 31 mai 2023''' || '''Gala Lab Corp.''' ''(portail Play2Bit)'' || Transfert officiel de la gestion du portail '''Play2Bit''' de Metabora vers le développeur originel du jeu, '''Gala Lab Corp.''', le '''31 mai 2023'''.
+|}
+
+== Chronologie des Epics et mises à jour majeures ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:16%;" | Date (FR / EU) !! style="width:24%;" | Version / Epic !! style="width:16%;" | Éditeur !! style="width:44%;" | Nouveautés principales
+|-
+| data-sort-value="2008-02-14" | '''14 février 2008''' || '''Lancement FR (Epic 4)''' || gPotato || Sortie officielle de Rappelz en français (serveur ''Pyroxia''). Les 3 peuples ([[Deva]], [[Asura]], [[Gaïa]]), [[Le Temple du clair de lune]], [[Les Mines Oubliées]], [[La Vallée de cristal]], [[Le Plateau de Palmir]].
+|-
+| data-sort-value="2008-06-10" | '''10 juin 2008''' || '''Epic 5.1 : Dragonic Age''' || gPotato || Nouveaux familiers dragons, ajustements de donjons et quêtes d'évolution.
+|-
+| data-sort-value="2008-10-17" | '''Octobre 2008''' || '''Epic 5.2 : Dragonic Age (Part 2)''' || gPotato || [[Les Ruines d'El Kassia]], nouveaux boss et équipements haut niveau.
+|-
+| data-sort-value="2009-05-05" | '''5 mai 2009''' || '''Epic 6.1 : Navis Lamia''' || gPotato || Île Perdue, Navire Fantôme ([[L'île des Dieux Déchus|Île des Dieux Déchus]] / quêtes Navis Lamia), nouveaux familiers (Sirène, Fée Bleue…).
+|-
+| data-sort-value="2009-10-13" | '''13 octobre 2009''' || '''Epic 6.2 : Golden Monarch''' || gPotato || Donjons cachés, boss « Koala », refonte des récompenses et nouveaux familiers uniques.
+|-
+| data-sort-value="2010-03-09" | '''9 mars 2010''' || '''Epic 6.3 : Resurrection''' || gPotato || Refonte de l'[[Ville des Apprentis|Île des Apprentis]], nouvelles quêtes de démarrage et améliorations d'interface.
+|-
+| data-sort-value="2010-09-28" | '''28 septembre 2010''' || '''Epic 7.1 : Breath of Darkness''' || gPotato || [[L'Antre des Dragons]], [[L'Antre de la Griffe-Noire]], [[Le Repaire de Brise-Dune]], objets éthérés et système d'enchantement étendu.
+|-
+| data-sort-value="2011-03-29" | '''29 mars 2011''' || '''Epic 7.2 : Obsession''' || gPotato || Nouveau système de ceinture à plusieurs emplacements, familiers de ceinture et compétences passives associées.
+|-
+| data-sort-value="2011-11-22" | '''22 novembre 2011''' || '''Epic 7.3 : The Trial''' || gPotato || Arrivée des '''[[Les Classes|Classes Maîtres]]''' (3<sup>e</sup> changement de classe au niveau 148+), [[Cubric]] et Points de Talent (PT).
+|-
+| data-sort-value="2012-05-15" | '''Mai 2012''' || '''Epic 7.4 : Ancien Héritage''' || gPotato || [[Les Cavernes Ardentes]] (donjon solo adaptatif de Vulcanos) et refonte des quêtes d'accès.
+|-
+| data-sort-value="2012-11-07" | '''7 novembre 2012''' || '''Epic 8.1 : Rage du Guerrier''' || gPotato || Rééquilibrage majeur des classes Maîtres, nouveaux familiers et améliorations JcJ.
+|-
+| data-sort-value="2013-07-09" | '''9 juillet 2013''' || '''Epic 8.2 : Abysses Oubliées''' || Webzen || [[Le sous sol du Clair de Lune|Sous-sols des donjons]] (niv. 150+ Classe Maître) et système de familiers apprivoisables étendu (''Soul Taming'').
+|-
+| data-sort-value="2014-03-01" | '''2014''' || '''Epic 8.3 : Prélude''' || Webzen || [[Le Cirque de l'Arachnide Ardente]], préparation de l'Epic 9 et fusion des portails vers ''WEBZEN.com''.
+|-
+| data-sort-value="2014-09-03" | '''3 septembre 2014''' || '''Epic 9.1 : Masquerade''' || Webzen || [[Le Monde Parallèle]], nouveaux équipements, équilibrages de compétences et quêtes d'accès.
+|-
+| data-sort-value="2015-07-28" | '''28 juillet 2015''' || '''Epic 9.2 : Mondes Perdus''' || Webzen || [[Les Anciennes Ruines]] (Hector), nouveaux équipements et boss de donjons Maître.
+|-
+| data-sort-value="2016-02-02" | '''2 février 2016''' || '''Epic 9.3 : Rise of Power''' || Webzen || Extension du niveau maximum, nouveaux objets et ajustements des classes Maîtres.
+|-
+| data-sort-value="2016-09-27" | '''27 septembre 2016''' || '''Epic 9.4 : The Expedition''' || Webzen || [[Devildom]] (donjon HL 175+) et boss Reviac.
+|-
+| data-sort-value="2017-09-01" | '''Septembre 2017''' || '''Epic 9.5 : Trials of Devildom''' || Webzen || [[Les Cartes de Boss|Emplacement de Carte de Boss à la ceinture]], colliers/boucles indépendants, buffs de guilde et refonte d'interface.
+|-
+| data-sort-value="2019-03-19" | '''19 mars 2019''' || '''Epic 9.6 : Le Siège de la Citadelle''' || Webzen || Mode compétitif de guilde (Citadelle de Rondo), bienfaits de possession de donjon et premier familier épique (''Gladiateur de la Mort'').
+|-
+| data-sort-value="2021-01-01" | '''Janvier 2021''' || '''Epic 9.7 : Sky Fortress''' || Way2Bit / Play2Bit || [[La_Forteresse_Céleste|La Forteresse Céleste]] (donjon HL 200+), augmentation du niveau maximum et équipements célestes.
+|-
+| data-sort-value="2023-02-01" | '''Janv. / Fév. 2023''' || '''Epic 9.8 : Le Labyrinthe des Éclairés''' || Play2Bit || Donjon HL ''Le Labyrinthe des Éclairés'' (220+), nouvelles quêtes et équipements.
+|-
+| data-sort-value="2024-01-01" | '''Janvier 2024''' || '''Epic 9.9 : Sous-Monde Crépusculaire''' || Gala Lab / Play2Bit || Donjon HL ''Sous-Monde Crépusculaire'' (200–270) et nouveaux boss chaotiques.
+|-
+| data-sort-value="2025-03-01" | '''Mars 2025''' || '''Epic 9.10 : King of Alcatraz''' || Gala Lab / Play2Bit || Donjon HL ''Alcatraz (Vulcain)'' (240–280), Tour de guet de Marduk, nouvelles quêtes niv. 228+ et extensions de niveaux de compétences.
+|}
+
+[[Catégorie:Guide]]
+[[Catégorie:Histoire]]
