@@ -23,19 +23,19 @@ Voici le récapitulatif complet de tout ce qui a été refondu, ajouté et moder
 ** [[Liste des Compétences de Ceinture]]
 ** [[Familiers ramasseurs]]
 ** [[Compétences aléatoires (Familiers Spirituels)]] (avec icônes et infobulles)
-** [[La Ferme des Créatures|Ferme des Créatures]] et [[Table d'expérience des familiers]].
+** [[Ferme aux créatures|Ferme des Créatures]] et [[Table d'expérience des familiers]].
 
 == 4. Équipements, Décorations, Consommables & Artisanat ==
 * Extraction et ajout de '''1 631 icônes officielles''' sur l'ensemble des catalogues d'équipement :
-** [[Les armes|Armes]], [[Les armures|Armures]], [[Les accessoires|Accessoires]] et [[Équipements légendaires]],
+** [[Les armes|Armes]], [[Les armures|Armures]], [[Les accessoires|Accessoires]] et [[Légendaires|Équipements légendaires]],
 ** Création des catalogues complets [[Les spallières]] (108 objets), [[Les sacs]] (21 sacs) et [[Les emblèmes]] (82 emblèmes).
 * Ajout des icônes officielles sur '''[[Décorations]]''' (1 910 objets) et '''[[Combinaisons]]''' (518 recettes).
-* Mise à jour des guides d'[[Enchantement et Artisanat|Enchantement & Artisanat]], de '''[[Les consommables|Consommables]]''' (icônes, niveaux, durées et effets détaillés) et de '''[[Les Cartes de Boss]]'''.
+* Mise à jour des guides d'[[Enchantement de l'équipement|Enchantement & Artisanat]], de '''[[Les consommables|Consommables]]''' (icônes, niveaux, durées et effets détaillés) et de '''[[Les Cartes de Boss]]'''.
 
 == 5. Quêtes, Titres, Classes & Systèmes ==
 * '''[[Quêtes]]''' : refonte complète des '''956 quêtes officielles''' classées en '''89 séries''' + hors-série (donneurs de quêtes, niveaux, prérequis et récompenses).
 * '''[[Titres]]''' et '''[[Liste complète des titres]]''' : migration vers des tableaux triables complets avec conditions de déblocage et bonus.
-* Mise à jour des '''[[Les Classes|statistiques de classes]]''' et des '''[[Table d'expérience|tables d'expérience]]''', et création de la page '''[[Altérations d'état]]'''.
+* Mise à jour des '''[[Stats de base des classes|statistiques de classes]]''' et des '''[[Table d'expérience|tables d'expérience]]''', et création de la page '''[[Altérations d'état]]'''.
 
 == 6. Inventaire des PNJ & 33 Cartes interactives ==
 * '''[[Liste des PNJ]]''' : nouvel inventaire complet et triable des '''525 PNJ actifs''' du jeu avec zone, coordonnées exactes et lien direct vers la carte.
