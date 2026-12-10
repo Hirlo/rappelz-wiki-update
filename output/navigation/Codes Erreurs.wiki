@@ -1,0 +1,70 @@
+Cette page recense les principaux '''codes et messages d'erreur''' de Rappelz (Lanceur, GameGuard, Windows/Réseau et Authentification) ainsi que les solutions recommandées.
+
+Voir aussi : [[Problemes|Problèmes connus]] | [[Trucs & Astuces]] | [[Rappelz sous Linux]] | [[LargeAdressAware|Modification LAA (2 Go+)]]
+
+== Erreurs du Lanceur ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:14%;" | Code !! style="width:36%;" | Explication !! style="width:50%;" | Solution recommandée
+|-
+| <code>G01</code> / <code>G02</code> || Le lanceur ne parvient pas à joindre le serveur de mise à jour ou de jeu. || Vérifiez si une maintenance est en cours. Sinon, autorisez le lanceur dans votre pare-feu/antivirus, désactivez temporairement tout VPN/proxy et ouvrez si besoin les ports TCP <code>80, 21, 3516, 4500, 4514, 4518</code>.
+|-
+| <code>G01(10)</code> || Fichiers du lanceur ou du client corrompus / incomplets. || Lancez le programme en tant qu'administrateur ; si le problème persiste, retéléchargez et réinstallez le client.
+|-
+| <code>G04(3)</code> || Maintenance des serveurs en cours. || Patienter jusqu'à la fin de la maintenance annoncée sur le portail officiel.
+|-
+| <code>G10</code> / <code>G11</code> || Échec ou délai dépassé lors de la connexion aux serveurs de mise à jour / d'initialisation. || Désactivez tout VPN/proxy, vérifiez que l'heure et la date Windows sont exactes (synchronisation SSL), lancez en administrateur et vérifiez votre pare-feu.
+|}
+
+== Erreurs nProtect GameGuard ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:14%;" | Code !! style="width:36%;" | Explication !! style="width:50%;" | Solution recommandée
+|-
+| <code>110</code> / <code>115</code> || GameGuard (<code>GameMon.des</code>) ou une instance du jeu est déjà en cours d'exécution. || Ouvrez le Gestionnaire des tâches (<code>Ctrl + Maj + Échap</code>), terminez tous les processus <code>SFrame.exe</code> et <code>GameMon.des</code>, ou redémarrez le PC.
+|-
+| <code>112</code> || Échec du chargement des modules GameGuard (mémoire insuffisante ou blocage antivirus). || Libérez de la RAM, analysez votre système et ajoutez le dossier d'installation de Rappelz aux exclusions de votre antivirus.
+|-
+| <code>114</code> || Échec d'initialisation de GameGuard (conflit logiciel ou pilotes). || Redémarrez le PC, fermez les programmes/overlays en arrière-plan, mettez à jour vos pilotes graphiques/son et lancez le jeu en administrateur.
+|-
+| <code>118</code> || Fichier GameGuard altéré ou vérification système échouée. || Fermez le jeu, supprimez le dossier <code>GameGuard</code> dans le répertoire du jeu et relancez le lanceur pour le retélécharger proprement.
+|-
+| <code>120</code> / <code>124</code> / <code>150</code> / <code>153</code> || Fichier <code>.ini</code> ou <code>GameGuard.des</code> manquant, altéré ou mis en quarantaine. || Restaurez le fichier depuis la quarantaine de votre antivirus (ou ajoutez une exclusion), puis supprimez le dossier <code>GameGuard</code> pour forcer un retéléchargement.
+|-
+| <code>170</code> || Erreur d'initialisation du fichier <code>npgmup.des</code>. || Supprimez les fichiers présents dans le dossier <code>GameGuard</code> et relancez le jeu.
+|-
+| <code>340</code> / <code>350</code> / <code>360</code> / <code>380</code> || Impossible de compléter la mise à jour de GameGuard. || Autorisez GameGuard et le lanceur dans votre pare-feu/antivirus, lancez en administrateur et vérifiez que votre réseau ne bloque pas la connexion.
+|-
+| <code>610</code> / <code>620</code> / <code>650</code> || Connexion avec GameGuard expirée/coupée ou programme tiers bloquant l'anti-triche. || Fermez les logiciels susceptibles d'interférer (outils de macro, overlays, débogueurs) et relancez le client.
+|}
+
+== Erreurs Windows, Réseau & Client ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:14%;" | Code !! style="width:36%;" | Explication !! style="width:50%;" | Solution recommandée
+|-
+| <code>183</code> || Le processus du jeu <code>SFrame.exe</code> est encore actif en arrière-plan. || Terminez <code>SFrame.exe</code> dans le Gestionnaire des tâches avant de relancer le jeu.
+|-
+| <code>10060</code> || Délai d'attente dépassé (<code>WSAETIMEDOUT</code>) : impossible de se connecter au serveur de connexion. || Vérifiez qu'aucune maintenance n'est en cours, puis vérifiez votre connexion Internet, votre pare-feu et votre routeur.
+|-
+| <code>10106</code> || Échec d'initialisation du fournisseur de service Winsock (<code>WSAEPROVIDERFAILEDINIT</code>). || Ouvrez une invite de commandes en administrateur et exécutez <code>netsh winsock reset</code> puis redémarrez le PC. Si besoin, réinstallez le client.
+|-
+| <code>C0000005</code><br>''(ACCESS_VIOLATION)'' || Crash mémoire du client <code>SFrame.exe</code> (visible dans <code>SFrame YYYY-MM-DD.txt</code>). || Sous Windows après une longue session (saturation 2 Go RAM) : appliquez [[LargeAdressAware|la modification LAA]].<br>Sous Linux / Proton (crash dans <code>ieframe.dll → mshtml.dll → xul.dll</code>) : voir [[Rappelz sous Linux]].
+|}
+
+== Erreurs d'Authentification & Serveur ==
+{| class="wikitable sortable" style="width:100%;"
+! style="width:14%;" | Code / Message !! style="width:36%;" | Explication !! style="width:50%;" | Solution recommandée
+|-
+| <code>90106</code> || Mot de passe incorrect. || Vérifiez votre saisie (attention aux majuscules / verrouillage numérique) ou réinitialisez votre mot de passe sur le portail officiel.
+|-
+| <code>91605</code> || Nom d'utilisateur / identifiant incorrect. || Vérifiez votre identifiant de compte sur le portail de l'éditeur (Play2Bit / Gala Lab).
+|-
+| <code>90145</code> || Vérification / validation de compte requise sur le portail de l'éditeur. || Connectez-vous sur le portail officiel (Play2Bit — anciennement Webzen / Bora) pour vérifier votre compte ou accepter les conditions d'utilisation.
+|-
+| <code>90305</code> || Compte suspendu (banni). || Consultez votre messagerie ou contactez le support officiel de l'éditeur pour connaître le motif et la durée.
+|-
+| ''Accès bloqué'' || Trop de tentatives de connexion échouées consécutives. || Patientez quelques minutes avant de réessayer.
+|-
+| ''Compte déjà connecté'' || Votre session précédente est encore active sur le serveur. || Patientez quelques instants le temps que le serveur déconnecte l'ancienne session, puis reconnectez-vous.
+|}
+
+[[Catégorie:Truc]]
+[[Catégorie:Astuce]]
