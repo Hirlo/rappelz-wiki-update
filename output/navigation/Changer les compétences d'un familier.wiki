@@ -1,0 +1,34 @@
+Ce guide explique comment réinitialiser les compétences d'un familier (créature classique ou [[Familiers Spirituels|familier spirituel]] issu de l'[[Appropriation de l'Âme]]), et quelle potion utiliser selon votre objectif.
+
+Voir aussi : [[Trucs & Astuces]] | [[Changer ses compétences TP aléatoires]] | [[Compétences aléatoires (Familiers Spirituels)]] | [[Appropriation de l'Âme]]
+
+== Les 2 potions de réinitialisation pour créatures ==
+Contrairement aux personnages, il est essentiel de bien distinguer les deux potions dédiées aux familiers :
+
+{| class="wikitable" style="width:100%;"
+! style="width:40%;" | Objet !! style="width:60%;" | Effet sur le familier
+|-
+| [[Fichier:Potion de Re-spécialisation de Créature (Appropriation de l'Ame).png|32px]] '''Potion de Re-spécialisation de Créature (Appropriation de l'Ame)''' || Réinitialise '''l'ensemble des CP''' de la créature et lui attribue un '''nouveau tirage complet de compétences aléatoires'''.<br>''Utilisable uniquement sur les créatures apprivoisées avec une Carte d'Appropriation de l'Âme ([[Familiers Spirituels]]).''
+|-
+| [[Fichier:Potion de Re-spécialisation de Créature.png|32px]] '''Potion de Re-spécialisation de Créature''' ''(classique)'' || Réinitialise la répartition des '''CP''' de la créature pour vous permettre de redistribuer ses points, '''sans changer''' les compétences aléatoires déjà tirées (utilisable sur tous les familiers).
+|}
+
+== Comment relancer les compétences aléatoires d'un Familier Spirituel ? ==
+=== Bonnes pratiques avant de commencer ===
+* '''Évoluez d'abord votre familier''' (jusqu'à l'évolution finale / Stade 2 au niveau 100–115, avec surévolution si souhaitée) : vous verrez ainsi l'ensemble de son set de compétences avant d'utiliser une potion rare, et vous éviterez de découvrir une mauvaise compétence à l'évolution suivante.
+* '''Attention : pas de verrouillage partiel''' : contrairement aux compétences TP des personnages (voir [[Changer ses compétences TP aléatoires]]), la '''Potion de Re-spécialisation de Créature (Appropriation de l'Ame)''' relance '''tout le set aléatoire d'un coup''' (il n'est donc pas possible de verrouiller une compétence précise pour n'en relancer qu'une autre, et une même compétence peut ressortir lors du nouveau tirage).
+
+=== Utilisation étape par étape ===
+# '''Invoquez''' le familier spirituel que vous souhaitez réinitialiser.
+# '''Ciblez-le''' (cliquez sur le familier ou son portrait).
+# Effectuez un '''double-clic''' sur la [[Fichier:Potion de Re-spécialisation de Créature (Appropriation de l'Ame).png|20px]] '''Potion de Re-spécialisation de Créature (Appropriation de l'Ame)''' dans votre inventaire.
+# Toutes ses compétences aléatoires sont immédiatement retirées au sort et ses CP sont rendus pour être réattribués.
+
+== Compétences et spécialités possibles ==
+Les compétences obtenables dépendent de la '''spécialité''' de votre familier spirituel :
+* Liste complète des compétences et effets : '''[[Compétences aléatoires (Familiers Spirituels)]]'''
+* Par spécialité : [[Spécialité - Tank]] · [[Spécialité - Soin]] · [[Spécialité - Magicien]] · [[Spécialité - Courte Distance]] · [[Spécialité - Longue Distance]]
+
+[[Catégorie:Guide]]
+[[Catégorie:Astuce]]
+[[Catégorie:Créatures]]
