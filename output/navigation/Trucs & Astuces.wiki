@@ -1,0 +1,23 @@
+Cette page rassemble les '''trucs & astuces techniques''' autour du jeu (installation, optimisation du client, raccourcis et résolution des problèmes courants).
+
+''Pour les guides consacrés au gameplay, aux mécaniques du jeu, aux familiers et à l'optimisation, consultez la nouvelle page '''[[Guides]]'''.''
+
+== Client, installation & lancement ==
+* '''[[Rappelz sous Linux]]''' : installation et lancement du jeu sous Linux avec Steam (Proton), polices et correctifs.
+* '''[[Script pour un lancement optimisé de Rappelz]]''' & '''[[Script pour un lancement optimisé de Rappelz#Script de fermeture de jeu|Script pour la fermeture de Rappelz]]'''.
+* '''[[Résolution personnalisée]]''' : configurer une résolution d'écran sur mesure.
+* '''[[Rappelz sans GameGuard]]''' : astuces historiques liées à GameGuard.
+* '''[[LargeAdressAware|Modification du client du jeu (LAA)]]''' : autoriser le client à dépasser 2 Go de RAM pour éviter les crashs mémoire après une longue session.
+
+== Interface & ergonomie ==
+* '''[[Mémoriser les choix d'affichage des rangées de raccourcis]]'''
+
+== Dépannage & communauté ==
+* '''[[Problemes|Les Problèmes connus, et quelques solutions]]'''
+* '''[[Codes Erreurs]]''' de Rappelz
+* '''[[Liens_Utiles|L'Annuaire de la Communauté]]'''
+
+''Rappel : retrouvez tous les guides de contenu du jeu (compétences aléatoires, familiers, enchantement, formules, donjons, PNJ…) sur '''[[Guides]]'''.''
+
+[[Catégorie:Truc]]
+[[Catégorie:Astuce]]

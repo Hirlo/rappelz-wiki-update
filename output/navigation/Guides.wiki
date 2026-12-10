@@ -1,0 +1,37 @@
+Cette page regroupe les '''guides de jeu''' du [[Wiki Rappelz France]] consacrés aux mécaniques, à la progression, aux familiers, à l'équipement et à l'exploration.
+
+''Pour les astuces techniques, le client du jeu (Linux/Steam, résolution, scripts, erreurs) et l'ergonomie, consultez '''[[Trucs & Astuces]]'''.''
+
+== Personnage & Progression ==
+* '''[[Changer ses compétences TP aléatoires]]''' : méthode optimale au niveau 220 pour verrouiller une compétence aléatoire et relancer l'autre.
+* '''[[Cout des réinitialisation|Coût des réinitialisations]]''' de CP / PT au Promoteur de Classe.
+* '''[[Altérations d'état]]''' : effets de contrôle, affaiblissements et états du jeu.
+* '''[[Quêtes]]''' : catalogue complet des quêtes par série et par niveau.
+* '''[[Titres]]''' & '''[[Liste complète des titres]]''' : conditions de déblocage et bonus.
+* '''[[Table d'expérience]]''' & '''[[Niveaux|Récompenses de montée de niveau]]'''.
+* '''[[Pénalités]]''' d'expérience et de butin selon l'écart de niveau avec les monstres.
+* '''[[Tableau_des_bonus_d'XP_en_groupe|Bonus d'XP en groupe]]''' & '''[[Groupes_Gagnants|Groupes Gagnants]]''' (event permanent).
+
+== Familiers & Apprivoisement ==
+* '''[[Changer les compétences d'un familier]]''' : fonctionnement des potions de re-spécialisation pour créatures classiques et familiers spirituels.
+* '''[[Appropriation de l'Âme]]''' & '''[[Familiers Spirituels]]''' : capture des monstres et fonctionnement des spécialités.
+* '''[[Compétences aléatoires (Familiers Spirituels)]]''' : liste complète des compétences obtenables par spécialité.
+* '''[[Index des Compétences de Familiers]]''', '''[[Liste des Unités de Familiers]]''' & '''[[Liste des Compétences de Ceinture]]'''.
+* '''[[Formule d'apprivoisement]]''' & '''[[Familiers ramasseurs]]'''.
+* '''[[Ferme aux créatures]]''' & '''[[Table d'expérience des familiers]]'''.
+* '''[[Ré-équiper rapidement sa créature stadée après réparation]]''' & '''[[Règle_de_nommage|Règle de nommage des familiers]]'''.
+
+== Équipement, Enchantement & Combat ==
+* '''[[Enchantement de l'équipement]]''' & '''[[Parchemin Parfait de Transfert d'Enchantement]]'''.
+* '''[[Démontage]]''' & '''[[Combinaisons]]''' (recettes de craft et améliorations).
+* '''[[Les armes|Armes]]''', '''[[Les armures|Armures]]''', '''[[Les accessoires|Accessoires]]''', '''[[Légendaires|Équipements légendaires]]''', '''[[Les spallières]]''', '''[[Les sacs]]''' & '''[[Les emblèmes]]'''.
+* '''[[Les Cartes de Boss]]''', '''[[Décorations]]''' & '''[[Les consommables|Consommables]]'''.
+* '''[[Rapidité d'Attaque]]''' (paliers) & '''[[Formule d'esquive]]'''.
+* '''[[Rallonger la durée de vie des consos]]''' & '''[[Le_butin_de_la_Milliardaire|Le butin de la Milliardaire]]'''.
+
+== Monde, PNJ, Donjons & Histoire ==
+* '''[[Liste des PNJ]]''' & '''[[Carte:Monde de Rappelz|Cartes interactives]]''' (33 cartes géolocalisées).
+* '''[[Donjons]]''', '''[[Les Boss]]''' & grandes villes : [[Horizon]], [[Katan]], [[Laksy]], [[Rondo]], [[Village Caché]], [[Ville des Apprentis]].
+* '''[[Chronologie de Rappelz]]''' : histoire des éditeurs FR/EU, serveurs français, records et dates des Epics.
+
+[[Catégorie:Guide]]
