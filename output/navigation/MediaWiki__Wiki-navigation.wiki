@@ -108,7 +108,7 @@
 **Les consommables
 **Sets d'équipements
 *Autres
-**Lieux & PNJ|Lieux & PNJ
+**Lieux|Lieux & PNJ
 ***Villes
 ***Donjons
 ***Les Boss
