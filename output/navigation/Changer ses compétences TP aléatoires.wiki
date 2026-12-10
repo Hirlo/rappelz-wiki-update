@@ -1,0 +1,49 @@
+Ce guide explique comment réinitialiser de façon optimale les '''compétences passives aléatoires''' de Classe Maître (compétences à Points de Talent) sans perdre une bonne compétence déjà obtenue.
+
+Voir aussi : [[Trucs & Astuces]] | [[Maîtrise de Compétence Passive Aléatoire 1]] | [[Maîtrise de Compétence Passive Aléatoire 2]]
+
+== Les 2 emplacements de compétences aléatoires ==
+À partir du niveau 210, votre personnage de Classe Maître débloque progressivement deux emplacements de compétences passives tirées aléatoirement (pour l'ensemble des 24 compétences possibles selon les classes, consultez les deux fiches ci-dessous) :
+
+{| class="wikitable" style="width:100%;"
+! style="width:18%;" | Palier requis !! style="width:42%;" | Compétence !! style="width:40%;" | Remarque
+|-
+| '''Niveau 210''' ''(cLv 105)'' || [[Fichier:Maîtrise de Compétence Passive Aléatoire 1.png|32px|link=Maîtrise de Compétence Passive Aléatoire 1]] '''[[Maîtrise de Compétence Passive Aléatoire 1]]''' || Débloque la 1<sup>re</sup> compétence aléatoire (1 PT).
+|-
+| '''Niveau 220''' ''(cLv 110)'' || [[Fichier:Maîtrise de Compétence Passive Aléatoire 2.png|32px|link=Maîtrise de Compétence Passive Aléatoire 2]] '''[[Maîtrise de Compétence Passive Aléatoire 2]]''' || Débloque la 2<sup>e</sup> compétence aléatoire (1 PT).
+|}
+
+== Pourquoi attendre le niveau 220 avant de réinitialiser ? ==
+* Si vous utilisez une '''Potion de re-spécialisation parfaite''' dès le '''niveau 210''' pour obtenir une bonne première compétence, puis que vous montez ensuite au '''niveau 220''' et que le deuxième tirage est mauvais, utiliser une nouvelle '''Potion de re-spécialisation parfaite''' vous fera '''perdre la compétence que vous aviez obtenue au 210'''.
+* En attendant le '''niveau 220''', vous avez accès aux '''2 emplacements en même temps''' et pouvez verrouiller l'un des deux tout en relançant uniquement l'autre grâce à la '''Potion de re-spécialisation de Compétence aléatoire du maître'''.
+
+== Les potions de réinitialisation ==
+Attention à ne pas confondre les trois potions disponibles en jeu :
+
+{| class="wikitable" style="width:100%;"
+! style="width:36%;" | Objet !! style="width:64%;" | Effet sur les compétences aléatoires
+|-
+| [[Fichier:Potion de re-spécialisation parfaite.png|32px]] '''Potion de re-spécialisation parfaite''' || Réinitialise '''toutes''' les compétences apprises (y compris les '''2 compétences aléatoires''') et rend l'ensemble des CP et TP.
+|-
+| [[Fichier:Potion de re-spécialisation de Compétence aléatoire du maître.png|32px]] '''Potion de re-spécialisation de Compétence aléatoire du maître''' || Ne réinitialise '''que les compétences aléatoires restées au niveau 0''' (celles dont vous n'avez pas augmenté le niveau). Permet de '''conserver''' une compétence déjà montée tout en relançant l'autre. ''(Nécessite d'avoir appris au moins une compétence aléatoire.)''
+|-
+| [[Fichier:Potion de Re-spécialisation.png|32px]] '''Potion de Re-spécialisation''' ''(classique)'' || Rend les CP et TP des compétences normales, mais '''ne réinitialise aucune compétence aléatoire'''.
+|}
+
+== Méthode optimale (au niveau 220) ==
+# '''Atteignez le niveau 220 (cLv 110)''' afin de débloquer à la fois [[Maîtrise de Compétence Passive Aléatoire 1]] et [[Maîtrise de Compétence Passive Aléatoire 2]].
+# '''Si aucune des deux compétences aléatoires obtenues ne vous convient''' : utilisez une '''[[Fichier:Potion de re-spécialisation parfaite.png|20px]] Potion de re-spécialisation parfaite''' pour tout remettre à zéro (vous pouvez aussi réinitialiser si vous voulez repartir sur un tirage neuf).
+# '''Dès qu'au moins une des deux compétences aléatoires vous convient''' :
+#* '''Augmentez le niveau''' (investissez vos TP) '''uniquement''' dans la compétence aléatoire que vous souhaitez '''garder'''.
+#* '''Laissez à 0''' (sans monter son niveau) la compétence aléatoire que vous souhaitez '''changer'''.
+# '''Utilisez la [[Fichier:Potion de re-spécialisation de Compétence aléatoire du maître.png|20px]] Potion de re-spécialisation de Compétence aléatoire du maître''' :
+#* La compétence que vous avez montée reste '''verrouillée et conservée'''.
+#* Seule la compétence laissée à 0 est '''relancée aléatoirement'''.
+# Répétez l'étape 4 (en laissant toujours la mauvaise compétence à 0) jusqu'à obtenir la deuxième compétence souhaitée, puis montez-la !
+
+== Vidéo explicative ==
+* [https://www.youtube.com/shorts/5XBOxsxZ4jI Perfect or Master? How to Change Random TP Skills] ''(YouTube Short)''
+
+[[Catégorie:Guide]]
+[[Catégorie:Astuce]]
+[[Catégorie:Compétences]]
